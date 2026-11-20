@@ -605,30 +605,39 @@ const ASSIST = {
   reels:{label:"Ganchos para Reels", p:`A partir desta mensagem, proponha 5 cortes de vídeo vertical de 40 a 60 segundos para Instagram. Para cada um: gancho dos 3 primeiros segundos, ideia central, frase de encerramento e texto de capa (até 6 palavras). Linguagem pastoral, sem sensacionalismo, sem atacar pessoas ou outras religiões.`},
   summary:{label:"Resumo", p:`Escreva: (a) um resumo de 3 frases da mensagem, (b) uma legenda de Instagram de até 600 caracteres com chamada para comentar, (c) uma mensagem curta para grupo de WhatsApp da igreja convidando para ouvir/rever.`}
 };
-/* ---------- Enxugar para o púlpito (síntese por ideias) ---------- */
-const PULPIT_RULES = `Você vai ENXUGAR anotações de pregação para o pregador ler de relance no púlpito. O método é a "síntese por ideias": o menor texto possível sem perder nenhuma ideia.
+/* ---------- Enxugar para o púlpito (síntese por ideias) ----------
+   Um pedido à IA por campo (introdução, observação de cada tópico e de cada subtópico), em texto simples, com limite de palavras.
+   O app confere cada resposta antes de gravar: tamanho, referências bíblicas e rótulos. O que passa do limite é apertado numa segunda passada;
+   o que não passa na conferência fica como estava e aparece no resumo final. */
+const PULPIT_RULES = `Você vai ENXUGAR anotações de pregação para o pregador bater o olho no púlpito e lembrar. O método é a "síntese por ideias": o menor texto possível sem perder nenhuma ideia. O resultado tem cara de anotação, não de redação.
 
 REGRAS
-1. Nenhuma ideia se perde. Mantenha TODAS as referências bíblicas (no formato "1Sm 2:29", "Lv 7:31-34", "Jz 16:22"), palavras no original (kābēd, ḥesed, enkrateuomai…), números e datas.
-2. Use as palavras do próprio pregador. Não escreva frases suas, não acrescente ensino, não invente referência.
-3. Corte o que só explica: narração, apostos, "Repare que", "E o texto diz", conectivos, a segunda forma da mesma ideia. Transforme frases em cadeias de palavras-chave ligadas por " · " e "→".
-4. Mantenha os rótulos que existirem: Lá, Aqui, Problema, Princípio, Confirmação, Fecho, e os momentos de interação (📖 Leitura, 🙌 Amém, 🤝 Irmão, 🧠 Memória, 💭 Consciência, 🗣 Objeção, ✝️ Cristo, 📣 Declaração, HISTÓRIA PESSOAL, [Pausa], [Silêncio]).
-5. NÃO encurte: o Princípio, as frases de impacto/declaração que o povo repete, e as perguntas de Memória e Consciência (podem perder palavras soltas, mas ficam completas, prontas para serem ditas).
-6. A citação de abertura do versículo fica só com o trecho-chave entre aspas, seguido da referência.
-7. Problema vira poucas palavras. Confirmação vira "referência + 2 a 5 palavras que lembram o texto".
-8. Mire em cerca de um terço do tamanho original.
+1. É um lembrete para quem escreveu o texto e já conhece a história, não um resumo para quem vai ler pela primeira vez. De cada cena, argumento ou aplicação fica só o GATILHO: as 2 a 5 palavras que fazem o pregador lembrar do resto. O detalhe que ele lembra sozinho ao ver o gatilho sai.
+2. Nenhum ensino se perde: cada ideia do texto continua com o seu gatilho, na ordem original.
+3. TODAS as referências bíblicas continuam, escritas do mesmo jeito ("1Sm 2:29", "Lv 7:31-34", "(16:22)"). Ficam também as palavras no original (kābēd, ḥesed, enkrateuomai…), números, idades e datas.
+4. Use só as palavras do pregador. Não escreva frase sua, não acrescente ensino, não invente referência.
+5. Saem: narração, explicação, apostos, "Repare que", "E o texto diz", conectivos, artigos, verbos de ligação, a segunda forma da mesma ideia e as orientações de palco que o pregador sabe de cor ("Responda só para Deus", "Vire para o irmão e diga", "Pode baixar"). Frases viram cadeias ligadas por " · " (ideias lado a lado) e " → " (causa, consequência, sequência). Use × ≠ = + e algarismos ("quatro vezes" vira "4×").
+6. Rótulos: mantenha, na mesma ordem, todos os que existirem (Lá, Aqui, Problema, Princípio, Confirmação, Fecho) e todos os momentos de interação (📖 Leitura, 🙌 Amém, 🤝 Irmão, 🧠 Memória, 💭 Consciência, 🗣 Objeção, ✝️ Cristo, 📣 Declaração, 🎤 HISTÓRIA PESSOAL, [pausa]). Cada rótulo ocupa UMA linha. Não crie rótulo que o texto não tem.
+7. Versículo citado por extenso: só o trecho-chave (até umas 8 palavras) entre aspas, em negrito, com "…" onde cortou, seguido da referência.
+8. Lá e Aqui: uma linha cada, começando com "○ ", com 3 a 5 gatilhos. No máximo uma ou duas linhas "• " para a imagem mais forte da cena.
+9. Problema: 2 a 6 palavras.
+10. Princípio: a frase fica INTEIRA, pronta para ser dita, em rosa. A explicação que vem depois dela sai ou vira um gatilho.
+11. Confirmação: UMA linha; cada referência seguida de 2 a 5 palavras que lembram o texto, separadas por " · ". Não copie o versículo.
+12. Ficam inteiras, prontas para falar: as frases de impacto e declarações que o povo repete (linhas ">> " e a frase entre aspas do 🤝 Irmão) e as perguntas de Memória e de Consciência, com a resposta em negrito. Amém: uma linha curta terminando em "amém!". Pausas e silêncios viram "[pausa 3 s]" ou "[5 s]".
+13. Parágrafo corrido de contexto (observação geral de um tópico) vira uma ou duas linhas.
+14. Sem linha em branco dentro da observação de um tópico ou subtópico. Na introdução, linha em branco só entre os blocos.
+15. Respeite o LIMITE de palavras dado na tarefa. Passar do limite é o erro mais comum: se passou, ainda há detalhe de cena ou explicação para cortar.
 
 FORMATO (texto simples, uma linha por item; nada de HTML nem markdown além disto):
 - "○ " no começo da linha = item de checklist (use para Lá: e Aqui:).
 - "• " no começo da linha = tópico de lista.
-- ">> " no começo da linha = frase de destaque (declaração/princípio que o povo repete).
-- ==texto== = marca-texto amarelo (palavra de lembrança, rótulos como ==Problema==, ==Princípio==, ==Confirmação==, ==🧠 Memória==, ==💭 Consciência==).
+- ">> " no começo da linha = frase de destaque (declaração que o povo repete).
+- ==texto== = marca-texto amarelo (palavra de lembrança e rótulos: ==Problema==, ==Princípio==, ==Confirmação==, ==🧠 Memória==, ==💭 Consciência==, ==🙌 Amém==).
 - !!texto!! = marca-texto rosa (só o Princípio e frases-chave).
 - **texto** = negrito.
-- Linha vazia só entre blocos grandes.
 No texto de entrada, ==…==, !!…!! e **…** mostram o que o pregador já tinha grifado: preserve esses grifos quando o trecho continuar.
 
-EXEMPLO
+EXEMPLO 1 (observação de um subtópico: 201 palavras viram 80)
 Entrada:
 “...para tu e eles vos engordardes das melhores de todas as ofertas...” (1Sm 2:29)
 ○ A lei era clara: o sacerdote recebia o **peito** e a **coxa direita** (Lv 7:31-34), ==mas toda a gordura era do Senhor e queimava primeiro no altar== (Lv 3:16).
@@ -651,7 +660,84 @@ Saída:
 ○ Aqui: tempo → tela · força → cansaço · ==ministério → conforto==
 ==Problema==: apetite com o que é de Deus
 ==Princípio==: !!Deus não divide a glória com o nosso apetite. Ele honra quem o honra!! (1Sm 2:30)
-==🧠 Memória==: Parte de Deus? **A gordura!** Quem comia? **Tu e eles!**`;
+==🧠 Memória==: Parte de Deus? **A gordura!** Quem comia? **Tu e eles!**
+
+EXEMPLO 2 (observação geral de um tópico, contexto corrido: 91 palavras viram 26)
+Entrada:
+Comece pelo cenário. Neemias era copeiro do rei Artaxerxes, em Susã, a mais de mil quilômetros de Jerusalém. Tinha cargo, salário e segurança. Nenhum judeu do exílio estava tão bem colocado. **Neemias não precisava voltar. Voltou porque o muro caído doía nele.**
+
+Ne 1:3-4: “Os restantes... estão em grande miséria e desprezo; os muros de Jerusalém estão derribados...” Quando ouviu, ele se assentou, chorou e lamentou por alguns dias.
+
+Ne 2:17: meses depois, diante das ruínas, ele diz ao povo: “Vinde, pois, reedifiquemos os muros de Jerusalém.” O choro virou convocação.
+
+Saída:
+**Neemias**: copeiro de Artaxerxes · Susã · cargo e segurança → ==voltou porque o muro caído doía nele==
+Ne 1:3-4 chorou e lamentou · Ne 2:17 **o choro virou convocação**
+
+EXEMPLO 3 (subtópico com rótulos sem grifo e momentos de interação: 267 palavras viram 104)
+Entrada:
+“Os carregadores, que por si mesmos tomavam as cargas, cada um com uma das mãos fazia a obra e com a outra segurava a arma.” (Ne 4:17)
+
+Lá: Sambalate e Tobias começam zombando do muro e dizem que até uma raposa o derrubaria (4:1-3). Quando a zombaria não para a obra, eles se juntam a outros povos e combinam atacar Jerusalém de surpresa (4:8). Neemias não escolhe entre orar e vigiar. O texto diz: “nós oramos ao nosso Deus e... pusemos guarda contra eles, de dia e de noite” (4:9). A partir daquele dia, metade dos homens trabalhava e a outra metade segurava lanças, escudos e arcos, e quem carregava peso fazia o serviço com uma mão só. [Pausa 3 s]
+
+Aqui: O homem de hoje quer construir a casa sem vigiar a porta. Ele trabalha, provê, paga a escola e a prestação, mas não ora com os filhos nem sabe o que entra pela tela do quarto deles à noite.
+
+Problema: Homens que constroem muito e guardam pouco.
+
+Princípio: Quem só constrói perde para o inimigo; quem só vigia não termina o muro.
+
+Confirmação: Mt 26:41: “Vigiai e orai, para que não entreis em tentação; o espírito, na verdade, está pronto, mas a carne é fraca.” 1Pe 5:8: “Sede sóbrios e vigilantes. O diabo, vosso adversário, anda em derredor, como leão que ruge procurando alguém para devorar.”
+
+Amém: Se está escrito em Ne 6:15 que o muro ficou pronto em cinquenta e dois dias, a igreja pode dizer amém.
+
+Consciência: Qual porta da sua casa está sem guarda hoje? Responda só para Deus. [Silêncio 5 s]
+
+Saída:
+**“…com uma das mãos fazia a obra e com a outra segurava a arma”** (Ne 4:17)
+○ Lá: zombaria, raposa (4:1-3) → ataque de surpresa (4:8) · “**oramos e pusemos guarda**” (4:9) · metade obra, metade lança [pausa 3 s]
+○ Aqui: ==constrói a casa, não vigia a porta== · não ora com os filhos · tela do quarto
+==Problema==: constrói muito, guarda pouco
+==Princípio==: !!Quem só constrói perde para o inimigo; quem só vigia não termina o muro.!!
+==Confirmação==: Mt 26:41 vigiai e orai · 1Pe 5:8 sóbrios e vigilantes
+==🙌 Amém==: muro pronto em 52 dias (Ne 6:15): **amém!**
+==💭 Consciência==: **Qual porta da sua casa está sem guarda hoje?** [5 s]
+
+EXEMPLO 4 (introdução, com os grifos que o pregador já tinha: 239 palavras viram 91)
+Entrada:
+💭 **Pergunta de cena**: Quem aqui já começou uma reforma em casa e parou no meio? Levante a mão. Pode baixar. E quem ainda tem, até hoje, um cômodo sem terminar? Pois é. Esta noite é sobre terminar o que ficou pela metade.
+
+==Eu quero mostrar duas cidades:==
+• A **primeira** tem muro, portas e vigia. Os filhos dormem em paz, os velhos sentam na praça, e o inimigo passa longe, porque sabe que ali alguém guarda.
+• A **segunda** tem casas bonitas e gente trabalhadora, mas o muro está caído há mais de cem anos. Qualquer um entra, qualquer coisa sai, e ninguém mais estranha, porque todo mundo nasceu vendo o muro no chão.
+- A diferença entre as duas não é o dinheiro nem o tamanho. É um homem que decidiu reconstruir.
+
+**HISTÓRIA PESSOAL**
+
+📖 **LEITURA**: Ne 2:17-18. Repare que Neemias não diz “vão reconstruir”. Ele diz “reedifiquemos”. Ele se coloca dentro da obra, com a mão na pedra.
+
+🙌 **AMÉM**: Deus ainda levanta homens que reconstroem o que caiu, diga AMÉM!
+>> **Muro caído não é destino; é convocação.**
+🤝 **Irmão**: Vire para o homem do seu lado e diga: “**Deus te chamou para reconstruir, não para lamentar.**”
+
+**Três avisos antes de começar, para ninguém sair daqui ferido.** Primeiro: isto não é sobre culpa; é sobre ==responsabilidade==. Segundo: ninguém reconstrói sozinho; Neemias dividiu o muro por famílias, cada uma diante da sua casa. Terceiro: ==a obra é de Deus, mas a colher é sua.==
+
+Saída:
+💭 **Reforma parada no meio?** → cômodo sem terminar? Esta noite é sobre **terminar**.
+
+==Duas cidades:==
+• **1ª**: muro, portas, vigia · filhos em paz · inimigo longe
+• **2ª**: casas bonitas · muro caído há 100+ anos · ninguém estranha
+Diferença: **um homem que decidiu reconstruir**
+
+🎤 **HISTÓRIA PESSOAL**
+
+📖 **LEITURA** Ne 2:17-18: não “vão”, mas “**reedifiquemos**” → dentro da obra
+
+🙌 **AMÉM**: Deus ainda levanta homens que reconstroem o que caiu!
+>> **Muro caído não é destino; é convocação.**
+🤝 **IRMÃO**: “**Deus te chamou para reconstruir, não para lamentar.**”
+
+**3 avisos:** ==responsabilidade==, não culpa · ninguém reconstrói sozinho (famílias) · ==obra de Deus, colher sua==`;
 
 /* HTML do editor → texto com marcas (==amarelo==, !!rosa!!, **negrito**) */
 function pulpitMarks(html){
@@ -713,41 +799,212 @@ function pulpitHTML(text){
   return Rich.linkify(Rich.sanitize(h));
 }
 
-async function pulpitTrim(m, btn, after){
+/* ----- medidas e conferência ----- */
+const PULPIT_LABELS = ["Lá","Aqui","Problema","Princípio","Confirmação","Fecho","Leitura","Amém","Irmão","Memória","Consciência","Objeção","Cristo","Declaração"];
+const PULPIT_STOP = ["rate_limited","not_granted","sampling_disabled","not_declared","capability_disabled","capability_removed","session_expired","no_ai"];
+const PULPIT_NORETRY = ["refused","empty_completion","truncated","invalid_request","prompt_too_large","transform_error","queue_overflow"];
+const pulpitBare = s => String(s||"").replace(/==|!!|\*\*/g,"").replace(/^[ \t]*(○|•|>>|[-➔→])[ \t]*/gm,"");
+const pulpitFlat = h => plainText(h||"").replace(/\s+/g," ").trim();
+/* palavras como uma pessoa conta: "1Sm 2:29" são duas; "·" e "→" não contam */
+const pulpitWords = s => pulpitBare(s).split(/\s+/).filter(t=>/[\p{L}\p{N}]/u.test(t)).length;
+/* forma do texto: já está em palavras de lembrança (cadeias com · → × ≠, linhas curtas, sem parágrafo corrido)? */
+function pulpitShape(marks){
+  const lines = pulpitBare(marks).split("\n").filter(l=>l.trim()), w = pulpitWords(marks);
+  if(!w || !lines.length) return {w:0, lean:true};
+  const conn = (pulpitBare(marks).match(/[·→➔×≠]|\s[=+]\s/g)||[]).length * 100 / w, wpl = w / lines.length;
+  let prose = 0; lines.forEach(l=>{ const n = pulpitWords(l); if(n >= 26 && l.search(/[·→➔×≠]|\s[=+]\s/) < 0) prose += n; });
+  return {w, lean: prose < 45 && ((conn >= 3 && wpl <= 18) || wpl <= 9)};
+}
+const pulpitLean = marks => pulpitShape(marks).lean;
+/* limite de palavras para a versão enxuta de um texto por extenso */
+const pulpitBudget = w => Math.max(10, Math.round(w * (w < 60 ? .5 : w >= 160 ? .32 : .5 - (w - 60) * .0018)));   // 50% nos textos curtos, descendo até 32% nos longos (a IA costuma passar um pouco do limite)
+function pulpitRefs(html){
+  const d = new DOMParser().parseFromString(`<div>${Rich.linkify(Rich.toHTML(html||""))}</div>`, "text/html");
+  return [...new Set([...d.querySelectorAll("a.bref")].map(a=>a.dataset.ref || a.textContent))];
+}
+const pulpitRefKey = r => String(r).toLowerCase().replace(/[–—]/g,"-").replace(/\s+/g,"");
+/* referências do original que não aparecem na versão enxuta (aceita a forma curta "16:22" quando o livro já foi dito) */
+function pulpitMissingRefs(inRefs, outHtml){
+  const out = new Set(pulpitRefs(outHtml).map(pulpitRefKey)), txt = Rich.plain(outHtml).replace(/[–—]/g,"-"), flat = pulpitRefKey(txt);
+  return inRefs.filter(r=>{ if(out.has(pulpitRefKey(r))) return false; const start = String(r).replace(/[–—]/g,"-").split(" ").pop().split("-")[0]; return !(start.includes(":") ? txt.includes(start) : flat.includes(pulpitRefKey(r))); });
+}
+function pulpitLabelsIn(marks){
+  const t = pulpitBare(marks), found = PULPIT_LABELS.filter(l=>new RegExp(`(^|\\n)[^\\p{L}\\n]{0,8}${l}(?![\\p{L}])[^\\n:]{0,24}:`, "iu").test(t));
+  if(/hist[oó]ria pessoal/i.test(t)) found.push("História pessoal");
+  return found;
+}
+const pulpitHasLabel = (marks, l) => l==="História pessoal" ? /hist[oó]ria pessoal/i.test(marks) : new RegExp(`(^|[^\\p{L}])${l}(?![\\p{L}])`, "iu").test(pulpitBare(marks));
+/* tira o que a IA às vezes põe em volta da resposta */
+function pulpitClean(t){
+  t = String(t||"").replace(/\r/g,"").trim();
+  t = t.replace(/^```[a-z]*[ \t]*\n?/i,"").replace(/\n?```$/,"").trim();
+  t = t.replace(/^<<<[ \t]*TEXTO[ \t]*\n?/i,"").replace(/\n?TEXTO[ \t]*>>>$/i,"").trim();
+  t = t.replace(/^(sa[ií]da|texto enxuto|texto apertado|vers[aã]o enxuta|resultado)[^\n:]{0,24}:[ \t]*\n/i,"").trim();
+  return t;
+}
+/* divide um texto muito longo em partes, sempre em fim de linha */
+function pulpitSplit(marks, max){
+  const parts = []; let cur = [], n = 0;
+  marks.split("\n").forEach(l=>{ const w = pulpitWords(l); if(n && n + w > max){ parts.push(cur.join("\n").trim()); cur = []; n = 0; } cur.push(l); n += w; });
+  if(cur.join("").trim()) parts.push(cur.join("\n").trim());
+  return parts.filter(Boolean);
+}
+/* pedido 1: texto por extenso → palavras de lembrança, com limite */
+const pulpitPrompt = (m, ctx, text, limit, fb) => `${PULPIT_RULES}
+
+TAREFA
+Sermão: “${m.title}”${m.baseText?` (${m.baseText})`:""}. Campo: ${ctx}.
+LIMITE: o texto abaixo tem ${pulpitWords(text)} palavras; a versão enxuta deve ter no máximo ${limit} palavras.
+${fb||""}Enxugue o texto que está entre as linhas <<<TEXTO e TEXTO>>>, seguindo as regras e o formato dos exemplos. Responda SOMENTE com o texto enxuto, sem comentário antes nem depois.
+<<<TEXTO
+${text}
+TEXTO>>>`;
+/* pedido 2: texto que já está em palavras de lembrança, mas passou do limite → apertar */
+const pulpitTighten = (m, ctx, text, limit) => `${PULPIT_RULES}
+
+TAREFA
+Sermão: “${m.title}”${m.baseText?` (${m.baseText})`:""}. Campo: ${ctx}.
+O texto entre as linhas <<<TEXTO e TEXTO>>> JÁ está em palavras de lembrança, mas ainda está longo para o púlpito: tem ${pulpitWords(text)} palavras e o LIMITE é ${limit} palavras.
+Aperte: em cada linha fique só com os gatilhos mais fortes. Corte detalhe de cena, citação além do trecho-chave, explicação depois do Princípio e orientação de palco; junte linhas "• " que dizem a mesma cena; reduza a Confirmação a uma linha de "referência + 2 a 5 palavras".
+Mantenha todas as linhas de rótulo e de interação, todas as referências bíblicas, os grifos, o Princípio inteiro, as declarações que o povo repete e as perguntas de Memória e de Consciência.
+Responda SOMENTE com o texto apertado, no mesmo formato, sem comentário antes nem depois.
+<<<TEXTO
+${text}
+TEXTO>>>`;
+async function pulpitAsk(prompt){
+  if(!Caps.ai) throw {code:"no_ai"};
+  const r = await Caps.ai(prompt, {});
+  return {text: pulpitClean(r && r.text), truncated: !!(r && r.truncated)};
+}
+/* enxuga UM campo. job.mode "full": texto por extenso (pede, confere, aperta se passou do limite);
+   job.mode "tight": o campo já estava enxuto e o pregador pediu para apertar mais. Resultado em job.st / job.out */
+async function pulpitField(job, m){
+  const tight = job.mode==="tight", limit = tight ? Math.round(job.w * .72) : pulpitBudget(job.w);
+  const one = async (text, squeeze, lim, fb) => {
+    const r = await pulpitAsk(squeeze ? pulpitTighten(m, job.label, text, lim) : pulpitPrompt(m, job.label, text, lim, fb));
+    if(!r.truncated) return r.text;
+    // resposta cortada no meio: divide em dois e pede de novo
+    const halves = pulpitSplit(text, Math.max(60, Math.ceil(pulpitWords(text)/2)));
+    if(halves.length < 2) throw {code:"truncated"};
+    const hs = [];
+    for(const h of halves){ const hl = Math.max(8, Math.round(lim * pulpitWords(h) / Math.max(1, pulpitWords(text)))); const x = await pulpitAsk(squeeze ? pulpitTighten(m, job.label, h, hl) : pulpitPrompt(m, job.label, h, hl, fb)); if(x.truncated) throw {code:"truncated"}; hs.push(x.text); }
+    return hs.join("\n");
+  };
+  const first = async fb => {   // texto muito longo vai em partes
+    if(job.w <= 650) return one(job.marks, false, limit, fb);
+    const outs = []; for(const p of pulpitSplit(job.marks, 420)) outs.push(await one(p, false, pulpitBudget(pulpitWords(p)), fb));
+    return outs.join("\n");
+  };
+  const check = out => {
+    const wOut = pulpitWords(out), html = wOut ? pulpitHTML(out) : "", ratio = wOut / job.w;
+    const c = {out, html, wOut, ratio, missing: wOut ? pulpitMissingRefs(job.refs, html) : job.refs, lm: job.labels.filter(l=>!pulpitHasLabel(out, l))};
+    c.short = !wOut || (job.w >= 60 && ratio < (tight ? .4 : .08));
+    c.valid = !c.lm.length && !c.short && wOut < job.w;            // pode ser gravado
+    c.over = wOut > limit * 1.1;                                   // passou do limite
+    return c;
+  };
+  const feedback = c => `ATENÇÃO: uma primeira versão deste mesmo texto foi recusada. Corrija nesta: ${[
+    c.wOut >= job.w ? "o texto voltou do mesmo tamanho; ele precisa virar cadeias de gatilhos" : "",
+    c.short ? "ficou curta demais e perdeu ideias; devolva um gatilho para cada ideia do original" : "",
+    c.lm.length ? `faltaram os rótulos ${c.lm.join(", ")}` : ""].filter(Boolean).join("; ")}.\n`;
+  const cands = []; let err = null;
+  const attempt = async fn => { try{ const c = check(await fn()); cands.push(c); return c; }catch(e){ if(PULPIT_STOP.includes(e && e.code)) throw e; err = e; return null; } };
+  if(tight){
+    await attempt(()=>one(job.marks, true, limit));
+  } else {
+    let c = await attempt(()=>first(""));
+    if(!c && !PULPIT_NORETRY.includes(err && err.code)) c = await attempt(()=>first(""));        // falha passageira: uma nova tentativa
+    else if(c && !c.valid) c = await attempt(()=>first(feedback(c)));                               // perdeu rótulo, cortou demais ou não encurtou
+    if(c && c.valid && c.over) await attempt(()=>one(c.out, true, limit));                          // certo, mas longo: aperta
+  }
+  const ok = cands.filter(c=>c.valid).sort((a,b)=>a.wOut - b.wOut)[0];
+  if(!ok){
+    if(!cands.length){ job.st = "erro"; job.err = (err && err.code) || "upstream_error"; return; }
+    const b = cands[cands.length-1];
+    job.st = "igual"; job.why = b.lm.length ? `a IA perdeu ${b.lm.length>1?"os rótulos":"o rótulo"} ${b.lm.join(", ")}` : b.short ? "a IA cortou ideias demais" : "a IA não conseguiu encurtar";
+    return;
+  }
+  if(ok.ratio >= (tight ? .96 : .85)){ job.st = tight ? "ja" : "igual"; job.why = "a IA não conseguiu encurtar"; return; }
+  // referência que a IA deixou cair volta numa linha no fim: nenhuma se perde
+  if(ok.missing.length){ ok.out += `\nRef.: ${ok.missing.join(" · ")}`; ok.html = pulpitHTML(ok.out); ok.wOut = pulpitWords(ok.out); }
+  job.st = "ok"; job.out = ok.html; job.wOut = ok.wOut;
+}
+
+let PULPIT_BUSY = false;
+async function pulpitTrim(m, btn, after, again){
+  if(PULPIT_BUSY) return toast("Já estou enxugando um sermão. Aguarde terminar.");
   if(!Caps.ai) return toast("A IA só funciona com o PresenterPro aberto no Claude.", true);
-  if(!(await confirmBox("Enxugar todo o sermão para o púlpito? Introdução e observações de tópicos e subtópicos viram palavras de lembrança, com referências, grifos e momentos de interação. A versão atual fica guardada em Versões.", "Enxugar"))) return;
-  pushVersion(m, true);
-  // blocos: introdução + um bloco por tópico (observação geral + subtópicos)
+  // campos: introdução + observação de cada tópico e de cada subtópico
   const jobs = [];
-  if(plainText(m.intro).trim()) jobs.push({label:"Introdução", fields:{intro:m.intro}, apply:(o)=>{ if(o.intro) m.intro = o.intro; }});
+  const add = (label, sel, get, set) => {
+    const html0 = get() || ""; if(!plainText(html0).trim()) return;
+    const marks = pulpitMarks(html0), sh = pulpitShape(marks), w = sh.w;
+    jobs.push({label, sel, get, set, html0, marks, w, mode:"full", st: w < 30 ? "curto" : sh.lean ? "ja" : "todo"});
+  };
+  add("Introdução", `[data-rich][data-k="intro"]`, ()=>m.intro, v=>{ m.intro = v; });
   m.topics.forEach((t,i)=>{
-    const f = {}; if(plainText(t.obs).trim()) f.topico = t.obs;
-    (t.subs||[]).forEach((s,j)=>{ if(plainText(s.obs).trim()) f["sub"+(j+1)] = s.obs; });
-    if(Object.keys(f).length) jobs.push({label:`Tópico ${i+1}`, fields:f, apply:(o)=>{ if(o.topico) t.obs = o.topico; (t.subs||[]).forEach((s,j)=>{ if(o["sub"+(j+1)]) s.obs = o["sub"+(j+1)]; }); }});
+    add(`Tópico ${i+1} · observação${(t.subs||[]).length?" geral":""}`, `[data-rich][data-k="obs"][data-t="${i}"]:not([data-s])`, ()=>t.obs, v=>{ t.obs = v; });
+    (t.subs||[]).forEach((s,j)=>add(`Subtópico ${i+1}.${j+1}`, `[data-rich][data-k="obs"][data-t="${i}"][data-s="${j}"]`, ()=>s.obs, v=>{ s.obs = v; }));
   });
   if(!jobs.length) return toast("Não há anotações para enxugar.", true);
-  let done = 0, fails = 0;
-  for(const job of jobs){
-    busyBtn(btn, true, `${job.label} (${done+1}/${jobs.length})…`);
-    const input = {}; Object.entries(job.fields).forEach(([k,v])=>{ input[k] = pulpitMarks(v); });
-    try{
-      const res = await ask(`${PULPIT_RULES}
-
-TAREFA: enxugue cada campo abaixo separadamente, seguindo as regras e o formato. Sermão: “${m.title}”${m.baseText?` (${m.baseText})`:""}. Bloco: ${job.label}.
-Responda SOMENTE com JSON, com as mesmas chaves e o texto enxuto de cada uma:
-${JSON.stringify(input, null, 1)}`, {json:true});
-      const ok = {};
-      Object.keys(input).forEach(k=>{
-        const t = res && typeof res[k]==="string" ? res[k].trim() : "";
-        // segurança: vazio ou mais longo que o original mantém o original
-        if(t && t.length < input[k].length) ok[k] = pulpitHTML(t);
-      });
-      job.apply(ok); save("msg", m.id); done++;
-    }catch(e){ fails++; done++; console.warn("pulpit", job.label, e); }
+  let todo = jobs.filter(j=>j.st==="todo");
+  if(todo.length){
+    if(!again && !(await confirmBox(`Enxugar ${todo.length===1?"1 campo":todo.length+" campos"} deste sermão para o púlpito? A introdução e as observações dos tópicos e subtópicos viram palavras de lembrança, com referências, grifos e momentos de interação. Leva cerca de 1 a 2 minutos e você pode continuar usando o app. A versão atual fica guardada em Versões.`, "Enxugar"))) return;
+  } else {
+    // tudo já está em palavras de lembrança: o botão oferece apertar mais, em vez de não fazer nada
+    todo = jobs.filter(j=>j.st==="ja" && j.w >= 40);
+    if(!todo.length) return toast("Este sermão já está enxuto para o púlpito: não há o que cortar na introdução nem nas observações.");
+    const tot = todo.reduce((a,j)=>a+j.w, 0);
+    if(!(await confirmBox(`Este sermão já está enxuto: a introdução e as observações já estão em palavras de lembrança (${tot} palavras). Quer apertar ainda mais? Corto cerca de um quarto de cada campo e mantenho rótulos, referências, o Princípio inteiro e os momentos de interação. A versão atual fica guardada em Versões e dá para desfazer.`, "Apertar mais", "Deixar como está"))) return;
+    todo.forEach(j=>{ j.mode = "tight"; j.st = "todo"; });
   }
-  busyBtn(btn, false);
-  after && after();
-  toast(fails ? `Enxuguei ${jobs.length-fails} de ${jobs.length} blocos. Os outros ficaram como estavam; tente de novo.` : "Sermão enxuto para o púlpito. A versão anterior está em Versões.", !!fails);
+  if(PULPIT_BUSY) return;
+  PULPIT_BUSY = true;
+  pushVersion(m, true);
+  const snap = m.versions[m.versions.length-1].data;
+  todo.forEach(j=>{ j.refs = pulpitRefs(j.html0); j.labels = pulpitLabelsIn(j.marks); });
+  const bar = document.createElement("div"); bar.className = "toast"; bar.id = "pulpitBar"; $("#toasts").appendChild(bar);
+  let next = 0, done = 0, stop = "";
+  const show = () => { bar.innerHTML = `<span class="spin"></span> Enxugando para o púlpito… ${Math.min(done+1, todo.length)} de ${todo.length}`; const b = $('[data-a="pulpit"]'); if(b){ b.disabled = true; } };
+  show();
+  const worker = async () => {
+    while(!stop && next < todo.length){
+      const job = todo[next++];
+      try{ await pulpitField(job, m); }
+      catch(e){ job.st = "erro"; job.err = (e && e.code) || "upstream_error"; if(PULPIT_STOP.includes(job.err)) stop = job.err; console.warn("pulpit", job.label, e); }
+      if(job.st==="ok"){
+        if(pulpitFlat(job.get()) !== pulpitFlat(job.html0)){ job.st = "mudou"; }   // o pregador mexeu no campo enquanto a IA trabalhava: não sobrescreve
+        else { job.set(job.out); save("msg", m.id); const el = UI.view==="editor" && UI.cur===m.id ? $(job.sel) : null; if(el && document.activeElement!==el){ try{ el.innerHTML = Rich.edit(job.out); }catch(_){ } } }
+      }
+      done++; if(!stop && done < todo.length) show();
+    }
+  };
+  try{ await Promise.all([worker(), worker()]); }
+  finally{ PULPIT_BUSY = false; bar.remove(); }
+  todo.forEach(j=>{ if(j.st==="todo") j.st = "pend"; });
+  const here = UI.view==="editor" && UI.cur===m.id;
+  if(here && after) after();
+  if(window.Present && Present.isLive && Present.isLive()){ const n = todo.filter(j=>j.st==="ok").length; toast(n ? `Sermão enxuto para o púlpito (${n} de ${todo.length} campos). A versão anterior está em Versões.` : "Não consegui enxugar agora. Tente de novo depois da pregação.", !n); return; }
+  pulpitReport(m, jobs, snap, stop, ()=>{ if(UI.view==="editor" && UI.cur===m.id && after) after(); });
+}
+/* resumo do que aconteceu, campo por campo, com Desfazer */
+function pulpitReport(m, jobs, snap, stop, after){
+  const ok = jobs.filter(j=>j.st==="ok"), bad = jobs.filter(j=>["erro","igual","pend","mudou"].includes(j.st));
+  const wB = ok.reduce((a,j)=>a+j.w, 0), wA = ok.reduce((a,j)=>a+j.wOut, 0);
+  const errTxt = c => c==="rate_limited" ? "o Claude pediu uma pausa" : c==="truncated" ? "a resposta veio cortada" : c==="refused" ? "a IA recusou este trecho" : c==="session_expired" ? "a sessão no Claude expirou" : PULPIT_STOP.includes(c) ? "a IA não está liberada nesta página" : "a IA não respondeu";
+  const txt = j => j.st==="ok" ? `<b>${j.w} → ${j.wOut} palavras</b>` : j.st==="ja" ? "já estava enxuto" : j.st==="curto" ? "curto, não precisou" : j.st==="igual" ? `ficou como estava: ${esc(j.why)}` : j.st==="mudou" ? "ficou como estava: você editou durante o processo" : j.st==="pend" ? "não chegou a ser feito" : `ficou como estava: ${errTxt(j.err)}`;
+  const stopMsg = stop==="rate_limited" ? "O Claude pediu uma pausa (muitos pedidos seguidos ou limite de uso). Espere alguns minutos e toque em “Tentar de novo”: só o que faltou é refeito."
+    : stop==="session_expired" ? "Sua sessão no Claude expirou. Entre de novo na conta e toque em “Tentar de novo”."
+    : stop ? "A IA não está liberada nesta página. Abra o PresenterPro no Claude e permita o uso da IA." : "";
+  modal(`<div class="eyebrow">Enxugar para o púlpito</div>
+    <h2 style="margin:2px 0 6px">${ok.length ? `${wB} → ${wA} palavras` : "Nada foi alterado"}</h2>
+    <p class="muted small" style="margin:0 0 10px">${ok.length ? `${ok.length===1?"1 campo enxugado":ok.length+" campos enxugados"} (${Math.round((1-wA/Math.max(1,wB))*100)}% a menos). Títulos, frases-chave, aplicações, ilustrações, notas privadas, conclusão e slides não foram tocados.` : "Nenhum campo pôde ser enxugado desta vez."}${bad.length ? ` <b style="color:var(--vermelho, #C0392B)">${bad.length===1?"1 campo ficou":bad.length+" campos ficaram"} como estava${bad.length===1?"":"m"}.</b>` : ""}</p>
+    ${stopMsg ? `<p class="small" style="margin:0 0 10px"><b>${esc(stopMsg)}</b></p>` : ""}
+    <div style="max-height:46vh;overflow:auto;border-top:1px solid var(--line, #ddd)">${jobs.map(j=>`<div class="list-row small" style="gap:10px"><span style="flex:0 0 42%;min-width:0;font-weight:600">${esc(j.label)}</span><span class="${j.st==="ok"?"":"muted"}" style="flex:1;min-width:0">${txt(j)}</span></div>`).join("")}</div>
+    <div class="acts">${ok.length ? `<button class="btn" type="button" id="plUndo">Desfazer</button>` : ""}${bad.length ? `<button class="btn" type="button" id="plAgain">Tentar de novo</button>` : ""}<button class="btn pri" data-close>${ok.length ? "Ficou bom" : "Fechar"}</button></div>`, (md, close)=>{
+    const u = $("#plUndo", md); if(u) u.onclick = ()=>{ Object.assign(m, JSON.parse(snap)); save("msg", m.id); close(); after && after(); toast("Desfeito: o sermão voltou a como estava."); };
+    const a = $("#plAgain", md); if(a) a.onclick = ()=>{ close(); pulpitTrim(m, null, after, true); };
+  });
 }
 
 async function runAssist(kind, m, btn){

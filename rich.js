@@ -142,7 +142,7 @@ function toolbarHTML(){
     ${b("undo","Desfazer (Ctrl+Z)","↶")}${b("redo","Refazer (Ctrl+Y)","↷")}<span class="sep"></span>
     <select class="tbsel" data-cmd="block" title="Estilo do parágrafo" aria-label="Estilo do parágrafo"><option value="p">Normal</option><option value="h3">Título</option><option value="h4">Subtítulo</option><option value="blockquote">Citação</option></select>
     <select class="tbsel" data-cmd="size" title="Tamanho da letra" aria-label="Tamanho da letra"><option value="">Tamanho</option><option value="2">Pequeno</option><option value="3">Normal</option><option value="5">Grande</option><option value="6">Muito grande</option></select><span class="sep"></span>
-    ${b("bold","Negrito (Ctrl+B)","<b>N</b>")}${b("italic","Itálico (Ctrl+I)","<i>I</i>")}${b("underline","Sublinhado (Ctrl+U)","<u>S</u>")}${b("strikeThrough","Tachado","<s>T</s>")}${b("superscript","Sobrescrito","x²")}<span class="sep"></span>
+    ${b("bold","Negrito (Ctrl+B)","<b>N</b>")}${b("italic","Itálico (Ctrl+I)","<i>I</i>")}${b("underline","Sublinhado (Ctrl+U)","<u>S</u>")}${b("strikeThrough","Tachado","<s>T</s>")}${b("superscript","Sobrescrito","x²")}${b("upper","TODAS MAIÚSCULAS: o trecho selecionado ou, sem seleção, a linha do cursor","AA")}${b("lower","todas minúsculas: o trecho selecionado ou, sem seleção, a linha do cursor","aa")}<span class="sep"></span>
     <span class="tbgrp" title="Marca-texto"><span class="tbl">Marca-texto</span>${HL.map(([c,n])=>`<button type="button" class="sw" data-cmd="hilite" data-v="${c}" title="Marca-texto ${n}" aria-label="Marca-texto ${n}" style="background:${c}"></button>`).join("")}<button type="button" class="sw none" data-cmd="hilite" data-v="transparent" title="Tirar marca-texto" aria-label="Tirar marca-texto">⌀</button></span>
     <span class="tbgrp" title="Cor da letra"><span class="tbl">Cor</span>${TC.map(([c,n])=>`<button type="button" class="sw" data-cmd="color" data-v="${c}" title="Letra ${n}" aria-label="Letra ${n}" style="background:${c}"></button>`).join("")}</span><span class="sep"></span>
     ${b("checklist","Checklist no Palco: marca a linha do cursor (ou as linhas selecionadas) para tocar quando já falou","☑ Checklist",'data-wide="1"')}${b("telao","Telão: a linha onde está o cursor (ou só o trecho que você selecionar) entra como slide. Toque de novo para tirar.","📽 Telão",'data-wide="1"')}<span class="sep"></span>${b("insertUnorderedList","Lista com marcadores","•≡")}${b("insertOrderedList","Lista numerada","1≡")}${b("outdent","Diminuir recuo","⇤")}${b("indent","Aumentar recuo","⇥")}<span class="sep"></span>
@@ -257,6 +257,47 @@ function toggleCk(cls="ck"){
   hit.forEach(b=>{ b.classList.toggle(cls, on); if(!b.className) b.removeAttribute("class"); if(on && cls==="pj") b.querySelectorAll("span.pj").forEach(x=>x.replaceWith(...x.childNodes)); });
   finish(on ? `${hit.length} ${hit.length>1?"linhas marcadas":"linha marcada"} ${nm}.` : (cls==="pj" ? "Tirado do telão." : "Checklist removido."));
 }
+/* ---- MAIÚSCULAS / minúsculas: troca a caixa do trecho selecionado (ou da linha do cursor) letra por letra, dentro dos próprios textos:
+   grifos, cores, checklist, telão e a estrutura das linhas não mudam. As referências bíblicas (links) ficam como estão: "Jo 3:16" não vira "JO 3:16".
+   O botão ↶ (ou Ctrl+Z) logo em seguida desfaz a troca. ---- */
+let lastCase = null;
+function changeCase(up){
+  if(!restore()) return toast("Clique primeiro dentro de um campo de texto.");
+  const el = active, sel = getSelection();
+  if(!sel.rangeCount || !el.contains(sel.anchorNode)) return toast("Clique primeiro dentro de um campo de texto.");
+  const keep = sel.getRangeAt(0), back = [keep.startContainer, keep.startOffset, keep.endContainer, keep.endOffset];   // para devolver a seleção (ou o cursor) depois
+  if(sel.isCollapsed){ try{ sel.modify("move", "backward", "paragraphboundary"); sel.modify("extend", "forward", "paragraphboundary"); }catch(_){} }
+  if(sel.isCollapsed){   // navegador sem esse recurso, ou linha vazia: o bloco onde está o cursor
+    let blk = sel.anchorNode; while(blk && blk!==el && !(blk.nodeType===1 && /^(P|DIV|LI|H3|H4|BLOCKQUOTE)$/.test(blk.tagName))) blk = blk.parentNode;
+    const r0 = document.createRange(); r0.selectNodeContents(blk || el); sel.removeAllRanges(); sel.addRange(r0);
+  }
+  const r = sel.getRangeAt(0), sc = r.startContainer, so = r.startOffset, ec = r.endContainer, eo = r.endOffset;
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), items = []; let any = false;
+  while(tw.nextNode()){
+    const n = tw.currentNode; if(!r.intersectsNode(n)) continue;
+    const t = n.nodeValue, a = n===sc ? so : 0, z = n===ec ? eo : t.length; if(z <= a) continue;
+    any = true; if(n.parentElement && n.parentElement.closest("a")) continue;
+    const mid = t.slice(a, z), out = up ? mid.toLocaleUpperCase("pt-BR") : mid.toLocaleLowerCase("pt-BR");
+    if(out !== mid) items.push({n, old:t, val:t.slice(0, a) + out + t.slice(z)});
+  }
+  items.forEach(i=>{ i.n.nodeValue = i.val; });
+  caseSel(back);
+  if(!any) return toast("Selecione o texto que quer mudar.");
+  if(!items.length) return;
+  fire(el);
+  lastCase = {el, items, back, after: el.innerHTML};
+}
+function caseSel(b){   // trocar o texto de um nó zera a seleção do navegador: repõe no mesmo lugar
+  try{ const lim = (n, o) => Math.min(o, n.nodeType===3 ? n.nodeValue.length : n.childNodes.length), nr = document.createRange(); nr.setStart(b[0], lim(b[0], b[1])); nr.setEnd(b[2], lim(b[2], b[3])); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(nr); range = nr.cloneRange(); }catch(_){}
+}
+function undoCase(){
+  const c = lastCase; if(!c || c.el !== active || !c.el.isConnected || c.el.innerHTML !== c.after) return false;
+  lastCase = null; c.items.forEach(i=>{ if(i.n.isConnected) i.n.nodeValue = i.old; }); caseSel(c.back); fire(c.el); return true;
+}
+document.addEventListener("keydown", e=>{
+  if(!lastCase || !(e.ctrlKey || e.metaKey) || e.shiftKey || e.altKey || String(e.key).toLowerCase() !== "z") return;
+  const f = e.target.closest && e.target.closest("[data-rich]"); if(f && f === lastCase.el && undoCase()) e.preventDefault();
+}, true);
 function fire(el){ if(el) el.dispatchEvent(new Event("input", {bubbles:true})); }
 function insertHTML(html){ if(!restore()) return false; document.execCommand("insertHTML", false, html); fire(active); return true; }
 document.addEventListener("mousedown", e=>{ if(e.target.closest(".rtb button")) e.preventDefault(); });
@@ -268,6 +309,8 @@ document.addEventListener("click", e=>{
   if(cmd==="expand"){ expand(active); return; }
   if(cmd==="checklist"){ toggleCk("ck"); return; }
   if(cmd==="telao"){ toggleCk("pj"); return; }
+  if(cmd==="upper" || cmd==="lower"){ changeCase(cmd==="upper"); return; }
+  if(cmd==="undo" && undoCase()) return;
   exec(cmd, t.dataset.v);
 });
 document.addEventListener("change", e=>{ const s = e.target.closest(".rtb select[data-cmd]"); if(!s) return; exec(s.dataset.cmd, s.value); if(s.dataset.cmd==="size") s.value = ""; });

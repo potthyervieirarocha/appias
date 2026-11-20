@@ -20,7 +20,7 @@ const PRESETS = {
   pedra:{name:"Pedra", stops:["#2A2A2A","#4A4A4A","#6B6B6B"], angle:150, ink:"#FFFFFF"},
   brasa:{name:"Brasa", stops:["#1A0505","#5C1A10","#B5451B"], angle:160, ink:"#FFFFFF"}
 };
-const FORMATS = [["16:9","16:9 · telão e TV"],["29:9","Telão projetado 3480×1080 (29:9)"],["4:3","4:3 · projetor antigo"],["9:16","9:16 · vertical e celular"]];
+const FORMATS = [["16:9","16:9 · telão e TV"],["29:9","Telão projetado 3480×1080 (29:9)"],["4:3","4:3 · projetor antigo"],["9:16","9:16 · vertical e celular"],["Auto","Automático · ajusta sozinho à tela, como página web"]];
 const RCLS = {"16:9":"r169","4:3":"r43","9:16":"r916","29:9":"rultra"};
 const FONTS = {Sora:'"Sora",sans-serif', Serif:'"Source Serif 4",Georgia,serif', Sans:'"Source Sans 3",sans-serif', Playfair:'"Playfair Display",serif', Montserrat:'"Montserrat",sans-serif'};
 const TYPES = [["cover","Capa profética"],["opener","Abertura de tópico"],["sub","Subtópico"],["title","Título"],["text","Tópico e texto"],["verse","Versículo"],["key","Frase-chave"],["question","Pergunta"],["image","Imagem"]];
@@ -289,7 +289,7 @@ const longRef = r => { const p = Bible.parseRef(r); return p ? Bible.refLabel(p,
 async function aiDeck(m, perTopic, fmt){
   const d = await ask(`Você monta slides de apoio para uma pregação evangélica em português do Brasil. Leia o esboço e devolva os slides.
 Regras:
-- Formato da tela: ${fmt}. Textos curtos: título até 8 palavras; texto até 25 palavras; nada de parágrafos.
+- Formato da tela: ${fmt==="Auto" ? "automático (a página se ajusta a qualquer tela)" : fmt}. Textos curtos: título até 8 palavras; texto até 25 palavras; nada de parágrafos.
 - Comece com 1 slide "title". Para cada tópico gere exatamente ${perTopic} slide(s), escolhendo entre "text", "verse", "key" e "question" conforme o conteúdo. Termine com 1 slide para a conclusão/apelo.
 - Slides "verse": preencha só "ref" (formato Livro cap:vers, abreviação brasileira) e deixe "text" vazio; o app insere o texto bíblico oficial.
 - "topic": -1 para abertura, índice do tópico (0, 1, 2…) e ${m.topics.length} para a conclusão.
@@ -1140,7 +1140,7 @@ function rxKeys(e){
   if(!Rx.on || (e.target.closest && e.target.closest("input,textarea,select"))) return;
   const k = e.key;
   if(k==="f"||k==="F"){ e.preventDefault(); rxFs(); }
-  else if(Rx.kind==="pagina"){ if(!webKeys(e) && k==="Escape" && !(document.fullscreenElement||document.webkitFullscreenElement)) location.hash = Rx.kind; }
+  else if(rxWeb()){ if(!webKeys(e) && k==="Escape" && !(document.fullscreenElement||document.webkitFullscreenElement)) location.hash = Rx.kind; }
   else if(k==="+"||k==="="){ setMargin(rxMargin()+.5); }
   else if(k==="-"||k==="_"){ setMargin(rxMargin()-.5); }
   else if(k==="0"){ setMargin(0); }
@@ -1153,7 +1153,7 @@ function rxMsg(t, ms){ const sc = $("#screen"); if(!sc) return; let el = sc.quer
 /* o quadro cabe inteiro na tela, na proporção do slide, igual ao Palco: nada é cortado */
 /* Telão adaptável: escolhe o formato mais próximo da proporção da tela (ou o do sermão, tecla M) */
 function adaptFmt(){
-  if(LS.get("pp.adaptfmt")==="sermao" && Rx.st && Rx.st.fmt) return Rx.st.fmt;
+  if(LS.get("pp.adaptfmt")==="sermao" && Rx.st && RATIO[Rx.st.fmt]) return Rx.st.fmt;
   const r = window.innerWidth / Math.max(1, window.innerHeight);
   let best = "16:9", d = 1e9; for(const [f, v] of Object.entries(RATIO)){ const e = Math.abs(Math.log(r/v)); if(e < d){ d = e; best = f; } }
   return best;
@@ -1185,7 +1185,7 @@ function fitRx(){
   const w = Math.floor(Math.min(W, H*r)), h = Math.floor(w / r);
   fr.classList.add("fit"); fr.style.width = w+"px"; fr.style.height = h+"px"; fr.style.aspectRatio = "auto";
 }
-const rxRefit = ()=>{ if(!Rx.on) return; if(Rx.kind==="pagina"){ drawRx(); webCalDraw(); } else if(Rx.kind==="adaptavel") drawRx(); else fitRx(); };
+const rxRefit = ()=>{ if(!Rx.on) return; if(rxWeb()){ drawRx(); webCalDraw(); } else if(Rx.kind==="adaptavel") drawRx(); else fitRx(); };
 window.addEventListener("resize", rxRefit);
 ["fullscreenchange","webkitfullscreenchange"].forEach(ev=>document.addEventListener(ev, ()=>setTimeout(rxRefit, 60)));
 function setDeck(d){ if(!d || !d.deck) return; if(Rx.deck && Rx.deck.rev && d.rev && d.rev < Rx.deck.rev) return; Rx.deck = {rev:d.rev||0, deck:d.deck}; loadRxImgs(); drawRx(); }
@@ -1220,13 +1220,21 @@ function rxSlide(){
   if(st.overlay) return overlaySlide(st.overlay, cur);
   return cur ? partView(cur, st.part||0) : null;
 }
+/* formato "Auto" do sermão: o telão comum se comporta como o telão em página web (ocupa a janela toda, sem proporção fixa) */
+function rxWeb(){ return Rx.kind==="pagina" || (Rx.kind==="telao" && !!Rx.st && Rx.st.fmt==="Auto"); }
 function drawRx(){
   const st = Rx.st;
   if(Rx.kind==="retorno") return drawRet();
   const sc = $("#screen"); if(!sc) return;
   const msg = sc.querySelector(".rxmsg");
   if(!st){ sc.innerHTML = `<div class="join"><div style="font:700 22px/1.2 var(--display);color:#7BDCFB">PresenterPro · ${Rx.kind==="faixa"?"Faixa":Rx.kind==="adaptavel"?"Telão adaptável":Rx.kind==="pagina"?"Telão em página web":"Telão"}</div><div>Aguardando o Palco com o código</div><div style="font:700 42px/1 var(--display);letter-spacing:.2em">${Rx.code}</div>${rxLinkHTML()}<div class="muted small" style="color:#7F8DA0">Abra o modo Palco no aparelho do pregador. Clique ou aperte F para tela cheia. Esc para sair.</div><button class="btn" data-exit style="justify-self:center">Sair</button></div>`; if(msg) sc.appendChild(msg); Rx.webSig = ""; Rx.webKey = ""; return; }
-  if(Rx.kind==="pagina") return drawWeb();
+  const web = rxWeb();
+  if(web !== sc.classList.contains("web")){ // o Palco trocou entre formato automático e proporção fixa
+    sc.classList.toggle("web", web); sc.classList.remove("cal"); Rx.cal = null; Rx.webSig = ""; Rx.webKey = "";
+    sc.querySelectorAll(".sframe,.wp,.wcal,.hint").forEach(e=>e.remove());
+    if(web) rxMsg("Formato automático: a página se ajusta sozinha a esta tela · F: tela cheia · C: calibrar bordas e tamanho", 6000);
+  }
+  if(web) return drawWeb();
   const s = rxSlide(), lt = Rx.kind==="faixa", ad = Rx.kind==="adaptavel", fmt = lt ? "16:9" : ad ? adaptFmt() : st.fmt;
   if(lt && s && (s.type==="logo" || s.type==="countdown")){ sc.innerHTML = ""; if(msg) sc.appendChild(msg); return; }
   sc.innerHTML = frame(s, fmt, st.theme, {imgs:Rx.imgs, lt, logoImg: Rx.imgs[st.logo], settings: Object.assign(settings(), st.brand||{}), attrs:`data-fmt="${fmt}"`}) + `<span class="hint" data-exit title="Sair do telão">${Rx.code}</span>`;

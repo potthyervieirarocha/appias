@@ -407,6 +407,17 @@ function inspectorHTML(s, m){
 }
 function bindSlides(el, m){
   const sl = m.slides, reR = ()=>{ const y=$("#main").scrollTop; render(); $("#main").scrollTop=y; };
+  // a lista de miniaturas é refeita a cada clique: devolve a rolagem dela para onde estava e mantém o slide escolhido à vista
+  const th = $("#thumbs");
+  if(th){
+    const k = UI.thScroll; if(k && k.id===m.id){ th.scrollTop = k.y; th.scrollLeft = k.x; }
+    const on = $(".thumb.on", th);
+    if(on){ const r = on.getBoundingClientRect(), c = th.getBoundingClientRect();
+      if(r.top < c.top) th.scrollTop -= c.top - r.top + 8; else if(r.bottom > c.bottom) th.scrollTop += r.bottom - c.bottom + 8;
+      if(r.left < c.left) th.scrollLeft -= c.left - r.left + 8; else if(r.right > c.right) th.scrollLeft += r.right - c.right + 8; }
+    UI.thScroll = {id:m.id, x:th.scrollLeft, y:th.scrollTop};
+    th.addEventListener("scroll", ()=>{ UI.thScroll = {id:m.id, x:th.scrollLeft, y:th.scrollTop}; }, {passive:true});
+  }
   const refreshCur = ()=>{ m.slidesAuto = false; const s = sl[UI.slideSel]; const big = $(".sl-grid > div:nth-child(2) .sframe"); if(big) big.outerHTML = frame(s, m.format, m.theme); const th = $(`.thumb[data-i="${UI.slideSel}"] .sframe`); if(th) th.outerHTML = frame(s, m.format, m.theme); save("msg", m.id); };
   $("#msgPick").onchange = e=>{ UI.cur = e.target.value; UI.slideSel = 0; reR(); };
   $("#goPreach").onclick = ()=>startStage(m.id);

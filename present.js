@@ -540,7 +540,7 @@ function startStageHere(id){
   }
   if(!m.slides || !m.slides.length || m.slidesAuto){ m.slides = basicDeck(m); m.slidesAuto = true; save("msg", m.id); }
   else { const mg = mergeParts(m.slides); if(mg.length !== m.slides.length){ m.slides = mg; save("msg", m.id); } }
-  Object.assign(Live, {part:0, subDone:{}, subMan:null, noteKey:"", said:new Set(), prog:{}, on:true, m, deck:m.slides, idx:0, mode:"slide", overlay:null, cd:0, timer:{running:false,start:0,acc:0}, code:liveCode(), rev:Date.now()});
+  Object.assign(Live, {skHome:true, skMan:null, skPleno:false, part:0, subDone:{}, subMan:null, noteKey:"", said:new Set(), prog:{}, on:true, m, deck:m.slides, idx:0, mode:"slide", overlay:null, cd:0, timer:{running:false,start:0,acc:0}, code:liveCode(), rev:Date.now()});
   let st = $("#stage"); if(st) st.remove();
   st = document.createElement("div"); st.id = "stage"; document.body.appendChild(st);
   drawStage(); connect(); requestWake();
@@ -679,6 +679,284 @@ function notesHTML(){
     : `${noteRow("Observação", tp.obs, tp.id+":obs")}${noteRow("Aplicação", tp.app, tp.id+":app")}${noteRow("Ilustração", tp.illus, tp.id+":illus")}`;
   return head + F.html + gen;
 }
+/* ---------- Esqueleto do pregador (fichas) dentro do Palco ----------
+   Portado da página "Esqueleto da pregação": quadro com o Título, os tópicos lado a lado, a Conclusão e a frase central sempre à vista.
+   Um toque num cartão abre a ficha e o resto encolhe em tiras; a barra da ficha abre a ficha na área toda.
+   Aqui o quadro é montado a partir da mensagem aberta e anda junto com os slides: a ficha aberta é a do slide que está no telão. */
+const SK_COR = {amarelo:["#FFE500","#111"], laranja:["#FF6A00","#fff"], rosa:["#FF0A78","#fff"], azul:["#0057FF","#fff"], limao:["#C6FF00","#111"], roxo:["#7A00E6","#fff"], verde:["#00A83A","#fff"], verm:["#E60000","#fff"]};
+const SK_TOPS = ["laranja","rosa","azul","limao","verde","verm"];
+/* rótulos que o pregador escreve no começo da linha ("Problema: …") viram etiquetas coloridas, como nas fichas */
+const SK_LAB = [
+  ["la", /^(l[aá]|texto|contexto|na [eé]poca|mente (da [eé]poca|de quem estava l[aá]))$/],
+  ["aqui", /^(aqui|hoje|mente de hoje)$/],
+  ["problema", /^problema$/],
+  ["principio", /^princ[ií]pio$/],
+  ["aplicacao", /^aplica[cç][aã]o$/],
+  ["confirmacao", /^(confirma[cç][aã]o|confirma[cç][oõ]es|refer[eê]ncias?|apoio)$/],
+  ["fecho", /^(fecho|fechamento|frase de (contraste|impacto|fechamento))$/],
+  ["historia", /^(hist[oó]ria( pessoal)?|ilustra[cç][aã]o|testemunho)$/],
+  ["selo", /^(leitura|am[eé]m|irm[aã]o|mem[oó]ria|consci[eê]ncia|obje[cç][aã]o|cristo|declara[cç][aã]o( coletiva)?|intera[cç][aã]o|ora[cç][aã]o|pergunta|axioma|transi[cç][aã]o)$/]
+];
+const skOn = () => settings().stageSk !== false;
+const skSolo = () => { const v = LS.get("pp.sksolo"); return v===1 || v===0 ? !!v : window.innerWidth <= 820; };
+const skMin = (a, d) => `${Math.round(a/60000)}–${Math.round((a+d)/60000)} min`;
+/* "ELI: Às vezes não é falta de unção…" → nome curto do cartão + a frase do tópico */
+function skName(title){
+  const s = String(title||"").trim(), m = s.match(/^([^:—–]{2,28}?)\s*(?::|—|–)\s+(\S[\s\S]*)$/);
+  return m && m[1].trim().split(/\s+/).length <= 4 ? [m[1].trim(), m[2].trim()] : ["", s];
+}
+/* a árvore das fichas, na ordem da pregação: Título/introdução, cada tópico com os subtópicos, Conclusão */
+function skTree(m){
+  const N = {}, ORDER = [], add = n => { N[n.id] = n; ORDER.push(n.id); return n; };
+  const p = plan(m), rng = k => skMin(p.starts[k]||0, p.seg[k]||0);
+  add({id:"raiz", kind:"raiz", parent:null, kids:[], cor:"amarelo", min:rng(0)});
+  m.topics.forEach((tp,i)=>{
+    const nm = skName(tp.title), T = add({id:"t-"+tp.id, kind:"topico", parent:null, kids:[], cor:SK_TOPS[i % SK_TOPS.length], t:i, tp, nome:nm[0], frase:nm[1], min:rng(i+1)});
+    subList(tp).forEach((x,k)=>{ T.kids.push("s-"+x.id); add({id:"s-"+x.id, kind:"sub", parent:T.id, kids:[], cor:T.cor, t:i, tp, x, n:`${i+1}.${k+1}`, min:T.min}); });
+  });
+  add({id:"conc", kind:"conc", parent:null, kids:[], cor:"roxo", min:rng(m.topics.length+1)});
+  return {N, ORDER};
+}
+/* ficha aberta: a do slide que está no ar (ou a escolhida à mão, quando aquela parte não tem slide); null = quadro inicial */
+/* tópico de um slide para o Esqueleto: um slide solto no meio de um tópico (imagem posta à mão com a marca de outro) conta como do tópico em volta, para a ficha não sair do lugar */
+function skTopicAt(i){ const t = topicOf(Live.deck[i]), a = Live.deck[i-1], b = Live.deck[i+1]; return a && b && a.topic===b.topic && a.topic!==t ? a.topic : t; }
+function skCur(T){
+  if(Live.skHome) return null;
+  const m = Live.m, n = m.topics.length, t0 = topicOf(curSlide()), t = skTopicAt(Live.idx);
+  if(Live.skMan && Live.skMan.at===Live.idx && T.N[Live.skMan.id]) return Live.skMan.id;
+  if(t < 0) return "raiz"; if(t >= n) return "conc";
+  const tp = m.topics[t]; if(!subList(tp).length) return "t-"+tp.id;
+  let c = "_g";
+  if(t===t0) c = curSub(tp, t);
+  else for(let i = Live.idx; i>=0; i--){ const x = Live.deck[i]; if(!x || (i!==Live.idx && x.topic!==t)) break; const id = slideSub(tp, x); if(id){ c = id; break; } }
+  return c==="_g" || c==="_end" || !T.N["s-"+c] ? "t-"+tp.id : "s-"+c;
+}
+/* a escolha manual de subtópico vale só enquanto os slides não mudam de subtópico: saiu dali, ela acaba (não volta sozinha mais tarde) */
+function subManCheck(){ const man = Live.subMan; if(!man) return; const t = topicOf(curSlide()), tp = Live.m.topics[t]; if(!tp || tp.id!==man.tid || deckSub(tp, t)!==man.at) Live.subMan = null; }
+/* abrir uma ficha: como nos botões de tópico e na lista de subtópicos, o telão acompanha quando aquela parte tem slide */
+function skGo(T, id){
+  const n = T.N[id]; if(!n){ Live.skHome = true; Live.skPleno = false; return drawStage(); }
+  Live.skHome = false; Live.skMan = null;
+  const m = Live.m, nT = m.topics.length, ct = skTopicAt(Live.idx), solto = ct !== topicOf(curSlide());
+  const jump = i => { Live.idx = i; Live.part = 0; Live.overlay = null; if(Live.mode!=="slide" && Live.mode!=="cd") Live.mode = "slide"; };
+  if(n.kind==="sub"){
+    const i = Live.deck.findIndex(s=>s.topic===n.t && s.type==="sub" && slideSub(n.tp, s)===n.x.id);
+    if(solto && ct===n.t){ if(i>=0 && i!==Live.idx) return go2(i); Live.skMan = {id, at:Live.idx}; return drawStage(); }
+    if(ct===n.t) return subGo(n.tp.id, n.x.id);
+    if(i>=0) return go2(i);
+    const j = Live.deck.findIndex((s,k)=>skTopicAt(k)===n.t);
+    if(j<0){ Live.skMan = {id, at:Live.idx}; return drawStage(); }
+    jump(j); Live.subMan = {tid:n.tp.id, sid:n.x.id, at:deckSub(n.tp, n.t)}; publish(); return drawStage();
+  }
+  if(n.kind==="topico" && ct===n.t){ if(solto){ Live.skMan = {id, at:Live.idx}; return drawStage(); } return subList(n.tp).length ? subGo(n.tp.id, "_g") : drawStage(); }
+  if((n.kind==="raiz" && ct<0) || (n.kind==="conc" && ct>=nT)) return drawStage();
+  const i = Live.deck.findIndex((s,k)=>{ const t = skTopicAt(k); return n.kind==="raiz" ? t<0 : n.kind==="conc" ? t>=nT : t===n.t; });
+  if(i<0){ Live.skMan = {id, at:Live.idx}; return drawStage(); }
+  go2(i);
+}
+/* tocar no cartão aberto fecha: subtópico volta ao tópico, tópico volta ao quadro inicial */
+function skToggle(T, cur, id){
+  if(cur===id){ const n = T.N[id]; return skGo(T, n.kind==="sub" ? n.parent : null); }
+  if(cur && T.N[cur] && T.N[cur].parent===id) return skGo(T, null);
+  skGo(T, id);
+}
+function skUp(T, cur){ const n = cur && T.N[cur]; skGo(T, n && n.kind==="sub" ? n.parent : null); }
+function skStep(T, cur, d){ const i = T.ORDER.indexOf(cur) + d; if(cur && i>=0 && i<T.ORDER.length) skGo(T, T.ORDER[i]); }
+/* etiquetas recolhidas ficam guardadas neste aparelho, por mensagem */
+function skFech(key, def){ const o = LS.get("pp.skf"), a = o && typeof o==="object" && o[Live.m.id]; return a && key in a ? !!a[key] : !!def; }
+function skSetFech(key, v){
+  let o = LS.get("pp.skf"); if(!o || typeof o!=="object") o = {};
+  const ks = Object.keys(o); if(ks.length > 30) ks.slice(0, 15).forEach(k=>{ if(k!==Live.m.id) delete o[k]; });
+  (o[Live.m.id] = o[Live.m.id] || {})[key] = v ? 1 : 0; LS.set("pp.skf", o);
+}
+/* as linhas de um campo de texto, na mesma divisão das notas do Palco, guardando o que é checklist e o que vai para o telão */
+function skLines(html){
+  if(!html) return [];
+  const d = new DOMParser().parseFromString(`<div id="r">${html}</div>`, "text/html"), root = d.getElementById("r"), out = [];
+  const has = el => (el.textContent||"").replace(/[\s ​]/g,"").length > 0, isC = (n, c) => !!(n.classList && n.classList.contains(c));
+  const push = (el, o) => { if(has(el)) out.push(Object.assign({el}, o)); else if(out.length && !out[out.length-1].sp) out.push({sp:true}); };
+  const isBr = n => n.nodeType===1 && n.tagName==="BR";
+  let inl = null; const flush = ()=>{ if(inl){ push(inl, {}); inl = null; } };
+  [...root.childNodes].forEach(n=>{
+    const blk = n.nodeType===1 && /^(P|DIV|H3|H4|BLOCKQUOTE|UL|OL)$/.test(n.tagName);
+    if(!blk){ if(isBr(n)){ push(inl || d.createElement("div"), {}); inl = null; return; } if(!inl) inl = d.createElement("div"); inl.appendChild(n.cloneNode(true)); return; }
+    flush();
+    if(n.tagName==="UL" || n.tagName==="OL"){ const lis = [...n.children].filter(has); lis.forEach((li,j)=>push(li, {ck:isC(li,"ck")||isC(n,"ck"), pj:isC(li,"pj")||isC(n,"pj"), mk:n.tagName==="OL" ? (j+1)+"." : "•", pos:(j===0?" l1":"")+(j===lis.length-1?" lz":"")})); }
+    else if(/^(P|DIV)$/.test(n.tagName) && has(n) && [...n.childNodes].some(isBr)){
+      /* linha com quebras (Shift+Enter ou texto colado): cada pedaço é uma linha */
+      let cur = d.createElement("div"); const o = {ck:isC(n,"ck"), pj:isC(n,"pj")};
+      [...n.childNodes].forEach(c=>{ if(isBr(c)){ push(cur, o); cur = d.createElement("div"); } else cur.appendChild(c); });
+      if(has(cur)) push(cur, o);
+    }
+    else push(n, {ck:isC(n,"ck"), pj:isC(n,"pj"), keep:/^(H3|H4|BLOCKQUOTE)$/.test(n.tagName)});
+  });
+  flush();
+  while(out.length && out[out.length-1].sp) out.pop();
+  out.forEach((b,i)=>{ b.i = i; });
+  return out;
+}
+function skLabel(el){
+  const m = (el.textContent||"").match(/^(\s*(?:[^\p{L}\p{N}\s"“”«»'’(\[]{1,6}\s*)?)(\p{L}[\p{L} ]{1,27}?)(\s*:\s*|\s*$)/u); if(!m) return null;
+  const name = m[2].trim().toLowerCase().replace(/\s+/g," "), hit = SK_LAB.find(x=>x[1].test(name)); if(!hit) return null;
+  return {kind:hit[0], ctx:name==="contexto", text:(m[1]+m[2]).trim(), n:m[0].length, slug:name.replace(/ /g,"-")};
+}
+/* tira os n primeiros caracteres do texto de uma linha (o rótulo), sem mexer na formatação do resto */
+function skCut(el, n){
+  const w = el.ownerDocument.createTreeWalker(el, NodeFilter.SHOW_TEXT), dead = []; let t;
+  while(n > 0 && (t = w.nextNode())){ const L = t.nodeValue.length; if(L <= n){ n -= L; dead.push(t); } else { t.nodeValue = t.nodeValue.slice(n); n = 0; } }
+  dead.forEach(t=>{ let p = t.parentNode; t.remove(); while(p && p!==el && !p.childNodes.length){ const q = p.parentNode; p.remove(); p = q; } });
+}
+const SK_PAUSE = /\[((?:pausa|sil[êe]ncio)[^\]]*)\]/gi;
+function skPause(el){
+  const doc = el.ownerDocument, w = doc.createTreeWalker(el, NodeFilter.SHOW_TEXT), ns = []; let t;
+  while((t = w.nextNode())){ SK_PAUSE.lastIndex = 0; if(SK_PAUSE.test(t.nodeValue)) ns.push(t); }
+  ns.forEach(t=>{ const f = doc.createDocumentFragment(), s = t.nodeValue; let pos = 0, m; SK_PAUSE.lastIndex = 0;
+    while((m = SK_PAUSE.exec(s))){ f.append(s.slice(pos, m.index)); const sp = doc.createElement("span"); sp.className = "sk-pausa"; sp.textContent = "⏸ " + m[1]; f.append(sp); pos = m.index + m[0].length; }
+    f.append(s.slice(pos)); t.replaceWith(f); });
+}
+function skLine(b, key){
+  if(b.sp) return `<div class="tksp" aria-hidden="true"></div>`;
+  const txt = (b.el.textContent||"").replace(SK_PAUSE, " ").replace(/\s+/g," ").trim();
+  skPause(b.el);
+  if(b.keep){ b.el.removeAttribute("class"); }
+  const h = b.keep ? b.el.outerHTML : b.el.innerHTML;
+  const mk = b.mk ? `<span class="tkm ${b.mk==="•"?"":"num"}" aria-hidden="true">${b.mk}</span>` : "", lc = (b.mk ? " tkl"+b.pos : "") + (b.pj ? " pjl" : "");
+  const pj = txt ? `<button type="button" class="tkp" data-pjx="${Live.pj.push(txt)-1}" title="Projetar este texto no telão" aria-label="Projetar no telão">${ic("cast")}</button>` : "";
+  if(!b.ck) return `<div class="tk tkn${lc}"><div class="tkb">${mk}${h}</div>${pj}</div>`;
+  const k = `${key}:${b.i}`, dn = Live.said.has(k);
+  return `<div class="tk${lc} ${dn?"done":""}" data-tk="${esc(k)}" role="checkbox" aria-checked="${dn}" tabindex="0"><span class="tkc">${dn?"✓":""}</span><div class="tkb">${mk}${h}</div>${pj}</div>`;
+}
+/* um campo de texto em blocos: cada rótulo abre um bloco com etiqueta (que recolhe com um toque); o que não tem rótulo fica como está */
+function skFlow(html, key, fkey){
+  const L = skLines(html); if(!L.length) return "";
+  const G = [], seen = {}; let g = null, open = false, la = 0;
+  L.forEach(b=>{
+    if(b.sp){ if(g && g.kind==="nota") g.items.push(b); else g = null; open = false; return; }
+    const lab = b.mk || b.keep ? null : skLabel(b.el);
+    if(lab){
+      let kind = lab.kind; if(kind==="la"){ if(lab.ctx && la) kind = "aqui"; la++; }
+      skCut(b.el, lab.n);
+      const rest = (b.el.textContent||"").replace(/[\s ​]/g,"").length > 0;
+      seen[lab.slug] = (seen[lab.slug]||0) + 1;
+      g = {kind, label:lab.text, items: rest ? [b] : [], fk:`${fkey}:${lab.slug}:${seen[lab.slug]}`}; G.push(g); open = !rest; return;
+    }
+    if(g && (b.mk || open || g.kind==="nota")){ g.items.push(b); return; }
+    g = {kind: !G.length && !b.mk && !b.keep && /^\s*["“«]/.test(b.el.textContent||"") ? "cit" : "nota", items:[b]}; G.push(g); open = false;
+  });
+  return G.map(g=>{
+    while(g.items.length && g.items[g.items.length-1].sp) g.items.pop();
+    const body = g.items.map(b=>skLine(b, key)).join("");
+    if(g.kind==="nota" || g.kind==="cit") return body ? `<div class="sk-bl e-${g.kind}"><div class="sk-tx">${body}</div></div>` : "";
+    return `<div class="sk-bl e-${g.kind}${body && skFech(g.fk) ? " fech" : ""}"><button type="button" class="sk-lb${body?"":" nf"}"${body?` data-key="${esc(g.fk)}"`:""}>${esc(g.label)}</button>${body?`<div class="sk-tx">${body}</div>`:""}</div>`;
+  }).join("");
+}
+/* no fim de cada ficha: todos os versículos citados nela, por extenso (carrega da Bíblia do app quando a etiqueta é aberta) */
+function skVersesBlock(h, key){
+  const seen = new Set(), refs = [];
+  (h.match(/data-ref="[^"]+"/g)||[]).forEach(x=>{ const r = Bible.parseRef(x.slice(10,-1).replace(/&amp;/g,"&")); if(!r) return; const k = Bible.refLabel(r); if(!seen.has(k)){ seen.add(k); refs.push(k); } });
+  if(!refs.length) return "";
+  return `<div class="sk-bl e-versos${skFech(key, true)?" fech":""}" data-skv="${esc(refs.join("|"))}"><button type="button" class="sk-lb" data-key="${esc(key)}">📖 Todos os versículos por extenso (${refs.length})</button><div class="sk-tx"></div></div>`;
+}
+async function skLoadVerses(b){
+  const tx = b.querySelector(".sk-tx"); if(!tx || tx.dataset.ok) return; tx.dataset.ok = "1";
+  tx.innerHTML = `<p class="sk-vs"><span class="spin"></span> Carregando os versículos…</p>`;
+  const out = [], ver = settings().ver;
+  try{
+    for(const ref of b.dataset.skv.split("|")){
+      const r = Bible.parseRef(ref); if(!r) continue;
+      const a = `<a class="bref" data-ref="${esc(ref)}" href="#">${esc(ref)}</a>`;
+      if(!r.v1){ out.push(`<p class="sk-vs">${a} <i>capítulo inteiro: toque na referência para abrir</i></p>`); continue; }
+      const t = await Bible.getText(r, ver);
+      out.push(`<p class="sk-vs">${a} <i>${esc(t || "texto não encontrado nesta versão")}</i>${t?` <button type="button" class="tkp" data-skpv="${esc(ref)}" title="Projetar este versículo no telão" aria-label="Projetar no telão">${ic("cast")}</button>`:""}</p>`);
+    }
+    tx.innerHTML = out.join("") + `<p class="sk-vsn">${esc((Bible.VERSIONS[ver]||Bible.VERSIONS.blivre).name)} · toque na referência para trocar de versão ou projetar</p>`;
+  }catch(e){ delete tx.dataset.ok; tx.innerHTML = `<p class="sk-vs">Não consegui carregar a Bíblia agora. Toque na referência no texto para abrir o versículo.</p>`; }
+}
+/* o conteúdo da ficha aberta */
+function skContent(n, T){
+  const m = Live.m, fk = k => `${n.id}:${k}`, cor = (SK_COR[n.cor]||SK_COR.amarelo)[0];
+  const refA = r => r && Bible.parseRef(r) ? `<a class="bref" data-ref="${esc(r)}" href="#">${esc(r)}</a>` : esc(r||"");
+  const flow = (v, key, f) => hasTxt(v) ? skFlow(Rich.out(v), key, fk(f)) : "";
+  const lines = (v, key) => hasTxt(v) ? skLines(Rich.out(v)).map(b=>skLine(b, key)).join("") : "";
+  const blk = (kind, label, body, key, closed) => body ? `<div class="sk-bl e-${kind}${skFech(key, closed)?" fech":""}"><button type="button" class="sk-lb" data-key="${esc(key)}">${esc(label)}</button><div class="sk-tx">${body}</div></div>` : "";
+  const golist = ids => ids.map(id=>{ const s = T.N[id]; return `<button type="button" class="sk-go" data-skgo="${esc(id)}"><small>${esc(s.kind==="sub" ? s.n : s.kind==="conc" ? "Conclusão · "+s.min : `${s.t+1} · ${s.min}`)}</small>${esc(s.kind==="sub" ? s.x.text : s.kind==="conc" ? "Conclusão e apelo" : s.tp.title)}</button>`; }).join("");
+  const central = hasTxt(m.proposition) ? `<div class="sk-bl e-central"><span class="sk-lb nf">Frase central</span><div class="sk-tx">${lines(m.proposition, "open:p")}</div></div>` : "";
+  const bib = () => { const b = Live.skMan ? "" : bibBar(); return b ? blk("versos", "📖 Texto base · projetar versículo a versículo", b, fk("bib"), true) : ""; };
+  let h = "";
+  if(n.kind==="raiz"){
+    h = `<h1>${esc(m.title)}</h1>` + (m.baseText ? `<p class="sk-cit" style="--c:${cor}">${m.baseTextBody ? `“${esc(m.baseTextBody)}” (${refA(m.baseText)})` : refA(m.baseText)}</p>` : "") + central
+      + (hasTxt(m.intro) ? `<div class="sk-sec">Introdução · ${esc(n.min)}</div>` + flow(m.intro, "open:i", "intro") : "")
+      + blk("sub", "Roteiro", golist(T.ORDER.filter(id=>T.N[id].kind==="topico" || id==="conc")), fk("ro")) + bib();
+  } else if(n.kind==="conc"){
+    h = `<h1>Conclusão</h1>` + flow(m.conclusion, "concl:c", "concl") + blk("apelo", "Apelo · chamado à resposta", lines(m.appeal, "concl:a"), fk("apelo")) + central;
+  } else if(n.kind==="topico"){
+    const tp = n.tp, end = topicOf(curSlide())===n.t && !Live.skMan && subList(tp).length>0 && curSub(tp, n.t)==="_end", phr = splitPhrases(tp.key||"");
+    const fecho = phr.length ? `<div class="sk-bl e-fecho"><span class="sk-lb nf">🔥 Frase de impacto · fechamento</span><div class="sk-tx">${phr.map((f,k)=>`<button type="button" class="sk-ph" data-skph="${k}" title="Projetar esta frase no telão"><span>${esc(f)}</span>${ic("cast")}</button>`).join("")}</div></div>` : "";
+    h = `<h1>${esc(n.nome || tp.title)}</h1>${n.nome ? `<p class="sk-fr">${esc(n.frase)}</p>` : ""}`
+      + (tp.verse ? (tp.verseText ? `<p class="sk-cit" style="--c:${cor}">“${esc(tp.verseText)}” (${refA(tp.verse)})</p>` : `<div class="sk-chips"><span class="sk-chip v">${refA(tp.verse)}</span></div>`) : "")
+      + (end ? `<div class="sk-end">✓ Subtópicos concluídos. Feche com a frase de impacto.</div>` + fecho : "")
+      + flow(tp.obs, tp.id+":obs", "obs") + blk("aplicacao", "Aplicação", lines(tp.app, tp.id+":app"), fk("app")) + blk("historia", "Ilustração", lines(tp.illus, tp.id+":illus"), fk("illus"))
+      + (n.kids.length ? blk("sub", "Subtópicos", golist(n.kids), fk("sub")) : "") + (end ? "" : fecho)
+      + blk("priv", "Notas privadas do tópico", flow(tp.notes, tp.id+":notes", "notes"), fk("notes")) + bib();
+  } else {
+    const x = n.x, tp = n.tp, k0 = tp.id+":"+x.id;
+    h = `<h2>${esc(x.text)}</h2>` + flow(x.obs, k0+":obs", "obs") + blk("aplicacao", "Aplicação", lines(x.app, k0+":app"), fk("app")) + blk("historia", "Ilustração", lines(x.illus, k0+":illus"), fk("illus"));
+    if(!subOwn(x)) h += subList(tp).some(subOwn) ? `<p class="sk-none">Sem anotações neste subtópico.</p>`
+      : flow(tp.obs, tp.id+":obs", "tobs") + blk("aplicacao", "Aplicação", lines(tp.app, tp.id+":app"), fk("tapp")) + blk("historia", "Ilustração", lines(tp.illus, tp.id+":illus"), fk("tillus"));
+  }
+  return h + skVersesBlock(h, fk("v"));
+}
+/* a coluna do pregador no layout Esqueleto: linha de botões + o quadro */
+function skHTML(T, cur, fs){
+  const m = Live.m, n = cur ? T.N[cur] : null, home = !n, br = n ? (n.kind==="sub" ? T.N[n.parent] : n) : null, solo = skSolo();
+  const hd = (cor, k, min, pre="", pos="", attr="") => { const c = SK_COR[cor]||SK_COR.amarelo; return `<div class="hd"${attr} style="--c:${c[0]};--cf:${c[1]}">${pre}<span class="k">${esc(k)}</span>${min?`<span class="m">${esc(min)}</span>`:""}${pos}</div>`; };
+  const tname = x => x.nome || `Tópico ${x.t+1}`, central = plainText(m.proposition||"").replace(/\s+/g," ").trim();
+  const where = home ? "toque num cartão para abrir" : (br.kind==="raiz" ? "Título" : br.kind==="conc" ? "Conclusão" : tname(br)) + (n.kind==="sub" ? " › "+n.n : "");
+  const card = (cls, id, at, inner) => `<div class="skc ${cls}${at?" at":""}" data-skgo="${esc(id)}" role="button" tabindex="0">${inner}</div>`;
+  const tit = card("sk-tit", "raiz", br && br.id==="raiz", home
+    ? hd("amarelo", "Título · introdução", T.N.raiz.min) + `<div class="bd"><div class="sk-big1">${esc(m.title)}</div>${central?`<div class="sk-mid"><span class="sk-hlt">${esc(central)}</span></div>`:""}</div>`
+    : hd("amarelo", "Título · "+m.title, T.N.raiz.min));
+  const tops = m.topics.map((tp,i)=>{ const x = T.N["t-"+tp.id]; return card("", x.id, br && br.id===x.id, home
+    ? hd(x.cor, x.nome ? `${i+1} · ${x.nome}` : tname(x), x.min) + `<div class="bd"><div class="sk-big2${x.nome?"":" long"}"${x.nome?` style="--len:${Math.max(3, ...x.nome.split(/\s+/).map(w=>w.length))}"`:""}>${esc(x.nome || x.frase)}</div>${x.nome?`<div class="sk-mid">${esc(x.frase)}</div>`:""}</div>`
+    : hd(x.cor, `${i+1} · ${x.nome ? x.nome+" · "+x.frase : x.frase}`)); }).join("");
+  const subs = home ? "" : br.kids.map(id=>{ const s = T.N[id]; return card("", id, id===cur, hd(s.cor, s.n+" · "+s.x.text)); }).join("");
+  const c1 = plainText(m.conclusion||"").split(/\n/).map(x=>x.trim()).filter(Boolean)[0] || "";
+  const conc = card("sk-conc", "conc", br && br.id==="conc", hd("roxo", "🔥 Conclusão · apelo", T.N.conc.min) + (home ? `<div class="bd"><div class="sk-big2">Conclusão</div>${c1?`<div class="sk-mid">${esc(c1.length>140 ? c1.slice(0,138)+"…" : c1)}</div>`:""}</div>` : ""));
+  const i = cur ? T.ORDER.indexOf(cur) : -1;
+  const ktxt = !n ? "" : n.kind==="sub" ? `${n.n} · ${tname(br)}` : n.kind==="raiz" ? "Título e introdução" : n.kind==="conc" ? "Conclusão · apelo" : n.nome ? `${n.t+1} · ${n.nome}` : tname(n);
+  const main = `<div class="skc sk-main">${hd(n ? n.cor : "amarelo", ktxt, n ? n.min : "", `<button type="button" class="nav" data-skstep="-1" ${i<=0?"disabled":""} title="Ficha anterior" aria-label="Ficha anterior">‹</button>`, `<button type="button" class="nav" data-skstep="1" ${i<0 || i>=T.ORDER.length-1?"disabled":""} title="Próxima ficha" aria-label="Próxima ficha">›</button>`, ` id="skMh" title="Toque na barra para abrir a ficha na área toda; toque de novo para voltar"`)}<div class="st-nwrap"><div class="st-notes sk-mb" style="--nfs:${fs}px">${n ? skContent(n, T) : ""}</div><button type="button" class="st-more" id="stMore" hidden>▼ continua abaixo</button></div></div>`;
+  const frase = central ? `<button type="button" class="sk-frase" title="Frase central: toque para ver grande ou projetar"><span class="fx"><b>Frase central</b><span>${esc(central)}</span></span></button>` : "";
+  return `<div class="st-label sk-label"><span><span class="sk-ttl">Esqueleto do pregador · </span><b class="sk-where">${esc(where)}</b>${solo?` · telão ${Live.idx+1}/${Live.deck.length}`:""} <span class="prog" id="stProg"></span></span><span class="sk-tools">${home?"":`<button class="stbtn" id="skBack" style="padding:3px 8px" title="Voltar um nível">↩</button> `}${TOUCH?`<button class="stbtn" id="stBot" style="padding:3px 8px" title="Se o Anterior/Próximo ficar escondido embaixo, toque para subir o rodapé">Rodapé ↑${+LS.get("pp.stbot")?" "+(+LS.get("pp.stbot")):""}</button> `:""}<button class="stbtn" id="stLay" style="padding:3px 8px" title="Trocar a tela do pregador: Esqueleto, Atlas ou Clássico">Layout: Esqueleto</button> <button class="stbtn" id="fsM" style="padding:3px 8px">A−</button> <button class="stbtn" id="fsP" style="padding:3px 8px">A+</button> <button class="stbtn ${solo?"on":""}" id="skSolo" style="padding:3px 8px" title="${solo?"Mostrar de novo a coluna do telão":"Esqueleto na tela toda (esconde a coluna do telão; o telão continua funcionando)"}">⛶</button></span></div>
+      <div class="sk ${home?"home":"foco"}${!home && Live.skPleno?" pleno":""}" style="--fs:${fs}px">${tit}<div class="sk-tops${m.topics.length>4?" many":""}" style="--cols:${Math.ceil(m.topics.length/2)}">${tops}</div><div class="sk-subs">${subs}</div>${main}${conc}${frase}</div>`;
+}
+function skFraseModal(){
+  const m = Live.m, c = plainText(m.proposition||"").replace(/\s+/g," ").trim(); if(!c) return;
+  modal(`<div class="eyebrow">Frase central</div><p style="font:800 24px/1.25 var(--display);margin:8px 0 12px"><span class="sk-hlt">${esc(c)}</span></p>${m.baseText?`<p style="margin:0;font-size:16px;line-height:1.5"><b>${esc(m.baseText)}</b>${m.baseTextBody?` · <i>${esc(m.baseTextBody)}</i>`:""}</p>`:""}<div class="acts"><button class="btn" data-close>Fechar</button><button class="btn gold" id="skPj">${ic("cast")}Projetar no telão</button></div>`, (md, close)=>{ $("#skPj", md).onclick = ()=>{ close(); projectText(c); toast("No telão. “Tirar do telão” volta aos slides."); }; });
+}
+function skBind(T, cur){
+  const sk = $("#stage .sk"); if(!sk) return;
+  sk.onclick = e=>{
+    if(e.target.closest("a.bref")) return;
+    const st = e.target.closest("[data-skstep]"); if(st){ e.stopPropagation(); return skStep(T, cur, +st.dataset.skstep); }
+    if(e.target.closest("#skMh")){ Live.skPleno = !Live.skPleno; return drawStage(); }
+    if(e.target.closest(".sk-frase")) return skFraseModal();
+    const lb = e.target.closest(".sk-lb[data-key]");
+    if(lb){ const b = lb.parentNode, cl = !b.classList.contains("fech"); b.classList.toggle("fech", cl); skSetFech(lb.dataset.key, cl); if(!cl && b.dataset.skv) skLoadVerses(b); const ne = $(".st-notes", sk); if(ne) ne.dispatchEvent(new Event("scroll")); return; }
+    const pv = e.target.closest("[data-skpv]"); if(pv) return projectRefStr(pv.dataset.skpv);
+    const ph = e.target.closest("[data-skph]"); if(ph){ const n = T.N[cur], f = n && n.tp ? splitPhrases(n.tp.key||"")[+ph.dataset.skph] : ""; if(f) projectText(f); return; }
+    const g = e.target.closest("[data-skgo]"); if(g) return g.classList.contains("skc") ? skToggle(T, cur, g.dataset.skgo) : skGo(T, g.dataset.skgo);
+  };
+  /* teclado: Enter/Espaço num cartão ou botão do quadro age nele, sem passar o slide */
+  sk.onkeydown = e=>{
+    if(e.key!=="Enter" && e.key!==" ") return;
+    const c = e.target.closest && e.target.closest(".skc[data-skgo]");
+    if(e.target===c){ e.preventDefault(); e.stopPropagation(); return skToggle(T, cur, c.dataset.skgo); }
+    if(e.target.closest && e.target.closest("button")) e.stopPropagation();
+  };
+  $$(".sk-bl[data-skv]:not(.fech)", sk).forEach(skLoadVerses);
+  const bk = $("#skBack"); if(bk) bk.onclick = ()=>skUp(T, cur);
+  const so = $("#skSolo"); if(so) so.onclick = ()=>{ LS.set("pp.sksolo", skSolo() ? 0 : 1); drawStage(); };
+}
 /* o que fica fixo, sem rolar com o resto: as notas privadas (gerais) do tópico */
 function pinHTML(fs){
   const m = Live.m, t = topicOf(curSlide()); if(t<0 || t>=m.topics.length) return "";
@@ -786,7 +1064,8 @@ function drawStage(){
   stageWatch(); stageCut();
   const m = Live.m, s = curSlide(), np = nParts(s), nxPart = Live.mode==="slide" && np>1 && Live.part < np-1, nx = nxPart ? partView(s, Live.part+1) : Live.deck[Live.idx+1], fs = settings().stageFont||19;
   Live.pj = [];
-  const oldN = $(".st-notes", st), keepY = oldN ? oldN.scrollTop : 0, nk = noteKey();
+  const sk = skOn(), skT = sk ? skTree(m) : null, skC = sk ? skCur(skT) : null;
+  const oldN = $(".st-notes", st), keepY = oldN ? oldN.scrollTop : 0, nk = sk ? "sk:"+(skC||"home")+":"+noteKey() : noteKey();
   const spl = Math.max(28, Math.min(74, +m.stageSplit || (window.innerWidth < 1000 ? 42 : 55.5))), inTopic = topicOf(s)>=0 && topicOf(s)<m.topics.length;
   const chips = [];
   if(Live.deck.some(x=>x.topic<0)) chips.push([-1,"Abertura"]);
@@ -817,10 +1096,12 @@ function drawStage(){
     </div>
     <div class="st-split" id="stSplit" role="separator" aria-orientation="vertical" title="Arraste para aumentar ou diminuir a coluna das notas · duplo clique volta ao padrão"></div>
     <div class="st-col">
-      <div class="st-label"><span>Notas do pregador <span class="prog" id="stProg"></span></span><span>${TOUCH?`<button class="stbtn" id="stBot" style="padding:3px 8px" title="Se o Anterior/Próximo ficar escondido embaixo, toque para subir o rodapé">Rodapé ↑${+LS.get("pp.stbot")?" "+(+LS.get("pp.stbot")):""}</button> `:""}<button class="stbtn" id="stLay" style="padding:3px 8px" title="Trocar o layout das notas">${settings().stageLayout==="atlas"?"Layout: Atlas":"Layout: Clássico"}</button> <button class="stbtn" id="fsM" style="padding:3px 8px">A−</button> <button class="stbtn" id="fsP" style="padding:3px 8px">A+</button></span></div>
+      ${sk ? skHTML(skT, skC, fs) : `
+      <div class="st-label"><span>Notas do pregador <span class="prog" id="stProg"></span></span><span>${TOUCH?`<button class="stbtn" id="stBot" style="padding:3px 8px" title="Se o Anterior/Próximo ficar escondido embaixo, toque para subir o rodapé">Rodapé ↑${+LS.get("pp.stbot")?" "+(+LS.get("pp.stbot")):""}</button> `:""}<button class="stbtn" id="stLay" style="padding:3px 8px" title="Trocar a tela do pregador: Esqueleto, Atlas ou Clássico">${settings().stageLayout==="atlas"?"Layout: Atlas":"Layout: Clássico"}</button> <button class="stbtn" id="fsM" style="padding:3px 8px">A−</button> <button class="stbtn" id="fsP" style="padding:3px 8px">A+</button></span></div>
       ${bibBar()}
       <div class="st-nwrap"><div class="st-notes ${settings().stageLayout==="atlas"?"atlas":""}" style="--nfs:${fs}px">${notesHTML()}</div><button type="button" class="st-more" id="stMore" hidden>▼ continua abaixo</button></div>
       ${pinHTML(fs)}
+      `}
     </div>
   </div>
   <div class="st-bottom">
@@ -829,6 +1110,7 @@ function drawStage(){
     <button class="navbig" id="stNext"><span>Próximo</span>${ic("right")}</button>
   </div>`;
   if(elapsed() > m.duration*60000) st.classList.add("over"); else st.classList.remove("over");
+  st.classList.toggle("sk-solo", sk && skSolo());
   $("#stTimer").onclick = toggleTimer;
   $("#stReset").onclick = ()=>{ Live.timer = {running:false,start:0,acc:0}; publish(); drawStage(); };
   $("#stPrev").onclick = ()=>step(-1); $("#stNext").onclick = ()=>step(1);
@@ -843,7 +1125,8 @@ function drawStage(){
   $("#stUnover") && ($("#stUnover").onclick = ()=>{ Live.overlay = null; publish(); drawStage(); });
   const bb = $(".st-bib"); if(bb) bb.onclick = bibBarClick;
   const ph = $(".st-phr"); if(ph) ph.onclick = e=>{ const b = e.target.closest("[data-php]"); if(b) projectText(splitPhrases(closePhrase())[+b.dataset.php]); };
-  $("#stLay").onclick = ()=>{ S.lib.settings = Object.assign(settings(), {stageLayout: settings().stageLayout==="atlas" ? "classico" : "atlas"}); save("lib"); drawStage(); };
+  /* um botão só passa pelas três telas do pregador: Esqueleto → Atlas → Clássico → Esqueleto */
+  $("#stLay").onclick = ()=>{ const s = settings(); S.lib.settings = Object.assign(s, sk ? {stageSk:false, stageLayout:"atlas"} : s.stageLayout==="atlas" ? {stageLayout:"classico"} : {stageSk:true}); save("lib"); drawStage(); };
   $("#fsM").onclick = ()=>{ S.lib.settings = Object.assign(settings(), {stageFont:Math.max(13,fs-2)}); save("lib"); drawStage(); };
   $("#fsP").onclick = ()=>{ S.lib.settings = Object.assign(settings(), {stageFont:Math.min(40,fs+2)}); save("lib"); drawStage(); };
   $(".st-topics").onclick = e=>{ const b = e.target.closest("[data-tp]"); if(!b) return; const t = +b.dataset.tp; const i = Live.deck.findIndex(x=>x.topic===t || (t>=m.topics.length && x.topic>=m.topics.length)); if(i>=0) go2(i); };
@@ -861,6 +1144,7 @@ function drawStage(){
   else { const c = ne.querySelector(".sf.cur"), pv = c && c.previousElementSibling; ne.scrollTop = c && c.offsetTop > ne.clientHeight*.42 ? Math.max(0, c.offsetTop - (pv ? pv.offsetHeight + 12 : 8)) : 0; }
   Live.noteKey = nk; upMore(); ne.addEventListener("scroll", upMore, {passive:true});
   if(more) more.onclick = ()=>ne.scrollBy({top:ne.clientHeight*.8, behavior:"smooth"});
+  if(sk) skBind(skT, skC);
   const mot = $("#stMotor"); if(mot) mot.onclick = ()=>Rich.phrasesModal(m, topicOf(curSlide()));
   /* barra entre as colunas: arraste para dar mais espaço às notas ou aos slides; fica guardado nesta mensagem */
   const sp = $("#stSplit"), mainEl = $(".st-main");
@@ -878,7 +1162,7 @@ function drawStage(){
   }
   let x0 = null; const main = $(".st-main");
   main.addEventListener("touchstart", e=>{ x0 = e.touches[0].clientX; }, {passive:true});
-  main.addEventListener("touchend", e=>{ if(x0===null) return; const dx = e.changedTouches[0].clientX - x0; if(Math.abs(dx)>80 && !e.target.closest(".st-notes,.st-bib,.st-pin,.st-split")) step(dx<0?1:-1); x0 = null; });
+  main.addEventListener("touchend", e=>{ if(x0===null) return; const dx = e.changedTouches[0].clientX - x0; if(Math.abs(dx)>80 && !e.target.closest(".st-notes,.st-bib,.st-pin,.st-split,.sk")) step(dx<0?1:-1); x0 = null; });
 }
 function screenSlide(){
   const s = settings();
@@ -900,15 +1184,16 @@ function overlayStep(d){ const o = Live.overlay; if(!o || !o.parts || o.parts.le
 const nParts = s => s && s.parts && s.parts.length>1 ? s.parts.length : 1;
 /* Próximo/Anterior: primeiro avança as partes do slide (versículo longo, frases), depois troca de slide */
 function step(d){
+  Live.skHome = false;
   if(Live.overlay){ if(overlayStep(d)) return; Live.overlay = null; publish(); drawStage(); return; }
   const s = curSlide(), np = nParts(s);
   if(Live.mode==="slide" && np>1 && Live.part+d >= 0 && Live.part+d < np){ Live.part += d; publish(); drawStage(); return; }
   const i = Live.idx + d; if(i<0 || i>=Live.deck.length) return;
-  Live.idx = i; Live.part = d<0 ? nParts(Live.deck[i])-1 : 0;
+  Live.idx = i; Live.part = d<0 ? nParts(Live.deck[i])-1 : 0; subManCheck();
   if(Live.mode!=="slide" && Live.mode!=="cd") Live.mode = "slide";
   publish(); drawStage();
 }
-function go2(i){ if(i<0 || i>=Live.deck.length) return; Live.idx = i; Live.part = 0; Live.overlay = null; if(Live.mode!=="slide" && Live.mode!=="cd") Live.mode = "slide"; publish(); drawStage(); }
+function go2(i){ if(i<0 || i>=Live.deck.length) return; Live.skHome = false; Live.idx = i; Live.part = 0; Live.overlay = null; subManCheck(); if(Live.mode!=="slide" && Live.mode!=="cd") Live.mode = "slide"; publish(); drawStage(); }
 /* projeção sob demanda: versículo, frase ou anotação, sem mexer na sequência dos slides */
 function projectText(text, title){ text = String(text||"").trim(); if(!text) return; Live.overlay = {kind:"key", title:title||"", text, ref:"", parts:null, i:0}; if(Live.mode!=="slide") Live.mode = "slide"; publish(); drawStage(); }
 function projectVerseRef(r, text, label){

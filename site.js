@@ -90,6 +90,8 @@ async function siteImport(){
   for(const k of Object.keys(S.msgs)) delete S.msgs[k];
   S.imgs = Object.assign({}, p.imgs || {});
   S.msgs[p.msg.id] = p.msg;
+  // o estudo completo vem junto, para a janela do Estudo no Palco
+  try{ Object.keys(S.studies||{}).forEach(k=>{ delete S.studies[k]; if(typeof studyLocal==="function") studyLocal(k); }); if(p.study && p.study.parts){ S.studies[p.msg.id] = Object.assign({}, p.study, {id:p.msg.id}); studyLocal(p.msg.id); } }catch(e){ console.warn(e); }
   S.lib.settings = Object.assign({}, S.lib.settings, p.settings || {}, {liveCode: p.code || (p.settings||{}).liveCode});
   saveLocal(); UI.cur = p.msg.id;
   return p.msg.id;

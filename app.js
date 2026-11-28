@@ -48,7 +48,34 @@ function loadLocal(){
   const d = LS.get("pp.v1");
   if(d){ S.msgs = d.msgs||{}; S.events = d.events||{}; if(d.lib) S.lib = Object.assign(S.lib, d.lib); }
   try{ for(let i=0;i<localStorage.length;i++){ const k = localStorage.key(i); if(k && k.startsWith("pp.img.")) S.imgs[k.slice(7)] = localStorage.getItem(k); } }catch(e){}
+  try{ for(let i=0;i<localStorage.length;i++){ const k = localStorage.key(i); if(k && k.startsWith("pp.st.")){ const v = JSON.parse(localStorage.getItem(k)); if(v && v.id) S.studies[v.id] = v; } } }catch(e){}
 }
+/* ---------- estudo completo (a fonte da pregação): um documento próprio por mensagem, fora do documento da mensagem ---------- */
+S.studies = {};
+const STUDY_KEEP = 8, STUDY_OK = LS.get("pp.stok") || {};   // STUDY_OK[id] = carimbo do estudo que a nuvem já confirmou
+function studyOf(id){ return S.studies[id] || null; }
+function studyPart(id, key){ const s = S.studies[id]; return (s && s.parts && s.parts[key]) || ""; }
+function studyHas(id, key){ return !!String(studyPart(id, key)).replace(/<[^>]+>/g," ").replace(/&nbsp;/g," ").trim(); }
+function studyAny(id){ const s = S.studies[id]; return !!(s && s.parts && Object.keys(s.parts).some(k=>studyHas(id, k))); }
+function studySet(id, key, html){
+  const has = !!String(html||"").replace(/<[^>]+>/g," ").replace(/&nbsp;/g," ").trim(), cur = S.studies[id];
+  if(has ? !!(cur && cur.parts && cur.parts[key]===html) : !(cur && cur.parts && key in cur.parts)) return;   // nada mudou: não marca o estudo como alterado
+  const s = cur || (S.studies[id] = {id, parts:{}, updated:0}); s.parts = s.parts || {};
+  if(has) s.parts[key] = html; else delete s.parts[key];
+  s.edited = Date.now(); save("study", id);
+}
+function studyCopy(from, to){ if(!S.studies[from]) return; S.studies[to] = Object.assign(clone(S.studies[from]), {id:to}); delete S.studies[to].sent; save("study", to); }
+function studyLocal(id){ try{ if(S.studies[id]) localStorage.setItem("pp.st."+id, JSON.stringify(S.studies[id])); else { localStorage.removeItem("pp.st."+id); delete STUDY_OK[id]; } }catch(e){} studyTidy(); }
+function studyMark(id, write){ const s = S.studies[id]; if(!s) return; STUDY_OK[id] = s.updated||0; try{ if(write && localStorage.getItem("pp.st."+id)!==null) localStorage.setItem("pp.st."+id, JSON.stringify(s)); }catch(e){} studyTidy(); }
+/* este aparelho guarda os 8 estudos mexidos por último; os outros ficam na nuvem (daqui nunca sai um estudo que a nuvem ainda não confirmou) */
+const studyTidy = debounce(()=>{ try{
+  const have = []; for(let i=0;i<localStorage.length;i++){ const k = localStorage.key(i); if(k && k.startsWith("pp.st.")) have.push(k.slice(6)); }
+  const want = new Set(Object.values(S.studies).sort((a,b)=>(b.updated||0)-(a.updated||0)).slice(0, STUDY_KEEP).map(x=>x.id));
+  have.forEach(id=>{ const x = S.studies[id]; if(x && !want.has(id) && (STUDY_OK[id]||-1) >= (x.updated||0)) localStorage.removeItem("pp.st."+id); });
+  want.forEach(id=>{ if(!have.includes(id)) localStorage.setItem("pp.st."+id, JSON.stringify(S.studies[id])); });
+  Object.keys(STUDY_OK).forEach(id=>{ if(!S.studies[id]) delete STUDY_OK[id]; });
+  LS.set("pp.stok", STUDY_OK);
+}catch(e){} }, 1500);
 function saveLocal(){
   const ok = LS.set("pp.v1", {msgs:S.msgs, events:S.events, lib:S.lib});
   if(!ok) toast("Este aparelho ficou sem espaço local. Seus dados seguem salvos na nuvem.", true);
@@ -61,6 +88,7 @@ function save(kind, id){
   if(kind==="msg" && S.msgs[id]){ S.msgs[id].updated = Date.now(); delete S.msgs[id].ex; }
   if(kind==="events") S.events._u = Date.now();
   if(kind==="lib") S.lib.updated = Date.now();
+  if(kind==="study" && S.studies[id]) S.studies[id].updated = Date.now();
   dirty.add(kind+":"+(id||""));
   flush();
 }
@@ -70,7 +98,9 @@ const flush = debounce(async ()=>{
   const items = [...dirty]; dirty.clear();
   for(const it of items){
     const [kind, id] = it.split(":");
-    if(kind==="msg") await cloudWrite("m_"+id, S.msgs[id] ? S.msgs[id] : {id, deleted:true, updated:Date.now()});
+    if(kind==="msg"){ await cloudWrite("m_"+id, S.msgs[id] ? S.msgs[id] : {id, deleted:true, updated:Date.now()});
+      if(!S.msgs[id] && S.studies[id]){ delete S.studies[id]; studyLocal(id); await cloudWrite("s_"+id, {id, deleted:true, updated:Date.now()}); } }   // mensagem excluída leva o estudo junto
+    else if(kind==="study"){ studyLocal(id); const u = S.studies[id] ? S.studies[id].updated : 0; if(await cloudWrite("s_"+id, S.studies[id] ? S.studies[id] : {id, deleted:true, updated:Date.now()}) && S.studies[id] && S.studies[id].updated===u) studyMark(id); }
     else if(kind==="events") await cloudWrite("events", {items:S.events});
     else if(kind==="lib") await cloudWrite("lib", S.lib);
     else if(kind==="img") await cloudWrite("i_"+id, S.imgs[id] ? {data:S.imgs[id]} : {deleted:true});
@@ -84,8 +114,9 @@ async function cloudWrite(docId, body){
   Cloud.busy.add(docId);
   try{
     const json = JSON.stringify(body);
-    if(json.length > 250000){ toast("Uma mensagem ficou grande demais para a nuvem. Remova versões antigas ou imagens.", true); return; }
+    if(json.length > 250000){ if(!docId.startsWith("s_")) toast("Uma mensagem ficou grande demais para a nuvem. Remova versões antigas ou imagens.", true); else if(!Cloud.bigSt){ Cloud.bigSt = true; toast("Este estudo ficou grande demais para a nuvem: ele segue salvo só neste aparelho. Divida o estudo em duas mensagens.", true); } return; }
     await Cloud.col.doc(docId).set(JSON.parse(json));
+    return true;
   }catch(e){
     if(e && e.code==="unavailable"){ await new Promise(r=>setTimeout(r,800+Math.random()*800)); try{ await Cloud.col.doc(docId).set(body); }catch(e2){ console.warn(e2); } }
     else if(e && e.code==="quota_exceeded") toast("O espaço na nuvem acabou. Exclua mensagens antigas ou imagens.", true);
@@ -100,6 +131,12 @@ function mergeDoc(id, d){
     if(!loc || loc.ex || (d.updated||0) > (loc.updated||0)){ if(UI.view==="editor" && UI.cur===mid && loc && document.activeElement && document.activeElement.closest && document.activeElement.closest("#main")) { S.msgs[mid] = clone(d); toast("Esta mensagem foi atualizada em outro aparelho."); } else S.msgs[mid] = clone(d); return true; }
   }else if(id==="events"){ if((d.items?._u||0) > (S.events._u||0)){ S.events = clone(d.items||{}); return true; } }
   else if(id==="lib"){ if((d.updated||0) > (S.lib.updated||0)){ S.lib = Object.assign(S.lib, clone(d)); return true; } }
+  else if(id.startsWith("s_")){
+    const sid = id.slice(2), loc = S.studies[sid];
+    if(d.deleted){ if(loc && (loc.updated||0) <= (d.updated||0)){ delete S.studies[sid]; studyLocal(sid); return true; } return false; }
+    if(!loc || (d.updated||0) > (loc.updated||0)){ S.studies[sid] = clone(d); studyMark(sid, true); return true; }
+    if((d.updated||0) === (loc.updated||0)) studyMark(sid);
+  }
   else if(id.startsWith("i_")){ const k=id.slice(2); if(d.data && S.imgs[k]!==d.data){ S.imgs[k]=d.data; try{ localStorage.setItem("pp.img."+k, d.data); }catch(e){} return true; } }
   return false;
 }
@@ -125,6 +162,7 @@ async function initCloud(){
     if(!cloudIds.has("lib") && S.lib.updated) dirty.add("lib:");
     if(!cloudIds.has("events") && Object.keys(S.events).length) dirty.add("events:");
     for(const k in S.imgs) if(!cloudIds.has("i_"+k)) dirty.add("img:"+k);
+    for(const k in S.studies) if(!cloudIds.has("s_"+k) && S.msgs[k]) dirty.add("study:"+k);
     if(dirty.size) flush();
     setSync("ok");
     if(changed){ saveLocal(); render(); }
@@ -132,7 +170,7 @@ async function initCloud(){
     Cloud.unsub = Cloud.col.onSnapshot(qs=>{
       let ch = false;
       qs.docChanges().forEach(c=>{ if(c.type!=="removed" && !c.doc.metadata.hasPendingWrites && mergeDoc(c.doc.id, c.doc.data())) ch = true; });
-      if(ch){ saveLocal(); if(!(UI.view==="editor" && document.activeElement && document.activeElement.closest("#main"))) render(); }
+      if(ch){ saveLocal(); if(!((UI.view==="editor" || UI.view==="estudo") && document.activeElement && document.activeElement.closest("#main"))) render(); }
     }, e=>console.warn("snap", e));
   }catch(e){ console.warn("cloud init", e); setSync("local"); }
 }
@@ -234,7 +272,7 @@ function busyBtn(btn, on, label){ if(!btn) return; if(on){ btn._h = btn.innerHTM
 
 /* ================= Navegação ================= */
 const NAV = [
-  ["inicio","Painel","home"],["mensagens","Mensagens","msgs"],["editor","Editor","edit"],["slides","Slides","slides"],
+  ["inicio","Painel","home"],["mensagens","Mensagens","msgs"],["editor","Editor","edit"],["estudo","Estudo completo","file"],["slides","Slides","slides"],
   ["drive","Drive · Ministrações","drive"],["biblia","Bíblia","bible"],["agenda","Agenda","cal"],["bancos","Ilustrações e citações","bank"],["projetar","Telão e projeção","cast"],["ajustes","Ajustes","gear"]
 ];
 function renderNav(){
@@ -339,7 +377,7 @@ Views.mensagens = el => {
   el.onclick = async e=>{
     const a = e.target.closest("[data-a]"); if(a){ if(a.dataset.a==="new") createMsg(); if(a.dataset.a==="flor") florescerModal(); if(a.dataset.a==="imp") importModal(); return; }
     const fv = e.target.closest("[data-fav]"); if(fv){ e.stopPropagation(); const m=S.msgs[fv.dataset.fav]; m.fav=!m.fav; save("msg",m.id); render(); return; }
-    const d = e.target.closest("[data-dup]"); if(d){ e.stopPropagation(); const m = clone(S.msgs[d.dataset.dup]); m.id = uid("m"); m.title += " (cópia)"; m.history=[]; m.versions=[]; m.status="rascunho"; m.created=Date.now(); delete m.ex; S.msgs[m.id]=m; save("msg",m.id); render(); toast("Mensagem duplicada."); return; }
+    const d = e.target.closest("[data-dup]"); if(d){ e.stopPropagation(); const m = clone(S.msgs[d.dataset.dup]); m.id = uid("m"); m.title += " (cópia)"; m.history=[]; m.versions=[]; m.status="rascunho"; m.created=Date.now(); delete m.ex; delete m.studyDoc; S.msgs[m.id]=m; save("msg",m.id); studyCopy(d.dataset.dup, m.id); render(); toast("Mensagem duplicada."); return; }
     const x = e.target.closest("[data-del]"); if(x){ e.stopPropagation(); const m=S.msgs[x.dataset.del]; if(await confirmBox(`Excluir “${m.title}”? Isso não pode ser desfeito.`, "Excluir")){ delete S.msgs[m.id]; if(!m.ex) save("msg", m.id); else saveLocal(); render(); } return; }
     const o = e.target.closest("[data-open]"); if(o) go("editor", o.dataset.open);
   };
@@ -360,6 +398,7 @@ Views.editor = el => {
     <div class="row"><span class="chip st-${m.status}">${m.status}</span>${m.ex?'<span class="chip ex">Exemplo: edite à vontade</span>':""}${m.source&&m.source.kind==="drive"?`<a class="chip" href="${esc(m.source.url)}" target="_blank" rel="noopener" title="Original no Google Drive">${ic("drive")}Original no Drive</a>`:""}<span class="muted small" id="savedAt">Salvo automaticamente</span></div>
     <div class="row">
       <button class="btn" data-a="confront" title="Reescrever no Modelo Confrontador">${ic("spark")}Modelo Confrontador</button>
+      <button class="btn" data-a="estudo" title="O texto completo de onde saiu este esqueleto: ler, corrigir e gravar no Drive">${ic("file")}Estudo completo${studyAny(m.id)?"":" (vazio)"}</button>
       <button class="btn" data-a="slides">${ic("slides")}Slides</button>
       <button class="btn" data-a="pdf">${ic("dl")}Esboço em PDF</button>
       <button class="btn gold" data-a="preach">${ic("play")}Pregar</button>
@@ -471,6 +510,7 @@ function bindEditor(el, m){
     if(a==="addtopic"){ m.topics.push(newTopic({title:"Novo tópico"})); save("msg",m.id); reRender(); setTimeout(()=>{ const ins=$$("#topics .topic-h input"); ins[ins.length-1]?.focus(); ins[ins.length-1]?.select(); }, 30); }
     if(a==="collapse"){ const any = m.topics.some(t=>t.open!==false); m.topics.forEach(t=>t.open=!any); save("msg",m.id); reRender(); }
     if(a==="slides") go("slides", m.id);
+    if(a==="estudo") go("estudo", m.id);
     if(a==="confront"){ if(!Caps.ai) return toast("A IA não está disponível nesta visualização.", true); Rich.confrontModal(m); }
     if(a==="preach") Present.startStage(m.id);
     if(a==="pdf") Present.exportOutlinePDF(m);
@@ -480,7 +520,7 @@ function bindEditor(el, m){
     if(a==="snap"){ pushVersion(m, true); reRender(); toast("Versão guardada."); }
     if(a==="pulpit") pulpitTrim(m, b, reRender);
     if(a==="versions") versionsModal(m, reRender);
-    if(a==="dupmsg"){ const c = clone(m); c.id=uid("m"); c.title+=" (cópia)"; c.history=[]; c.versions=[]; delete c.ex; S.msgs[c.id]=c; save("msg",c.id); go("editor",c.id); }
+    if(a==="dupmsg"){ const c = clone(m); c.id=uid("m"); c.title+=" (cópia)"; c.history=[]; c.versions=[]; delete c.ex; delete c.studyDoc; S.msgs[c.id]=c; save("msg",c.id); studyCopy(m.id, c.id); go("editor",c.id); }
     if(a==="delmsg"){ if(await confirmBox(`Excluir “${m.title}”?`, "Excluir")){ delete S.msgs[m.id]; save("msg",m.id); UI.cur=null; go("mensagens"); } }
     if(tm){
       if(tm==="up" && i>0){ [m.topics[i-1], m.topics[i]] = [m.topics[i], m.topics[i-1]]; }
@@ -850,12 +890,19 @@ function pulpitSplit(marks, max){
   return parts.filter(Boolean);
 }
 /* pedido 1: texto por extenso → palavras de lembrança, com limite */
-const pulpitPrompt = (m, ctx, text, limit, fb) => `${PULPIT_RULES}
+const PULPIT_STUDY = `ESTA TAREFA É DIFERENTE: o texto abaixo é o ESTUDO COMPLETO deste trecho da pregação (pode ter várias páginas). Ele continua guardado ao lado do esqueleto, e o pregador abre o estudo no púlpito quando quiser o detalhe. Por isso, aqui as regras 2 e 3 mudam: o esqueleto NÃO carrega tudo, só o fio da exposição.
+- Siga a ordem do estudo: o que o texto diz, a cena de lá, a ponte para hoje, o problema, o princípio, a aplicação, a confirmação e o fecho; cada um só entra se o estudo trouxer.
+- Se o estudo usa nomes longos para essas partes ("A mente de quem estava lá", "A mente de quem está aqui", "O problema", "O princípio", "A aplicação", "A confirmação", "O fecho do tópico"), escreva os rótulos curtos Lá, Aqui, Problema, Princípio, Aplicação, Confirmação e Fecho. Se o estudo não está dividido assim, não invente rótulo: faça de 3 a 7 linhas "• " com os gatilhos.
+- Referências bíblicas: no máximo 6 (a do texto exposto e as que confirmam o princípio), escritas como no estudo; as demais ficam no estudo.
+- Os momentos de interação que o estudo tiver (🙌 Amém, 🧠 Memória, 💭 Consciência, 🤝 Irmão, 📣 Declaração…) continuam, uma linha cada.
+- Explicação, dado histórico, palavra no original e citação longa ficam no estudo: no esqueleto entra só o gatilho que faz lembrar.
+`;
+const pulpitPrompt = (m, ctx, text, limit, fb, study) => `${PULPIT_RULES}
 
 TAREFA
 Sermão: “${m.title}”${m.baseText?` (${m.baseText})`:""}. Campo: ${ctx}.
 LIMITE: o texto abaixo tem ${pulpitWords(text)} palavras; a versão enxuta deve ter no máximo ${limit} palavras.
-${fb||""}Enxugue o texto que está entre as linhas <<<TEXTO e TEXTO>>>, seguindo as regras e o formato dos exemplos. Responda SOMENTE com o texto enxuto, sem comentário antes nem depois.
+${study?PULPIT_STUDY:""}${fb||""}${study?"Monte o esqueleto do":"Enxugue o"} texto que está entre as linhas <<<TEXTO e TEXTO>>>, seguindo as regras e o formato dos exemplos. Responda SOMENTE com o texto enxuto, sem comentário antes nem depois.
 <<<TEXTO
 ${text}
 TEXTO>>>`;
@@ -879,27 +926,27 @@ async function pulpitAsk(prompt){
 /* enxuga UM campo. job.mode "full": texto por extenso (pede, confere, aperta se passou do limite);
    job.mode "tight": o campo já estava enxuto e o pregador pediu para apertar mais. Resultado em job.st / job.out */
 async function pulpitField(job, m){
-  const tight = job.mode==="tight", limit = tight ? Math.round(job.w * .72) : pulpitBudget(job.w);
+  const tight = job.mode==="tight", limit = tight ? Math.round(job.w * .72) : job.cap ? Math.min(pulpitBudget(job.w), job.cap) : pulpitBudget(job.w);
   const one = async (text, squeeze, lim, fb) => {
-    const r = await pulpitAsk(squeeze ? pulpitTighten(m, job.label, text, lim) : pulpitPrompt(m, job.label, text, lim, fb));
+    const r = await pulpitAsk(squeeze ? pulpitTighten(m, job.label, text, lim) : pulpitPrompt(m, job.label, text, lim, fb, job.study));
     if(!r.truncated) return r.text;
     // resposta cortada no meio: divide em dois e pede de novo
     const halves = pulpitSplit(text, Math.max(60, Math.ceil(pulpitWords(text)/2)));
     if(halves.length < 2) throw {code:"truncated"};
     const hs = [];
-    for(const h of halves){ const hl = Math.max(8, Math.round(lim * pulpitWords(h) / Math.max(1, pulpitWords(text)))); const x = await pulpitAsk(squeeze ? pulpitTighten(m, job.label, h, hl) : pulpitPrompt(m, job.label, h, hl, fb)); if(x.truncated) throw {code:"truncated"}; hs.push(x.text); }
+    for(const h of halves){ const hl = Math.max(8, Math.round(lim * pulpitWords(h) / Math.max(1, pulpitWords(text)))); const x = await pulpitAsk(squeeze ? pulpitTighten(m, job.label, h, hl) : pulpitPrompt(m, job.label, h, hl, fb, job.study)); if(x.truncated) throw {code:"truncated"}; hs.push(x.text); }
     return hs.join("\n");
   };
   const first = async fb => {   // texto muito longo vai em partes
-    if(job.w <= 650) return one(job.marks, false, limit, fb);
-    const outs = []; for(const p of pulpitSplit(job.marks, 420)) outs.push(await one(p, false, pulpitBudget(pulpitWords(p)), fb));
+    if(job.w <= (job.study ? 2600 : 650)) return one(job.marks, false, limit, fb);
+    const outs = []; for(const p of pulpitSplit(job.marks, job.study ? 1800 : 420)) outs.push(await one(p, false, job.study ? Math.max(30, Math.round(limit * pulpitWords(p) / job.w)) : pulpitBudget(pulpitWords(p)), fb));
     return outs.join("\n");
   };
   const check = out => {
     const wOut = pulpitWords(out), html = wOut ? pulpitHTML(out) : "", ratio = wOut / job.w;
     const c = {out, html, wOut, ratio, missing: wOut ? pulpitMissingRefs(job.refs, html) : job.refs, lm: job.labels.filter(l=>!pulpitHasLabel(out, l))};
-    c.short = !wOut || (job.w >= 60 && ratio < (tight ? .4 : .08));
-    c.valid = !c.lm.length && !c.short && wOut < job.w;            // pode ser gravado
+    c.short = !wOut || (job.study ? wOut < Math.min(14, job.w) : (job.w >= 60 && ratio < (tight ? .4 : .08)));
+    c.valid = (job.study || !c.lm.length) && !c.short && wOut < job.w;            // pode ser gravado
     c.over = wOut > limit * 1.1;                                   // passou do limite
     return c;
   };
@@ -914,10 +961,10 @@ async function pulpitField(job, m){
   } else {
     let c = await attempt(()=>first(""));
     if(!c && !PULPIT_NORETRY.includes(err && err.code)) c = await attempt(()=>first(""));        // falha passageira: uma nova tentativa
-    else if(c && !c.valid) c = await attempt(()=>first(feedback(c)));                               // perdeu rótulo, cortou demais ou não encurtou
+    else if(c && (!c.valid || (job.study && c.lm.length))) c = await attempt(()=>first(feedback(c)));                               // perdeu rótulo, cortou demais ou não encurtou
     if(c && c.valid && c.over) await attempt(()=>one(c.out, true, limit));                          // certo, mas longo: aperta
   }
-  const ok = cands.filter(c=>c.valid).sort((a,b)=>a.wOut - b.wOut)[0];
+  const ok = cands.filter(c=>c.valid).sort((a,b)=>(a.lm.length - b.lm.length) || (a.wOut - b.wOut))[0];
   if(!ok){
     if(!cands.length){ job.st = "erro"; job.err = (err && err.code) || "upstream_error"; return; }
     const b = cands[cands.length-1];
@@ -926,7 +973,7 @@ async function pulpitField(job, m){
   }
   if(ok.ratio >= (tight ? .96 : .85)){ job.st = tight ? "ja" : "igual"; job.why = "a IA não conseguiu encurtar"; return; }
   // referência que a IA deixou cair volta numa linha no fim: nenhuma se perde
-  if(ok.missing.length){ ok.out += `\nRef.: ${ok.missing.join(" · ")}`; ok.html = pulpitHTML(ok.out); ok.wOut = pulpitWords(ok.out); }
+  if(ok.missing.length && !job.study){ ok.out += `\nRef.: ${ok.missing.join(" · ")}`; ok.html = pulpitHTML(ok.out); ok.wOut = pulpitWords(ok.out); }
   job.st = "ok"; job.out = ok.html; job.wOut = ok.wOut;
 }
 
@@ -936,15 +983,15 @@ async function pulpitTrim(m, btn, after, again){
   if(!Caps.ai) return toast("A IA só funciona com o PresenterPro aberto no Claude.", true);
   // campos: introdução + observação de cada tópico e de cada subtópico
   const jobs = [];
-  const add = (label, sel, get, set) => {
+  const add = (label, sel, get, set, skey) => {
     const html0 = get() || ""; if(!plainText(html0).trim()) return;
     const marks = pulpitMarks(html0), sh = pulpitShape(marks), w = sh.w;
-    jobs.push({label, sel, get, set, html0, marks, w, mode:"full", st: w < 30 ? "curto" : sh.lean ? "ja" : "todo"});
+    jobs.push({label, sel, get, set, skey, html0, marks, w, mode:"full", st: w < 30 ? "curto" : sh.lean ? "ja" : "todo"});
   };
-  add("Introdução", `[data-rich][data-k="intro"]`, ()=>m.intro, v=>{ m.intro = v; });
+  add("Introdução", `[data-rich][data-k="intro"]`, ()=>m.intro, v=>{ m.intro = v; }, "intro");
   m.topics.forEach((t,i)=>{
-    add(`Tópico ${i+1} · observação${(t.subs||[]).length?" geral":""}`, `[data-rich][data-k="obs"][data-t="${i}"]:not([data-s])`, ()=>t.obs, v=>{ t.obs = v; });
-    (t.subs||[]).forEach((s,j)=>add(`Subtópico ${i+1}.${j+1}`, `[data-rich][data-k="obs"][data-t="${i}"][data-s="${j}"]`, ()=>s.obs, v=>{ s.obs = v; }));
+    add(`Tópico ${i+1} · observação${(t.subs||[]).length?" geral":""}`, `[data-rich][data-k="obs"][data-t="${i}"]:not([data-s])`, ()=>t.obs, v=>{ t.obs = v; }, "t:"+t.id);
+    (t.subs||[]).forEach((s,j)=>add(`Subtópico ${i+1}.${j+1}`, `[data-rich][data-k="obs"][data-t="${i}"][data-s="${j}"]`, ()=>s.obs, v=>{ s.obs = v; }, s.id ? "s:"+s.id : ""));
   });
   if(!jobs.length) return toast("Não há anotações para enxugar.", true);
   let todo = jobs.filter(j=>j.st==="todo");
@@ -974,7 +1021,8 @@ async function pulpitTrim(m, btn, after, again){
       catch(e){ job.st = "erro"; job.err = (e && e.code) || "upstream_error"; if(PULPIT_STOP.includes(job.err)) stop = job.err; console.warn("pulpit", job.label, e); }
       if(job.st==="ok"){
         if(pulpitFlat(job.get()) !== pulpitFlat(job.html0)){ job.st = "mudou"; }   // o pregador mexeu no campo enquanto a IA trabalhava: não sobrescreve
-        else { job.set(job.out); save("msg", m.id); const el = UI.view==="editor" && UI.cur===m.id ? $(job.sel) : null; if(el && document.activeElement!==el){ try{ el.innerHTML = Rich.edit(job.out); }catch(_){ } } }
+        else { if(job.mode==="full" && job.skey && !studyHas(m.id, job.skey)) studySet(m.id, job.skey, job.html0);   // o texto longo de antes fica guardado como o Estudo deste trecho
+          job.set(job.out); save("msg", m.id); const el = UI.view==="editor" && UI.cur===m.id ? $(job.sel) : null; if(el && document.activeElement!==el){ try{ el.innerHTML = Rich.edit(job.out); }catch(_){ } } }
       }
       done++; if(!stop && done < todo.length) show();
     }
@@ -988,7 +1036,7 @@ async function pulpitTrim(m, btn, after, again){
   pulpitReport(m, jobs, snap, stop, ()=>{ if(UI.view==="editor" && UI.cur===m.id && after) after(); });
 }
 /* resumo do que aconteceu, campo por campo, com Desfazer */
-function pulpitReport(m, jobs, snap, stop, after){
+function pulpitReport(m, jobs, snap, stop, after, opt={}){
   const ok = jobs.filter(j=>j.st==="ok"), bad = jobs.filter(j=>["erro","igual","pend","mudou"].includes(j.st));
   const wB = ok.reduce((a,j)=>a+j.w, 0), wA = ok.reduce((a,j)=>a+j.wOut, 0);
   const errTxt = c => c==="rate_limited" ? "o Claude pediu uma pausa" : c==="truncated" ? "a resposta veio cortada" : c==="refused" ? "a IA recusou este trecho" : c==="session_expired" ? "a sessão no Claude expirou" : PULPIT_STOP.includes(c) ? "a IA não está liberada nesta página" : "a IA não respondeu";
@@ -996,14 +1044,14 @@ function pulpitReport(m, jobs, snap, stop, after){
   const stopMsg = stop==="rate_limited" ? "O Claude pediu uma pausa (muitos pedidos seguidos ou limite de uso). Espere alguns minutos e toque em “Tentar de novo”: só o que faltou é refeito."
     : stop==="session_expired" ? "Sua sessão no Claude expirou. Entre de novo na conta e toque em “Tentar de novo”."
     : stop ? "A IA não está liberada nesta página. Abra o PresenterPro no Claude e permita o uso da IA." : "";
-  modal(`<div class="eyebrow">Enxugar para o púlpito</div>
+  modal(`<div class="eyebrow">${esc(opt.title||"Enxugar para o púlpito")}</div>
     <h2 style="margin:2px 0 6px">${ok.length ? `${wB} → ${wA} palavras` : "Nada foi alterado"}</h2>
-    <p class="muted small" style="margin:0 0 10px">${ok.length ? `${ok.length===1?"1 campo enxugado":ok.length+" campos enxugados"} (${Math.round((1-wA/Math.max(1,wB))*100)}% a menos). Títulos, frases-chave, aplicações, ilustrações, notas privadas, conclusão e slides não foram tocados.` : "Nenhum campo pôde ser enxugado desta vez."}${bad.length ? ` <b style="color:var(--vermelho, #C0392B)">${bad.length===1?"1 campo ficou":bad.length+" campos ficaram"} como estava${bad.length===1?"":"m"}.</b>` : ""}</p>
+    <p class="muted small" style="margin:0 0 10px">${ok.length ? `${ok.length===1?"1 campo enxugado":ok.length+" campos enxugados"} (${Math.round((1-wA/Math.max(1,wB))*100)}% a menos). ${opt.title ? "O estudo completo não mudou; títulos, frases-chave, aplicações, ilustrações e notas privadas não foram tocados." : "Títulos, frases-chave, aplicações, ilustrações, notas privadas, conclusão e slides não foram tocados. O texto de antes ficou guardado em Estudo completo."}` : "Nenhum campo pôde ser enxugado desta vez."}${bad.length ? ` <b style="color:var(--vermelho, #C0392B)">${bad.length===1?"1 campo ficou":bad.length+" campos ficaram"} como estava${bad.length===1?"":"m"}.</b>` : ""}</p>
     ${stopMsg ? `<p class="small" style="margin:0 0 10px"><b>${esc(stopMsg)}</b></p>` : ""}
     <div style="max-height:46vh;overflow:auto;border-top:1px solid var(--line, #ddd)">${jobs.map(j=>`<div class="list-row small" style="gap:10px"><span style="flex:0 0 42%;min-width:0;font-weight:600">${esc(j.label)}</span><span class="${j.st==="ok"?"":"muted"}" style="flex:1;min-width:0">${txt(j)}</span></div>`).join("")}</div>
     <div class="acts">${ok.length ? `<button class="btn" type="button" id="plUndo">Desfazer</button>` : ""}${bad.length ? `<button class="btn" type="button" id="plAgain">Tentar de novo</button>` : ""}<button class="btn pri" data-close>${ok.length ? "Ficou bom" : "Fechar"}</button></div>`, (md, close)=>{
     const u = $("#plUndo", md); if(u) u.onclick = ()=>{ Object.assign(m, JSON.parse(snap)); save("msg", m.id); close(); after && after(); toast("Desfeito: o sermão voltou a como estava."); };
-    const a = $("#plAgain", md); if(a) a.onclick = ()=>{ close(); pulpitTrim(m, null, after, true); };
+    const a = $("#plAgain", md); if(a) a.onclick = ()=>{ close(); opt.again ? opt.again() : pulpitTrim(m, null, after, true); };
   });
 }
 
@@ -1016,10 +1064,11 @@ async function runAssist(kind, m, btn){
   busyBtn(btn, false);
 }
 function importModal(){
-  modal(`<h2>${ic("upl")} Importar esboço</h2><p class="muted small">Fotos do esboço em papel (até 5), PDF, Word (.docx), PowerPoint (.pptx), TXT, Markdown, RTF ou HTML. A IA organiza em tópicos sem inventar conteúdo.</p>
+  modal(`<h2>${ic("upl")} Importar esboço</h2><p class="muted small">Fotos do esboço em papel (até 5), PDF, Word (.docx), PowerPoint (.pptx), TXT, Markdown, RTF ou HTML. A IA organiza em tópicos sem inventar conteúdo. <b>Importar como estudo</b> guarda o texto completo (no Word, tópicos em Título 1 e subtópicos em Título 2) e gera o esqueleto enxuto no mesmo passo.</p>
   <input type="file" id="imf" class="in" multiple accept="image/*,.pdf,.docx,.pptx,.txt,.md,.rtf,.html,.htm">
   <label class="f" style="margin-top:10px">Ou cole o texto<textarea class="in" id="imt" rows="6" placeholder="Cole aqui o seu esboço…"></textarea></label>
-  <div class="acts"><button class="btn" data-close>Cancelar</button><button class="btn" id="imraw">Importar sem IA</button><button class="btn gold" id="imai">${ic("spark")}Organizar com IA</button></div>`, (md,close)=>{
+  <div class="acts"><button class="btn" data-close>Cancelar</button><button class="btn" id="imraw">Importar sem IA</button><button class="btn pri" id="imstd" title="Guarda o texto completo como estudo e gera o esqueleto enxuto">${ic("file")}Importar como estudo</button><button class="btn gold" id="imai">${ic("spark")}Organizar com IA</button></div>`, (md,close)=>{
+    $("#imstd",md).onclick = ()=>studyFileImport([...$("#imf",md).files], $("#imt",md).value, $("#imstd",md), close);
     const gather = async ()=>{
       const files = [...$("#imf",md).files]; let text = $("#imt",md).value.trim(); const images = [];
       for(const f of files){
@@ -1317,7 +1366,7 @@ function fixText(t){
     .replace(/\\([!*_#>\-.()\[\]])/g,"$1").replace(/ /g," ").replace(/\n{3,}/g,"\n\n").trim();
 }
 function driveSeries(){ const p = Drive.path || []; return p.length>1 ? p[p.length-1].name : ""; }
-function importedMsg(id){ return Object.values(S.msgs).find(m=>m.source && m.source.id===id); }
+function importedMsg(id){ return Object.values(S.msgs).find(m=>(m.source && m.source.id===id) || (m.studyDoc && m.studyDoc.outId===id)); }
 async function drvImport(f, useAI){
   const p = await drvCall("read_file_content", {fileId:f.id});
   const raw = fixText(typeof p==="string" ? p : (p && (p.fileContent || p.content || p.text)) || "");
@@ -1408,6 +1457,7 @@ Views.drive = el => {
       <div class="row" style="justify-content:flex-end">
         ${f.viewUrl?`<a class="btn sm ghost" href="${esc(f.viewUrl)}" target="_blank" rel="noopener">Ver no Drive</a>`:""}
         ${done?`<button class="btn sm" data-openmsg="${done.id}">${ic("edit")}Abrir</button><button class="btn sm" data-preach="${done.id}">${ic("play")}Pregar</button>`:""}
+        ${/(wordprocessingml|google-apps\.document)/.test(f.mimeType||"")?`<button class="btn sm pri" data-study="${f.id}" title="Guarda o texto completo como estudo, repartido por tópico e subtópico, e gera o esqueleto enxuto no mesmo passo">${ic("file")}Estudo → esqueleto</button>`:""}
         ${ok?`<button class="btn sm" data-imp="${f.id}" data-ai="0" title="Divide por tópicos sem IA">${done?"Reimportar":"Importar"} texto</button><button class="btn sm gold" data-imp="${f.id}" data-ai="1">${ic("spark")}${done?"Reorganizar":"Importar"} com IA</button>`:`<span class="muted small">formato não lido</span>`}
       </div></div>`;
   }
@@ -1446,6 +1496,7 @@ Views.drive = el => {
     const sel = e.target.closest("[data-sel]"); if(sel){ sel.checked ? Drive.sel.add(sel.dataset.sel) : Drive.sel.delete(sel.dataset.sel); drawSel(); return; }
     const om = e.target.closest("[data-openmsg]"); if(om){ go("editor", om.dataset.openmsg); return; }
     const pr = e.target.closest("[data-preach]"); if(pr){ Present.startStage(pr.dataset.preach); return; }
+    const sdy = e.target.closest("[data-study]"); if(sdy){ const all = Object.values(Drive.items).flat().concat(Drive.results||[]).filter(Boolean), f = all.find(x=>x.id===sdy.dataset.study); if(f) studyDriveImport(f, sdy); return; }
     const im = e.target.closest("[data-imp]"); if(im){
       if(Drive.busy) return;
       const all = Object.values(Drive.items).flat().concat(Drive.results||[]).filter(Boolean), f = all.find(x=>x.id===im.dataset.imp); if(!f) return;

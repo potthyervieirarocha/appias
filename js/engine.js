@@ -33,8 +33,14 @@ class Deck {
     this.echoTone = biq('highpass', 350); this.echoOut = c.createGain(); this.echoOut.gain.value = 0.75;
     this.revSend = c.createGain(); this.revSend.gain.value = 0;
     this.meter = c.createAnalyser(); this.meter.fftSize = 256;
-    this.trim.connect(this.low).connect(this.mid).connect(this.high).connect(this.hp).connect(this.lp).connect(this.fader).connect(out);
-    this.fader.connect(this.meter);
+    // canal do mixer (controles manuais): EQ de 3 bandas, filtro de um botão, fader e crossfader
+    this.uLow = biq('lowshelf', 180); this.uMid = biq('peaking', 1000, 0.8); this.uHigh = biq('highshelf', 5500);
+    this.uHP = biq('highpass', 20, 0.9); this.uLP = biq('lowpass', 20000, 0.9);
+    this.uVol = c.createGain(); this.xf = c.createGain();
+    this.trim.connect(this.low).connect(this.mid).connect(this.high).connect(this.hp).connect(this.lp).connect(this.fader)
+      .connect(this.uLow).connect(this.uMid).connect(this.uHigh).connect(this.uHP).connect(this.uLP).connect(this.uVol).connect(this.xf).connect(out);
+    this.xf.connect(this.meter);
+    this.loop = null; this.cueJump = 0;
     this.lp.connect(this.echoSend).connect(this.delay).connect(this.fb).connect(this.delay);
     this.delay.connect(this.echoTone).connect(this.echoOut).connect(out);
     this.lp.connect(this.revSend).connect(revIn);
@@ -43,6 +49,50 @@ class Deck {
   params() {
     return [[this.low.gain, 0], [this.mid.gain, 0], [this.high.gain, 0], [this.hp.frequency, 20], [this.lp.frequency, 20000],
       [this.fader.gain, 1], [this.echoSend.gain, 0], [this.revSend.gain, 0], [this.delay.delayTime, 0.3], [this.fb.gain, 0.5]];
+  }
+  setEq(band, db) { ({ low: this.uLow, mid: this.uMid, high: this.uHigh })[band].gain.setTargetAtTime(db, this.c.currentTime, 0.02); }
+  // v de -1 (passa-baixa fechado) a +1 (passa-alta fechado); 0 = aberto
+  setFilter(v) {
+    const t = this.c.currentTime;
+    this.uLP.frequency.setTargetAtTime(v < 0 ? 20000 * Math.pow(0.008, -v) : 20000, t, 0.03);
+    this.uHP.frequency.setTargetAtTime(v > 0 ? 20 * Math.pow(250, v) : 20, t, 0.03);
+    const q = 0.9 + Math.abs(v) * 3; this.uLP.Q.setTargetAtTime(q, t, 0.03); this.uHP.Q.setTargetAtTime(q, t, 0.03);
+  }
+  setVol(v) { this.uVol.gain.setTargetAtTime(v, this.c.currentTime, 0.02); }
+  // loop de N tempos alinhado à grade (usa o loop nativo da fonte: sem falhas)
+  loopOn(beats) {
+    if (!this.src || !this.track) return false;
+    const a = this.track.analysis, now = this.c.currentTime, bl = 60 / a.bpm * beats;
+    if (this.loop) this.loopOff();
+    const p = this.pos(now), s = a.firstDownbeat + Math.floor((p - a.firstDownbeat) / bl + 1e-6) * bl;
+    if (s < 0 || s + bl > a.duration) return false;
+    this.rebase(now, p);
+    this.src.loopStart = s; this.src.loopEnd = s + bl; this.src.loop = true;
+    this.loop = { s, e: s + bl, beats };
+    return true;
+  }
+  loopOff() {
+    if (!this.loop || !this.src) { this.loop = null; return; }
+    const now = this.c.currentTime, p = this.pos(now);
+    this.src.loop = false; this.loop = null;
+    this.rebase(now, p);
+  }
+  rebase(now, p) {
+    const r = this.rateAt(now);
+    this.segs = [{ t: now, r }, ...this.segs.filter(g => g.t > now)]; this.offset = p;
+  }
+  // salta para uma posição (hot cue / clique na visão geral) no instante T
+  jump(T, p, onended) {
+    if (!this.src || !this.buffer) return;
+    const r = this.rateAt(T), old = this.src;
+    old.onended = null; try { old.stop(T); } catch { }
+    const s = this.c.createBufferSource(); s.buffer = this.buffer; s.playbackRate.value = r; s.connect(this.trim);
+    s.start(T, Math.max(0, p));
+    const later = this.segs.filter(g => g.t > T);
+    this.src = s; this.loop = null; this.offset = p; this.segs = [{ t: T, r }, ...later];
+    if (later.length) { s.playbackRate.setValueAtTime(r, T); for (const g of later) s.playbackRate.linearRampToValueAtTime(g.r, g.t); }
+    this.fx.forEach(f => { f.done = true; });
+    this.stopAt = Infinity;
   }
   reset(t) { for (const [p, v] of this.params()) { p.cancelScheduledValues(0); p.setValueAtTime(v, t); } }
   holdAll(t) { for (const [p] of this.params()) hold(p, t); }
@@ -54,7 +104,7 @@ class Deck {
   }
   unload() {
     if (this.src) { try { this.src.onended = null; this.src.stop(); } catch { } this.src.disconnect(); }
-    this.src = null; this.track = null; this.buffer = null; this.segs = []; this.fx = []; this.stopAt = Infinity;
+    this.src = null; this.track = null; this.buffer = null; this.segs = []; this.fx = []; this.stopAt = Infinity; this.loop = null;
   }
   start(when, offset, rate, intensity) {
     const s = this.c.createBufferSource();
@@ -62,7 +112,7 @@ class Deck {
     s.playbackRate.value = rate;
     s.connect(this.trim);
     s.start(when, Math.max(0, offset));
-    this.src = s; this.offset = offset; this.segs = [{ t: when, r: rate }]; this.stopAt = Infinity;
+    this.src = s; this.offset = offset; this.segs = [{ t: when, r: rate }]; this.stopAt = Infinity; this.loop = null; this.safety = false;
     this.fx = planAutoFx(this.track, intensity).map(e => ({ ...e }));
     return s;
   }
@@ -92,11 +142,12 @@ class Deck {
     let acc = this.offset;
     for (let i = 0; i < g.length; i++) {
       const a = g[i], b = g[i + 1];
-      if (!b || t <= b.t) { const rt = this.rateAt(t); return acc + (a.r + rt) / 2 * (t - a.t); }
+      if (!b || t <= b.t) { const rt = this.rateAt(t); return this.wrap(acc + (a.r + rt) / 2 * (t - a.t)); }
       acc += (a.r + b.r) / 2 * (b.t - a.t);
     }
-    return acc;
+    return this.wrap(acc);
   }
+  wrap(p) { const L = this.loop; return L && p >= L.e ? L.s + (p - L.s) % (L.e - L.s) : p; }
   // instante do AudioContext em que a faixa chega à posição p
   timeAt(p) {
     const g = this.segs; if (!g.length) return NaN;
@@ -126,6 +177,7 @@ export class Engine {
   constructor() {
     this.ctx = null; this.decks = []; this.active = 0; this.next = null; this.trans = null;
     this.intensity = 1; this.returnTempo = true; this.handlers = {}; this.lastTrans = null;
+    this.auto = true; this.fxState = {}; this.xfade = 0; this.xfOn = false;
   }
   on(ev, fn) { (this.handlers[ev] ||= []).push(fn); }
   emit(ev, d) { (this.handlers[ev] || []).forEach(f => f(d)); }
@@ -140,9 +192,27 @@ export class Engine {
     this.comp.attack.value = 0.003; this.comp.release.value = 0.2;
     this.vol = c.createGain(); this.vol.gain.value = 0.9;
     this.analyser = c.createAnalyser(); this.analyser.fftSize = 2048;
-    this.master.connect(this.comp).connect(this.vol).connect(this.analyser).connect(c.destination);
-    this.reverb = c.createConvolver(); this.reverb.buffer = makeImpulse(c, 3.4);
+    // música: master → gate → duck → pre → compressor/limiter → volume → saída
+    this.gate = c.createGain(); this.duck = c.createGain(); this.pre = c.createGain();
+    this.master.connect(this.gate).connect(this.duck).connect(this.pre).connect(this.comp).connect(this.vol).connect(this.analyser).connect(c.destination);
+    const imp = makeImpulse(c, 3.4);
+    this.reverb = c.createConvolver(); this.reverb.buffer = imp;
     const rr = c.createGain(); rr.gain.value = 0.7; this.reverb.connect(rr).connect(this.master);
+    // efeitos de performance no master (eco sincronizado, reverb, flanger)
+    this.mEcho = c.createGain(); this.mEcho.gain.value = 0; this.mDelay = c.createDelay(4); this.mFb = c.createGain(); this.mFb.gain.value = 0.55;
+    const eTone = c.createBiquadFilter(); eTone.type = 'highpass'; eTone.frequency.value = 300;
+    this.pre.connect(this.mEcho).connect(this.mDelay).connect(this.mFb).connect(this.mDelay); this.mDelay.connect(eTone).connect(this.comp);
+    this.mRev = c.createGain(); this.mRev.gain.value = 0; this.reverb2 = c.createConvolver(); this.reverb2.buffer = imp;
+    this.pre.connect(this.mRev).connect(this.reverb2).connect(this.comp);
+    this.mFl = c.createGain(); this.mFl.gain.value = 0; this.flDelay = c.createDelay(0.05); this.flDelay.delayTime.value = 0.004;
+    const flFb = c.createGain(); flFb.gain.value = 0.6; const lfo = c.createOscillator(); lfo.frequency.value = 0.25; const lfoG = c.createGain(); lfoG.gain.value = 0.003;
+    lfo.connect(lfoG).connect(this.flDelay.delayTime); lfo.start();
+    this.pre.connect(this.mFl).connect(this.flDelay).connect(flFb).connect(this.flDelay); this.flDelay.connect(this.comp);
+    // vinhetas, vozes e efeitos sonoros: não passam pelo gate nem pelo duck
+    this.sfx = c.createGain(); this.sfx.connect(this.comp);
+    this.sfxWet = c.createGain(); this.sfxWet.gain.value = 0.35; this.sfx2 = c.createGain(); this.sfx2.connect(this.sfx); this.sfx2.connect(this.sfxWet).connect(this.reverb2);
+    this.noise = c.createBuffer(1, c.sampleRate * 2, c.sampleRate); { const d = this.noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+    this.recDest = c.createMediaStreamDestination(); this.comp.connect(this.recDest);
     this.decks = [new Deck(c, this.master, this.reverb, 'A'), new Deck(c, this.master, this.reverb, 'B')];
     this.timer = setInterval(() => this.update(), 100);
   }
@@ -152,6 +222,74 @@ export class Engine {
   get playing() { return !!(this.ctx && this.ctx.state === 'running' && this.A && this.A.src); }
   async decode(blob) { return await this.ctx.decodeAudioData(await blob.arrayBuffer()); }
   setVolume(v) { if (this.vol) this.vol.gain.setTargetAtTime(v, this.now, 0.05); }
+
+  // ----- ferramentas de performance -----
+  get beat() { const A = this.A; return A && A.track ? 60 / (A.track.analysis.bpm * A.rateAt(this.now)) : 0.5; }
+  nextBeatTime(mult = 1) {
+    const A = this.A; if (!A || !A.src || A.loop) return this.now + 0.05;
+    const a = A.track.analysis, bl = 60 / a.bpm * mult, p = A.pos(this.now + 0.03);
+    return A.timeAt(a.firstDownbeat + Math.ceil((p - a.firstDownbeat) / bl) * bl);
+  }
+  setFx(name, on, div = 0.75) {
+    const t = this.now, b = this.beat; this.fxState[name] = on;
+    if (name === 'echo') { if (on) this.mDelay.delayTime.setTargetAtTime(Math.min(3.9, b * div), t, 0.01); this.mEcho.gain.setTargetAtTime(on ? 0.8 : 0, t, 0.02); }
+    else if (name === 'reverb') this.mRev.gain.setTargetAtTime(on ? 0.6 : 0, t, 0.05);
+    else if (name === 'flanger') this.mFl.gain.setTargetAtTime(on ? 0.7 : 0, t, 0.05);
+    else if (name === 'gate') {
+      if (this.gateOsc) { try { this.gateOsc.stop(); } catch { } this.gateOsc.disconnect(); this.gateOsc = null; }
+      this.gate.gain.cancelScheduledValues(t); this.gate.gain.setTargetAtTime(1, t, 0.01);
+      if (on) {
+        const T = this.nextBeatTime(), o = this.ctx.createOscillator(), g = this.ctx.createGain();
+        o.type = 'square'; o.frequency.value = 1 / (b * div); g.gain.value = 0.5;
+        this.gate.gain.setValueAtTime(0.5, T); o.connect(g).connect(this.gate.gain); o.start(T); this.gateOsc = o;
+      }
+    }
+  }
+  // subida de ruído que estoura no próximo tempo forte
+  riser() {
+    const c = this.ctx, t = this.now, A = this.A;
+    let end = t + 8 * this.beat;
+    if (A && A.src && !A.loop) { const a = A.track.analysis, bl = barLen(a) * 4, p = A.pos(t) + barLen(a) * 2; end = A.timeAt(a.firstDownbeat + Math.ceil((p - a.firstDownbeat) / bl) * bl); }
+    if (!isFinite(end) || end - t > 20) end = t + 6;
+    const s = c.createBufferSource(); s.buffer = this.noise; s.loop = true;
+    const f = c.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 2.5; f.frequency.setValueAtTime(300, t); f.frequency.exponentialRampToValueAtTime(9000, end);
+    const g = c.createGain(); g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.5, end - 0.02); g.gain.linearRampToValueAtTime(0, end);
+    s.connect(f).connect(g).connect(this.sfx2); s.start(t); s.stop(end + 0.05);
+    return end - t;
+  }
+  setCross(v) { this.xfade = v; this.applyCross(); }
+  applyCross() {
+    const v = this.xfOn ? this.xfade : 0, t = this.now;
+    this.decks[0].xf.gain.setTargetAtTime(v <= 0 ? 1 : Math.cos(v * Math.PI / 2), t, 0.01);
+    this.decks[1].xf.gain.setTargetAtTime(v >= 0 ? 1 : Math.cos(-v * Math.PI / 2), t, 0.01);
+  }
+  setDuck(on, depth = 0.3) { this.duck.gain.setTargetAtTime(on ? depth : 1, this.now, on ? 0.08 : 0.35); }
+  setTempo(pct) { const A = this.A; if (A && A.src && !this.trans) { A.rampRate(this.now + 0.01, this.now + 0.12, 1 + pct / 100); this.A.userTempo = pct; } }
+  hotCue(p) {
+    const A = this.A; if (!A || !A.src || this.trans) return false;
+    const T = this.ctx.state === 'running' ? Math.min(this.nextBeatTime(), this.now + 0.7) : this.now + 0.02;
+    A.jump(T, p); this.bindEnd(A); return true;
+  }
+  startRec() {
+    const mime = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/webm'].find(m => window.MediaRecorder && MediaRecorder.isTypeSupported(m));
+    if (!mime) return false;
+    this.recChunks = []; this.rec = new MediaRecorder(this.recDest.stream, { mimeType: mime, audioBitsPerSecond: 256000 });
+    this.rec.ondataavailable = e => { if (e.data.size) this.recChunks.push(e.data); };
+    this.rec.start(1000); this.recAt = Date.now(); return true;
+  }
+  stopRec() {
+    return new Promise(res => {
+      if (!this.rec) return res(null);
+      this.rec.onstop = () => { const b = new Blob(this.recChunks, { type: this.rec.mimeType }); this.rec = null; res(b); };
+      this.rec.stop();
+    });
+  }
+  async setMic(on) {
+    if (!on) { if (this.micStream) { this.micStream.getTracks().forEach(t => t.stop()); this.micNode.disconnect(); this.micStream = null; } this.setDuck(false); return true; }
+    this.micStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+    this.micNode = this.ctx.createMediaStreamSource(this.micStream); this.micNode.connect(this.sfx);
+    this.setDuck(true, 0.4); return true;
+  }
 
   async play() { if (this.ctx && this.ctx.state === 'suspended') await this.ctx.resume(); }
   async pause() { if (this.ctx && this.ctx.state === 'running') await this.ctx.suspend(); }
@@ -184,6 +322,7 @@ export class Engine {
 
   mixTime(plan) {
     const A = this.A, a = A.track.analysis;
+    if (plan.type === 'fade') return { T: plan.quick || plan.outTime == null ? this.now + 0.3 : A.timeAt(plan.outTime) };
     if (plan.quick) {
       const beat = 60 / (a.bpm * A.rateAt(this.now));
       const lead = plan.bars ? 1.0 : 2.3 * beat + 0.15;
@@ -204,12 +343,14 @@ export class Engine {
     if (!nx || !A.src || this.trans) return;
     const a = A.track.analysis, b = nx.track.analysis, p = nx.plan;
     let { T } = this.mixTime(p);
-    if (!isFinite(T) || T < this.now + 0.4) { p.quick = true; p.bars = p.syncable ? Math.min(p.bars || 4, 4) : 0; T = this.mixTime(p).T; }
+    if (A.loop) A.loopOff();
+    if (!isFinite(T) || T < this.now + 0.25) { p.quick = true; p.bars = p.syncable ? Math.min(p.bars || 4, 4) : 0; if (p.type === 'fade') p.fadeSec = Math.min(p.fadeSec || 4, 4); T = this.mixTime(p).T; }
     const rA = A.rateAt(T), bpmA = a.bpm * rA, bar = 240 / bpmA, beat = bar / 4;
+    const isFade = p.type === 'fade';
     const cut = !p.bars || !p.syncable;
     const rateB = cut ? 1 : bpmA / b.bpm;
     B.reset(this.now); B.load(nx.track, nx.buffer);
-    const offB = barTime(b, p.inBar);
+    const offB = isFade ? (p.inTime || 0) : barTime(b, p.inBar);
     const N = cut ? 0 : p.bars, e = T + N * bar, h = T + (N / 2) * bar;
     const lowA = A.low.gain, lowB = B.low.gain;
     if (p.quick) { A.settle(this.now + 0.01); A.fx.forEach(f => { f.done = true; }); }
@@ -253,11 +394,23 @@ export class Engine {
         A.fader.gain.setValueAtTime(1, T - 0.1); A.fader.gain.linearRampToValueAtTime(0, T);
         break;
       }
+      case 'cut': {
+        A.fader.gain.setValueAtTime(1, T - 0.008); A.fader.gain.linearRampToValueAtTime(0, T);
+        break;
+      }
+      case 'fade': {
+        // crossfade de potência constante, sem beatmatch (louvor ao vivo, baladas, andamento solto)
+        const F = p.fadeSec || 8, n = 64, up = new Float32Array(n), down = new Float32Array(n);
+        for (let i = 0; i < n; i++) { const x = i / (n - 1); up[i] = Math.sin(x * Math.PI / 2); down[i] = Math.cos(x * Math.PI / 2); }
+        A.fader.gain.setValueCurveAtTime(down, T, F); B.fader.gain.setValueAtTime(0, T - 0.01); B.fader.gain.setValueCurveAtTime(up, T, F * 0.7);
+        lowA.setValueAtTime(0, T); lowA.linearRampToValueAtTime(-14, T + F * 0.6);
+        break;
+      }
     }
     B.start(T, offB, rateB, this.intensity);
     B.fx.forEach(f => { if (barTime(b, f.bar - f.len) < offB + N * 240 / b.bpm + 0.5) f.done = true; });
     if (!cut && this.returnTempo && Math.abs(rateB - 1) > 0.001) B.rampRate(e, e + 16 * bar, 1);
-    const end = cut ? T + 0.02 : e;
+    const end = isFade ? T + (p.fadeSec || 8) : cut ? T + 0.02 : e;
     this.bindEnd(B);
     this.trans = { plan: p, T, end, from: this.active, to: 1 - this.active, started: false, type: cut && (p.type === 'blend' || p.type === 'filter') ? 'echo' : p.type, rateB, bpmA };
     this.emit('committed', this.trans);
@@ -276,6 +429,7 @@ export class Engine {
     const tr = this.trans; if (!tr) return;
     const A = this.decks[tr.from], B = this.decks[tr.to], t = this.now + 0.02;
     const beat = 60 / tr.bpmA, fin = t + beat;
+    if (tr.type === 'fade') { for (const D of [A, B]) { const v = D.fader.gain.value; D.fader.gain.cancelScheduledValues(0); D.fader.gain.setValueAtTime(v, t); } }
     A.holdAll(t); A.fader.gain.linearRampToValueAtTime(0, fin); A.stop(fin + 0.05);
     B.holdAll(t);
     for (const [p, v] of B.params()) if (p !== B.delay.delayTime && p !== B.fb.gain) p.linearRampToValueAtTime(v, fin);
@@ -328,9 +482,13 @@ export class Engine {
     this.scheduleFx(this.A, tr ? tr.T : Infinity);
     if (tr) this.scheduleFx(this.decks[tr.to]);
     if (!tr) {
-      if (this.next && this.A.src) {
+      const A = this.A;
+      if (this.next && A.src && !A.loop) {
         const tt = this.timeToMix();
-        if (tt < 14) this.commit();
+        if (this.auto && tt < 14) this.commit();
+        // modo manual: rede de segurança para a pista nunca ficar em silêncio
+        const a = A.track.analysis, left = ((a.endTime ?? a.duration) - A.pos(now)) / A.rateAt(now);
+        if (!this.auto && !A.safety && left < 9) { A.safety = true; this.emit('safety', {}); }
       }
     } else {
       if (!tr.started && now >= tr.T) { tr.started = true; this.emit('transitionstart', tr); }
@@ -340,6 +498,7 @@ export class Engine {
         prev.stop(now + 0.1);
         this.active = tr.to;
         this.trans = null; this.next = null;
+        for (const D of this.decks) D.userTempo = 0;
         this.lastTrans = { type: tr.type, at: now };
         setTimeout(() => { if (this.decks[1 - this.active] === prev && !this.trans) prev.unload(); }, 6000);
         this.emit('trackchange', { prev: prevTrack, prevPos, track: this.A.track, type: tr.type });
@@ -354,7 +513,7 @@ export class Engine {
       decks: this.decks.map(d => ({
         name: d.name, track: d.track, pos: d.src || d.track ? (d.segs.length ? d.pos(now) : null) : null,
         rate: d.rateAt(now), live: !!d.src && (!d.segs.length || now >= d.segs[0].t) && now < d.stopAt, level: d.src ? d.level() : 0,
-        fx: d.fx, startT: d.segs.length ? d.segs[0].t : null,
+        fx: d.fx, startT: d.segs.length ? d.segs[0].t : null, loop: d.loop,
       })),
     };
   }

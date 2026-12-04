@@ -94,6 +94,8 @@ export function drawOverview(cv, d, info) {
   g.globalAlpha = 1;
   if (info.region) { g.fillStyle = C.mix; g.globalAlpha = 0.35; g.fillRect(px(info.region[0]), 0, Math.max(2, px(info.region[1]) - px(info.region[0])), H); g.globalAlpha = 1; }
   for (const dr of a.drops) { g.fillStyle = C.hi; g.fillRect(px(barTime(a, dr.bar)) - 1, 0, 2, 6); }
+  if (info.loop) { g.fillStyle = '#49d17d'; g.globalAlpha = 0.5; g.fillRect(px(info.loop.s), 0, Math.max(2, px(info.loop.e) - px(info.loop.s)), H); g.globalAlpha = 1; }
+  (info.cues || []).forEach((c, k) => { if (c == null) return; g.fillStyle = C.hi; g.fillRect(px(c) - 1, H - 9, 3, 9); g.font = '700 9px Archivo, sans-serif'; g.textAlign = 'left'; g.fillText(String(k + 1), px(c) + 3, H - 2); });
   if (d.pos != null) {
     const x = px(Math.max(0, d.pos));
     g.fillStyle = C.well; g.globalAlpha = 0.55; g.fillRect(0, 0, x, H); g.globalAlpha = 1;

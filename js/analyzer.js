@@ -293,6 +293,23 @@ export async function analyze(buf, progress = () => {}) {
   const danceability = g.s / (pm || 1);
   const energy = clamp01(0.45 * clamp01((loudness + 28) / 20) + 0.35 * clamp01(onsetRate / 5) + 0.2 * clamp01((bpm - 70) / 110));
 
+  // firmeza da grade: em janelas de 12 s, a fase global ainda é a melhor? (música ao vivo "anda")
+  const pF = 60 * FPS / bpm, winF = Math.round(12 * FPS), ratios = [];
+  for (let a0 = 0; a0 + winF < nF; a0 += winF) {
+    const first = t0 * FPS + Math.ceil((a0 - t0 * FPS) / pF) * pF, K = Math.floor((winF - pF) / pF), sc = [];
+    for (let j = 0; j < 16; j++) { let x = 0; for (let k = 0; k < K; k++) x += interp(phaseSig, first + j * pF / 16 + k * pF); sc.push(x / Math.max(1, K)); }
+    const mx = Math.max(...sc);
+    if (mx > pm * 0.8) ratios.push(Math.max(sc[0], sc[1], sc[15]) / mx);
+  }
+  const beatConf = ratios.length ? pct(ratios, 0.35) : 0;
+  const steady = beatConf >= 0.72 && danceability >= 1.6 && ratios.length >= 3;
+  // início e fim audíveis (corta silêncio)
+  const thr = (pct(rms[3].filter((_, i) => i % 5 === 0), 0.9) || 0.01) * 0.06;
+  let fs = 0, fe = nF - 1;
+  while (fs < nF - 1 && rms[3][fs] < thr) fs++;
+  while (fe > fs && rms[3][fe] < thr) fe--;
+  const startTime = Math.max(0, fs / FPS - 0.05), endTime = Math.min(dur, (fe + 1) / FPS);
+
   progress(0.92, 'desenhando a forma de onda');
   const step = FPS / WF_FPS, nW = Math.floor(nF / step);
   const wf = [0, 1, 2].map(b => {
@@ -303,7 +320,7 @@ export async function analyze(buf, progress = () => {}) {
 
   progress(1, 'pronto');
   return {
-    v: 2, duration: dur, bpm: +bpm.toFixed(3), t0, firstDownbeat, bars: J, phraseOffset,
+    v: 3, duration: dur, startTime: +startTime.toFixed(2), endTime: +endTime.toFixed(2), steady, beatConf: +beatConf.toFixed(2), bpm: +bpm.toFixed(3), t0, firstDownbeat, bars: J, phraseOffset,
     E: En, L: Ln, H: Hn,
     mixInBar, introEndBar, introHasBeat, introBeatBars, mixOutBar, outroMixable, outBars, endBeatBar,
     drops, breakdowns,

@@ -22,17 +22,25 @@ const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '
 
 export class Taste {
   constructor(state) {
-    this.s = Object.assign({ likes: {}, dislikes: {}, plays: {}, artists: {}, trans: {}, refs: '', history: [] }, state || {});
+    this.s = Object.assign({ likes: {}, dislikes: {}, plays: {}, artists: {}, trans: {}, refs: '', history: [], styles: {} }, state || {});
   }
   toJSON() { return this.s; }
   likeCount() { return Object.values(this.s.likes).reduce((a, b) => a + b, 0); }
 
+  // estilos pedidos ficam gravados e ganham/perdem pontos conforme você curte ou pula
+  style(name) { const k = norm(name); return k ? (this.s.styles[k] ||= { name: name.trim(), n: 0, score: 0, active: false, last: 0 }) : null; }
+  bumpStyle(name, d) { const st = name && this.s.styles[norm(name)]; if (st) st.score = Math.max(-2, Math.min(5, st.score + d)); }
+  activeStyles() { return Object.values(this.s.styles).filter(x => x.active).map(x => norm(x.name)); }
+  topStyles(n = 3) { return Object.values(this.s.styles).filter(x => x.score > -0.5).sort((a, b) => (b.active - a.active) || (b.score - a.score) || (b.last - a.last)).slice(0, n).map(x => x.name); }
+
   like(t) {
+    this.bumpStyle(t.style, 0.5);
     this.s.likes[t.id] = (this.s.likes[t.id] || 0) + 1;
     delete this.s.dislikes[t.id];
     this.bumpArtist(t.artist, 0.35);
   }
   dislike(t) {
+    this.bumpStyle(t.style, -0.4);
     this.s.dislikes[t.id] = (this.s.dislikes[t.id] || 0) + 1;
     delete this.s.likes[t.id];
     this.bumpArtist(t.artist, -0.3);
@@ -45,7 +53,7 @@ export class Taste {
   recordPlay(t, fraction, skipped) {
     const p = this.s.plays[t.id] || (this.s.plays[t.id] = { n: 0, done: 0, skip: 0, last: 0 });
     p.n++; p.last = Date.now();
-    if (skipped && fraction < 0.5) { p.skip++; this.bumpArtist(t.artist, -0.08); } else if (fraction > 0.75) { p.done++; this.bumpArtist(t.artist, 0.04); }
+    if (skipped && fraction < 0.5) { p.skip++; this.bumpArtist(t.artist, -0.08); this.bumpStyle(t.style, -0.1); } else if (fraction > 0.75) { p.done++; this.bumpArtist(t.artist, 0.04); this.bumpStyle(t.style, 0.08); }
     this.s.history.push(t.id); if (this.s.history.length > 60) this.s.history.shift();
   }
   // pular logo depois de uma transição = a transição não agradou
@@ -113,7 +121,7 @@ export class Taste {
     const learned = this.likeCount() + prof.nPos * 0.3;
     const wTaste = learned ? Math.min(0.6, 0.25 + 0.05 * learned) : 0.08;
     const hist = this.s.history;
-    const cands = [];
+    const cands = [], act = this.activeStyles(), tgt = extra.targetEnergy;
     for (const t of tracks) {
       if (!t.analysis || (curr && t.id === curr.id) || (extra.exclude || []).includes(t.id)) continue;
       const ts = this.tasteScore(t, prof);
@@ -127,10 +135,17 @@ export class Taste {
         if (k >= 0.8) why.push(`tom ${A.camelot} → ${B.camelot} combina`);
         const dE = B.energy - A.energy;
         flow = 1 - Math.min(1, Math.abs(dE - 0.03) * 3);
+        // curva do set: o DJ conduz a energia em ondas (sobe, segura o pico, respira)
+        if (tgt != null) flow = 0.45 * flow + 0.55 * (1 - Math.min(1, Math.abs(B.energy - tgt) * 3.2));
+        if (B.steady === false && A.steady !== false && A.energy > 0.55) mix -= 0.15; // não derruba a pista com andamento solto
       }
+      let bonus = 0;
+      if (curr && norm(t.artist) === norm(curr.artist) && norm(t.artist) !== 'artista desconhecido') bonus -= 0.12; // evita o mesmo artista em seguida
+      if (act.length) { if (t.style && act.includes(norm(t.style))) { bonus += 0.3; why.unshift(`estilo ${t.style}`); } else bonus -= 0.12; }
+      else if (t.style && this.s.styles[norm(t.style)]) bonus += 0.04 * Math.max(-2, Math.min(3, this.s.styles[norm(t.style)].score));
       const ago = hist.length - 1 - hist.lastIndexOf(t.id);
       const nov = hist.lastIndexOf(t.id) < 0 ? 0 : ago < 4 ? 1.2 : ago < 12 ? 0.4 : 0.1;
-      const score = wTaste * ts.s + (1 - wTaste) * (0.7 * mix + 0.3 * flow) - nov;
+      const score = wTaste * ts.s + (1 - wTaste) * (0.65 * mix + 0.35 * flow) - nov + bonus;
       cands.push({ t, score, why: why.slice(0, 3), mix });
     }
     if (!cands.length) return null;

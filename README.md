@@ -1,6 +1,15 @@
 # appias
 App Inteligência Artificial
 
+## Novidades: cabine profissional
+
+- **Piloto automático profissional**: casa batida e tom, entra no ponto forte da próxima música (refrão/drop) no fim da frase, varia as transições, conduz a energia do set em ondas e, em músicas de andamento solto (louvor ao vivo), usa crossfade em vez de forçar a batida. Pode tocar a música inteira, ~3 min ou ~2 min.
+- **Modo manual**: botão "Piloto automático" no topo. Você mixa com "Próxima" ou "Mixar agora com" (Blend, Filtro, Echo out, Reverb, Freio, Corte, Fade). Se a música acabar, o DJ assume.
+- **Ferramentas**: EQ de 3 bandas, filtro, volume de canal, crossfader, 4 hot cues por música (Shift+clique apaga), loops de ½ a 8 tempos, tempo ±8%, clique na miniatura para saltar, gravação do set, microfone com a música abaixando, controladora MIDI (botão MIDI: clique no controle da tela e mexa o da controladora).
+- **Efeitos**: Eco sincronizado, Reverb, Flanger, Gate, Subida.
+- **Busca por estilos**: peça um estilo (ou use os atalhos gospel). O estilo fica gravado; os ligados guiam o piloto automático e a descoberta.
+- **Diversão**: 24 barulhos (buzina, explosão, tiroteio, tampa de panela, shofar…) e 56 frases para festas gospel (geral, casamento e noivado, ano novo, chás), mais as suas próprias frases. Teclas 1 a 9 soltam os primeiros barulhos. No Mac, pelo modo local, a voz usa as vozes do sistema.
+
 ## DJ Virtual
 
 Player que funciona como um DJ automático. Você só aperta **Play** e, se quiser, **Próxima**. O resto é com ele:

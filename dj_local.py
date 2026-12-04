@@ -9,7 +9,7 @@ Uso:  python dj_local.py            (abre http://localhost:8777)
       python dj_local.py --cookies-from-browser chrome   (se o YouTube pedir login/"não é robô")
 Requer: Python 3.9+ e  pip install -U yt-dlp
 """
-import argparse, hashlib, json, mimetypes, os, re, sys, threading, time, urllib.parse, urllib.request, webbrowser
+import argparse, hashlib, json, mimetypes, os, re, shutil, subprocess, sys, threading, time, urllib.parse, urllib.request, webbrowser
 from concurrent.futures import ThreadPoolExecutor
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
@@ -158,6 +158,32 @@ def prune():
         p = files.pop(0); total -= p.stat().st_size; p.unlink(missing_ok=True)
 
 
+def mac_voices():
+    """Vozes em português instaladas no Mac (comando say)."""
+    if not shutil.which('say'):
+        return []
+    out = subprocess.run(['say', '-v', '?'], capture_output=True, text=True, timeout=10).stdout
+    return [m.group(1).strip() for m in (re.match(r'^(.+?)\s+pt[_-](?:BR|PT)\b', l) for l in out.splitlines()) if m]
+
+
+def mac_say(text, voice=''):
+    """Gera a fala em WAV com a voz do Mac; o DJ toca pelo motor de áudio (eco, reverb, gravação)."""
+    if not shutil.which('say'):
+        raise RuntimeError('voz do sistema disponível só no Mac')
+    text = text[:300]
+    out = CACHE / ('say_' + hashlib.sha1(f'{voice}|{text}'.encode()).hexdigest()[:20] + '.wav')
+    if not out.exists():
+        CACHE.mkdir(parents=True, exist_ok=True)
+        base = ['say', '--file-format=WAVE', '--data-format=LEI16@22050', '-o', str(out)]
+        r = subprocess.run(base + (['-v', voice] if voice else []) + ['--', text], capture_output=True, timeout=30)
+        if r.returncode != 0 or not out.exists():
+            pt = mac_voices()
+            r = subprocess.run(base + (['-v', pt[0]] if pt else []) + ['--', text], capture_output=True, timeout=30)
+        if r.returncode != 0 or not out.exists():
+            raise RuntimeError('o comando say falhou')
+    return out
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **k):
         super().__init__(*a, directory=str(ROOT), **k)
@@ -182,15 +208,17 @@ class Handler(SimpleHTTPRequestHandler):
         q = {k: v[0] for k, v in urllib.parse.parse_qs(u.query).items()}
         try:
             if u.path == '/api/health':
-                return self.send_json({'ok': True, 'ytdlp': yt_dlp.version.__version__})
+                return self.send_json({'ok': True, 'ytdlp': yt_dlp.version.__version__, 'say': bool(shutil.which('say'))})
             if u.path == '/api/import':
                 return self.send_json(import_url(q['url']))
             if u.path == '/api/search':
                 return self.send_json({'tracks': search(q['q'], int(q.get('n', 10)))})
             if u.path == '/api/radio':
                 return self.send_json({'tracks': radio(q['vid'], int(q.get('n', 25)))})
-            if u.path == '/api/audio':
-                p = audio_file(q['url'])
+            if u.path == '/api/voices':
+                return self.send_json({'voices': mac_voices()})
+            if u.path in ('/api/audio', '/api/say'):
+                p = mac_say(q['text'], q.get('voice', '')) if u.path == '/api/say' else audio_file(q['url'])
                 self.send_response(200)
                 self.send_header('Content-Type', mimetypes.guess_type(p.name)[0] or ('audio/mp4' if p.suffix == '.m4a' else 'application/octet-stream'))
                 self.send_header('Content-Length', str(p.stat().st_size))

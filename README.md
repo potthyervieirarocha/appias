@@ -1,2 +1,47 @@
 # appias
 App Inteligência Artificial
+
+## DJ Virtual
+
+Player que funciona como um DJ automático. Você só aperta **Play** e, se quiser, **Próxima**. O resto é com ele:
+
+- **Análise profunda de cada música** (uma vez, ~0,5 s por faixa, tudo no navegador):
+  BPM com precisão de centésimos, grade de batidas, primeiro tempo do compasso (downbeat), frases de 8 compassos,
+  tom e código Camelot, intro, drops, breakdowns, outro, energia, grave, brilho e groove.
+- **Transições preparadas sozinhas e sincronizadas no tempo 1**, escolhidas pela compatibilidade de BPM e tom:
+  blend com troca de graves (8/16/32 compassos), varredura de filtro, echo out, reverb wash e freio de vinil.
+  O agendamento usa o relógio do Web Audio, com precisão de amostra.
+- **Efeitos automáticos durante a música**: riser + eco antes dos drops, echo throw e reverb em breakdowns
+  (intensidade: *Só transições*, *Sutil* ou *Festa*).
+- **Aprende seu gosto**: curtidas, rejeições, músicas puladas e ouvidas até o fim formam um perfil
+  (BPM, energia, grave, brilho, groove, tom) com pesos por característica. A próxima música é escolhida por
+  gosto + mixabilidade + fluxo de energia + novidade, com exploração que diminui conforme ele aprende.
+  Pular logo depois de uma transição também ensina quais transições você não curte.
+- **Referências do YouTube Music**: links de busca/rádio montados a partir do que você curte e uma lista
+  "Artista - Música" que você cola para orientar a seleção.
+
+### Limite importante sobre o YouTube Music
+O áudio do YouTube Music não pode ser baixado, analisado ou mixado por apps de terceiros (bloqueio técnico e termos de uso).
+Por isso o DJ mixa **arquivos de áudio seus** (MP3, WAV, FLAC, OGG, M4A) e usa o YouTube Music como fonte de referência e descoberta.
+
+### Como rodar
+Os módulos JavaScript precisam ser servidos por HTTP:
+
+```bash
+python3 -m http.server 8000
+# abra http://localhost:8000
+```
+
+Clique em **Gerar faixas demo** para testar sem arquivos, ou arraste suas músicas para a biblioteca.
+Atalhos: espaço = play/pausa · N = próxima · L = curtir.
+
+### Estrutura
+| Arquivo | Função |
+|---|---|
+| `js/analyzer.js` | Bandas de energia, onsets, BPM, grade, downbeat, frases, tom, estrutura, waveform |
+| `js/planner.js` | Escolha da transição e plano de efeitos automáticos |
+| `js/engine.js` | Motor de áudio: 2 decks, EQ, filtros, eco, reverb, beatmatch e agendamento |
+| `js/taste.js` | Modelo de gosto e escolha da próxima música |
+| `js/app.js` | Interface, biblioteca, fila de análise |
+| `js/wave.js` | Desenho das waveforms |
+| `js/demo.js` | Gerador de faixas de teste com BPM/estrutura conhecidos |

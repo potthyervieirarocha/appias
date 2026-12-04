@@ -50,13 +50,14 @@
         </div>
       </div>
       <div class="imp">
-        <label class="lbl" for="impUrl">Importar online: link de playlist (Audius, Deezer, M3U, PLS, XSPF), link de MP3 ou busca no Audius</label>
+        <label class="lbl" id="impLbl" for="impUrl">Importar online: link de playlist (Audius, Deezer, M3U, PLS, XSPF), link de MP3 ou busca no Audius</label>
         <div class="irow"><input id="impUrl" class="search" type="text" inputmode="url" placeholder="https://audius.co/…/playlist/…  ou  deep house"><button class="btn" id="impGo">Importar</button></div>
         <details><summary>Colar lista de músicas (Spotify, YouTube Music, Apple Music…)</summary>
           <p class="note">Esses serviços não liberam o áudio para outros apps. Cole a lista ("Artista - Música", uma por linha) ou o conteúdo de um .m3u: o DJ encontra as versões disponíveis online e usa todas como referência de gosto.</p>
           <textarea id="impList" rows="5" placeholder="Anyma - Eternity&#10;Fisher - Losing It&#10;Vintage Culture - Free"></textarea>
           <button class="btn" id="impListGo" style="margin-top:8px">Encontrar online</button>
         </details>
+        <p class="note" id="modeNote">Para importar direto do YouTube Music, Spotify e SoundCloud, rode o modo local: <code>python dj_local.py</code>.</p>
         <div id="impOut" aria-live="polite"></div>
       </div>
       <div class="drop" id="drop">Ou arraste arquivos de áudio do seu aparelho. Cada música é analisada uma vez: BPM, grade de batidas, compasso, tom, intro, drops, breakdowns e outro.</div>

@@ -12,6 +12,26 @@ async function aj(path) {
 
 export const audiusId = id => 'au_' + id;
 
+// ---------- modo local (dj_local.py): YouTube Music, Spotify, SoundCloud, Bandcamp… ----------
+let LOCAL = null;
+export async function detectLocal() {
+  try { const r = await fetch('/api/health', { cache: 'no-store' }); LOCAL = r.ok ? await r.json() : null; } catch { LOCAL = null; }
+  return LOCAL;
+}
+export const isLocal = () => !!LOCAL;
+async function lapi(path) {
+  const r = await fetch('/api/' + path);
+  const d = await r.json().catch(() => ({ error: `servidor local respondeu ${r.status}` }));
+  if (!r.ok || d.error) throw new Error(d.error || `servidor local respondeu ${r.status}`);
+  return d;
+}
+const LOCAL_SITES = /(^|\.)(youtube\.com|youtu\.be|spotify\.com|soundcloud\.com|bandcamp\.com|mixcloud\.com|vimeo\.com)$/;
+export async function searchAny(q, n = 10) {
+  if (LOCAL) { try { const d = await lapi(`search?q=${encodeURIComponent(q)}&n=${n}`); if (d.tracks.length) return d.tracks; } catch (e) { console.warn(e); } }
+  return searchTracks(q, n);
+}
+export async function radio(vid, n = 25) { return (await lapi(`radio?vid=${encodeURIComponent(vid)}&n=${n}`)).tracks; }
+
 // converte faixa do Audius no formato da biblioteca
 export function fromAudius(t) {
   return {
@@ -130,7 +150,7 @@ export async function matchSongs(wanted, onStep = () => {}) {
   for (let i = 0; i < wanted.length; i++) {
     const w = wanted[i]; onStep(i, wanted.length, w);
     try {
-      const res = await searchTracks(`${w.artist} ${w.title}`.trim(), 8);
+      const res = await searchAny(`${w.artist} ${w.title}`.trim(), 8);
       let best = null, bs = 0;
       for (const t of res) {
         const s = 0.6 * sim(w.title, t.title) + 0.4 * (w.artist ? Math.max(sim(w.artist, t.artist), norm(t.title).includes(norm(w.artist)) ? 1 : 0) : 0.5);
@@ -145,16 +165,21 @@ export async function matchSongs(wanted, onStep = () => {}) {
 // importa a partir de um link ou termo de busca
 export async function importInput(input, onStep) {
   const s = input.trim();
-  if (!/^https?:\/\//i.test(s)) return { name: `Busca: ${s}`, tracks: await searchTracks(s, 15) };
+  if (!/^https?:\/\//i.test(s)) return { name: `Busca: ${s}`, tracks: await searchAny(s, 15) };
   const u = new URL(s), h = u.hostname.replace(/^www\./, '');
   if (/(^|\.)audius\.co$/.test(h)) return resolveAudius(s);
+  if (LOCAL && LOCAL_SITES.test(h)) {
+    const d = await lapi(`import?url=${encodeURIComponent(s)}`);
+    if (d.wanted) { const { found, missing } = await matchSongs(d.wanted, onStep); return { name: d.name, tracks: found, missing }; }
+    return d;
+  }
   if (/deezer\.com$/.test(h)) {
     const { name, wanted } = await deezerList(s);
     const { found, missing } = await matchSongs(wanted, onStep);
     return { name, tracks: found, missing };
   }
   if (/spotify\.com|youtube\.com|youtu\.be|music\.apple\.com|soundcloud\.com|tidal\.com|amazon\./.test(h)) {
-    const e = new Error('Esse serviço não libera o áudio para outros apps. Abra a playlist, copie a lista de músicas e cole no campo "Colar lista de músicas": o DJ encontra as versões disponíveis online.');
+    const e = new Error('No navegador esse serviço não libera o áudio. Rode o modo local (python dj_local.py) para importar YouTube Music, Spotify e SoundCloud direto pelo link, ou cole a lista de músicas no campo "Colar lista de músicas".');
     e.needsList = true; throw e;
   }
   if (/\.(mp3|wav|ogg|oga|flac|m4a|aac|opus|webm)(\?|$)/i.test(u.pathname)) return { name: fileName(s), tracks: [fromUrl({ url: s })] };
@@ -175,10 +200,10 @@ export function importPlaylistText(text) {
 // baixa o áudio completo (necessário para analisar a batida) com progresso
 export async function fetchAudio(track, onProgress = () => {}) {
   const src = track.source;
-  const url = src.type === 'audius' ? `${API}/tracks/${src.id}/stream?${APP}` : src.url;
+  const url = src.type === 'audius' ? `${API}/tracks/${src.id}/stream?${APP}` : src.type === 'local' ? `/api/audio?url=${encodeURIComponent(src.url)}` : src.url;
   let r;
   try { r = await fetch(url); } catch { throw new Error(src.type === 'url' ? 'o site não libera o áudio para o navegador (CORS)' : 'falha de rede'); }
-  if (!r.ok) throw new Error(`download falhou (${r.status})`);
+  if (!r.ok) { const d = await r.json().catch(() => null); throw new Error(d?.error || `download falhou (${r.status})`); }
   const total = +r.headers.get('content-length') || 0;
   if (!r.body || !total) return await r.blob();
   const reader = r.body.getReader(), parts = []; let got = 0;
@@ -190,9 +215,12 @@ export async function fetchAudio(track, onProgress = () => {}) {
 }
 
 // descoberta: busca candidatas parecidas com o seu gosto no catálogo online
-export async function discover({ artists = [], genres = [], bpm = null, exclude = new Set(), want = 5 }) {
+export async function discover({ artists = [], genres = [], bpm = null, exclude = new Set(), want = 5, seeds = [] }) {
   const pool = [];
   const add = list => { for (const t of list) if (!exclude.has(t.id) && !pool.some(p => p.id === t.id)) pool.push(t); };
+  // rádio do YouTube Music a partir das músicas que você curtiu: as referências vêm do próprio YouTube Music
+  if (LOCAL) for (const vid of seeds.slice(0, 2)) { try { add((await radio(vid, 25)).slice(0, 12)); } catch (e) { console.warn(e); } }
+  if (pool.length >= want) return pool.sort(() => Math.random() - 0.5).slice(0, want);
   for (const a of artists.slice(0, 2)) { try { add(await artistTracks(a, 8)); } catch { } }
   for (const g of genres.slice(0, 2)) { try { add(await trending(g, 25)); } catch { } }
   if (pool.length < want) { try { add(await trending('Electronic', 30)); } catch { } }

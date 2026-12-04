@@ -36,7 +36,29 @@ O áudio é baixado uma vez, analisado e guardado no navegador. A importação o
 O áudio do YouTube Music não pode ser baixado, analisado ou mixado por apps de terceiros (bloqueio técnico e termos de uso).
 Por isso o DJ mixa **arquivos de áudio seus** (MP3, WAV, FLAC, OGG, M4A) e usa o YouTube Music como fonte de referência e descoberta.
 
-### Como rodar
+### Modo local (YouTube Music, Spotify, SoundCloud…)
+Um servidor em Python no seu computador libera as fontes que o navegador sozinho não alcança:
+
+| Fonte | O que importa |
+|---|---|
+| **YouTube Music / YouTube** | Link de playlist, álbum, música ou busca. Curtir uma música puxa a **rádio do YouTube Music** dela como próximas candidatas. |
+| **Spotify** | Link de playlist/álbum público: lê os nomes e toca cada música encontrada no YouTube Music (o Spotify não libera áudio). |
+| **SoundCloud, Bandcamp, Mixcloud, Audius** | Link de playlist, artista ou música. |
+
+1. Instale o [Python 3.9+](https://www.python.org/downloads/) (no Windows, marque "Add python to PATH").
+2. Dê dois cliques em `iniciar-windows.bat` (Windows) ou `iniciar-mac-linux.command` (Mac/Linux).
+   Ou no terminal: `pip install -U yt-dlp` e depois `python dj_local.py`.
+3. O navegador abre em `http://localhost:8777`. Cole o link no campo **Importar online**.
+
+Se o YouTube pedir login ("confirme que não é um robô"), inicie com o login do seu navegador:
+`python dj_local.py --cookies-from-browser chrome` (ou `firefox`, `edge`, `safari`).
+Se algumas músicas do YouTube falharem, atualize o yt-dlp (`pip install -U yt-dlp`) e instale o [Deno](https://deno.com),
+que o yt-dlp usa para o YouTube.
+
+O áudio baixado fica em `~/.dj-virtual-cache` (até 5 GB; mude com a variável `DJ_CACHE_GB`).
+Baixar áudio do YouTube vai contra os termos de uso dele: use apenas para uso pessoal.
+
+### Como rodar (sem o modo local)
 Os módulos JavaScript precisam ser servidos por HTTP:
 
 ```bash
@@ -57,4 +79,5 @@ Atalhos: espaço = play/pausa · N = próxima · L = curtir.
 | `js/app.js` | Interface, biblioteca, fila de análise |
 | `js/wave.js` | Desenho das waveforms |
 | `js/online.js` | Audius, Deezer, M3U/PLS/XSPF, listas coladas, download e descoberta |
+| `dj_local.py` | Servidor local: yt-dlp (YouTube Music, SoundCloud…), Spotify, rádio do YouTube Music e cache de áudio |
 | `js/demo.js` | Gerador de faixas de teste com BPM/estrutura conhecidos |

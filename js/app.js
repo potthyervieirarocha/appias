@@ -105,7 +105,8 @@ async function importList() {
 }
 
 let discovering = false;
-async function discoverMore() {
+const ytSeed = t => t?.source?.type === 'local' && /youtube/.test(t.source.site || t.source.url) && t.source.vid;
+async function discoverMore(seed) {
   if (discovering || !S.settings.discover) return; discovering = true;
   try {
     const prof = S.taste.profile(ready()), cur = engine.A?.track;
@@ -113,7 +114,8 @@ async function discoverMore() {
     const artists = [...Object.entries(S.taste.s.artists).filter(([, v]) => v > 0.2).sort((a, b) => b[1] - a[1]).map(([a]) => a), ...S.taste.refArtists()];
     const genres = [...new Set([...liked, cur].filter(Boolean).map(t => t.genre).filter(Boolean))];
     const bpm = prof.pos ? prof.pos[0] * 120 + 60 : cur?.analysis?.bpm;
-    const pick = await online.discover({ artists, genres, bpm, exclude: new Set(S.tracks.map(t => t.id)), want: 4 });
+    const seeds = [seed, ...liked.slice(-3).reverse(), cur].map(ytSeed).filter(Boolean);
+    const pick = await online.discover({ artists, genres, bpm, seeds: [...new Set(seeds)], exclude: new Set(S.tracks.map(t => t.id)), want: 4 });
     if (pick.length) { await addOnline(pick); log(`Descobri ${pick.length} música(s) online para o seu gosto`); }
   } catch (e) { console.warn('descoberta', e); }
   finally { discovering = false; }
@@ -162,7 +164,7 @@ function renderLib() {
     const a = t.analysis, liked = S.taste.s.likes[t.id];
     const state = t.status === 'ok' ? '' : t.status === 'error' ? `<span class="prog">${esc(t.msg)}</span>` : `<span class="prog">${t.status === 'queued' ? 'na fila' : `${Math.round((t.progress || 0) * 100)}% · ${esc(t.msg || '')}`}</span>`;
     return `<tr class="${t.id === cur ? 'cur' : t.id === nx ? 'nx' : ''}" data-id="${esc(t.id)}">
-      <td data-l="Música"><span class="tn">${esc(t.title)}</span><span class="ta">${esc(t.artist)}${t.source ? ` · <a href="${esc(t.source.link)}" target="_blank" rel="noopener">${t.source.type === 'audius' ? 'Audius' : 'link'}</a>` : ''}</span> ${state}</td>
+      <td data-l="Música"><span class="tn">${esc(t.title)}</span><span class="ta">${esc(t.artist)}${t.source?.link ? ` · <a href="${esc(t.source.link)}" target="_blank" rel="noopener">${t.source.type === 'audius' ? 'Audius' : /youtube/.test(t.source.link) ? 'YouTube Music' : 'link'}</a>` : ''}</span> ${state}</td>
       <td class="n" data-l="BPM">${a ? a.bpm.toFixed(1) : ''}</td>
       <td class="n" data-l="Tom">${a ? `${esc(a.camelot)} <span class="ta">${esc(a.keyName)}</span>` : ''}</td>
       <td data-l="Energia">${a ? `<div class="bar" title="${Math.round(a.energy * 100)}%"><i style="width:${Math.round(a.energy * 100)}%"></i></div>` : ''}</td>
@@ -250,6 +252,7 @@ function onLike() {
   S.taste.like(t); saveTaste(); toast(`Curtiu "${t.title}" — ajustando as próximas`);
   log(`Curtida: ${t.title}`);
   renderLib(); renderTaste(); renderPlay(); maybeRepick();
+  if (ytSeed(t)) discoverMore(t); // curtiu algo do YouTube Music: puxa a rádio dela
 }
 function onDislike() {
   const t = engine.A?.track; if (!t) return;
@@ -431,6 +434,12 @@ document.addEventListener('keydown', e => {
 // ---------- início ----------
 (async () => {
   await store.init();
+  if (await online.detectLocal()) {
+    document.body.classList.add('local');
+    $('#impLbl').textContent = 'Importar online: link do YouTube Music, YouTube, Spotify, SoundCloud, Bandcamp, Audius, Deezer, M3U/PLS/XSPF, MP3 ou uma busca';
+    $('#impUrl').placeholder = 'https://music.youtube.com/playlist?list=…  ou  nome da música';
+    $('#modeNote').textContent = 'Modo local ativo: YouTube Music, Spotify e SoundCloud liberados. Curtir uma música do YouTube Music puxa a rádio dela como próximas candidatas.';
+  }
   const [tracks, taste, settings] = await Promise.all([store.getTracks(), store.getKV('taste'), store.getKV('settings')]);
   S.tracks = (tracks || []).map(t => (t.status === 'ok' && t.analysis?.v === 2) ? t : { ...t, status: 'queued', analysis: undefined });
   S.taste = new Taste(taste);
@@ -441,5 +450,5 @@ document.addEventListener('keydown', e => {
   runQueue();
   requestAnimationFrame(frame);
 })();
-Object.assign(window.__dj, { prepareNext, onNext, onPlay, onLike });
+Object.assign(window.__dj, { prepareNext, onNext, onPlay, onLike, addOnline });
 }

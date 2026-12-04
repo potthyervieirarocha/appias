@@ -91,6 +91,11 @@ tr.nx td{background:color-mix(in srgb,var(--mix) 10%,transparent)}
 .ra{display:flex;gap:4px;justify-content:flex-end}
 .ra button{min-width:44px;min-height:44px;border:1px solid var(--line);background:var(--panel);border-radius:10px;font-size:13px;font-weight:600;padding:0 8px}
 .ra button.on{color:var(--deckA);border-color:var(--deckA)}
+.imp{margin:12px 0}.irow{display:flex;gap:8px}.irow .search{margin:0;flex:1}
+.imp details{margin-top:10px}.imp summary{cursor:pointer;font-weight:600;font-size:14px;min-height:44px;display:flex;align-items:center}
+.res{list-style:none;padding:0;margin:8px 0;display:grid;gap:6px}
+.res li{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:6px 0;font-size:14px}
+#impOut .lh{margin-top:8px}.ta a{color:inherit}
 .empty{color:var(--mute);text-align:center;padding:24px}
 
 .side{display:grid;gap:16px}

@@ -49,7 +49,17 @@
           <button class="btn ghost" id="demo">Gerar faixas demo</button>
         </div>
       </div>
-      <div class="drop" id="drop">Arraste arquivos de áudio para cá. Cada música é analisada uma vez: BPM, grade de batidas, compasso, tom, intro, drops, breakdowns e outro.</div>
+      <div class="imp">
+        <label class="lbl" for="impUrl">Importar online: link de playlist (Audius, Deezer, M3U, PLS, XSPF), link de MP3 ou busca no Audius</label>
+        <div class="irow"><input id="impUrl" class="search" type="text" inputmode="url" placeholder="https://audius.co/…/playlist/…  ou  deep house"><button class="btn" id="impGo">Importar</button></div>
+        <details><summary>Colar lista de músicas (Spotify, YouTube Music, Apple Music…)</summary>
+          <p class="note">Esses serviços não liberam o áudio para outros apps. Cole a lista ("Artista - Música", uma por linha) ou o conteúdo de um .m3u: o DJ encontra as versões disponíveis online e usa todas como referência de gosto.</p>
+          <textarea id="impList" rows="5" placeholder="Anyma - Eternity&#10;Fisher - Losing It&#10;Vintage Culture - Free"></textarea>
+          <button class="btn" id="impListGo" style="margin-top:8px">Encontrar online</button>
+        </details>
+        <div id="impOut" aria-live="polite"></div>
+      </div>
+      <div class="drop" id="drop">Ou arraste arquivos de áudio do seu aparelho. Cada música é analisada uma vez: BPM, grade de batidas, compasso, tom, intro, drops, breakdowns e outro.</div>
       <input id="search" class="search" type="search" placeholder="Buscar por título, artista ou tom (ex.: 8A)" aria-label="Buscar na biblioteca">
       <table class="stack" id="tbl">
         <thead><tr><th>Música</th><th>BPM</th><th>Tom</th><th>Energia</th><th>Duração</th><th></th></tr></thead>
@@ -68,12 +78,14 @@
         <div id="ytm"></div>
         <label class="lbl" for="refs">Músicas ou artistas que você curte no YouTube Music (um por linha, "Artista - Música")</label>
         <textarea id="refs" rows="4" placeholder="Anyma - Eternity&#10;Fred again..&#10;Vintage Culture"></textarea>
+        <button class="btn ghost" id="refsFind" style="margin-top:8px">Encontrar essas músicas online</button>
       </div>
       <div class="card">
         <h2>Ajustes</h2>
         <div class="seg" role="radiogroup" aria-label="Intensidade dos efeitos">
           <button data-int="0" role="radio">Só transições</button><button data-int="1" role="radio">Sutil</button><button data-int="2" role="radio">Festa</button>
         </div>
+        <label class="chk"><input type="checkbox" id="disc" checked> Descobrir músicas online automaticamente quando as opções da biblioteca acabarem</label>
         <label class="chk"><input type="checkbox" id="retTempo" checked> Voltar ao BPM original de cada música depois da mixagem</label>
         <p class="note">Atalhos: espaço = play/pausa · N = próxima · L = curtir</p>
       </div>

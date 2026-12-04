@@ -20,6 +20,18 @@ Player que funciona como um DJ automático. Você só aperta **Play** e, se quis
 - **Referências do YouTube Music**: links de busca/rádio montados a partir do que você curte e uma lista
   "Artista - Música" que você cola para orientar a seleção.
 
+### Música online e playlists externas
+- **Audius** (catálogo aberto, faixas completas): cole o link de uma playlist, álbum, artista ou música, ou digite uma busca.
+- **Deezer**: cole o link da playlist/álbum; o DJ lê a lista e encontra as versões disponíveis no Audius.
+- **M3U, M3U8, PLS, XSPF ou link direto de MP3/WAV/OGG**: importa cada link (o site precisa permitir CORS).
+- **Spotify, YouTube Music, Apple Music, SoundCloud**: esses serviços não liberam o áudio para outros apps.
+  Cole a lista ("Artista - Música" por linha): o DJ procura cada uma online e usa todas como referência de gosto.
+- **Descoberta automática**: quando as opções da biblioteca acabam, ele busca no Audius músicas parecidas com o seu gosto
+  (artistas que você curte, gêneros e BPM preferido).
+
+O áudio é baixado uma vez, analisado e guardado no navegador. A importação online precisa do app hospedado
+(local ou GitHub Pages): a página publicada no claude.ai bloqueia conexões externas.
+
 ### Limite importante sobre o YouTube Music
 O áudio do YouTube Music não pode ser baixado, analisado ou mixado por apps de terceiros (bloqueio técnico e termos de uso).
 Por isso o DJ mixa **arquivos de áudio seus** (MP3, WAV, FLAC, OGG, M4A) e usa o YouTube Music como fonte de referência e descoberta.
@@ -44,4 +56,5 @@ Atalhos: espaço = play/pausa · N = próxima · L = curtir.
 | `js/taste.js` | Modelo de gosto e escolha da próxima música |
 | `js/app.js` | Interface, biblioteca, fila de análise |
 | `js/wave.js` | Desenho das waveforms |
+| `js/online.js` | Audius, Deezer, M3U/PLS/XSPF, listas coladas, download e descoberta |
 | `js/demo.js` | Gerador de faixas de teste com BPM/estrutura conhecidos |

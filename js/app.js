@@ -5,6 +5,7 @@ import { Taste, FEATURES } from './taste.js';
 import { planTransition, TRANSITIONS } from './planner.js';
 import { readTags } from './id3.js';
 import { drawDeck, drawOverview } from './wave.js';
+import * as online from './online.js';
 
 {
 const $ = s => document.querySelector(s);
@@ -13,7 +14,7 @@ const fmt = s => { if (!isFinite(s)) return '—'; s = Math.max(0, s); return `$
 const hash = str => { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return 't' + (h >>> 0).toString(36); };
 
 const engine = new Engine();
-const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9 }, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
+const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true }, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
 window.__dj = { S, engine };
 
 const ok = t => t.status === 'ok' && t.analysis;
@@ -51,13 +52,86 @@ async function addFiles(list) {
 
 async function getBlob(t) { return S.blobs.get(t.id) || await store.getFile(t.id); }
 
+// ---------- música online ----------
+async function addOnline(list, label) {
+  let added = 0;
+  for (const o of list) {
+    if (S.tracks.some(t => t.id === o.id)) continue;
+    const t = { ...o, added: Date.now(), status: 'queued' };
+    await store.putTrack(t);
+    S.tracks.push(t); S.queue.push(t); added++;
+  }
+  if (label) toast(added ? `${added} música(s) de "${label}" na fila` : 'Essas músicas já estão na biblioteca');
+  renderLib(); setStatus(); runQueue();
+  return added;
+}
+
+function showImport(html) { $('#impOut').innerHTML = html; }
+
+async function importLink() {
+  const v = $('#impUrl').value.trim(); if (!v) return;
+  const b = $('#impGo'); b.disabled = true; b.textContent = 'Buscando…';
+  try {
+    const res = await online.importInput(v, (i, n, w) => showImport(`<p class="note">Procurando online ${i + 1} de ${n}: ${esc(w.artist)} - ${esc(w.title)}</p>`));
+    if (!res.tracks.length) { showImport(`<p class="note">Nenhuma música disponível encontrada${res.missing ? ` (${res.missing.length} não estão disponíveis online)` : ''}.</p>`); return; }
+    if (/^https?:/i.test(v)) {
+      const n = await addOnline(res.tracks, res.name);
+      showImport(`<p class="note">${n} música(s) importada(s) de <b>${esc(res.name)}</b>.${res.missing?.length ? ` ${res.missing.length} não estão disponíveis online: ${esc(res.missing.slice(0, 6).map(m => m.title).join(', '))}${res.missing.length > 6 ? '…' : ''}` : ''}</p>`);
+    } else {
+      S.results = res.tracks;
+      showImport(`<div class="lh"><b>${res.tracks.length} resultado(s)</b><button class="btn ghost" data-all>Adicionar todas</button></div><ul class="res">${res.tracks.map((t, i) => `<li><span><b>${esc(t.title)}</b> <span class="ta">${esc(t.artist)}${t.source.bpm ? ` · ${Math.round(t.source.bpm)} BPM` : ''}</span></span><button class="btn ghost" data-i="${i}">Adicionar</button></li>`).join('')}</ul>`);
+    }
+  } catch (e) {
+    showImport(`<p class="note">${esc(e.message)}</p>`);
+    if (e.needsList) $('#impList').focus();
+  } finally { b.disabled = false; b.textContent = 'Importar'; }
+}
+
+async function importList() {
+  const text = $('#impList').value.trim(); if (!text) return;
+  const b = $('#impListGo'); b.disabled = true;
+  try {
+    const urls = online.importPlaylistText(text);
+    if (urls.length) { const n = await addOnline(urls, 'lista colada'); showImport(`<p class="note">${n} link(s) de áudio na fila.</p>`); return; }
+    const wanted = online.parseSongList(text);
+    const { found, missing } = await online.matchSongs(wanted, (i, n, w) => showImport(`<p class="note">Procurando online ${i + 1} de ${n}: ${esc(w.artist)} - ${esc(w.title)}</p>`));
+    // tudo o que você colou também vira referência de gosto
+    const refs = new Set((S.taste.s.refs || '').split('\n').filter(Boolean));
+    wanted.forEach(w => w.artist && refs.add(`${w.artist} - ${w.title}`));
+    S.taste.s.refs = [...refs].join('\n'); $('#refs').value = S.taste.s.refs; saveTaste();
+    const n = await addOnline(found);
+    showImport(`<p class="note">${found.length} de ${wanted.length} encontrada(s) online${found.length ? ` (${n} nova(s) na fila, ${found.length - n} já estava(m) na biblioteca)` : ''}.${missing.length ? ` Não disponíveis (ficam como referência de gosto): ${esc(missing.slice(0, 8).map(m => m.title).join(', '))}${missing.length > 8 ? '…' : ''}` : ''}</p>`);
+  } finally { b.disabled = false; }
+}
+
+let discovering = false;
+async function discoverMore() {
+  if (discovering || !S.settings.discover) return; discovering = true;
+  try {
+    const prof = S.taste.profile(ready()), cur = engine.A?.track;
+    const liked = S.tracks.filter(t => S.taste.s.likes[t.id]);
+    const artists = [...Object.entries(S.taste.s.artists).filter(([, v]) => v > 0.2).sort((a, b) => b[1] - a[1]).map(([a]) => a), ...S.taste.refArtists()];
+    const genres = [...new Set([...liked, cur].filter(Boolean).map(t => t.genre).filter(Boolean))];
+    const bpm = prof.pos ? prof.pos[0] * 120 + 60 : cur?.analysis?.bpm;
+    const pick = await online.discover({ artists, genres, bpm, exclude: new Set(S.tracks.map(t => t.id)), want: 4 });
+    if (pick.length) { await addOnline(pick); log(`Descobri ${pick.length} música(s) online para o seu gosto`); }
+  } catch (e) { console.warn('descoberta', e); }
+  finally { discovering = false; }
+}
+
 async function runQueue() {
   if (S.busy) return; S.busy = true;
   while (S.queue.length) {
     const t = S.queue.shift();
     try {
       t.status = 'analyzing'; t.progress = 0; t.msg = 'decodificando'; renderLib();
-      const blob = await getBlob(t);
+      let blob = await getBlob(t);
+      if (!blob && t.source) {
+        let lastDraw = 0;
+        t.msg = 'baixando';
+        blob = await online.fetchAudio(t, f => { t.progress = f * 0.5; t.msg = `baixando ${Math.round(f * 100)}%`; if (performance.now() - lastDraw > 200) { lastDraw = performance.now(); renderLib(); } });
+        await store.putFile(t.id, blob); S.blobs.set(t.id, blob);
+      }
       if (!blob) throw new Error('arquivo não encontrado');
       const buf = await decodeFile(blob);
       let lastDraw = 0;
@@ -65,7 +139,7 @@ async function runQueue() {
       t.status = 'ok'; delete t.msg; delete t.progress;
       await store.putTrack(t);
     } catch (e) {
-      console.error(e); t.status = 'error'; t.msg = 'não foi possível ler este arquivo';
+      console.error(e); t.status = 'error'; t.msg = t.source ? `online: ${e.message}` : 'não foi possível ler este arquivo';
       await store.putTrack({ ...t, analysis: undefined });
     }
     renderLib(); renderTaste(); setStatus();
@@ -88,7 +162,7 @@ function renderLib() {
     const a = t.analysis, liked = S.taste.s.likes[t.id];
     const state = t.status === 'ok' ? '' : t.status === 'error' ? `<span class="prog">${esc(t.msg)}</span>` : `<span class="prog">${t.status === 'queued' ? 'na fila' : `${Math.round((t.progress || 0) * 100)}% · ${esc(t.msg || '')}`}</span>`;
     return `<tr class="${t.id === cur ? 'cur' : t.id === nx ? 'nx' : ''}" data-id="${esc(t.id)}">
-      <td data-l="Música"><span class="tn">${esc(t.title)}</span><span class="ta">${esc(t.artist)}</span> ${state}</td>
+      <td data-l="Música"><span class="tn">${esc(t.title)}</span><span class="ta">${esc(t.artist)}${t.source ? ` · <a href="${esc(t.source.link)}" target="_blank" rel="noopener">${t.source.type === 'audius' ? 'Audius' : 'link'}</a>` : ''}</span> ${state}</td>
       <td class="n" data-l="BPM">${a ? a.bpm.toFixed(1) : ''}</td>
       <td class="n" data-l="Tom">${a ? `${esc(a.camelot)} <span class="ta">${esc(a.keyName)}</span>` : ''}</td>
       <td data-l="Energia">${a ? `<div class="bar" title="${Math.round(a.energy * 100)}%"><i style="width:${Math.round(a.energy * 100)}%"></i></div>` : ''}</td>
@@ -125,6 +199,8 @@ async function prepareNext() {
   let pick;
   if (S.forced && S.forced.id !== cur.id && ok(S.forced)) pick = { t: S.forced, why: ['você escolheu tocar em seguida'] };
   else pick = S.taste.pickNext(cur, ready(), { exclude: S.exclude });
+  const recent = new Set(S.taste.s.history.slice(-10));
+  if (ready().filter(t => t.id !== cur.id && !recent.has(t.id)).length < 4) discoverMore();
   if (!pick) { S.nextInfo = null; engine.clearNext(); renderPlan(); return; }
   const plan = planTransition(cur, pick.t, { intensity: S.settings.intensity, pref: S.taste.s.trans });
   S.nextInfo = { pick, plan, loading: true }; renderPlan(); renderLib();
@@ -327,6 +403,16 @@ const drop = $('#drop');
 ['dragleave', 'drop'].forEach(ev => document.addEventListener(ev, e => { e.preventDefault(); if (ev === 'drop' || e.target === drop) drop.classList.remove('over'); }));
 document.addEventListener('drop', e => { if (e.dataTransfer?.files?.length) addFiles(e.dataTransfer.files); });
 $('#vol').oninput = e => { S.settings.volume = +e.target.value; engine.setVolume(S.settings.volume); saveSettings(); };
+$('#impGo').onclick = importLink;
+$('#impUrl').onkeydown = e => { if (e.key === 'Enter') importLink(); };
+$('#impListGo').onclick = importList;
+$('#impOut').onclick = e => {
+  const b = e.target.closest('button'); if (!b || !S.results) return;
+  if (b.hasAttribute('data-all')) addOnline(S.results, 'busca');
+  else { addOnline([S.results[+b.dataset.i]]); b.disabled = true; b.textContent = 'Na fila'; }
+};
+$('#refsFind').onclick = () => { $('#impList').value = $('#refs').value; importList(); $('#impList').scrollIntoView({ block: 'center' }); };
+$('#disc').onchange = e => { S.settings.discover = e.target.checked; saveSettings(); };
 $('#retTempo').onchange = e => { S.settings.returnTempo = e.target.checked; engine.returnTempo = e.target.checked; saveSettings(); };
 document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
   S.settings.intensity = +b.dataset.int; engine.intensity = S.settings.intensity; saveSettings(); renderSeg();
@@ -349,7 +435,7 @@ document.addEventListener('keydown', e => {
   S.tracks = (tracks || []).map(t => (t.status === 'ok' && t.analysis?.v === 2) ? t : { ...t, status: 'queued', analysis: undefined });
   S.taste = new Taste(taste);
   Object.assign(S.settings, settings || {});
-  $('#vol').value = S.settings.volume; $('#retTempo').checked = S.settings.returnTempo; $('#refs').value = S.taste.s.refs || '';
+  $('#vol').value = S.settings.volume; $('#retTempo').checked = S.settings.returnTempo; $('#disc').checked = S.settings.discover; $('#refs').value = S.taste.s.refs || '';
   renderSeg(); renderLib(); renderTaste(); renderPlan(); setStatus();
   S.queue.push(...S.tracks.filter(t => t.status === 'queued'));
   runQueue();

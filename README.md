@@ -90,3 +90,8 @@ Atalhos: espaço = play/pausa · N = próxima · L = curtir.
 | `js/online.js` | Audius, Deezer, M3U/PLS/XSPF, listas coladas, download e descoberta |
 | `dj_local.py` | Servidor local: yt-dlp (YouTube Music, SoundCloud…), Spotify, rádio do YouTube Music e cache de áudio |
 | `js/demo.js` | Gerador de faixas de teste com BPM/estrutura conhecidos |
+
+## Vozes gravadas (modo Diversão)
+
+As 112 frases do modo Diversão vêm gravadas na pasta `voz/` (três vozes de "irmã do reteté", misturadas).
+No painel, deixe a voz em **Voz gravada (crente raiz)**. Frases que você mesmo escrever usam a voz do computador.

@@ -55,24 +55,40 @@ export const PHRASES = {
     'Recebaaa!', 'É hoje que o crente não dorme!', 'Olha o fogo! Calma, é fogo santo!', 'Cadê o grupo de jovens? Faz barulho!',
     'Pastor, libera mais uma, que a festa tá uma bênção!', 'Quem veio só pelo salgadinho levanta a mão!', 'Eita, esse aí é crente raiz!',
     'Sai do celular, varão, e vem pra pista!', 'Tá repreendido o desânimo!', 'Aleluia! Bateu a unção da alegria!', 'Vigia, irmão! Vigia!', 'Ô glóóória!',
+    'Ô, varão de Deus! Chega mais, chega mais!', 'Eita, glória! Hoje o fogo desce!', 'Tá na bênção, meu irmão?', 'A paz do Senhor, igreja! Ninguém respondeu? A paz do Senhoooor!',
+    'Sai da roda dos escarnecedores e vem pra pista, varão!', 'Recebe, irmão! Recebe essa alegria!', 'Isso não é bagunça não, é alegria do Senhor!', 'Quem tá no primeiro amor dá um grito!',
+    'Ô irmã, larga o WhatsApp e vem glorificar de pé!', 'Tá ligado na tomada do céu esse aí!', 'Vaso de honra não fica parado, não!', 'Queima, queima, queima! Calma, é só o fogo do Espírito!',
+    'Atenção, obreiros: tem varão passando do ponto na mesa do salgado!', 'Sapatinho de fogo, irmão! Sapatinho de fogo!', 'Deus tá vendo quem não tá batendo palma!', 'O crente frio hoje sai daqui pegando fogo!',
+    'Xô, tristeza! Aqui só entra alegria!', 'Ô, abençoado! Tu veio pra festa ou veio pra vigiar?', 'Segura na mão de Deus e vem dançar!', 'É mistério, meu irmão! É mistério!',
+    'Sobe o louvor, desce a glória!', 'Varoa de Deus, mostra como se louva!', 'Quem tem promessa não morre! Faz barulho!', 'Tô sentindo um cheiro… é cheiro de vitória ou é o churrasco?',
+    'Põe a mão no ombro do irmão do lado e diz: bora pular!', 'Desviado não, só tava descansando! Volta pra roda!', 'Ô, glória! Arrepiou até o cabelo do pastor!', 'Canta, igreja! Canta que o inimigo não aguenta!',
+    'Jejum quebrado com sucesso! Pode atacar a mesa!', 'Deus é fiel! E o DJ também!', 'Irmão, isso é língua estranha ou tu tá com a boca cheia?', 'Shalom, shalom, povo de Deus!',
     'Quem ama Jesus faz barulho!', 'Irmão, isso é jejum ou é dieta?', 'Chama o diácono, que o varão se empolgou!', 'Crente não pula, crente se alegra na presença!',
   ],
   'Casamento e noivado': [
     'Vivam os noivos!', 'Pode beijar a noiva! Com respeito, varão!', 'Casou! Agora é só glória!', 'Solteiros, atenção: o buquê vem aí!',
     'Varão, agora quem manda é a varoa!', 'O que Deus uniu, ninguém separa! Nem a sogra!', 'Noivo, cadê a aliança? Não vai perder de novo!',
     'Quem é o próximo a casar? Levanta a mão!', 'Encontrou a costela, varão! Glória a Deus!', 'Ficou noivo! Agora corre pra marcar a data, varão!',
+    'Isaque achou a sua Rebeca! Glória a Deus!', 'Varoa, tu é a resposta de sete anos de oração desse varão!', 'Foi Deus quem uniu! E a irmã do círculo de oração que deu uma forcinha!', 'Cordão de três dobras não se rompe fácil!',
+    'Aí, solteiros: esperar no Senhor funciona, olha aí a prova!', 'O varão orou, jejuou e casou! Aleluia!', 'Noiva linda desse jeito só pode ser bênção!', 'Agora é uma só carne e uma só conta bancária!',
+    'Pastor, pode repetir a parte do "até que a morte os separe"?', 'Quem ora junto permanece junto! Viva os noivos!',
   ],
   'Ano novo': [
     'Feliz ano novo, povo abençoado!', 'Cinco! Quatro! Três! Dois! Um! Feliz ano novo!', 'Esse ano é o ano da vitória!',
     'Quem vai ler a Bíblia inteira esse ano levanta a mão! Agora vai, hein?', 'Adeus, ano velho! Tá amarrado o que passou!', 'Ano novo, crente renovado!',
+    'As misericórdias do Senhor se renovam! E hoje renovou o ano também!', 'Até aqui nos ajudou o Senhor! Ebenézer!', 'Esse ano eu não falto nenhum culto! Amém ou ai de mim?', 'O que não deu certo ano passado, tá amarrado! Bola pra frente!',
+    'Virou o ano, irmão! Vira a chave também!', 'Ano de porta aberta, igreja! Quem crê dá glória!',
   ],
   'Chás e festas': [
     'Abre o presente, irmã!', 'Quem errar a brincadeira paga um hino!', 'Vem aí mais um varãozinho! Glória a Deus!', 'Vem aí mais uma varoazinha! Glória a Deus!',
     'Parabéns pra você, nessa data abençoada!', 'O bolo tá liberado! Em ordem e com decência, irmãos!', 'Chá de panela abençoado! Quem deu panela de pressão é crente de fé!',
     'Bate palma quem ama o aniversariante!',
+    'Mais um ano de vida! Presente de Deus!', 'Chá de bebê abençoado! Herança do Senhor chegando!', 'Quem trouxe fralda pequena vai ter que trocar a primeira!', 'Irmãs, a brincadeira é com decência e ordem, hein?',
+    'É festa na casa do justo! Tem júbilo e tem salgadinho!', 'Parabéns, vaso de Deus! Que venham mais cem anos!', 'Chá de panela: a varoa ganha panela e o varão ganha comida!', 'Atenção, cantina: pode liberar o refrigerante dos irmãos!',
   ],
 };
 
+export const phraseId = t => { let h = 2166136261; for (const ch of t) h = Math.imul(h ^ ch.codePointAt(0), 16777619); return 'f' + (h >>> 0).toString(36); };
 export const VOICE_STYLES = { normal: ['Normal', 1, 1], locutor: ['Locutor', 0.78, 0.9], esquilo: ['Esquilo', 1.45, 1.05], devagar: ['Câmera lenta', 0.9, 0.6] };
 
 export class Fun {
@@ -88,6 +104,20 @@ export class Fun {
   }
   async say(text) {
     const [, pitch, rate] = VOICE_STYLES[this.style], e = this.e, c = e.ctx;
+    // voz gravada (pasta voz/): fala de gente, com emoção. Só usa a voz sintética para frases sem gravação.
+    if (!this.voice) {
+      try {
+        this.idx ||= await fetch('voz/index.json').then(r => r.ok ? r.json() : []).catch(() => []);
+        const id = phraseId(text);
+        if (this.idx.includes(id)) {
+          let buf = this.cache.get(id);
+          if (!buf) { buf = await c.decodeAudioData(await (await fetch(`voz/${id}.mp3`)).arrayBuffer()); this.cache.set(id, buf); }
+          const s = c.createBufferSource(), g = c.createGain(); s.buffer = buf; s.playbackRate.value = this.style === 'normal' ? 1 : pitch * (this.style === 'devagar' ? 0.75 : 1); g.gain.value = 1.5;
+          s.connect(g).connect(this.out()); e.setDuck(true, 0.35); s.onended = () => { if (!e.micStream) e.setDuck(false); }; s.start();
+          return 'gravada';
+        }
+      } catch (err) { console.warn(err); }
+    }
     // modo local no Mac: a voz é gerada em arquivo e entra no motor (ganha eco/reverb e sai na gravação)
     if (this.local) {
       try {

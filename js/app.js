@@ -667,7 +667,7 @@ $('#funBtn').onclick = $('#funClose').onclick = async () => {
   if (open && !$('#funVoice').options.length) {
     $('#funStyle').innerHTML = Object.entries(VOICE_STYLES).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join('');
     const vs = await new Fun(engine, online.isLocal()).voices();
-    $('#funVoice').innerHTML = `<option value="">Voz padrão</option>` + vs.map(v => `<option value="${esc(v.id)}">${esc(v.name)}</option>`).join('');
+    $('#funVoice').innerHTML = `<option value="">Voz gravada (crente raiz)</option>` + vs.map(v => `<option value="${esc(v.id)}">${esc(v.name)}</option>`).join('');
   }
 };
 $('#funSfx').onclick = e => { const b = e.target.closest('button'); if (b) funSfx(+b.dataset.i); };

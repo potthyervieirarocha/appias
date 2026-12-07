@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heredograma dos Avivamentos</title>
+<meta name="claude:search" content="Heredograma interativo da história dos avivamentos cristãos, do Pentecostes até hoje. Cada pessoa aparece debaixo de quem mais a inspirou, com uma caixinha ao lado mostrando as outras duas referências. Dá para arrastar e ampliar a árvore, buscar um nome, abrir a biografia espiritual de cada avivalista, ver a linha do tempo dos grandes avivamentos e os padrões de oração, jejum e disciplinas que se repetem. Árvore genealógica espiritual, linhagem de avivalistas, mapa de influências.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+/* Ideia do layout: uma prancha de genealogia. Tinta única para a interface; a única cor é a das oito eras. */
+:root{
+  --bg:#F3F5F8; --surface:#FFFFFF; --surface-2:#F6F8FA; --ink:#16202E; --ink-2:#566173; --ink-3:#8791A0;
+  --line:#D8DDE5; --elo:#A9B2BF; --sombra:0 1px 2px rgba(22,32,46,.06),0 6px 18px rgba(22,32,46,.07);
+  --e1:#257de0; --e2:#f47230; --e3:#00b894; --e4:#f2a600; --e5:#ee7fac; --e6:#008a17; --e7:#6a4ce2; --e8:#ec4647;
+  --barra:#257de0;
+  --s1:#cce3fd; --s2:#9dc8f7; --s3:#6aabf1; --s4:#338ced; --s5:#2370cd; --s6:#1757ac; --s7:#0e3d7e; --tq-a:#0b0b0b; --tq-c:#ffffff;
+  --f-display:"Literata",Georgia,"Times New Roman",serif;
+  --f-corpo:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1218; --surface:#171C24; --surface-2:#1D232D; --ink:#E8ECF1; --ink-2:#A3ADBB; --ink-3:#727C8A;
+    --line:#2B333F; --elo:#4B5565; --sombra:0 1px 2px rgba(0,0,0,.4),0 8px 22px rgba(0,0,0,.35);
+    --e1:#338ced; --e2:#e76624; --e3:#00a888; --e4:#d28e05; --e5:#e24d8b; --e6:#0aac23; --e7:#9887ef; --e8:#eb6263;
+    --barra:#338ced;
+    --s1:#0e3d7e; --s2:#1757ac; --s3:#2370cd; --s4:#338ced; --s5:#6aabf1; --s6:#9dc8f7; --s7:#cce3fd; --tq-a:#ffffff; --tq-c:#0b0b0b;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1218; --surface:#171C24; --surface-2:#1D232D; --ink:#E8ECF1; --ink-2:#A3ADBB; --ink-3:#727C8A;
+  --line:#2B333F; --elo:#4B5565; --sombra:0 1px 2px rgba(0,0,0,.4),0 8px 22px rgba(0,0,0,.35);
+  --e1:#338ced; --e2:#e76624; --e3:#00a888; --e4:#d28e05; --e5:#e24d8b; --e6:#0aac23; --e7:#9887ef; --e8:#eb6263;
+  --barra:#338ced;
+  --s1:#0e3d7e; --s2:#1757ac; --s3:#2370cd; --s4:#338ced; --s5:#6aabf1; --s6:#9dc8f7; --s7:#cce3fd; --tq-a:#ffffff; --tq-c:#0b0b0b;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-corpo);display:flex;flex-direction:column;overflow:hidden;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;margin:0}
+.e1{--era:var(--e1)}.e2{--era:var(--e2)}.e3{--era:var(--e3)}.e4{--era:var(--e4)}.e5{--era:var(--e5)}.e6{--era:var(--e6)}.e7{--era:var(--e7)}.e8{--era:var(--e8)}
+
+/* Topo */
+.topo{flex:none;display:flex;align-items:center;gap:8px 20px;padding:8px 16px;background:var(--surface);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:9px;text-decoration:none;font:600 17px/1.2 var(--f-display);white-space:nowrap}
+.marca svg{flex:none}
+.abas{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;min-width:0}
+.abas::-webkit-scrollbar{display:none}
+.abas a{padding:7px 11px;border-radius:7px;text-decoration:none;color:var(--ink-2);font-weight:500;font-size:14px;white-space:nowrap}
+.abas a:hover{background:var(--surface-2);color:var(--ink)}
+.abas a[aria-current="page"]{color:var(--ink);background:var(--bg);box-shadow:inset 0 -2px 0 var(--ink)}
+.busca{position:relative;margin-left:auto;flex:0 1 250px;min-width:150px}
+.busca input{width:100%;padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.busca ul{position:absolute;z-index:40;top:calc(100% + 4px);left:0;right:0;margin:0;padding:4px;list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--sombra);max-height:340px;overflow:auto}
+.busca ul:empty{display:none}
+.busca li button{display:flex;width:100%;gap:8px;align-items:baseline;text-align:left;border:0;background:none;padding:7px 9px;border-radius:7px}
+.busca li button:hover,.busca li button.ativo{background:var(--surface-2)}
+.busca li small{color:var(--ink-2);font-variant-numeric:tabular-nums;margin-left:auto;white-space:nowrap}
+
+main{flex:1;min-height:0;position:relative}
+.vista{position:absolute;inset:0;display:none}
+.vista.on{display:flex}
+
+/* Árvore */
+.palco{position:relative;flex:1;min-width:0;overflow:hidden;background:
+  linear-gradient(var(--bg),var(--bg))}
+.vp{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:grab}
+.vp:active{cursor:grabbing}
+.mundo{position:absolute;left:0;top:0;transform-origin:0 0}
+#elos{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+#elos path{fill:none;stroke:var(--elo);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+#elos path.tr{stroke-dasharray:5 5}
+#elos path.hl{stroke:var(--ink);stroke-width:2.6}
+.no{position:absolute;display:flex;align-items:stretch;height:58px;padding:0;text-align:left;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--era);border-radius:8px;box-shadow:0 1px 2px rgba(22,32,46,.05)}
+.no:hover{border-color:var(--ink-3);border-top-color:var(--era)}
+.no-p{flex:none;width:150px;padding:5px 9px 0;display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0}
+.no-nome{font:600 13px/1.18 var(--f-display);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.no-anos{font-size:10.5px;line-height:1.2;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.no-tb{flex:none;width:106px;padding:5px 8px 0;border-left:1px dashed var(--line);background:var(--surface-2);border-radius:0 7px 7px 0;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.no-tb b{font:600 8.5px/1.3 var(--f-corpo);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.no-tb span{font-size:10.5px;line-height:1.3;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.no.ponte{border-style:dashed;border-top-style:solid;background:var(--surface-2)}
+.no.ponte .no-nome{font-weight:500;font-style:italic}
+.no .marca-c{position:absolute;top:-8px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;border:1.5px solid var(--ink);background:var(--surface)}
+.no .marca-c.documentada{background:var(--ink)}
+.no .marca-c.provavel{background:linear-gradient(90deg,var(--ink) 50%,var(--surface) 50%)}
+.no.raiz{border-top-width:3px;background:var(--ink);border-color:var(--ink)}
+.no.raiz .no-nome{color:var(--surface)}.no.raiz .no-anos{color:var(--surface);opacity:.75}
+.no.anc{border-color:var(--ink);border-top-color:var(--era)}
+.no.sel{outline:2.5px solid var(--ink);outline-offset:2px;box-shadow:var(--sombra);z-index:3}
+.mundo.filtrando .no:not(.tem){opacity:.22}
+.mundo.z1 .no-tb,.mundo.z1 .no-anos{display:none}
+.mundo.z1 .no-p{width:100%;padding:0 10px}
+.mundo.z1 .no-nome{font-size:23px;line-height:1.1}
+.mundo.z2 .no{background:var(--era);border-color:var(--era);border-radius:14px}
+.mundo.z2 .no>*{visibility:hidden}
+.mundo.z2 .no.raiz{background:var(--ink);border-color:var(--ink)}
+.rotulos{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.rotulos span{position:absolute;transform:translate(-50%,-100%);padding:1px 7px;border-radius:6px;background:var(--surface);border:1px solid var(--line);font:600 11.5px/1.5 var(--f-display);white-space:nowrap}
+.regua{position:absolute;left:0;top:0;bottom:0;width:58px;pointer-events:none;overflow:hidden;background:linear-gradient(90deg,var(--bg) 62%,transparent)}
+.regua span{position:absolute;left:10px;font-size:11px;line-height:1;color:var(--ink-3);font-variant-numeric:tabular-nums;transform:translateY(-50%)}
+.regua span::after{content:"";position:absolute;left:calc(100% + 6px);top:50%;width:10px;border-top:1px solid var(--line)}
+.eras{position:absolute;top:10px;left:62px;right:12px;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.eras::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:12.5px;font-weight:500;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.chip i{flex:none;width:9px;height:9px;border-radius:3px;background:var(--era)}
+.chip small{color:var(--ink-2);font-weight:400;font-variant-numeric:tabular-nums}
+button.chip:hover,a.chip:hover{border-color:var(--ink-3)}
+.mini{position:absolute;left:62px;bottom:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);box-shadow:var(--sombra);overflow:hidden;line-height:0;cursor:crosshair;touch-action:none}
+.zoom{position:absolute;right:12px;bottom:12px;display:flex;gap:6px}
+.zoom button,.ajuda{border:1px solid var(--line);background:var(--surface);border-radius:8px;height:34px;min-width:34px;padding:0 10px;font-weight:500;font-size:14px;box-shadow:var(--sombra)}
+.zoom button:hover,.ajuda:hover{border-color:var(--ink-3)}
+.aviso-filtro{position:absolute;top:50px;left:62px;display:none;align-items:center;gap:8px;padding:6px 8px 6px 12px;background:var(--ink);color:var(--surface);border-radius:999px;font-size:13px}
+.aviso-filtro.on{display:flex}
+.aviso-filtro button{border:0;background:none;color:inherit;font-size:16px;line-height:1;padding:2px 6px}
+
+/* Painel */
+.painel{flex:none;width:440px;max-width:100%;background:var(--surface);border-left:1px solid var(--line);overflow-y:auto;overscroll-behavior:contain}
+.painel-in{padding:20px 22px 40px}
+.fechar{position:sticky;top:10px;float:right;margin:10px 10px 0 0;z-index:5;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:18px;line-height:1}
+.rotulo{font:600 11px/1.3 var(--f-corpo);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);margin:26px 0 9px}
+.rotulo:first-child,.pendente+.rotulo{margin-top:0}
+.p-nome{font-size:27px;line-height:1.15;font-weight:700;margin:10px 0 4px}
+.p-sub{color:var(--ink-2);font-variant-numeric:tabular-nums}
+.p-resumo{margin:12px 0 0;font-size:15.5px}
+.ref{border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--surface)}
+.ref+.ref{margin-top:8px}
+.ref.princ{border-color:var(--ink);border-width:1.5px}
+.ref.outra{background:var(--surface-2);border-style:dashed}
+.ref-nome{font:600 16px/1.25 var(--f-display)}
+.ref-nome button{border:0;background:none;padding:0;font:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref p{margin:5px 0 0;font-size:14px;color:var(--ink)}
+.ref .fonte{color:var(--ink-2);font-size:12.5px}
+.selos{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.selo{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;padding:2px 8px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);background:var(--surface)}
+.selo .pt{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink);background:var(--surface)}
+.selo .pt.documentada{background:var(--ink)}
+.selo .pt.provavel{background:linear-gradient(90deg,var(--ink) 50%,var(--surface) 50%)}
+.selo .ln{width:16px;border-top:1.5px solid var(--ink)}
+.selo .ln.tr{border-top-style:dashed}
+.caixinha-t{font:600 10px/1.3 var(--f-corpo);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);margin:14px 0 7px}
+.linhagem{list-style:none;margin:0;padding:0}
+.linhagem li{position:relative;padding:0 0 12px 22px}
+.linhagem li::before{content:"";position:absolute;left:4px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--era);box-shadow:0 0 0 2px var(--surface)}
+.linhagem li::after{content:"";position:absolute;left:8px;top:14px;bottom:-7px;border-left:1.5px solid var(--elo)}
+.linhagem li.tr::after{border-left-style:dashed}
+.linhagem li:last-child::after{display:none}
+.linhagem li:last-child{padding-bottom:0}
+.linhagem button{border:0;background:none;padding:0;font:600 14.5px/1.3 var(--f-display);text-align:left}
+.linhagem button:hover{text-decoration:underline}
+.linhagem li.eu button{text-decoration:none;cursor:default}
+.linhagem small{display:block;color:var(--ink-2);font-size:12px;font-variant-numeric:tabular-nums}
+.linhagem small.tb{font-style:italic}
+.fichas{display:flex;flex-wrap:wrap;gap:6px}
+.bio p{margin:0 0 11px;max-width:66ch}
+.bio ul{margin:0;padding-left:19px}
+.bio li{margin-bottom:5px}
+.disc{margin:0;padding:0;list-style:none}
+.disc li{padding:9px 0;border-top:1px solid var(--line)}
+.disc li:first-child{border-top:0;padding-top:0}
+.disc b{display:block;font-weight:600}
+.frase{margin:0;padding:4px 0 4px 15px;border-left:3px solid var(--era);font:500 17px/1.45 var(--f-display)}
+.frase cite{display:block;margin-top:6px;font:400 12.5px/1.4 var(--f-corpo);color:var(--ink-2);font-style:normal}
+.fontes{margin:0;padding-left:19px;font-size:13px;color:var(--ink-2)}
+.fontes a{overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12.5px;padding:3px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2)}
+.pendente{padding:12px 14px;border:1px dashed var(--line);border-radius:10px;color:var(--ink-2);font-size:14px}
+.guia-fig{position:relative;height:178px;margin:12px 0 4px;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
+.guia-fig .no{pointer-events:none}
+.guia-fig svg{position:absolute;inset:0}
+.guia ol{margin:10px 0 0;padding-left:20px}
+.guia li{margin-bottom:6px}
+.leg{display:grid;grid-template-columns:auto 1fr;gap:8px 12px;align-items:center;font-size:13.5px;margin:0}
+.leg dt{display:flex;justify-content:center}
+.leg dd{margin:0}
+.leg .pt{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--ink);background:var(--surface);display:block}
+.leg .pt.documentada{background:var(--ink)}
+.leg .pt.provavel{background:linear-gradient(90deg,var(--ink) 50%,var(--surface) 50%)}
+.leg .ln{display:block;width:26px;border-top:1.5px solid var(--ink)}
+.leg .ln.tr{border-top-style:dashed}
+.numeros{display:flex;gap:22px;flex-wrap:wrap;margin-top:6px}
+.numeros div b{display:block;font:600 24px/1.1 var(--f-corpo)}
+.numeros div span{font-size:12.5px;color:var(--ink-2)}
+
+/* Páginas de leitura */
+.rol{overflow-y:auto;display:block!important}
+.rol:not(.on){display:none!important}
+.folha{max-width:960px;margin:0 auto;padding:28px 20px 70px}
+.folha>h1{font-size:30px;line-height:1.15;font-weight:700}
+.folha>.lide{color:var(--ink-2);max-width:68ch;margin:8px 0 22px;font-size:16px}
+.folha h2{font-size:21px;margin:34px 0 6px}
+.folha h2+p{margin-top:0;color:var(--ink-2);max-width:68ch}
+.era-t{display:flex;align-items:baseline;gap:10px;margin:30px 0 8px;padding-bottom:7px;border-bottom:2px solid var(--era)}
+.era-t h2{margin:0;font-size:19px}
+.era-t span{color:var(--ink-2);font-size:13px;font-variant-numeric:tabular-nums}
+.lista-p{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:6px 18px;margin:0;padding:0;list-style:none}
+.lista-p a{display:block;padding:7px 9px;border-radius:8px;text-decoration:none}
+.lista-p a:hover{background:var(--surface)}
+.lista-p b{font:600 15px/1.25 var(--f-display)}
+.lista-p small{display:block;color:var(--ink-2);font-size:12.5px;font-variant-numeric:tabular-nums}
+.av{display:grid;grid-template-columns:104px 1fr;gap:4px 18px;padding:15px 0;border-top:1px solid var(--line)}
+.av-ano{font:600 15px/1.4 var(--f-corpo);font-variant-numeric:tabular-nums;border-left:3px solid var(--era);padding-left:10px;align-self:start}
+.av h3{font-size:17.5px;line-height:1.25}
+.av .onde{color:var(--ink-2);font-size:13px}
+.av p{margin:6px 0 8px;max-width:68ch}
+.cartao{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.barras{display:grid;gap:2px;margin:0;padding:0;list-style:none}
+.barras button{display:grid;grid-template-columns:minmax(120px,210px) 1fr 44px;align-items:center;gap:12px;width:100%;border:0;background:none;padding:5px 6px;border-radius:7px;text-align:left}
+.barras button:hover,.barras button[aria-expanded="true"]{background:var(--surface-2)}
+.barras .trilho{height:14px}
+.barras .b{display:block;height:14px;min-width:2px;background:var(--barra);border-radius:0 4px 4px 0}
+.barras .v{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.barras .quem{padding:8px 6px 14px}
+.barras .quem .fichas{margin-bottom:10px}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--surface);border-radius:8px;padding:7px 13px;font-weight:500;font-size:13.5px}
+.rolx{overflow-x:auto}
+table.calor{border-collapse:separate;border-spacing:2px;font-size:12.5px;min-width:640px;width:100%}
+table.calor th{font-weight:500;text-align:left;padding:4px 6px;color:var(--ink-2)}
+table.calor thead th{text-align:center;vertical-align:bottom;font-size:11.5px;line-height:1.25}
+table.calor thead th i{display:block;width:100%;height:4px;border-radius:2px;background:var(--era);margin-top:4px}
+table.calor td{text-align:center;padding:5px 2px;border-radius:4px;font-variant-numeric:tabular-nums;min-width:44px}
+table.calor td.q0{background:var(--surface-2);color:var(--ink-3)}
+table.calor td.q1{background:var(--s1);color:var(--tq-a)}table.calor td.q2{background:var(--s2);color:var(--tq-a)}table.calor td.q3{background:var(--s3);color:var(--tq-a)}
+table.calor td.q4{background:var(--s4);color:#0b0b0b}
+table.calor td.q5{background:var(--s5);color:var(--tq-c)}table.calor td.q6{background:var(--s6);color:var(--tq-c)}table.calor td.q7{background:var(--s7);color:var(--tq-c)}
+.pad{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin-top:14px}
+.pad .cartao h3{font-size:17.5px;line-height:1.25;margin-bottom:6px}
+.pad .cartao p{margin:0 0 10px;font-size:14.5px}
+.pad .cartao .n{font:600 12px/1 var(--f-corpo);color:var(--ink-2);letter-spacing:.08em;margin-bottom:8px;display:block}
+.texto p{max-width:68ch}
+.texto li{max-width:66ch;margin-bottom:6px}
+.dica{position:fixed;z-index:60;pointer-events:none;background:var(--ink);color:var(--surface);padding:6px 9px;border-radius:7px;font-size:12.5px;max-width:240px;display:none}
+.dica b{display:block;font-size:14px}
+.ajuda{position:absolute;top:10px;right:12px;display:none}
+.erro{margin:40px auto;max-width:520px;padding:20px;text-align:center;color:var(--ink-2)}
+
+@media (max-width:900px){
+  .topo{padding:8px 12px;gap:6px 10px}
+  .marca{font-size:15.5px}
+  .busca{order:2;flex:1 1 140px;margin-left:0}
+  .abas{order:3;flex:1 1 100%}
+  .painel{position:absolute;left:0;right:0;bottom:0;width:auto;height:86%;border-left:0;border-top:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.18);transform:translateY(102%);transition:transform .25s ease;z-index:20}
+  .painel.aberto{transform:none}
+  .eras{right:112px}
+  .ajuda{display:block}
+  .mini{display:none}
+  .av{grid-template-columns:1fr}
+  .barras button{grid-template-columns:minmax(96px,150px) 1fr 40px;gap:8px}
+}
+@media (prefers-reduced-motion:reduce){.painel{transition:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#arvore" aria-label="Heredograma dos Avivamentos, início">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 6v6M6 18v-3h14v3M13 12v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="4.5" r="2.6" fill="currentColor"/><rect x="3" y="18" width="6" height="5" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="17" y="18" width="6" height="5" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <span>Heredograma dos Avivamentos</span>
+  </a>
+  <nav class="abas" aria-label="Seções">
+    <a href="#arvore" data-v="arvore">Árvore</a>
+    <a href="#pessoas" data-v="pessoas">Pessoas</a>
+    <a href="#avivamentos" data-v="avivamentos">Avivamentos</a>
+    <a href="#padroes" data-v="padroes">Padrões</a>
+    <a href="#metodo" data-v="metodo">Método</a>
+  </nav>
+  <div class="busca">
+    <input id="busca" type="search" placeholder="Buscar pessoa" autocomplete="off" aria-label="Buscar pessoa pelo nome" aria-controls="busca-res">
+    <ul id="busca-res" role="listbox"></ul>
+  </div>
+</header>
+<main>
+  <section id="v-arvore" class="vista on" aria-label="Árvore de influências">
+    <div class="palco">
+      <div id="vp" class="vp"><div id="mundo" class="mundo"><svg id="elos" aria-hidden="true"></svg><div id="nos"></div></div></div>
+      <div id="rotulos" class="rotulos" aria-hidden="true"></div>
+      <div id="regua" class="regua" aria-hidden="true"></div>
+      <div id="eras" class="eras" aria-label="Ir para uma era"></div>
+      <div id="aviso-filtro" class="aviso-filtro"><span></span><button type="button" aria-label="Tirar o destaque">×</button></div>
+      <button type="button" class="ajuda" id="ajuda">Como ler</button>
+      <div class="mini" id="mini-c" aria-hidden="true"><canvas id="mini"></canvas></div>
+      <div class="zoom">
+        <button type="button" id="zm" aria-label="Afastar">−</button>
+        <button type="button" id="zp" aria-label="Aproximar">+</button>
+        <button type="button" id="zt">Ver tudo</button>
+      </div>
+    </div>
+    <aside id="painel" class="painel" aria-live="polite"></aside>
+  </section>
+  <section id="v-pessoas" class="vista rol"></section>
+  <section id="v-avivamentos" class="vista rol"></section>
+  <section id="v-padroes" class="vista rol"></section>
+  <section id="v-metodo" class="vista rol"></section>
+</main>
+<div class="dica" id="dica" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(function () {
+'use strict';
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+var norm = function (s) { return String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+var urlOk = function (u) { return /^https?:\/\//i.test(u || ''); };
+var reduz = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+var estreito = function () { return window.innerWidth <= 900; };
+
+var D, P = {}, raiz, sel = null, filtroTag = null, zoom, vp = $('#vp'), mundo = $('#mundo');
+var LW = 150, TB = 106, H = 58, BUS = 22, GAP = H + 50, PX = 8, PY = 6, MARG = 90;
+var LIG = {pessoal: 'convivência pessoal', leitura: 'leitura e escritos', tradicao: 'herança de um movimento'};
+var CONF = {documentada: 'documentada', provavel: 'provável', inferida: 'inferida'};
+
+/* Escala do tempo: ano -> px (mais espaço onde há mais gente) */
+var ESC = [[30,0],[200,330],[500,900],[1000,1300],[1500,2000],[1700,2700],[1800,3500],[1900,4500],[1950,5300],[2030,6580]];
+function yAno(a) {
+  if (a <= ESC[0][0]) return 0;
+  for (var i = 1; i < ESC.length; i++) {
+    if (a <= ESC[i][0]) { var p = ESC[i-1], q = ESC[i]; return p[1] + (a - p[0]) / (q[0] - p[0]) * (q[1] - p[1]); }
+  }
+  return ESC[ESC.length-1][1];
+}
+
+fetch('dados.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(iniciar).catch(function (e) {
+  $('#painel').innerHTML = '<div class="erro">Não foi possível carregar os dados da árvore (' + esc(e.message) + '). Recarregue a página.</div>';
+});
+
+function iniciar(dados) {
+  D = dados;
+  D.pessoas.forEach(function (p) { P[p.id] = p; p.filhos = []; });
+  D.pessoas.forEach(function (p) {
+    if (p.principal && P[p.principal.id]) P[p.principal.id].filhos.push(p); else if (p.id === 'pentecostes') raiz = p;
+  });
+  if (!raiz) raiz = D.pessoas[0];
+  D.pessoas.forEach(function (p) {
+    p.filhos.sort(function (a, b) { return a.ano - b.ano || a.nome.localeCompare(b.nome); });
+    p.w = LW + (p.outras && p.outras.length ? TB : 0);
+  });
+  (function prof(n, d) { n.prof = d; n.desc = 0; n.filhos.forEach(function (f) { prof(f, d + 1); n.desc += 1 + f.desc; }); })(raiz, 0);
+  tracar();
+  desenhar();
+  prepararZoom();
+  montarEras();
+  montarPessoas();
+  montarAvivamentos();
+  montarPadroes();
+  montarMetodo();
+  ligarBusca();
+  window.addEventListener('hashchange', rota);
+  window.addEventListener('resize', function () { regua(); rotulos(); desenharMini(); });
+  rota(true);
+}
+
+/* ---------- Traçado: cada pessoa debaixo da referência principal, altura pelo tempo ---------- */
+function tracar() {
+  (function alt(n, yPai) {
+    n.y = yPai == null ? 0 : Math.max(yAno(n.ano), yPai + GAP);
+    n.filhos.forEach(function (f) { alt(f, n.y); });
+  })(raiz, null);
+
+  (function pos(n) {
+    var eu = {x0: -n.w / 2 - PX, x1: n.w / 2 + PX, y0: n.y - PY - 8, y1: n.y + H + PY};
+    if (!n.filhos.length) { n.cx = [eu]; return; }
+    var bus = n.y + H + BUS, postas = [], xs = [];
+    n.filhos.forEach(function (f, i) {
+      pos(f);
+      var cx = f.cx.concat([{x0: -8, x1: 8, y0: bus - 3, y1: f.y}]);
+      var off = i ? xs[i - 1] + 24 : 0;
+      for (var a = 0; a < postas.length; a++) {
+        var A = postas[a];
+        for (var b = 0; b < cx.length; b++) {
+          var B = cx[b];
+          if (A.y0 < B.y1 && B.y0 < A.y1 && A.x1 - B.x0 > off) off = A.x1 - B.x0;
+        }
+      }
+      xs.push(off);
+      cx.forEach(function (B) { postas.push({x0: B.x0 + off, x1: B.x1 + off, y0: B.y0, y1: B.y1}); });
+    });
+    var meio = (xs[0] + xs[xs.length - 1]) / 2;
+    n.filhos.forEach(function (f, i) { f.dx = xs[i] - meio; f.cx = null; });
+    postas.forEach(function (B) { B.x0 -= meio; B.x1 -= meio; });
+    postas.push({x0: xs[0] - meio - 3, x1: xs[xs.length - 1] - meio + 3, y0: bus - 4, y1: bus + 4});
+    postas.push(eu, {x0: -8, x1: 8, y0: n.y + H, y1: bus});
+    n.cx = postas;
+  })(raiz);
+
+  var minX = Infinity, maxX = -Infinity, maxY = 0;
+  raiz.cx.forEach(function (B) { if (B.x0 < minX) minX = B.x0; if (B.x1 > maxX) maxX = B.x1; });
+  raiz.cx = null;
+  (function abs(n, x) {
+    n.x = x; if (n.y + H > maxY) maxY = n.y + H;
+    n.filhos.forEach(function (f) { abs(f, x + f.dx); });
+  })(raiz, -minX + MARG);
+  var ap = raiz.filhos.filter(function (f) { return f.ano < 100; });
+  if (ap.length) raiz.x = (ap[0].x + ap[ap.length - 1].x) / 2;
+  D.W = maxX - minX + MARG * 2;
+  D.H = maxY + MARG * 2;
+  D.pessoas.forEach(function (p) { p.y += MARG; });
+}
+
+function desenhar() {
+  var svg = $('#elos');
+  svg.setAttribute('width', D.W); svg.setAttribute('height', D.H);
+  mundo.style.width = D.W + 'px'; mundo.style.height = D.H + 'px';
+  var caminhos = [], nos = [];
+  D.pessoas.forEach(function (p) {
+    if (p.x == null) return;
+    var pai = p.principal && P[p.principal.id];
+    if (pai) {
+      var bus = pai.y + H + BUS, tr = p.principal.lig !== 'pessoal';
+      caminhos.push('<path data-f="' + esc(p.id) + '" d="M' + pai.x + ',' + (pai.y + H) + 'V' + bus + 'H' + p.x + '"/>' +
+        '<path data-f="' + esc(p.id) + '"' + (tr ? ' class="tr"' : '') + ' d="M' + p.x + ',' + bus + 'V' + (p.y - 3) + '"/>');
+    }
+    nos.push(cartao(p, 'left:' + (p.x - p.w / 2) + 'px;top:' + p.y + 'px'));
+  });
+  svg.innerHTML = caminhos.join('');
+  $('#nos').innerHTML = nos.join('');
+  $('#nos').addEventListener('click', function (e) {
+    var b = e.target.closest('.no'); if (b) ir('p-' + b.dataset.id);
+  });
+}
+
+function cartao(p, estilo) {
+  var tb = '';
+  if (p.outras && p.outras.length) {
+    tb = '<span class="no-tb"><b>Também</b>' + p.outras.map(function (o) { return '<span>' + esc(o.nome) + '</span>'; }).join('') + '</span>';
+  }
+  var marca = p.principal ? '<span class="marca-c ' + esc(p.principal.conf) + '"></span>' : '';
+  return '<button type="button" class="no e' + p.era + (p.papel === 'ponte' ? ' ponte' : '') + (p === raiz ? ' raiz' : '') +
+    '" data-id="' + esc(p.id) + '" style="' + estilo + '" aria-label="' + esc(p.nome + ', ' + p.anos) + '">' + marca +
+    '<span class="no-p"><span class="no-nome">' + esc(p.nome) + '</span><span class="no-anos">' + esc(p.anos) + '</span></span>' + tb + '</button>';
+}
+
+/* ---------- Zoom, régua e minimapa ---------- */
+var T = {x: 0, y: 0, k: 1};
+function prepararZoom() {
+  zoom = d3.zoom().scaleExtent([0.03, 2.2]).on('zoom', function (e) {
+    T = e.transform;
+    mundo.style.transform = 'translate(' + T.x + 'px,' + T.y + 'px) scale(' + T.k + ')';
+    mundo.classList.toggle('z1', T.k < 0.5 && T.k >= 0.3);
+    mundo.classList.toggle('z2', T.k < 0.3);
+    regua(); rotulos(); desenharMini();
+  });
+  d3.select(vp).call(zoom).on('dblclick.zoom', null);
+  $('#zp').onclick = function () { d3.select(vp).transition().duration(reduz ? 0 : 200).call(zoom.scaleBy, 1.45); };
+  $('#zm').onclick = function () { d3.select(vp).transition().duration(reduz ? 0 : 200).call(zoom.scaleBy, 1 / 1.45); };
+  $('#zt').onclick = function () { tudo(650); };
+  $('#ajuda').onclick = function () { ir('arvore'); pintarPainel(); $('#painel').classList.add('aberto'); };
+  if (estreito()) aplicar(vp.clientWidth / 2 - raiz.x * 0.62, 66 - raiz.y * 0.62, 0.62, 0);
+  else tudo(0);
+  var mc = $('#mini-c'), arr = false;
+  function leva(e) {
+    var r = mc.getBoundingClientRect(), s = r.width / D.W;
+    centrar((e.clientX - r.left) / s, (e.clientY - r.top) / s, T.k, 0);
+  }
+  mc.addEventListener('pointerdown', function (e) { arr = true; mc.setPointerCapture(e.pointerId); leva(e); });
+  mc.addEventListener('pointermove', function (e) { if (arr) leva(e); });
+  mc.addEventListener('pointerup', function () { arr = false; });
+}
+function aplicar(x, y, k, ms) {
+  var t = d3.zoomIdentity.translate(x, y).scale(k);
+  d3.select(vp).transition().duration(reduz ? 0 : (ms || 0)).call(zoom.transform, t);
+}
+function areaLivre() { return {w: vp.clientWidth, h: vp.clientHeight}; }
+function centrar(x, y, k, ms) { var a = areaLivre(); aplicar(a.w / 2 - x * k, a.h / 2 - y * k, k, ms); }
+function enquadrar(x0, y0, x1, y1, kmax, ms) {
+  var a = areaLivre(), k = Math.min((a.w - 90) / (x1 - x0), (a.h - 110) / (y1 - y0), kmax || 1);
+  k = Math.max(k, 0.03);
+  aplicar((a.w + 50) / 2 - (x0 + x1) / 2 * k, (a.h + 30) / 2 - (y0 + y1) / 2 * k, k, ms == null ? 650 : ms);
+}
+function tudo(ms) { enquadrar(MARG - 20, MARG - 30, D.W - MARG + 20, D.H - MARG + 10, 2, ms); }
+var MARCAS = (function () {
+  var m = [30], a;
+  for (a = 100; a <= 1700; a += 100) m.push(a);
+  for (a = 1750; a <= 1900; a += 50) m.push(a);
+  for (a = 1925; a <= 2025; a += 25) m.push(a);
+  return m;
+})();
+function regua() {
+  var h = vp.clientHeight, html = '', ult = -99;
+  MARCAS.forEach(function (a) {
+    var y = T.y + (yAno(a) + MARG) * T.k;
+    if (y < 44 || y > h - 8 || y - ult < 30) return;
+    ult = y;
+    html += '<span style="top:' + y.toFixed(1) + 'px">' + (a === 30 ? 'ano 30' : a) + '</span>';
+  });
+  $('#regua').innerHTML = html;
+}
+var MARCOS = null;
+function rotulos() {
+  var el = $('#rotulos');
+  if (T.k >= 0.3) { if (el.firstChild) el.innerHTML = ''; return; }
+  if (!MARCOS) MARCOS = D.pessoas.filter(function (p) { return p.x != null && p.papel !== 'ponte'; }).sort(function (a, b) { return (b === raiz) - (a === raiz) || b.desc - a.desc || a.ano - b.ano; });
+  var postos = [], html = '', W = vp.clientWidth, Hh = vp.clientHeight;
+  for (var i = 0; i < MARCOS.length && postos.length < 46; i++) {
+    var p = MARCOS[i], x = T.x + p.x * T.k, y = T.y + p.y * T.k - 3, w = p.nome.length * 6.6 + 18;
+    if (p !== raiz && p.desc < 2 && T.k < 0.16) break;
+    if (x - w / 2 < 60 || x + w / 2 > W - 6 || y < 62 || y > Hh) continue;
+    var r = {x0: x - w / 2 - 4, x1: x + w / 2 + 4, y0: y - 22, y1: y + 2}, bate = false;
+    for (var j = 0; j < postos.length; j++) { var q = postos[j]; if (r.x0 < q.x1 && q.x0 < r.x1 && r.y0 < q.y1 && q.y0 < r.y1) { bate = true; break; } }
+    if (bate) continue;
+    postos.push(r);
+    html += '<span style="left:' + x.toFixed(1) + 'px;top:' + y.toFixed(1) + 'px">' + esc(p === raiz ? 'Pentecostes' : p.nome) + '</span>';
+  }
+  el.innerHTML = html;
+}
+function cor(n) { return getComputedStyle(document.documentElement).getPropertyValue('--e' + n).trim(); }
+function desenharMini() {
+  var c = $('#mini'); if (!D || estreito()) return;
+  var cobre = -T.x / T.k <= MARG && -T.y / T.k <= MARG && (vp.clientWidth - T.x) / T.k >= D.W - MARG && (vp.clientHeight - T.y) / T.k >= D.H - MARG;
+  $('#mini-c').style.display = cobre ? 'none' : '';
+  if (cobre) return;
+  var w = 210, h = Math.max(46, Math.round(w * D.H / D.W)), dpr = window.devicePixelRatio || 1, s = w / D.W;
+  if (c.width !== w * dpr || c.height !== h * dpr) { c.width = w * dpr; c.height = h * dpr; c.style.width = w + 'px'; c.style.height = h + 'px'; }
+  var g = c.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+  var cores = [0, 1, 2, 3, 4, 5, 6, 7, 8].map(function (i) { return i ? cor(i) : ''; });
+  D.pessoas.forEach(function (p) {
+    if (p.x == null) return;
+    g.fillStyle = cores[p.era]; g.globalAlpha = filtroTag && p.tags.indexOf(filtroTag) < 0 ? 0.2 : 1;
+    g.fillRect((p.x - p.w / 2) * s, p.y * s, Math.max(2, p.w * s), Math.max(1.6, H * s));
+  });
+  g.globalAlpha = 1;
+  if (sel && P[sel]) { g.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--ink'); g.beginPath(); g.arc(P[sel].x * s, (P[sel].y + H / 2) * s, 3.2, 0, 7); g.fill(); }
+  g.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--ink'); g.lineWidth = 1.5;
+  g.strokeRect(-T.x / T.k * s, -T.y / T.k * s, vp.clientWidth / T.k * s, vp.clientHeight / T.k * s);
+}
+
+function montarEras() {
+  $('#eras').innerHTML = D.eras.map(function (e) {
+    return '<button type="button" class="chip e' + e.n + '" data-era="' + e.n + '"><i></i>' + esc(e.nome) + ' <small>' + esc(e.faixa) + '</small></button>';
+  }).join('');
+  $('#eras').addEventListener('click', function (ev) {
+    var b = ev.target.closest('[data-era]'); if (!b) return;
+    var n = +b.dataset.era, y0 = Infinity, y1 = -Infinity, xs = [];
+    D.pessoas.forEach(function (p) {
+      if (p.era !== n || p.x == null) return;
+      xs.push(p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y + H);
+    });
+    if (!xs.length) return;
+    xs.sort(function (a, b) { return a - b; });
+    var k = Math.max(0.32, Math.min(0.9, (vp.clientHeight - 130) / (y1 - y0)));
+    centrar(xs[Math.floor(xs.length / 2)], (y0 + y1) / 2 - 20 / k, k, 650);
+  });
+  $('#aviso-filtro button').onclick = function () { destacarTag(null); };
+}
+
+/* ---------- Seleção e painel ---------- */
+function linhagem(p) { var l = []; while (p) { l.unshift(p); p = p.principal && P[p.principal.id]; } return l; }
+function selecionar(id, voar) {
+  sel = id && P[id] ? id : null;
+  var anc = {};
+  if (sel) linhagem(P[sel]).forEach(function (p) { anc[p.id] = 1; });
+  Array.prototype.forEach.call(document.querySelectorAll('#nos .no'), function (b) {
+    b.classList.toggle('sel', b.dataset.id === sel);
+    b.classList.toggle('anc', !!anc[b.dataset.id] && b.dataset.id !== sel);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#elos path'), function (c) { c.classList.toggle('hl', !!anc[c.dataset.f]); });
+  pintarPainel();
+  $('#painel').classList.toggle('aberto', !!sel);
+  if (sel && voar) { var p = P[sel]; centrar(p.x, p.y + (estreito() ? -40 : 60), Math.max(T.k, 0.8), 650); }
+  desenharMini();
+}
+function refHtml(r, classe) {
+  var nome = r.id && P[r.id] ? '<button type="button" data-ir="' + esc(r.id) + '">' + esc(r.nome) + '</button>' : esc(r.nome);
+  return '<div class="ref ' + classe + '"><div class="ref-nome">' + nome + '</div>' +
+    (r.como ? '<p>' + esc(r.como) + '</p>' : '') +
+    '<div class="selos"><span class="selo"><span class="ln' + (r.lig !== 'pessoal' ? ' tr' : '') + '"></span>' + esc(LIG[r.lig] || r.lig) + '</span>' +
+    '<span class="selo"><span class="pt ' + esc(r.conf) + '"></span>ligação ' + esc(CONF[r.conf] || r.conf) + '</span></div>' +
+    (r.fonte ? '<p class="fonte">Fonte: ' + linkar(r.fonte) + '</p>' : '') + '</div>';
+}
+function linkar(t) {
+  return esc(t).replace(/https?:\/\/[^\s<)]+/g, function (u) { return '<a href="' + u + '" target="_blank" rel="noopener">' + u.replace(/^https?:\/\/(www\.)?/, '').split('/')[0] + '</a>'; });
+}
+function ul(itens) { return '<ul>' + itens.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>'; }
+function ficha(p) { return '<a class="chip e' + p.era + '" href="#p-' + esc(p.id) + '"><i></i>' + esc(p.nome) + '</a>'; }
+
+function pintarPainel() {
+  var el = $('#painel');
+  if (!sel) { el.innerHTML = guiaHtml(); el.scrollTop = 0; return; }
+  var p = P[sel], b = p.bio, era = D.eras[p.era - 1], h = [];
+  h.push('<button type="button" class="fechar" aria-label="Fechar">×</button><div class="painel-in e' + p.era + '">');
+  h.push('<span class="chip e' + p.era + '"><i></i>' + esc(era.nome) + '</span>');
+  h.push('<h2 class="p-nome">' + esc(p.nome) + '</h2>');
+  h.push('<div class="p-sub">' + [p.anos, p.local, p.tradicao].filter(Boolean).map(esc).join(' · ') + '</div>');
+  if (p.resumo) h.push('<p class="p-resumo">' + esc(p.resumo) + '</p>');
+  if (p.avivamento) h.push('<p class="p-sub" style="margin-top:8px">Avivamento: ' + esc(p.avivamento) + '</p>');
+
+  if (p.principal) {
+    h.push('<div class="rotulo">Referência principal</div>');
+    h.push(refHtml(p.principal, 'princ'));
+    if (p.outras.length) {
+      h.push('<div class="caixinha-t">As outras ' + (p.outras.length === 2 ? 'duas referências' : 'referências') + '</div>');
+      p.outras.forEach(function (o) { h.push(refHtml(o, 'outra')); });
+    }
+  }
+  var lin = linhagem(p);
+  if (lin.length > 1) {
+    h.push('<div class="rotulo">Linhagem até o Pentecostes</div><ol class="linhagem">');
+    lin.forEach(function (q, i) {
+      var prox = lin[i + 1], tr = prox && prox.principal.lig !== 'pessoal';
+      h.push('<li class="e' + q.era + (q === p ? ' eu' : '') + (tr ? ' tr' : '') + '"><button type="button"' + (q === p ? '' : ' data-ir="' + esc(q.id) + '"') + '>' + esc(q.nome) + '</button>' +
+        '<small>' + esc(q.anos) + '</small>' +
+        (q.outras.length ? '<small class="tb">também: ' + q.outras.map(function (o) { return esc(o.nome); }).join(' · ') + '</small>' : '') + '</li>');
+    });
+    h.push('</ol>');
+  }
+  if (p.filhos.length) {
+    h.push('<div class="rotulo">Inspirou diretamente (' + p.filhos.length + ')' + (p.desc > p.filhos.length ? ', com ' + p.desc + ' descendentes na árvore' : '') + '</div><div class="fichas">' + p.filhos.map(ficha).join('') + '</div>');
+  }
+  if (!p.ok) {
+    h.push('<div class="rotulo">Biografia</div><div class="pendente">A biografia desta pessoa ainda não foi pesquisada. A posição na árvore vem do roteiro inicial e precisa de verificação.</div>');
+  } else {
+    h.push('<div class="bio">');
+    if (b.trajetoria.length) h.push('<div class="rotulo">Trajetória</div>' + b.trajetoria.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join(''));
+    if (b.encontro) h.push('<div class="rotulo">O encontro decisivo com Deus</div><p>' + esc(b.encontro) + '</p>');
+    if (b.frase) h.push('<blockquote class="frase">' + esc(b.frase.texto) + (b.frase.fonte ? '<cite>' + esc(b.frase.fonte) + '</cite>' : '') + '</blockquote>');
+    if (b.disciplinas.length) h.push('<div class="rotulo">Práticas e disciplinas espirituais</div><ul class="disc">' + b.disciplinas.map(function (d) { return '<li><b>' + esc(d.nome) + '</b>' + esc(d.detalhe) + '</li>'; }).join('') + '</ul>');
+    if (p.tags.length) h.push('<div class="tags" style="margin-top:12px">' + p.tags.map(function (t) { return '<span class="tag">' + esc(D.tags[t] || t) + '</span>'; }).join('') + '</div>');
+    if (b.tracos.length) h.push('<div class="rotulo">Traços de caráter</div>' + ul(b.tracos));
+    if (b.padroes.length) h.push('<div class="rotulo">Padrões de comportamento</div>' + ul(b.padroes));
+    if (b.habilidades.length) h.push('<div class="rotulo">Habilidades desenvolvidas</div>' + ul(b.habilidades));
+    if (b.sombras) h.push('<div class="rotulo">Sombras e limites</div><p>' + esc(b.sombras) + '</p>');
+    if (b.legado) h.push('<div class="rotulo">Legado</div><p>' + esc(b.legado) + '</p>');
+    h.push('</div>');
+    if (p.fontes.length) h.push('<div class="rotulo">Fontes</div><ul class="fontes">' + p.fontes.map(function (f) {
+      return '<li>' + (urlOk(f.url) ? '<a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.titulo) + '</a>' : esc(f.titulo)) + '</li>';
+    }).join('') + '</ul>');
+  }
+  h.push('</div>');
+  el.innerHTML = h.join(''); el.scrollTop = 0;
+}
+
+function guiaHtml() {
+  var ex = P.hinn && P.hinn.principal && P[P.hinn.principal.id] ? P.hinn : D.pessoas.filter(function (p) { return p.outras.length === 2 && p.principal; })[0];
+  var fig = '';
+  if (ex) {
+    var pai = P[ex.principal.id], wp = pai.w, wf = ex.w, cxp = 22 + wp / 2, cxf = 22 + wf / 2;
+    fig = '<div class="guia-fig" aria-hidden="true"><svg><path d="M' + cxp + ',74V92H' + cxf + 'V105" fill="none" stroke="var(--ink)" stroke-width="2"/></svg>' +
+      cartao(pai, 'left:22px;top:16px') + cartao(ex, 'left:22px;top:108px') + '</div>';
+  }
+  var comece = ['hinn', 'john-wesley', 'seymour', 'finney', 'agostinho', 'vingren', 'kuhlman', 'evan-roberts'].filter(function (i) { return P[i]; }).map(function (i) { return ficha(P[i]); }).join('');
+  var nDest = D.pessoas.filter(function (p) { return p.papel !== 'ponte'; }).length;
+  return '<button type="button" class="fechar" aria-label="Fechar">×</button><div class="painel-in guia">' +
+    (D.pessoas.some(function (p) { return !p.ok; }) ? '<div class="pendente" style="margin-bottom:18px"><strong>Versão preliminar.</strong> A árvore abaixo é o esqueleto inicial. A pesquisa em fontes está conferindo cada ligação e escrevendo as biografias; esta página será atualizada no mesmo endereço.</div>' : '') +
+    '<div class="rotulo">Como ler</div>' +
+    '<h2 class="p-nome" style="font-size:23px">Quem inspirou quem, do Pentecostes até hoje</h2>' +
+    '<p class="p-resumo">Cada pessoa fica debaixo de quem mais a inspirou. A caixinha <em>Também</em>, ao lado do nome, traz as outras duas referências.</p>' + fig +
+    (ex ? '<p class="p-sub" style="font-size:13px">Exemplo: ' + esc(ex.nome) + ' está debaixo de ' + esc(P[ex.principal.id].nome) + '; ao lado, as outras duas referências.</p>' : '') +
+    '<ol><li>Arraste para andar pela árvore e use a roda do mouse ou os dedos para ampliar.</li><li>Toque em um nome para abrir a biografia, a linhagem e as disciplinas espirituais.</li><li>A régua à esquerda mostra a época; a cor do cartão mostra a era.</li></ol>' +
+    '<div class="rotulo">Legenda</div><dl class="leg">' +
+    '<dt><span class="ln"></span></dt><dd>Linha contínua: conviveu, ouviu ou foi discipulado pela pessoa.</dd>' +
+    '<dt><span class="ln tr"></span></dt><dd>Linha tracejada: inspirado por livros, diários ou pela herança de um movimento.</dd>' +
+    '<dt><span class="pt documentada"></span></dt><dd>Ligação documentada: a própria pessoa declarou ou há fonte sólida.</dd>' +
+    '<dt><span class="pt provavel"></span></dt><dd>Ligação provável: afirmada por biógrafos.</dd>' +
+    '<dt><span class="pt"></span></dt><dd>Ligação inferida: deduzida pelo contexto.</dd>' +
+    '<dt><span class="no ponte" style="position:static;height:20px;width:30px"></span></dt><dd>Cartão tracejado: elo de ponte entre dois nomes de avivamento.</dd></dl>' +
+    '<div class="rotulo">Comece por um nome</div><div class="fichas">' + comece + '</div>' +
+    '<div class="rotulo">Nesta árvore</div><div class="numeros"><div><b>' + nDest + '</b><span>nomes de avivamento</span></div><div><b>' + D.avivamentos.length + '</b><span>avivamentos</span></div><div><b>20</b><span>séculos</span></div></div>' +
+    '</div>';
+}
+$('#painel').addEventListener('click', function (e) {
+  var b = e.target.closest('[data-ir]');
+  if (b) { ir('p-' + b.dataset.ir); return; }
+  if (e.target.closest('.fechar')) { if (sel) ir('arvore'); else $('#painel').classList.remove('aberto'); }
+});
+
+/* ---------- Rotas ---------- */
+function ir(h) { if (location.hash === '#' + h) rota(); else location.hash = h; }
+function rota(primeira) {
+  var h = (location.hash || '').replace(/^#/, ''), v = 'arvore', pid = null;
+  if (h.indexOf('p-') === 0 && P[h.slice(2)]) pid = h.slice(2);
+  else if (['pessoas', 'avivamentos', 'padroes', 'metodo'].indexOf(h) >= 0) v = h;
+  Array.prototype.forEach.call(document.querySelectorAll('.vista'), function (s) { s.classList.toggle('on', s.id === 'v-' + v); });
+  Array.prototype.forEach.call(document.querySelectorAll('.abas a'), function (a) {
+    if (a.dataset.v === v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+  if (v === 'arvore') {
+    if (pid !== sel || primeira === true) selecionar(pid, !!pid);
+    if (primeira === true && !pid) $('#painel').classList.remove('aberto');
+    regua(); rotulos(); desenharMini();
+  }
+}
+
+/* ---------- Busca ---------- */
+function ligarBusca() {
+  var inp = $('#busca'), res = $('#busca-res'), ativo = -1, itens = [];
+  function mostrar() {
+    var q = norm(inp.value.trim()); ativo = -1;
+    if (q.length < 2) { res.innerHTML = ''; itens = []; return; }
+    itens = D.pessoas.filter(function (p) { return norm(p.nome).indexOf(q) >= 0; }).slice(0, 9);
+    res.innerHTML = itens.length ? itens.map(function (p) {
+      return '<li role="option"><button type="button" data-id="' + esc(p.id) + '"><span>' + esc(p.nome) + '</span><small>' + esc(p.anos) + '</small></button></li>';
+    }).join('') : '<li><button type="button" disabled>Nenhum nome encontrado</button></li>';
+  }
+  function escolher(id) { inp.value = ''; res.innerHTML = ''; inp.blur(); ir('p-' + id); }
+  inp.addEventListener('input', mostrar);
+  inp.addEventListener('keydown', function (e) {
+    var bs = res.querySelectorAll('button[data-id]');
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault(); if (!bs.length) return;
+      ativo = (ativo + (e.key === 'ArrowDown' ? 1 : -1) + bs.length) % bs.length;
+      Array.prototype.forEach.call(bs, function (b, i) { b.classList.toggle('ativo', i === ativo); });
+    } else if (e.key === 'Enter') { var alvo = bs[ativo < 0 ? 0 : ativo]; if (alvo) escolher(alvo.dataset.id); }
+    else if (e.key === 'Escape') { res.innerHTML = ''; }
+  });
+  res.addEventListener('click', function (e) { var b = e.target.closest('button[data-id]'); if (b) escolher(b.dataset.id); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.busca')) res.innerHTML = ''; });
+}
+
+/* ---------- Pessoas ---------- */
+function montarPessoas() {
+  var h = ['<div class="folha"><h1>Pessoas</h1><p class="lide">Todos os nomes da árvore, por era. Abra um nome para ver a biografia e a posição dele no heredograma.</p>'];
+  D.eras.forEach(function (e) {
+    var ps = D.pessoas.filter(function (p) { return p.era === e.n && p !== raiz; });
+    if (!ps.length) return;
+    h.push('<div class="era-t e' + e.n + '"><h2>' + esc(e.nome) + '</h2><span>' + esc(e.faixa) + ' · ' + ps.length + ' nomes</span></div><ul class="lista-p">');
+    ps.forEach(function (p) {
+      h.push('<li><a href="#p-' + esc(p.id) + '"><b>' + esc(p.nome) + '</b><small>' + esc(p.anos) + (p.principal ? ' · debaixo de ' + esc(P[p.principal.id].nome) : '') + '</small></a></li>');
+    });
+    h.push('</ul>');
+  });
+  h.push('</div>');
+  $('#v-pessoas').innerHTML = h.join('');
+}
+
+/* ---------- Avivamentos ---------- */
+function montarAvivamentos() {
+  var h = ['<div class="folha"><h1>Os grandes avivamentos</h1><p class="lide">Linha do tempo dos principais avivamentos e despertamentos, com as pessoas da árvore ligadas a cada um.</p>'];
+  if (!D.avivamentos.length) h.push('<div class="pendente">A lista de avivamentos entra aqui quando a pesquisa terminar.</div>');
+  var eraAtual = 0;
+  D.avivamentos.forEach(function (a) {
+    if (a.era !== eraAtual) { eraAtual = a.era; var e = D.eras[a.era - 1]; h.push('<div class="era-t e' + e.n + '"><h2>' + esc(e.nome) + '</h2><span>' + esc(e.faixa) + '</span></div>'); }
+    h.push('<article class="av e' + a.era + '"><div class="av-ano">' + a.ini + (a.fim && a.fim !== a.ini ? '–' + a.fim : '') + '</div><div><h3>' + esc(a.nome) + '</h3>' +
+      (a.local ? '<div class="onde">' + esc(a.local) + '</div>' : '') + '<p>' + esc(a.desc) + '</p><div class="fichas">' +
+      a.pessoas.map(function (i) { return ficha(P[i]); }).join('') + '</div></div></article>');
+  });
+  h.push('</div>');
+  $('#v-avivamentos').innerHTML = h.join('');
+}
+
+/* ---------- Padrões ---------- */
+function destacarTag(t) {
+  filtroTag = t;
+  mundo.classList.toggle('filtrando', !!t);
+  Array.prototype.forEach.call(document.querySelectorAll('#nos .no'), function (b) { b.classList.toggle('tem', !!t && P[b.dataset.id].tags.indexOf(t) >= 0); });
+  var av = $('#aviso-filtro'); av.classList.toggle('on', !!t);
+  if (t) $('span', av).textContent = 'Em destaque: ' + D.tags[t];
+  desenharMini();
+}
+function montarPadroes() {
+  var dest = D.pessoas.filter(function (p) { return p.papel !== 'ponte' && p.ok && p !== raiz; });
+  var cont = Object.keys(D.tags).map(function (t) {
+    return {t: t, nome: D.tags[t], ps: dest.filter(function (p) { return p.tags.indexOf(t) >= 0; })};
+  }).sort(function (a, b) { return b.ps.length - a.ps.length; });
+  var max = Math.max.apply(null, cont.map(function (c) { return c.ps.length; }).concat([1]));
+  var h = ['<div class="folha"><h1>Padrões que se repetem</h1><p class="lide">O que os avivalistas têm em comum na vida com Deus: as práticas mais frequentes, como elas mudam ao longo das eras e os padrões de comportamento que aparecem de novo e de novo.</p>'];
+  if (!dest.length) h.push('<div class="pendente">Os padrões entram aqui quando as biografias estiverem pesquisadas.</div>');
+  else {
+    h.push('<h2>As práticas mais frequentes</h2><p>Número de pessoas, entre ' + dest.length + ' nomes de avivamento, em cuja biografia a prática é marcante. Toque em uma linha para ver quem.</p>');
+    h.push('<div class="cartao"><ul class="barras" id="barras">');
+    cont.forEach(function (c) {
+      h.push('<li><button type="button" aria-expanded="false" data-tag="' + esc(c.t) + '" data-n="' + c.ps.length + '" data-pct="' + Math.round(c.ps.length / dest.length * 100) + '"><span>' + esc(c.nome) + '</span><span class="trilho"><span class="b" style="width:' + (c.ps.length / max * 100).toFixed(1) + '%"></span></span><span class="v">' + c.ps.length + '</span></button></li>');
+    });
+    h.push('</ul></div>');
+
+    h.push('<h2>Como as práticas mudam de era para era</h2><p>Percentual das pessoas de cada era em que a prática é marcante. Quanto mais escura a célula, mais comum.</p><div class="cartao rolx"><table class="calor"><thead><tr><th scope="col">Prática</th>');
+    D.eras.forEach(function (e) { h.push('<th scope="col" class="e' + e.n + '">' + esc(e.faixa) + '<i></i></th>'); });
+    h.push('</tr></thead><tbody>');
+    var porEra = D.eras.map(function (e) { return dest.filter(function (p) { return p.era === e.n; }); });
+    cont.forEach(function (c) {
+      h.push('<tr><th scope="row">' + esc(c.nome) + '</th>');
+      porEra.forEach(function (ps, i) {
+        var n = ps.filter(function (p) { return p.tags.indexOf(c.t) >= 0; }).length, pct = ps.length ? Math.round(n / ps.length * 100) : 0;
+        var passo = pct === 0 ? 0 : Math.min(7, 1 + Math.floor(pct / 15));
+        h.push('<td class="q' + passo + '" title="' + esc(c.nome + ', ' + D.eras[i].faixa + ': ' + n + ' de ' + ps.length) + '">' + (ps.length ? pct + '%' : '–') + '</td>');
+      });
+      h.push('</tr>');
+    });
+    h.push('</tbody></table></div>');
+  }
+  if (D.padroes && D.padroes.length) {
+    h.push('<h2>Padrões identificados</h2><p>Síntese da leitura das biografias: o que essas pessoas faziam, como eram formadas e o que sustentava a intimidade delas com Deus.</p><div class="pad">');
+    D.padroes.forEach(function (pd, i) {
+      h.push('<div class="cartao"><span class="n">' + (i < 9 ? '0' : '') + (i + 1) + '</span><h3>' + esc(pd.titulo) + '</h3><p>' + esc(pd.texto) + '</p><div class="fichas">' +
+        (pd.exemplos || []).filter(function (x) { return P[x]; }).map(function (x) { return ficha(P[x]); }).join('') + '</div></div>');
+    });
+    h.push('</div>');
+  }
+  h.push('</div>');
+  var sec = $('#v-padroes'); sec.innerHTML = h.join('');
+  var barras = $('#barras', sec), dica = $('#dica');
+  if (!barras) return;
+  barras.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-tag]');
+    if (b) {
+      var li = b.parentNode, aberto = b.getAttribute('aria-expanded') === 'true', antigo = $('.quem', barras);
+      if (antigo) { antigo.previousElementSibling.setAttribute('aria-expanded', 'false'); antigo.remove(); }
+      if (aberto) return;
+      b.setAttribute('aria-expanded', 'true');
+      var c = cont.filter(function (x) { return x.t === b.dataset.tag; })[0], d = document.createElement('div');
+      d.className = 'quem';
+      d.innerHTML = '<div class="fichas">' + c.ps.map(ficha).join('') + '</div><button type="button" class="btn" data-ver="' + esc(c.t) + '">Destacar na árvore</button>';
+      li.appendChild(d);
+      return;
+    }
+    var v = e.target.closest('[data-ver]');
+    if (v) { destacarTag(v.dataset.ver); ir('arvore'); tudo(0); }
+  });
+  function dicaDe(b, x, y) {
+    dica.innerHTML = '<b>' + esc(b.dataset.n) + ' pessoas (' + esc(b.dataset.pct) + '%)</b>' + esc($('span', b).textContent);
+    dica.style.display = 'block';
+    dica.style.left = Math.min(x + 14, window.innerWidth - 250) + 'px'; dica.style.top = (y + 16) + 'px';
+  }
+  barras.addEventListener('pointermove', function (e) { var b = e.target.closest('button[data-tag]'); if (b && e.pointerType === 'mouse') dicaDe(b, e.clientX, e.clientY); else dica.style.display = 'none'; });
+  barras.addEventListener('pointerleave', function () { dica.style.display = 'none'; });
+  barras.addEventListener('focusin', function (e) { var b = e.target.closest('button[data-tag]'); if (b) { var r = b.getBoundingClientRect(); dicaDe(b, r.left + 120, r.bottom - 12); } });
+  barras.addEventListener('focusout', function () { dica.style.display = 'none'; });
+}
+
+/* ---------- Método ---------- */
+function montarMetodo() {
+  var c = {documentada: 0, provavel: 0, inferida: 0}, tot = 0, lig = {pessoal: 0, leitura: 0, tradicao: 0};
+  D.pessoas.forEach(function (p) { if (p.principal && p.ok) { c[p.principal.conf] = (c[p.principal.conf] || 0) + 1; lig[p.principal.lig] = (lig[p.principal.lig] || 0) + 1; tot++; } });
+  var pontes = D.pessoas.filter(function (p) { return p.papel === 'ponte'; }).length;
+  $('#v-metodo').innerHTML = '<div class="folha texto"><h1>Como este heredograma foi feito</h1>' +
+    '<p class="lide">Um heredograma mostra descendência. Aqui a descendência é espiritual: quem acendeu a fé, o método ou a fome de Deus em quem.</p>' +
+    '<h2>A regra da árvore</h2>' +
+    '<ul><li>Cada pessoa tem <strong>uma</strong> referência principal e fica debaixo dela. É a pessoa que mais marcou sua vida espiritual, segundo o que ela mesma escreveu ou o que seus biógrafos registram.</li>' +
+    '<li>As <strong>outras duas</strong> referências de maior peso aparecem na caixinha <em>Também</em>, ao lado do nome, e com explicação na ficha.</li>' +
+    '<li>Quem não teve mestre humano identificável e voltou direto ao Evangelho e ao modelo dos apóstolos fica ligado à raiz, o Pentecostes, por linha tracejada.</li>' +
+    '<li>Alguns elos não são nomes de avivamento, mas são a ligação real entre dois deles. Aparecem como <strong>pontes</strong>, em cartão tracejado (' + pontes + ' nesta árvore).</li></ul>' +
+    '<h2>Como as ligações foram conferidas</h2>' +
+    '<p>O esqueleto inicial foi montado de memória e depois conferido por pesquisa em fontes primárias (diários, autobiografias, cartas, regras), biografias e obras de referência. Cada ligação recebeu um grau de confiança.</p>' +
+    (tot ? '<div class="cartao"><div class="numeros"><div><b>' + c.documentada + '</b><span>ligações documentadas</span></div><div><b>' + c.provavel + '</b><span>prováveis</span></div><div><b>' + c.inferida + '</b><span>inferidas</span></div><div><b>' + lig.pessoal + '</b><span>por convivência pessoal</span></div><div><b>' + (lig.leitura + lig.tradicao) + '</b><span>por leitura ou herança</span></div></div></div>' : '') +
+    '<h2>O que esta árvore não é</h2>' +
+    '<ul><li>Não é a única árvore possível. Toda pessoa teve muitas influências, e escolher uma principal é sempre uma decisão de interpretação. Onde a escolha é disputada, a ficha diz.</li>' +
+    '<li>Estar na árvore não é um selo de aprovação. As fichas registram também sombras, erros e controvérsias documentadas.</li>' +
+    '<li>A altura de cada cartão segue o tempo, mas é aproximada: quando mestre e discípulo são quase contemporâneos, o discípulo desce um pouco para caber debaixo.</li>' +
+    '<li>A lista não esgota a história. Reúne os nomes mais citados em cada época, com atenção especial ao Brasil.</li></ul>' +
+    '<h2>As oito eras</h2><div class="fichas">' + D.eras.map(function (e) { return '<span class="chip e' + e.n + '"><i></i>' + esc(e.nome) + ' <small>' + esc(e.faixa) + '</small></span>'; }).join('') + '</div>' +
+    '<p style="color:var(--ink-2);font-size:13px;margin-top:26px">Dados reunidos em ' + esc(D.gerado.split('-').reverse().join('/')) + '.</p></div>';
+}
+})();
+</script>
+</body>
+</html>

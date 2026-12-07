@@ -170,7 +170,8 @@ export function planTransition(curr, next, opts = {}) {
   const endT = A.endTime ?? A.duration;
   return {
     type: pick.type, label: TRANSITIONS[pick.type], bars: pick.bars, outBar: quick ? null : outBar, inBar, quick, mult, party, hotIn, keptHigh,
-    rateA: bridge && !cutType ? Math.max(0.97, Math.min(1.03, Math.sqrt(B.bpm * mult / A.bpm))) : 1, bridge: bridge && !cutType,
+    // com trava de tom a próxima absorve toda a diferença sem mudar de altura; sem ela, as duas dividem
+    rateA: bridge && !cutType && !opts.keylock ? Math.max(0.97, Math.min(1.03, Math.sqrt(B.bpm * mult / A.bpm))) : 1, bridge: bridge && !cutType,
     outTime: isFade && !quick ? (early ? barTime(A, outBar) : Math.max(0, endT - fadeSec - 0.4)) : null,
     inTime: isFade ? (hot ? Math.max(B.startTime || 0, barTime(B, hot.bar) + barPh(B, hot.bar) - 0.35) : (B.startTime || 0)) : null, fadeSec,
     diff, key, syncable, steady, early, phraseMatched, fallback: !!pick.fallback,

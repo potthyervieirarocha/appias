@@ -15,7 +15,7 @@ const fmt = s => { if (!isFinite(s)) return '—'; s = Math.max(0, s); return `$
 const hash = str => { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return 't' + (h >>> 0).toString(36); };
 
 const engine = new Engine();
-const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true, auto: true, maxPlay: 0, arc: true, party: true, duck: 14, autoVoice: 1 }, recent: [], setN: 0, startBar: 0, myPhrases: [], midi: {}, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
+const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true, auto: true, maxPlay: 0, arc: true, party: true, duck: 14, autoVoice: 1, keylock: true }, recent: [], setN: 0, startBar: 0, myPhrases: [], midi: {}, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
 window.__dj = { S, engine };
 
 const ok = t => t.status === 'ok' && t.analysis;
@@ -220,7 +220,7 @@ async function prepareNext() {
   S.nextInfo.loading = false; renderPlan();
   log(`Preparado: ${plan.label} → ${pick.t.title}`);
 }
-const planOpts = () => ({ intensity: S.settings.intensity, pref: S.taste.s.trans, recent: S.recent, startBar: S.startBar, maxPlay: S.settings.maxPlay || 0, party: !!S.settings.party });
+const planOpts = () => ({ intensity: S.settings.intensity, pref: S.taste.s.trans, recent: S.recent, startBar: S.startBar, maxPlay: S.settings.maxPlay || 0, party: !!S.settings.party, keylock: S.settings.keylock !== false });
 // curva do set: sobe, segura o pico, respira (ciclo de 8 músicas), medido pela energia da sua biblioteca
 const ARC = [[0.45, 'aquecendo'], [0.6, 'subindo'], [0.75, 'subindo'], [0.88, 'quase no pico'], [0.95, 'pico'], [0.85, 'segurando o pico'], [0.6, 'respirando'], [0.4, 'respirando']];
 function targetEnergy() {
@@ -234,7 +234,7 @@ function maybeRepick() { if (engine.A?.src && !engine.trans && !S.forced) prepar
 
 async function onPlay() {
   await engine.init(); engine.setVolume(S.settings.volume);
-  engine.intensity = S.settings.intensity; engine.returnTempo = S.settings.returnTempo; applyAuto();
+  engine.intensity = S.settings.intensity; engine.returnTempo = S.settings.returnTempo; engine.keylock = S.settings.keylock !== false; applyAuto();
   if (engine.A.src) {
     if (engine.ctx.state === 'running') await engine.pause(); else await engine.play();
     renderPlay(); return;
@@ -294,7 +294,7 @@ function onDislike() {
 
 engine.on('trackstart', ({ track }) => log(`No ar: ${track.title}`));
 engine.on('committed', tr => {
-  renderPlan(); log(`${TRANSITIONS[tr.type] || tr.type} agendado no tempo 1` + (tr.plan.fine ? ` · ajuste fino da batida ${tr.plan.fine.ms > 0 ? '+' : ''}${tr.plan.fine.ms} ms` : '') + (tr.plan.bridge ? ' · ponte de andamento' : ''));
+  renderPlan(); log(`${TRANSITIONS[tr.type] || tr.type} agendado no tempo 1` + (tr.plan.fine ? ` · ajuste fino da batida ${tr.plan.fine.ms > 0 ? '+' : ''}${tr.plan.fine.ms} ms` : '') + (tr.plan.bridge ? ' · ponte de andamento' : '') + (tr.plan.locked ? ' · trava de tom' : ''));
   autoVoice(tr);
 });
 // locutor automático: uma fala gravada termina exatamente quando a próxima música explode
@@ -501,6 +501,7 @@ document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
   if (engine.A?.src && !engine.trans) prepareNext();
 });
 function renderSeg() { document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-checked', String(b.dataset.int != null ? +b.dataset.int === S.settings.intensity : +b.dataset.len === (S.settings.maxPlay || 0)))); }
+$('#keylock').onchange = e => { S.settings.keylock = e.target.checked; engine.keylock = e.target.checked; saveSettings(); maybeRepick(); };
 $('#party').onchange = e => { S.settings.party = e.target.checked; saveSettings(); maybeRepick(); };
 $('#arc').onchange = e => { S.settings.arc = e.target.checked; saveSettings(); maybeRepick(); };
 let refT;
@@ -724,7 +725,7 @@ $('#funEcho').onchange = e => { if (fun) fun.echo = e.target.checked; };
   S.taste = new Taste(taste);
   Object.assign(S.settings, settings || {});
   S.myPhrases = await store.getKV('phrases') || []; S.midi = await store.getKV('midi') || {};
-  $('#arc').checked = S.settings.arc; $('#party').checked = !!S.settings.party; $('#funAuto').value = String(S.settings.autoVoice | 0); $('#funDuck').value = S.settings.duck; $('#funDuckV').textContent = S.settings.duck + '%'; applyAuto(); renderStyles(); renderFun();
+  $('#arc').checked = S.settings.arc; $('#party').checked = !!S.settings.party; $('#keylock').checked = S.settings.keylock !== false; $('#funAuto').value = String(S.settings.autoVoice | 0); $('#funDuck').value = S.settings.duck; $('#funDuckV').textContent = S.settings.duck + '%'; applyAuto(); renderStyles(); renderFun();
   $('#vol').value = S.settings.volume; $('#retTempo').checked = S.settings.returnTempo; $('#disc').checked = S.settings.discover; $('#refs').value = S.taste.s.refs || '';
   renderSeg(); renderLib(); renderTaste(); renderPlan(); setStatus();
   S.queue.push(...S.tracks.filter(t => t.status === 'queued'));

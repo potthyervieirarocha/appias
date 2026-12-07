@@ -2,6 +2,7 @@
 // transições automáticas agendadas no relógio do AudioContext e efeitos automáticos por faixa.
 import { barTime, barLen, barPh, fineSync } from './analyzer.js';
 import { planAutoFx } from './planner.js';
+import { lockedRegion } from './keylock.js';
 
 const KILL = -26;
 // tempos de preparação antes do corte, por tipo de transição
@@ -91,10 +92,18 @@ class Deck {
     const s = this.c.createBufferSource(); s.buffer = this.buffer; s.playbackRate.value = r; s.connect(this.trim);
     s.start(T, Math.max(0, p));
     const later = this.segs.filter(g => g.t > T);
-    this.src = s; this.loop = null; this.offset = p; this.segs = [{ t: T, r }, ...later];
+    this.src = s; this.loop = null; this.offset = p; this.segs = [{ t: T, r }, ...later]; this.kl = null;
     if (later.length) { s.playbackRate.setValueAtTime(r, T); for (const g of later) s.playbackRate.linearRampToValueAtTime(g.r, g.t); }
     this.fx.forEach(f => { f.done = true; });
     this.stopAt = Infinity;
+  }
+  // fim da trava de tom: no instante T (um tempo 1) volta para o áudio original, já na velocidade r
+  swapTo(T, p, r) {
+    if (!this.src || !this.buffer) return;
+    const old = this.src, r0 = this.rateAt(T); old.onended = null; try { old.stop(T); } catch { }
+    const s = this.c.createBufferSource(); s.buffer = this.buffer; s.playbackRate.value = r; s.connect(this.trim); s.start(T, Math.max(0, p));
+    this.segs = this.segs.filter(g => g.t < T - 0.002); this.segs.push({ t: T - 0.002, r: r0 }, { t: T, r });
+    this.src = s; this.kl = null; this.stopAt = Infinity;
   }
   reset(t) { for (const [p, v] of this.params()) { p.cancelScheduledValues(0); p.setValueAtTime(v, t); } }
   holdAll(t) { for (const [p] of this.params()) hold(p, t); }
@@ -106,14 +115,16 @@ class Deck {
   }
   unload() {
     if (this.src) { try { this.src.onended = null; this.src.stop(); } catch { } this.src.disconnect(); }
-    this.src = null; this.track = null; this.buffer = null; this.segs = []; this.fx = []; this.stopAt = Infinity; this.loop = null;
+    this.src = null; this.track = null; this.buffer = null; this.kl = null; this.segs = []; this.fx = []; this.stopAt = Infinity; this.loop = null;
   }
-  start(when, offset, rate, intensity) {
+  // region (opcional): trecho com a altura compensada (trava de tom) que cobre [region.t0, region.t1] da faixa
+  start(when, offset, rate, intensity, region) {
     const s = this.c.createBufferSource();
-    s.buffer = this.buffer;
+    s.buffer = region ? region.buffer : this.buffer;
     s.playbackRate.value = rate;
     s.connect(this.trim);
-    s.start(when, Math.max(0, offset));
+    s.start(when, Math.max(0, offset - (region ? region.t0 : 0)));
+    this.kl = region || null;
     this.src = s; this.offset = offset; this.segs = [{ t: when, r: rate }]; this.stopAt = Infinity; this.loop = null; this.safety = false;
     this.fx = planAutoFx(this.track, intensity).map(e => ({ ...e }));
     return s;
@@ -179,7 +190,7 @@ export class Engine {
   constructor() {
     this.ctx = null; this.decks = []; this.active = 0; this.next = null; this.trans = null;
     this.intensity = 1; this.returnTempo = true; this.handlers = {}; this.lastTrans = null;
-    this.auto = true; this.fxState = {}; this.xfade = 0; this.xfOn = false;
+    this.auto = true; this.keylock = true; this.fxState = {}; this.xfade = 0; this.xfOn = false;
   }
   on(ev, fn) { (this.handlers[ev] ||= []).push(fn); }
   emit(ev, d) { (this.handlers[ev] || []).forEach(f => f(d)); }
@@ -498,9 +509,16 @@ export class Engine {
         break;
       }
     }
-    B.start(T, offB, rateB, this.intensity);
+    // trava de tom: o trecho da próxima que toca com a velocidade alterada é regravado na altura original
+    let region = null;
+    if (this.keylock && !cut && !isFade && Math.abs(rateB - 1) > 0.004 && T - this.now > 0.6) {
+      try { region = lockedRegion(c, nx.buffer, Math.max(0, offB - 0.05), Math.min(b.duration, offB + (N + 3.5) * bar * rateB + 0.5), rateB); } catch (err) { console.warn('trava de tom', err); }
+      if (region && region.t1 < offB + (N + 1.5) * bar * rateB) region = null; // faixa acaba logo: não vale a pena
+    }
+    p.locked = !!region;
+    B.start(T, offB, rateB, this.intensity, region);
     B.fx.forEach(f => { if (barTime(b, f.bar - f.len) < offB + N * 240 / b.bpm + 0.5) f.done = true; });
-    if (!cut && this.returnTempo && Math.abs(rateB - 1) > 0.001) B.rampRate(e, e + 16 * bar, 1);
+    if (!cut && !region && this.returnTempo && Math.abs(rateB - 1) > 0.001) B.rampRate(e, e + 16 * bar, 1);
     const end = isFade ? T + (p.fadeSec || 8) : cut ? T + 0.02 : e;
     this.bindEnd(B);
     this.trans = { plan: p, T, end, from: this.active, to: 1 - this.active, started: false, type: cut && (p.type === 'blend' || p.type === 'filter') ? 'echo' : p.type, rateB, bpmA, extra, pre: T - (PRE[p.type] || 0) * beat };
@@ -520,6 +538,17 @@ export class Engine {
   }
   killExtra(tr, t) {
     for (const x of tr.extra || []) { try { if (x.stop) x.stop(t); else if (x.gain) { x.gain.cancelScheduledValues(t); x.gain.setValueAtTime(0, t); } } catch { } }
+  }
+  // solta a trava de tom no próximo tempo 1: volta ao áudio original e ao andamento original da música
+  unlock(D) {
+    if (!D.kl || !D.src || !D.track) return;
+    const a = D.track.analysis, kl = D.kl, p = D.pos(this.now + 0.3);
+    const j = Math.ceil((p - a.firstDownbeat) / barLen(a) - 1e-6);
+    let pS = barTime(a, j) + barPh(a, j);
+    if (pS < p || pS > kl.t1 - 0.3) pS = Math.min(p, kl.t1 - 0.3);
+    let T = D.timeAt(pS);
+    if (!isFinite(T) || T < this.now + 0.03) { T = this.now + 0.05; pS = D.pos(T); }
+    D.swapTo(T, pS, 1); this.bindEnd(D);
   }
   echoTail(D, t0, t1, delay, fb) {
     D.delay.delayTime.setValueAtTime(delay, t0 - 0.01);
@@ -607,6 +636,7 @@ export class Engine {
         this.active = tr.to;
         this.trans = null; this.next = null;
         for (const D of this.decks) D.userTempo = 0;
+        this.unlock(this.A);
         this.lastTrans = { type: tr.type, at: now };
         setTimeout(() => { if (this.decks[1 - this.active] === prev && !this.trans) prev.unload(); }, 6000);
         this.emit('trackchange', { prev: prevTrack, prevPos, track: this.A.track, type: tr.type });

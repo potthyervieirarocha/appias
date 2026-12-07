@@ -113,3 +113,7 @@ As músicas são reanalisadas uma vez na primeira abertura depois desta atualiza
 - **Mais transições**: Backspin (áudio realmente ao contrário) e Chamada (a próxima dá três toques antes de entrar).
 - **Locutor nas viradas** (painel Diversão: Nunca / Às vezes / Sempre): uma fala gravada termina exatamente quando a próxima música entra.
 - No modo festa, a escolha da próxima música nunca desce para a metade mais calma da biblioteca.
+
+## Trava de tom
+
+Ligada por padrão (Ajustes). Quando o DJ muda a velocidade da próxima música para casar o BPM, o trecho da mixagem é regravado com a altura compensada (`js/keylock.js`, WSOLA), então o tom fica o original. No primeiro tempo 1 depois da mixagem a música volta ao áudio e ao andamento originais.

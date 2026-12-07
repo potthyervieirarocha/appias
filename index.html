@@ -80,6 +80,7 @@
       <div class="grp"><span class="pl">Mixar agora com</span>
         <button class="fx one" data-mix="blend">Blend</button><button class="fx one" data-mix="filter">Filtro</button><button class="fx one" data-mix="echo">Echo out</button>
         <button class="fx one" data-mix="wash">Reverb</button><button class="fx one" data-mix="brake">Freio</button><button class="fx one" data-mix="cut">Corte</button><button class="fx one" data-mix="fade">Fade</button>
+        <button class="fx one" data-mix="roll">Loop roll</button><button class="fx one" data-mix="gate">Picote</button><button class="fx one" data-mix="drop">Pausa</button><button class="fx one" data-mix="riser">Subida</button>
       </div>
     </div>
     <div class="plan" id="plan" aria-live="polite"></div>
@@ -145,6 +146,7 @@
         <div class="seg" id="segLen" role="radiogroup" aria-label="Tempo por música">
           <button data-len="0" role="radio">Inteira</button><button data-len="180" role="radio">~3 min</button><button data-len="120" role="radio">~2 min</button>
         </div>
+        <label class="chk"><input type="checkbox" id="party" checked> <b>Modo festa:</b> toda música entra no ponto mais forte (refrão) e sai antes de a energia cair</label>
         <label class="chk"><input type="checkbox" id="arc" checked> Conduzir a energia do set em ondas (sobe, segura o pico, respira)</label>
         <label class="chk"><input type="checkbox" id="disc" checked> Descobrir músicas online quando as opções acabarem</label>
         <label class="chk"><input type="checkbox" id="retTempo" checked> Voltar ao BPM original de cada música depois da mixagem</label>
@@ -160,6 +162,7 @@
     <select id="funVoice" aria-label="Voz"></select>
     <select id="funStyle" aria-label="Jeito da voz"></select>
     <label class="chk"><input type="checkbox" id="funEcho" checked> Eco de locutor</label>
+    <label class="chk" style="flex-basis:100%">Música durante a fala <input type="range" id="funDuck" style="width:110px;flex:none" min="0" max="60" step="2" value="14" aria-label="Volume da música durante a fala"> <span id="funDuckV">14%</span></label>
   </div>
   <span class="pl">Barulhos</span>
   <div class="fgrid" id="funSfx"></div>

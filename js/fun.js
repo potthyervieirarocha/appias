@@ -92,7 +92,7 @@ export const phraseId = t => { let h = 2166136261; for (const ch of t) h = Math.
 export const VOICE_STYLES = { normal: ['Normal', 1, 1], locutor: ['Locutor', 0.78, 0.9], esquilo: ['Esquilo', 1.45, 1.05], devagar: ['Câmera lenta', 0.9, 0.6] };
 
 export class Fun {
-  constructor(engine, local) { this.e = engine; this.local = local; this.cache = new Map(); this.style = 'normal'; this.voice = ''; this.echo = true; }
+  constructor(engine, local) { this.e = engine; this.local = local; this.cache = new Map(); this.style = 'normal'; this.voice = ''; this.echo = true; this.duck = 0.14; }
   out() { return this.echo ? this.e.sfx2 : this.e.sfx; }
   play(i) { const c = this.e.ctx; SFX[i][1](c, this.out(), this.e.noise, c.currentTime + 0.02); }
   async voices() {
@@ -113,7 +113,7 @@ export class Fun {
           let buf = this.cache.get(id);
           if (!buf) { buf = await c.decodeAudioData(await (await fetch(`voz/${id}.mp3`)).arrayBuffer()); this.cache.set(id, buf); }
           const s = c.createBufferSource(), g = c.createGain(); s.buffer = buf; s.playbackRate.value = this.style === 'normal' ? 1 : pitch * (this.style === 'devagar' ? 0.75 : 1); g.gain.value = 1.5;
-          s.connect(g).connect(this.out()); e.setDuck(true, 0.35); s.onended = () => { if (!e.micStream) e.setDuck(false); }; s.start();
+          s.connect(g).connect(this.out()); e.setDuck(true, this.duck); s.onended = () => { if (!e.micStream) e.setDuck(false); }; s.start(c.currentTime + 0.12);
           return 'gravada';
         }
       } catch (err) { console.warn(err); }
@@ -129,7 +129,7 @@ export class Fun {
           buf = await c.decodeAudioData(await r.arrayBuffer()); this.cache.set(key, buf);
         }
         const s = c.createBufferSource(), g = c.createGain(); s.buffer = buf; s.playbackRate.value = pitch * (this.style === 'devagar' ? 0.75 : 1); g.gain.value = 1.6;
-        s.connect(g).connect(this.out()); e.setDuck(true, 0.35); s.onended = () => { if (!e.micStream) e.setDuck(false); }; s.start();
+        s.connect(g).connect(this.out()); e.setDuck(true, this.duck); s.onended = () => { if (!e.micStream) e.setDuck(false); }; s.start();
         return 'local';
       } catch { this.local = false; }
     }
@@ -138,7 +138,7 @@ export class Fun {
     const u = new SpeechSynthesisUtterance(text); u.lang = 'pt-BR'; u.pitch = Math.min(2, pitch * (pitch > 1 ? 1.3 : 0.7 + 0.3 * pitch)); u.rate = rate; u.volume = 1;
     const v = speechSynthesis.getVoices().find(x => x.name === this.voice) || speechSynthesis.getVoices().find(x => /^pt.BR/i.test(x.lang)) || speechSynthesis.getVoices().find(x => /^pt/i.test(x.lang));
     if (v) u.voice = v;
-    if (e.ctx) { e.setDuck(true, 0.35); u.onend = u.onerror = () => { if (!e.micStream) e.setDuck(false); }; }
+    if (e.ctx) { e.setDuck(true, this.duck); u.onend = u.onerror = () => { if (!e.micStream) e.setDuck(false); }; }
     speechSynthesis.speak(u);
     return v ? 'web' : 'web-sem-voz';
   }

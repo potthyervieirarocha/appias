@@ -95,3 +95,12 @@ Atalhos: espaço = play/pausa · N = próxima · L = curtir.
 
 As 112 frases do modo Diversão vêm gravadas na pasta `voz/` (três vozes de "irmã do reteté", misturadas).
 No painel, deixe a voz em **Voz gravada (crente raiz)**. Frases que você mesmo escrever usam a voz do computador.
+
+## Modo festa e novos efeitos de mixagem
+
+- **Modo festa** (ligado por padrão, em Ajustes): toda música entra no ponto mais forte (refrão/drop) e a troca acontece antes de a energia cair.
+- **Batida mais justa**: a análise mede o desvio da batida compasso a compasso e corrige o ponto de entrada; também casa metade/dobro do andamento e encurta a sobreposição quando a batida "anda".
+- **Novas transições**: Loop roll, Picote, Pausa dramática e Subida de ruído com impacto (automáticas e nos botões "Mixar agora com").
+- **Falas**: a música baixa para 14% enquanto a voz fala (ajustável no painel Diversão).
+
+As músicas são reanalisadas uma vez na primeira abertura depois desta atualização.

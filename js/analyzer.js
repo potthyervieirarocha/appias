@@ -11,6 +11,8 @@ const clamp01 = x => Math.max(0, Math.min(1, x));
 export const beatLen = a => 60 / a.bpm;
 export const barLen = a => 240 / a.bpm;
 export const barTime = (a, j) => a.firstDownbeat + j * barLen(a);
+// correção fina da batida perto do compasso j (a grade global pode "andar" alguns ms em músicas tocadas por gente)
+export const barPh = (a, j) => a.ph && a.ph.length ? (a.ph[Math.max(0, Math.min(a.ph.length - 1, Math.round(j)))] || 0) / 1000 : 0;
 export const barAt = (a, t) => Math.floor((t - a.firstDownbeat) / barLen(a) + 1e-6);
 
 const NOTE = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
@@ -273,6 +275,20 @@ export async function analyze(buf, progress = () => {}) {
     }
   }
 
+  // fase local: para cada compasso, quanto as batidas reais estão adiantadas/atrasadas em relação à grade (ms)
+  const ph = [];
+  for (let j = 0; j < J; j++) {
+    const base = firstDownbeat + j * bl; let best = 0, bv = -1, v0 = 0;
+    for (let d = -24; d <= 24; d++) {
+      const off = d * 0.0025; let x = 0;
+      for (let k = 0; k < 16; k++) x += interp(phaseSig, (base + k * period + off) * FPS);
+      x *= 1 - Math.abs(d) * 0.004; // na dúvida, fica na grade
+      if (d === 0) v0 = x;
+      if (x > bv) { bv = x; best = off; }
+    }
+    ph.push(bv > v0 * 1.06 ? best * 1000 : 0);
+  }
+  for (let j = 0; j < J; j++) { const w = [ph[j - 1] ?? ph[j], ph[j], ph[j + 1] ?? ph[j]].sort((a, b) => a - b); ph[j] = Math.round(w[1]); }
   await tick();
   progress(0.8, 'identificando o tom');
   const key = detectKey(bands[3]);
@@ -320,8 +336,8 @@ export async function analyze(buf, progress = () => {}) {
 
   progress(1, 'pronto');
   return {
-    v: 3, duration: dur, startTime: +startTime.toFixed(2), endTime: +endTime.toFixed(2), steady, beatConf: +beatConf.toFixed(2), bpm: +bpm.toFixed(3), t0, firstDownbeat, bars: J, phraseOffset,
-    E: En, L: Ln, H: Hn,
+    v: 4, duration: dur, startTime: +startTime.toFixed(2), endTime: +endTime.toFixed(2), steady, beatConf: +beatConf.toFixed(2), bpm: +bpm.toFixed(3), t0, firstDownbeat, bars: J, phraseOffset,
+    E: En, L: Ln, H: Hn, ph,
     mixInBar, introEndBar, introHasBeat, introBeatBars, mixOutBar, outroMixable, outBars, endBeatBar,
     drops, breakdowns,
     keyPc: key.pc, minor: key.minor, keyConf: +key.conf.toFixed(2), keyName: cam.name, camelot: cam.code, camelotNum: cam.num,

@@ -15,7 +15,7 @@ const fmt = s => { if (!isFinite(s)) return '—'; s = Math.max(0, s); return `$
 const hash = str => { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return 't' + (h >>> 0).toString(36); };
 
 const engine = new Engine();
-const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true, auto: true, maxPlay: 0, arc: true }, recent: [], setN: 0, startBar: 0, myPhrases: [], midi: {}, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
+const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true, auto: true, maxPlay: 0, arc: true, party: true, duck: 14 }, recent: [], setN: 0, startBar: 0, myPhrases: [], midi: {}, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
 window.__dj = { S, engine };
 
 const ok = t => t.status === 'ok' && t.analysis;
@@ -220,7 +220,7 @@ async function prepareNext() {
   S.nextInfo.loading = false; renderPlan();
   log(`Preparado: ${plan.label} → ${pick.t.title}`);
 }
-const planOpts = () => ({ intensity: S.settings.intensity, pref: S.taste.s.trans, recent: S.recent, startBar: S.startBar, maxPlay: S.settings.maxPlay || 0 });
+const planOpts = () => ({ intensity: S.settings.intensity, pref: S.taste.s.trans, recent: S.recent, startBar: S.startBar, maxPlay: S.settings.maxPlay || 0, party: !!S.settings.party });
 // curva do set: sobe, segura o pico, respira (ciclo de 8 músicas), medido pela energia da sua biblioteca
 const ARC = [[0.45, 'aquecendo'], [0.6, 'subindo'], [0.75, 'subindo'], [0.88, 'quase no pico'], [0.95, 'pico'], [0.85, 'segurando o pico'], [0.6, 'respirando'], [0.4, 'respirando']];
 function targetEnergy() {
@@ -337,7 +337,7 @@ function renderPlan() {
       <span class="cd" id="cd">${ni.loading ? 'preparando…' : ''}</span></div>
     <div class="chips"><span class="chip tr">${esc(plan.label)}${plan.bars ? ` · ${plan.bars} compassos` : ''}${plan.quick ? ' · rápida' : ''}</span>
       <span class="chip">${a.bpm.toFixed(1)} BPM</span><span class="chip">${esc(a.camelot)} · ${esc(a.keyName)}</span>
-      ${plan.steady ? '' : '<span class="chip">tempo livre: sem forçar a batida</span>'}${plan.phraseMatched ? '<span class="chip">entrada casada com o ponto forte</span>' : ''}${plan.early ? '<span class="chip">sai no fim de uma frase, antes do final</span>' : ''}
+      ${plan.steady ? '' : '<span class="chip">tempo livre: sem forçar a batida</span>'}${plan.phraseMatched && !plan.hotIn ? '<span class="chip">entrada casada com o ponto forte</span>' : ''}${plan.hotIn ? '<span class="chip">festa: entra no ponto mais forte</span>' : ''}${plan.keptHigh ? '<span class="chip">sai antes de a energia cair</span>' : plan.early ? '<span class="chip">sai no fim de uma frase, antes do final</span>' : ''}
       ${S.settings.arc && targetEnergy() != null && !S.forced ? `<span class="chip">set: ${ARC[(S.setN + 1) % 8][1]}</span>` : ''}${engine.auto ? '' : '<span class="chip">manual: use Próxima ou "Mixar agora com"</span>'}
       ${pick.why.map(w => `<span class="chip">${esc(w)}</span>`).join('')}${pick.explored ? '<span class="chip">explorando algo novo</span>' : ''}</div>
     <ol class="steps">${plan.steps.map(([b, s]) => `<li><b>${b < 0 ? `${-b * 4 === 2 ? '2 tempos' : -b < 1 ? 'último tempo' : -b + ' compassos'} antes` : b === 0 ? 'Tempo 1' : `+${b} comp.`}</b> ${esc(s)}</li>`).join('')}</ol>
@@ -477,6 +477,7 @@ document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
   if (engine.A?.src && !engine.trans) prepareNext();
 });
 function renderSeg() { document.querySelectorAll('.seg button').forEach(b => b.setAttribute('aria-checked', String(b.dataset.int != null ? +b.dataset.int === S.settings.intensity : +b.dataset.len === (S.settings.maxPlay || 0)))); }
+$('#party').onchange = e => { S.settings.party = e.target.checked; saveSettings(); maybeRepick(); };
 $('#arc').onchange = e => { S.settings.arc = e.target.checked; saveSettings(); maybeRepick(); };
 let refT;
 $('#refs').oninput = e => { clearTimeout(refT); refT = setTimeout(() => { S.taste.s.refs = e.target.value; saveTaste(); maybeRepick(); }, 600); };
@@ -642,7 +643,7 @@ $('#styleOut').onclick = e => {
 let fun = null, funTab = 'Geral', warnedVoice = false;
 async function funReady() {
   await engine.init();
-  if (!fun) { fun = new Fun(engine, online.isLocal()); fun.style = $('#funStyle').value || 'normal'; fun.echo = $('#funEcho').checked; fun.voice = $('#funVoice').value; }
+  if (!fun) { fun = new Fun(engine, online.isLocal()); fun.style = $('#funStyle').value || 'normal'; fun.echo = $('#funEcho').checked; fun.voice = $('#funVoice').value; fun.duck = S.settings.duck / 100; }
   if (engine.ctx.state !== 'running') { if (engine.A?.src) { toast('A música está pausada: dê play para soltar vinhetas'); return false; } await engine.play(); }
   return true;
 }
@@ -681,6 +682,7 @@ $('#funAdd').onclick = () => { const v = $('#funNew').value.trim(); if (!v) retu
 $('#funNew').onkeydown = e => { if (e.key === 'Enter') $('#funAdd').click(); };
 $('#funVoice').onchange = e => { if (fun) fun.voice = e.target.value; };
 $('#funStyle').onchange = e => { if (fun) fun.style = e.target.value; };
+$('#funDuck').oninput = e => { S.settings.duck = +e.target.value; $('#funDuckV').textContent = S.settings.duck + '%'; if (fun) fun.duck = S.settings.duck / 100; saveSettings(); };
 $('#funEcho').onchange = e => { if (fun) fun.echo = e.target.checked; };
 
 // ---------- início ----------
@@ -693,11 +695,11 @@ $('#funEcho').onchange = e => { if (fun) fun.echo = e.target.checked; };
     $('#modeNote').textContent = 'Modo local ativo: YouTube Music, Spotify e SoundCloud liberados. Curtir uma música do YouTube Music puxa a rádio dela como próximas candidatas.';
   }
   const [tracks, taste, settings] = await Promise.all([store.getTracks(), store.getKV('taste'), store.getKV('settings')]);
-  S.tracks = (tracks || []).map(t => (t.status === 'ok' && t.analysis?.v === 3) ? t : { ...t, status: 'queued', analysis: undefined });
+  S.tracks = (tracks || []).map(t => (t.status === 'ok' && t.analysis?.v === 4) ? t : { ...t, status: 'queued', analysis: undefined });
   S.taste = new Taste(taste);
   Object.assign(S.settings, settings || {});
   S.myPhrases = await store.getKV('phrases') || []; S.midi = await store.getKV('midi') || {};
-  $('#arc').checked = S.settings.arc; applyAuto(); renderStyles(); renderFun();
+  $('#arc').checked = S.settings.arc; $('#party').checked = !!S.settings.party; $('#funDuck').value = S.settings.duck; $('#funDuckV').textContent = S.settings.duck + '%'; applyAuto(); renderStyles(); renderFun();
   $('#vol').value = S.settings.volume; $('#retTempo').checked = S.settings.returnTempo; $('#disc').checked = S.settings.discover; $('#refs').value = S.taste.s.refs || '';
   renderSeg(); renderLib(); renderTaste(); renderPlan(); setStatus();
   S.queue.push(...S.tracks.filter(t => t.status === 'queued'));

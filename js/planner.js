@@ -13,8 +13,10 @@ export const TRANSITIONS = {
   gate: 'Picote acelerando',
   drop: 'Pausa dramática + entrada',
   riser: 'Subida de ruído + impacto',
+  spin: 'Backspin (disco girando para trás)',
+  stab: 'Chamada: a próxima avisa antes de entrar',
 };
-export const CUT_TYPES = ['cut', 'brake', 'echo', 'wash', 'fade', 'roll', 'gate', 'drop', 'riser'];
+export const CUT_TYPES = ['cut', 'brake', 'echo', 'wash', 'fade', 'roll', 'gate', 'drop', 'riser', 'spin', 'stab'];
 
 export function camelotScore(a, b) {
   const na = a.camelotNum, nb = b.camelotNum, la = a.minor, lb = b.minor;
@@ -88,15 +90,20 @@ export function planTransition(curr, next, opts = {}) {
   for (const m of [2, 0.5]) { const d = Math.abs(A.bpm / (B.bpm * m) - 1); if (d < diff - 0.02) { diff = d; mult = m; } }
   const key = camelotScore(A, B);
   const steady = A.steady !== false && B.steady !== false;
-  const syncable = steady && diff <= 0.065;
+  // ponte de andamento: até ~10% de diferença as duas se encontram no meio do caminho (a que sai acelera/freia um pouco)
+  const bridge = steady && !quick && diff > 0.065 && diff <= 0.09;
+  const syncable = steady && (diff <= 0.065 || bridge);
   const calm = !party && A.energy < 0.42 && B.energy < 0.42;
   const hot = party ? hotBar(B) : null;
   const c = [];
-  if (syncable) {
+  // grade pouco nítida (bateria solta, ao vivo): não sobrepõe as duas, troca com corte/efeito
+  const gq = Math.min(A.gridQ ?? 9, B.gridQ ?? 9);
+  if (syncable && gq >= 1.7) {
     const longOk = A.outBars >= 32 && B.introBeatBars >= 16;
     let bars = quick ? 4 : key < 0.5 ? 8 : (longOk && intensity < 2 ? 32 : 16);
     if (!quick) bars = Math.min(bars, Math.max(8, A.outBars - (A.outBars % 4)));
-    if (party || mult !== 1) bars = Math.min(bars, 8);
+    if (party || mult !== 1 || bridge) bars = Math.min(bars, 8);
+    if (gq < 2) bars = Math.min(bars, 4);
     if (party && hot && !quick) { while (bars > 4 && hot.bar - bars / mult < 0) bars /= 2; }
     const ok = party || (A.outroMixable && B.introHasBeat);
     if (ok) c.push({ type: 'blend', bars, score: 0.6 + 0.4 * key - (party ? 0.12 : 0) });
@@ -109,7 +116,8 @@ export function planTransition(curr, next, opts = {}) {
   if (steady && intensity >= 1) {
     // truques de festa: a que entra chega direto no ponto forte
     const b = (syncable ? 0.36 : 0.62) + (party ? 0.3 : 0) + (intensity >= 2 ? 0.08 : 0);
-    c.push({ type: 'roll', bars: 0, score: b + 0.03 }, { type: 'riser', bars: 0, score: b + 0.02 }, { type: 'gate', bars: 0, score: b }, { type: 'drop', bars: 0, score: b - 0.02 });
+    c.push({ type: 'roll', bars: 0, score: b + 0.03 }, { type: 'riser', bars: 0, score: b + 0.02 }, { type: 'gate', bars: 0, score: b }, { type: 'drop', bars: 0, score: b - 0.02 },
+      { type: 'stab', bars: 0, score: b + 0.01 }, { type: 'spin', bars: 0, score: b - 0.04 + (intensity >= 2 ? 0.05 : 0) });
     if (party) for (const o of c) if (o.type === 'echo') o.score += 0.25;
   }
   const recent = opts.recent || [];
@@ -162,6 +170,7 @@ export function planTransition(curr, next, opts = {}) {
   const endT = A.endTime ?? A.duration;
   return {
     type: pick.type, label: TRANSITIONS[pick.type], bars: pick.bars, outBar: quick ? null : outBar, inBar, quick, mult, party, hotIn, keptHigh,
+    rateA: bridge && !cutType ? Math.max(0.97, Math.min(1.03, Math.sqrt(B.bpm * mult / A.bpm))) : 1, bridge: bridge && !cutType,
     outTime: isFade && !quick ? (early ? barTime(A, outBar) : Math.max(0, endT - fadeSec - 0.4)) : null,
     inTime: isFade ? (hot ? Math.max(B.startTime || 0, barTime(B, hot.bar) + barPh(B, hot.bar) - 0.35) : (B.startTime || 0)) : null, fadeSec,
     diff, key, syncable, steady, early, phraseMatched, fallback: !!pick.fallback,
@@ -189,6 +198,8 @@ function describe(type, n, intensity, fadeSec, pm) {
     case 'roll': return [[-1, 'Repete o último tempo: 1/2, 1/4, 1/8…'], [0, 'Solta a próxima direto no ponto forte']];
     case 'gate': return [[-1, 'Picota o som cada vez mais rápido'], [0, 'Entra a próxima no tempo 1']];
     case 'drop': return [[-0.25, 'Corta tudo: um tempo só de eco'], [0, 'A próxima entra com tudo']];
+    case 'spin': return [[-0.5, 'Backspin: o disco gira para trás'], [0, 'Entra a próxima no ponto forte']];
+    case 'stab': return [[-0.5, 'A próxima dá três toques de aviso por cima'], [0, 'E entra inteira no tempo 1']];
     case 'riser': return [[-2, 'Subida de ruído + filtro abrindo'], [0, 'Impacto e entra a próxima no ponto forte']];
   }
   return [];

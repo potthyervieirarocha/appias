@@ -80,7 +80,7 @@
       <div class="grp"><span class="pl">Mixar agora com</span>
         <button class="fx one" data-mix="blend">Blend</button><button class="fx one" data-mix="filter">Filtro</button><button class="fx one" data-mix="echo">Echo out</button>
         <button class="fx one" data-mix="wash">Reverb</button><button class="fx one" data-mix="brake">Freio</button><button class="fx one" data-mix="cut">Corte</button><button class="fx one" data-mix="fade">Fade</button>
-        <button class="fx one" data-mix="roll">Loop roll</button><button class="fx one" data-mix="gate">Picote</button><button class="fx one" data-mix="drop">Pausa</button><button class="fx one" data-mix="riser">Subida</button>
+        <button class="fx one" data-mix="roll">Loop roll</button><button class="fx one" data-mix="gate">Picote</button><button class="fx one" data-mix="drop">Pausa</button><button class="fx one" data-mix="riser">Subida</button><button class="fx one" data-mix="spin">Backspin</button><button class="fx one" data-mix="stab">Chamada</button>
       </div>
     </div>
     <div class="plan" id="plan" aria-live="polite"></div>
@@ -162,6 +162,7 @@
     <select id="funVoice" aria-label="Voz"></select>
     <select id="funStyle" aria-label="Jeito da voz"></select>
     <label class="chk"><input type="checkbox" id="funEcho" checked> Eco de locutor</label>
+    <label class="chk" style="flex-basis:100%">Locutor nas viradas <select id="funAuto" aria-label="Locutor automático nas viradas"><option value="0">Nunca</option><option value="1">Às vezes</option><option value="2">Sempre</option></select></label>
     <label class="chk" style="flex-basis:100%">Música durante a fala <input type="range" id="funDuck" style="width:110px;flex:none" min="0" max="60" step="2" value="14" aria-label="Volume da música durante a fala"> <span id="funDuckV">14%</span></label>
   </div>
   <span class="pl">Barulhos</span>

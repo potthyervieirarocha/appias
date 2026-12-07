@@ -1,6 +1,6 @@
 // Motor de áudio: 2 decks (EQ, filtros, eco sincronizado, reverb), beatmatch com precisão de amostra,
 // transições automáticas agendadas no relógio do AudioContext e efeitos automáticos por faixa.
-import { barTime, barLen, barPh } from './analyzer.js';
+import { barTime, barLen, barPh, fineSync } from './analyzer.js';
 import { planAutoFx } from './planner.js';
 
 const KILL = -26;
@@ -101,7 +101,7 @@ class Deck {
   settle(t) { for (const [p, v] of this.params()) { hold(p, t); p.linearRampToValueAtTime(v, t + 0.06); } }
   load(track, buffer) {
     this.unload();
-    this.track = track; this.buffer = buffer;
+    this.track = track; this.buffer = buffer; this.bridged = 0;
     this.trim.gain.cancelScheduledValues(0); this.trim.gain.value = dbToGain(track.analysis.gainDb || 0);
   }
   unload() {
@@ -346,14 +346,26 @@ export class Engine {
     const a = A.track.analysis, b = nx.track.analysis, p = nx.plan;
     let { T } = this.mixTime(p);
     if (A.loop) A.loopOff();
-    if (!isFinite(T) || T < this.now + 0.25) { p.quick = true; p.bars = p.syncable ? Math.min(p.bars || 4, 4) : 0; if (p.type === 'fade') p.fadeSec = Math.min(p.fadeSec || 4, 4); T = this.mixTime(p).T; }
+    if (!isFinite(T) || T < this.now + 0.25) { p.quick = true; p.bars = p.bars && p.syncable ? Math.min(p.bars, 4) : 0; if (p.type === 'fade') p.fadeSec = Math.min(p.fadeSec || 4, 4); T = this.mixTime(p).T; }
+    // ponte de andamento: a que sai desliza um pouco em direção à próxima antes da mixagem
+    if (p.bridge && p.rateA && p.rateA !== 1 && !p.quick && T - this.now > 6) {
+      const base = A.rateAt(this.now);
+      A.rampRate(this.now + 0.2, this.now + Math.min(8, T - this.now - 3), base * p.rateA);
+      T = this.mixTime(p).T; A.bridged = base;
+    }
     const rA = A.rateAt(T), bpmA = a.bpm * rA, bar = 240 / bpmA, beat = bar / 4;
     const isFade = p.type === 'fade';
     const cut = !p.bars || !p.syncable;
-    const rateB = cut ? 1 : bpmA / (b.bpm * (p.mult || 1));
+    let rateB = cut ? 1 : bpmA / (b.bpm * (p.mult || 1));
     B.reset(this.now); B.load(nx.track, nx.buffer);
-    const offB = isFade ? (p.inTime || 0) : Math.max(0, barTime(b, p.inBar) + barPh(b, p.inBar));
+    let offB = isFade ? (p.inTime || 0) : Math.max(0, barTime(b, p.inBar) + barPh(b, p.inBar));
     const extra = [], t0 = this.now + 0.03;
+    p.fine = null;
+    if (!cut && !isFade) {
+      // ajuste fino de ouvido: cola os ataques reais das duas faixas durante toda a sobreposição
+      const f = fineSync(a, A.pos(T), rA, b, offB, rateB, p.bars * bar);
+      if (f.lag || f.dr) { offB = Math.max(0, offB + f.lag); rateB += f.dr; p.fine = { ms: Math.round(f.lag * 1000), dr: f.dr }; }
+    }
     const N = cut ? 0 : p.bars, e = T + N * bar, h = T + (N / 2) * bar;
     const lowA = A.low.gain, lowB = B.low.gain;
     if (p.quick) { A.settle(this.now + 0.01); A.fx.forEach(f => { f.done = true; }); }
@@ -399,6 +411,35 @@ export class Engine {
       }
       case 'cut': {
         A.fader.gain.setValueAtTime(1, T - 0.008); A.fader.gain.linearRampToValueAtTime(0, T);
+        break;
+      }
+      case 'spin': {
+        // backspin de verdade: o trecho que acabou de tocar volta de trás para frente, rápido, e morre no corte
+        const s0 = Math.max(t0 + 0.05, T - 2 * beat), dur = T - s0, g = A.trim.gain.value, pS = A.pos(s0);
+        const sr = A.buffer.sampleRate, n = Math.max(1, Math.floor(Math.min(pS, dur * 1.7 * rA + 0.2) * sr)), i0 = Math.max(0, Math.floor(pS * sr) - n);
+        const rev = c.createBuffer(A.buffer.numberOfChannels, n, sr);
+        for (let ch = 0; ch < rev.numberOfChannels; ch++) { const d = A.buffer.getChannelData(ch), o = rev.getChannelData(ch); for (let i = 0; i < n; i++) o[i] = d[i0 + n - 1 - i] || 0; }
+        const src = c.createBufferSource(), rg = c.createGain(); src.buffer = rev; rg.connect(A.low); src.connect(rg);
+        src.playbackRate.setValueAtTime(2.4, s0); src.playbackRate.exponentialRampToValueAtTime(0.5, T);
+        rg.gain.setValueAtTime(g, s0); rg.gain.setValueAtTime(g, T - dur * 0.35); rg.gain.linearRampToValueAtTime(0, T);
+        src.start(s0); src.stop(T + 0.02); extra.push(src, rg);
+        A.trim.gain.setValueAtTime(g, s0 - 0.004); A.trim.gain.linearRampToValueAtTime(0, s0);
+        A.fader.gain.setValueAtTime(1, T - 0.01); A.fader.gain.linearRampToValueAtTime(0, T);
+        break;
+      }
+      case 'stab': {
+        // chamada: o primeiro ataque da próxima toca três vezes por cima, cada vez mais forte, e então ela entra inteira
+        const gB = dbToGain(b.gainDb || 0), sg = c.createGain(); sg.gain.value = 0; sg.connect(B.low); extra.push(sg);
+        for (const [k, v] of [[2, 0.55], [1, 0.75], [0.5, 0.95]]) {
+          const t = T - k * beat; if (t < t0) continue;
+          const src = c.createBufferSource(); src.buffer = nx.buffer; src.connect(sg);
+          const len = Math.min(beat * 0.45, k * beat - 0.01);
+          sg.gain.setValueAtTime(gB * v, t); sg.gain.setValueAtTime(gB * v, t + len - 0.012); sg.gain.linearRampToValueAtTime(0, t + len);
+          src.start(t, offB, len + 0.02); extra.push(src);
+        }
+        A.low.gain.setValueAtTime(0, Math.max(t0, T - 2 * beat) - 0.01); A.low.gain.linearRampToValueAtTime(-12, Math.max(t0, T - 2 * beat));
+        A.hp.frequency.setValueAtTime(20, Math.max(t0, T - 2 * beat)); A.hp.frequency.exponentialRampToValueAtTime(600, T);
+        A.fader.gain.setValueAtTime(1, T - 0.01); A.fader.gain.linearRampToValueAtTime(0, T);
         break;
       }
       case 'roll': {
@@ -508,8 +549,9 @@ export class Engine {
     A.holdAll(t);
     for (const [p, v] of A.params()) { p.cancelScheduledValues(t); p.setValueAtTime(v, t); }
     A.cutRateFuture(t);
+    if (A.bridged) { A.rampRate(t + 0.05, t + 2, A.bridged); A.bridged = 0; }
     A.fx.forEach(f => { f.done = true; });
-    this.trans = null;
+    this.trans = null; this.emit('cancelled', tr);
     return true;
   }
 

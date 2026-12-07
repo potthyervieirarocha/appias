@@ -13,6 +13,21 @@ export const barLen = a => 240 / a.bpm;
 export const barTime = (a, j) => a.firstDownbeat + j * barLen(a);
 // correção fina da batida perto do compasso j (a grade global pode "andar" alguns ms em músicas tocadas por gente)
 export const barPh = (a, j) => a.ph && a.ph.length ? (a.ph[Math.max(0, Math.min(a.ph.length - 1, Math.round(j)))] || 0) / 1000 : 0;
+// Ajuste fino "de ouvido": compara os ataques reais das duas faixas no trecho em que vão tocar juntas e devolve
+// quanto deslocar a faixa B (s) e quanto corrigir a velocidade dela para as batidas ficarem coladas até o fim.
+export function fineSync(a, tA, rA, b, tB, rB, secs, maxLag = 0.06) {
+  if (!a.on || !b.on || secs < 2) return { lag: 0, dr: 0, gain: 1 };
+  const at = (arr, t) => { const x = t * FPS, i = Math.floor(x); if (i < 0 || i + 1 >= arr.length) return 0; const f = x - i; return arr[i] * (1 - f) + arr[i + 1] * f; };
+  const n = Math.floor(secs * 100), xa = new Float32Array(n);
+  for (let i = 0; i < n; i++) xa[i] = at(a.on, tA + rA * i / 100);
+  const score = (lag, dr) => { let x = 0; for (let i = 0; i < n; i++) { const v = xa[i]; if (v > 8) x += v * at(b.on, tB + lag + (rB + dr) * i / 100); } return x; };
+  const base = score(0, 0); let best = { lag: 0, dr: 0, s: base };
+  for (const dr of secs >= 8 ? [0, -0.0012, 0.0012, -0.0025, 0.0025] : [0]) for (let k = -24; k <= 24; k++) {
+    const lag = k * maxLag / 24, sc = score(lag, dr) * (1 - Math.abs(k) * 0.003 - Math.abs(dr) * 12);
+    if (sc > best.s) best = { lag, dr, s: sc };
+  }
+  return best.s > base * 1.04 ? { lag: best.lag, dr: best.dr, gain: best.s / (base || 1) } : { lag: 0, dr: 0, gain: 1 };
+}
 export const barAt = (a, t) => Math.floor((t - a.firstDownbeat) / barLen(a) + 1e-6);
 
 const NOTE = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
@@ -275,20 +290,33 @@ export async function analyze(buf, progress = () => {}) {
     }
   }
 
-  // fase local: para cada compasso, quanto as batidas reais estão adiantadas/atrasadas em relação à grade (ms)
-  const ph = [];
+  // rastreador de batida: para cada compasso, quanto as batidas reais estão adiantadas/atrasadas em relação à grade (ms).
+  // Caminho suave (Viterbi): segue a música quando ela "anda" sem pular atrás de ruído.
+  const KP = 49, em = [];
   for (let j = 0; j < J; j++) {
-    const base = firstDownbeat + j * bl; let best = 0, bv = -1, v0 = 0;
-    for (let d = -24; d <= 24; d++) {
-      const off = d * 0.0025; let x = 0;
-      for (let k = 0; k < 16; k++) x += interp(phaseSig, (base + k * period + off) * FPS);
-      x *= 1 - Math.abs(d) * 0.004; // na dúvida, fica na grade
-      if (d === 0) v0 = x;
-      if (x > bv) { bv = x; best = off; }
-    }
-    ph.push(bv > v0 * 1.06 ? best * 1000 : 0);
+    const base = firstDownbeat + j * bl, row = new Float32Array(KP); let mx = 1e-9, sum = 0;
+    for (let k = 0; k < KP; k++) { const off = (k - 24) * 0.0025; let x = 0; for (let q = 0; q < 16; q++) x += interp(phaseSig, (base + q * period + off) * FPS); row[k] = x; sum += x; if (x > mx) mx = x; }
+    em.push({ row, mx, mean: sum / KP });
   }
-  for (let j = 0; j < J; j++) { const w = [ph[j - 1] ?? ph[j], ph[j], ph[j + 1] ?? ph[j]].sort((a, b) => a - b); ph[j] = Math.round(w[1]); }
+  const gm = pct(em.map(e => e.mx), 0.5) || 1;
+  let pv = new Float32Array(KP); const back = [];
+  for (let j = 0; j < J; j++) {
+    const cur = new Float32Array(KP), bk = new Int8Array(KP), w = Math.min(1, em[j].mx / gm);
+    for (let k = 0; k < KP; k++) {
+      let bestV = -1e9, bi = k;
+      for (let q = Math.max(0, k - 3); q <= Math.min(KP - 1, k + 3); q++) { const v = pv[q] - 0.06 * Math.abs(q - k); if (v > bestV) { bestV = v; bi = q; } }
+      cur[k] = bestV + w * em[j].row[k] / em[j].mx - 0.002 * Math.abs(k - 24); bk[k] = bi;
+    }
+    back.push(bk); pv = cur;
+  }
+  let kk = 0; for (let i = 1; i < KP; i++) if (pv[i] > pv[kk]) kk = i;
+  const ph = new Array(J), sharp = [];
+  for (let j = J - 1; j >= 0; j--) { ph[j] = (kk - 24) * 2.5; sharp.push(em[j].row[kk] / (em[j].mean || 1)); kk = back[j][kk]; }
+  // nitidez da grade: batida bem marcada dá > 2; abaixo de ~1,7 a grade não é confiável para sobrepor duas músicas
+  const gridQ = +(pct(sharp, 0.3) || 0).toFixed(2);
+  // envelope de ataques guardado (100 quadros/s): serve para o ajuste fino "de ouvido" na hora da mixagem
+  const onP = pct(Array.from(phaseSig).filter((_, i) => i % 3 === 0), 0.995) || 1, on = new Uint8Array(nF);
+  for (let i = 0; i < nF; i++) on[i] = Math.round(255 * clamp01(phaseSig[i] / onP));
   await tick();
   progress(0.8, 'identificando o tom');
   const key = detectKey(bands[3]);
@@ -336,8 +364,8 @@ export async function analyze(buf, progress = () => {}) {
 
   progress(1, 'pronto');
   return {
-    v: 4, duration: dur, startTime: +startTime.toFixed(2), endTime: +endTime.toFixed(2), steady, beatConf: +beatConf.toFixed(2), bpm: +bpm.toFixed(3), t0, firstDownbeat, bars: J, phraseOffset,
-    E: En, L: Ln, H: Hn, ph,
+    v: 5, duration: dur, startTime: +startTime.toFixed(2), endTime: +endTime.toFixed(2), steady, beatConf: +beatConf.toFixed(2), bpm: +bpm.toFixed(3), t0, firstDownbeat, bars: J, phraseOffset,
+    E: En, L: Ln, H: Hn, ph, gridQ, on,
     mixInBar, introEndBar, introHasBeat, introBeatBars, mixOutBar, outroMixable, outBars, endBeatBar,
     drops, breakdowns,
     keyPc: key.pc, minor: key.minor, keyConf: +key.conf.toFixed(2), keyName: cam.name, camelot: cam.code, camelotNum: cam.num,

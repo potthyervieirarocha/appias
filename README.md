@@ -104,3 +104,12 @@ No painel, deixe a voz em **Voz gravada (crente raiz)**. Frases que você mesmo 
 - **Falas**: a música baixa para 14% enquanto a voz fala (ajustável no painel Diversão).
 
 As músicas são reanalisadas uma vez na primeira abertura depois desta atualização.
+
+## Mixagem de nível profissional
+
+- **Rastreador de batida**: segue a batida real compasso a compasso (caminho suave), em vez de confiar numa grade fixa. Cada faixa ganha uma nota de nitidez da grade; com grade pouco nítida o DJ não sobrepõe duas músicas, troca com corte/efeito.
+- **Ajuste fino "de ouvido"**: antes de cada sobreposição, compara os ataques reais das duas faixas e corrige posição e velocidade para as batidas ficarem coladas até o fim.
+- **Ponte de andamento**: com até 9% de diferença de BPM, a que sai desliza um pouco em direção à próxima e as duas se encontram no meio.
+- **Mais transições**: Backspin (áudio realmente ao contrário) e Chamada (a próxima dá três toques antes de entrar).
+- **Locutor nas viradas** (painel Diversão: Nunca / Às vezes / Sempre): uma fala gravada termina exatamente quando a próxima música entra.
+- No modo festa, a escolha da próxima música nunca desce para a metade mais calma da biblioteca.

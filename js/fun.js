@@ -102,6 +102,23 @@ export class Fun {
     let v = list(); if (!v.length) { await new Promise(r => { speechSynthesis.onvoiceschanged = r; setTimeout(r, 800); }); v = list(); }
     return v;
   }
+  // frases que têm gravação (para o locutor automático)
+  async recorded() { this.idx ||= await fetch('voz/index.json').then(r => r.ok ? r.json() : []).catch(() => []); return this.idx; }
+  async load(id) {
+    let buf = this.cache.get(id);
+    if (!buf) { buf = await this.e.ctx.decodeAudioData(await (await fetch(`voz/${id}.mp3`)).arrayBuffer()); this.cache.set(id, buf); }
+    return buf;
+  }
+  // fala gravada que termina exatamente em `end` (relógio do áudio); a música baixa e volta na hora da entrada
+  sayUntil(buf, end) {
+    const e = this.e, c = e.ctx, start = end - buf.duration - 0.12;
+    if (start < c.currentTime + 0.15) return null;
+    const s = c.createBufferSource(), g = c.createGain(); s.buffer = buf; g.gain.value = 1.5; s.connect(g).connect(this.out());
+    const d = e.duck.gain; d.cancelScheduledValues(start - 0.3);
+    d.setTargetAtTime(Math.max(this.duck, 0.22), start - 0.25, 0.08); d.setTargetAtTime(1, end - 0.1, 0.03);
+    s.start(start);
+    return { stop: () => { try { s.stop(); } catch { } d.cancelScheduledValues(c.currentTime); d.setTargetAtTime(1, c.currentTime, 0.1); } };
+  }
   async say(text) {
     const [, pitch, rate] = VOICE_STYLES[this.style], e = this.e, c = e.ctx;
     // voz gravada (pasta voz/): fala de gente, com emoção. Só usa a voz sintética para frases sem gravação.

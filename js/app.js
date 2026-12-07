@@ -6,7 +6,7 @@ import { planTransition, TRANSITIONS } from './planner.js';
 import { readTags } from './id3.js';
 import { drawDeck, drawOverview } from './wave.js';
 import * as online from './online.js';
-import { Fun, SFX, PHRASES, VOICE_STYLES } from './fun.js';
+import { Fun, SFX, PHRASES, VOICE_STYLES, phraseId } from './fun.js';
 
 {
 const $ = s => document.querySelector(s);
@@ -15,7 +15,7 @@ const fmt = s => { if (!isFinite(s)) return '—'; s = Math.max(0, s); return `$
 const hash = str => { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return 't' + (h >>> 0).toString(36); };
 
 const engine = new Engine();
-const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true, auto: true, maxPlay: 0, arc: true, party: true, duck: 14 }, recent: [], setN: 0, startBar: 0, myPhrases: [], midi: {}, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
+const S = { tracks: [], blobs: new Map(), taste: new Taste(), settings: { intensity: 1, returnTempo: true, volume: 0.9, discover: true, auto: true, maxPlay: 0, arc: true, party: true, duck: 14, autoVoice: 1 }, recent: [], setN: 0, startBar: 0, myPhrases: [], midi: {}, forced: null, nextInfo: null, skipFlag: false, lastTrans: null, log: [], queue: [], busy: false, exclude: [] };
 window.__dj = { S, engine };
 
 const ok = t => t.status === 'ok' && t.analysis;
@@ -226,7 +226,9 @@ const ARC = [[0.45, 'aquecendo'], [0.6, 'subindo'], [0.75, 'subindo'], [0.88, 'q
 function targetEnergy() {
   if (!S.settings.arc) return null;
   const es = ready().map(t => t.analysis.energy).sort((a, b) => a - b);
-  return es.length < 5 ? null : es[Math.min(es.length - 1, Math.floor(ARC[(S.setN + 1) % 8][0] * es.length))];
+  // modo festa: a curva continua, mas nunca desce da metade de cima da biblioteca
+  const q = S.settings.party ? Math.max(0.62, ARC[(S.setN + 1) % 8][0]) : ARC[(S.setN + 1) % 8][0];
+  return es.length < 5 ? null : es[Math.min(es.length - 1, Math.floor(q * es.length))];
 }
 function maybeRepick() { if (engine.A?.src && !engine.trans && !S.forced) prepareNext(); }
 
@@ -291,7 +293,29 @@ function onDislike() {
 }
 
 engine.on('trackstart', ({ track }) => log(`No ar: ${track.title}`));
-engine.on('committed', tr => { renderPlan(); log(`${TRANSITIONS[tr.type] || tr.type} agendado no tempo 1`); });
+engine.on('committed', tr => {
+  renderPlan(); log(`${TRANSITIONS[tr.type] || tr.type} agendado no tempo 1` + (tr.plan.fine ? ` · ajuste fino da batida ${tr.plan.fine.ms > 0 ? '+' : ''}${tr.plan.fine.ms} ms` : '') + (tr.plan.bridge ? ' · ponte de andamento' : ''));
+  autoVoice(tr);
+});
+// locutor automático: uma fala gravada termina exatamente quando a próxima música explode
+let voiceJob = null, voiceN = 0;
+async function autoVoice(tr) {
+  const mode = S.settings.autoVoice | 0;
+  if (!fun) fun = Object.assign(new Fun(engine, online.isLocal()), { duck: S.settings.duck / 100 });
+  if (!mode || tr.plan.quick || tr.type === 'fade') return;
+  if (mode === 1 && (voiceN++ % 3) !== 1) return;
+  try {
+    if (!fun) return; const ids = new Set(await fun.recorded());
+    const pool = PHRASES.Geral.filter(t => ids.has(phraseId(t)) && !S.saidLately?.includes(t));
+    if (!pool.length) return;
+    const text = pool[Math.floor(Math.random() * pool.length)], buf = await fun.load(phraseId(text));
+    if (engine.trans !== tr) return;
+    const end = tr.plan.bars ? tr.end : tr.T;
+    voiceJob = fun.sayUntil(buf, end - 0.05);
+    if (voiceJob) { S.saidLately = [...(S.saidLately || []), text].slice(-20); log(`Locutor: "${text}"`); }
+  } catch (e) { console.warn(e); }
+}
+engine.on('cancelled', () => { if (voiceJob) { voiceJob.stop(); voiceJob = null; } });
 engine.on('transitionstart', tr => log(`Mixando: ${TRANSITIONS[tr.type] || tr.type}`));
 engine.on('fx', f => log(`Efeito: ${f.label}`));
 engine.on('trackchange', ({ prev, prevPos, track, type }) => {
@@ -682,6 +706,7 @@ $('#funAdd').onclick = () => { const v = $('#funNew').value.trim(); if (!v) retu
 $('#funNew').onkeydown = e => { if (e.key === 'Enter') $('#funAdd').click(); };
 $('#funVoice').onchange = e => { if (fun) fun.voice = e.target.value; };
 $('#funStyle').onchange = e => { if (fun) fun.style = e.target.value; };
+$('#funAuto').onchange = e => { S.settings.autoVoice = +e.target.value; saveSettings(); };
 $('#funDuck').oninput = e => { S.settings.duck = +e.target.value; $('#funDuckV').textContent = S.settings.duck + '%'; if (fun) fun.duck = S.settings.duck / 100; saveSettings(); };
 $('#funEcho').onchange = e => { if (fun) fun.echo = e.target.checked; };
 
@@ -695,11 +720,11 @@ $('#funEcho').onchange = e => { if (fun) fun.echo = e.target.checked; };
     $('#modeNote').textContent = 'Modo local ativo: YouTube Music, Spotify e SoundCloud liberados. Curtir uma música do YouTube Music puxa a rádio dela como próximas candidatas.';
   }
   const [tracks, taste, settings] = await Promise.all([store.getTracks(), store.getKV('taste'), store.getKV('settings')]);
-  S.tracks = (tracks || []).map(t => (t.status === 'ok' && t.analysis?.v === 4) ? t : { ...t, status: 'queued', analysis: undefined });
+  S.tracks = (tracks || []).map(t => (t.status === 'ok' && t.analysis?.v === 5) ? t : { ...t, status: 'queued', analysis: undefined });
   S.taste = new Taste(taste);
   Object.assign(S.settings, settings || {});
   S.myPhrases = await store.getKV('phrases') || []; S.midi = await store.getKV('midi') || {};
-  $('#arc').checked = S.settings.arc; $('#party').checked = !!S.settings.party; $('#funDuck').value = S.settings.duck; $('#funDuckV').textContent = S.settings.duck + '%'; applyAuto(); renderStyles(); renderFun();
+  $('#arc').checked = S.settings.arc; $('#party').checked = !!S.settings.party; $('#funAuto').value = String(S.settings.autoVoice | 0); $('#funDuck').value = S.settings.duck; $('#funDuckV').textContent = S.settings.duck + '%'; applyAuto(); renderStyles(); renderFun();
   $('#vol').value = S.settings.volume; $('#retTempo').checked = S.settings.returnTempo; $('#disc').checked = S.settings.discover; $('#refs').value = S.taste.s.refs || '';
   renderSeg(); renderLib(); renderTaste(); renderPlan(); setStatus();
   S.queue.push(...S.tracks.filter(t => t.status === 'queued'));

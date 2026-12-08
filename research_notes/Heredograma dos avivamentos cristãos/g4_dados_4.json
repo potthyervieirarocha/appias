@@ -1,0 +1,429 @@
+{
+  "grupo": "g4",
+  "pessoas": [
+    {
+      "id": "brainerd",
+      "nome": "David Brainerd",
+      "anos": "1718–1747",
+      "ano_ref": 1745,
+      "local": "Connecticut (Haddam, Yale); Nova York e Massachusetts (Kaunaumeek); Pensilvânia e Nova Jersey (Forks of Delaware, Crossweeksung)",
+      "tradicao": "Presbiterianismo New Side (Grande Despertamento)",
+      "papel": "destaque",
+      "avivamento": "Despertamento entre os lenapes de Crossweeksung (1745–1746)",
+      "resumo": "Missionário entre povos indígenas da Nova Inglaterra e das colônias centrais, morto de tuberculose aos 29 anos. Seu diário de oração, jejum e entrega, publicado por Jonathan Edwards, tornou-se o livro de cabeceira de gerações de missionários, de William Carey a Henry Martyn.",
+      "principal": {
+        "id": "stoddard",
+        "nome": "Solomon Stoddard (A Guide to Christ)",
+        "como": "Em 1739, sob forte convicção de pecado, Brainerd leu A Guide to Christ, de Stoddard. No relato da conversão que deixou, diz que o livro descrevia exatamente o que se passava em seu coração e o ajudou na convicção, mas que de início se revoltou contra o autor porque ele não lhe indicava nada que pudesse fazer para chegar a Cristo; esse desespero de si mesmo precedeu a experiência de 12 de julho de 1739.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Jonathan Edwards, An Account of the Life of the Late Reverend Mr. David Brainerd (1749), relato de 1739 (Project Gutenberg: https://gutenberg.org/files/65066/old/65066-h/65066-h.htm)."
+      },
+      "outras": [
+        {
+          "id": "edwards",
+          "nome": "Jonathan Edwards",
+          "como": "Conheceram-se em New Haven em 1743, quando Brainerd tentava reconciliar-se com Yale; Edwards o defendeu, recebeu-o em casa nos últimos meses de vida (1747), onde sua filha Jerusha o cuidou, e editou seu diário. A afinidade espiritual era profunda, mas o contato foi tardio: Edwards moldou mais a imagem póstuma de Brainerd do que sua formação.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Edwards, Life of Brainerd (1749); Norman Pettit, introdução a The Life of David Brainerd (Works of Jonathan Edwards, v. 7, Yale, 1985)."
+        },
+        {
+          "id": "gilbert-tennent",
+          "nome": "Gilbert Tennent (e o despertamento em Yale)",
+          "como": "Brainerd era estudante em Yale quando Whitefield (1740) e Gilbert Tennent (março de 1741) pregaram em New Haven e o colégio foi tomado pelo avivamento; ele se tornou um “nova luz” ardoroso, e foi esse zelo que levou à sua expulsão em 1742. A influência do ambiente é certa; a de Tennent em particular é provável.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Edwards, Life of Brainerd (1749); John A. Grigg, The Lives of David Brainerd (2009)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Haddam, Connecticut, em 20 de abril de 1718. Perdeu o pai aos nove anos e a mãe aos catorze, e cresceu com uma religiosidade sombria e escrupulosa. Em 1738 foi morar com o pastor de Haddam para se preparar para a faculdade; ali leu a Bíblia inteira repetidas vezes e entrou numa longa crise de convicção, resolvida na experiência de julho de 1739. Em setembro entrou em Yale.",
+          "Em Yale viveu o despertamento de 1740–41 e tornou-se um “nova luz” ardoroso. No início de 1742 foi expulso, depois de dizer que um tutor não tinha “mais graça do que esta cadeira” e de frequentar uma reunião separatista. Estudou com o pastor Jedediah Mills, foi licenciado em 1742 e, em novembro, contratado pela Sociedade Escocesa para a Propagação do Conhecimento Cristão como missionário entre os indígenas. Trabalhou em Kaunaumeek (1743–44) e, ordenado pelo presbitério de Nova York em junho de 1744, nas Forks of Delaware, com viagens ao rio Susquehanna.",
+          "Em 1745, em Crossweeksung, Nova Jersey, sua pregação entre os lenapes produziu o despertamento que buscara por anos: dezenas de batismos, uma igreja, escola e lavoura comum, transferidas em 1746 para Cranbury. Seu intérprete, Moses Tinda Tatamy, foi um dos convertidos. Já tuberculoso, deixou a missão no fim de 1746 e foi para Northampton, onde morreu em casa de Jonathan Edwards em 9 de outubro de 1747, aos 29 anos. O irmão John Brainerd continuou a missão."
+        ],
+        "encontro": "Domingo, 12 de julho de 1739, ao entardecer, caminhando sozinho num bosque perto de Haddam, depois de meses de luta e de desespero de salvar-se por si mesmo. Ele escreveu que, ali, “uma glória indizível pareceu abrir-se à vista e à apreensão” da sua alma, esclarecendo que não se tratava de brilho exterior, mas de uma nova percepção interior de Deus, de sua excelência e beleza, que o fez desejar que Deus fosse exaltado acima de tudo; a salvação por Cristo lhe pareceu então tão sábia que se admirou de não ter abandonado antes os próprios esforços. Seis anos depois, em Crossweeksung, viveu a experiência do poder do Espírito sobre uma assembleia inteira.",
+        "tracos": [
+          "Entrega total e indiferença ao conforto pessoal",
+          "Sensibilidade intensa, com tendência à melancolia",
+          "Severidade consigo mesmo e, na juventude, com os outros",
+          "Perseverança em anos sem frutos visíveis"
+        ],
+        "padroes": [
+          "Retirava-se para os bosques para orar sozinho, às vezes por horas",
+          "Separava dias inteiros para jejum e oração, sobretudo antes de decisões e viagens",
+          "Registrava no diário quase diariamente seu estado espiritual, inclusive o desânimo",
+          "Pregava por meio de intérprete e catequizava os convertidos em pequenos grupos"
+        ],
+        "habilidades": [
+          "Pregação simples e afetuosa centrada na compaixão de Cristo",
+          "Catequese de convertidos de outra cultura",
+          "Resistência física e viagens a cavalo por regiões sem estradas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Jejum e oração",
+            "detalhe": "O diário registra repetidamente dias separados “em jejum e oração”, em particular, pela própria santificação, pela missão e pela conversão dos indígenas."
+          },
+          {
+            "nome": "Oração solitária",
+            "detalhe": "Orava em lugares retirados nos bosques; foi num deles que viveu a experiência de 12 de julho de 1739, e a prática continuou nas missões."
+          },
+          {
+            "nome": "Diário espiritual",
+            "detalhe": "Manteve diário de 1739 até a morte, com autoexame minucioso; antes de morrer pediu que parte dele fosse destruída, mas Edwards publicou o restante."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Na preparação para Yale leu a Bíblia inteira mais de uma vez em pouco tempo; nas missões pregava expondo passagens dos Evangelhos sobre a compaixão de Cristo."
+          }
+        ],
+        "frase": {
+          "texto": "O poder de Deus pareceu descer sobre a assembleia “como um vento forte e impetuoso”.",
+          "fonte": "Diário de David Brainerd, 8 de agosto de 1745, em Mirabilia Dei inter Indicos (1746), tradução"
+        },
+        "sombras": "Sofreu longos períodos de melancolia e autodepreciação, que ele próprio registrou e lamentou. Na juventude foi censurador e áspero, o que lhe custou a expulsão de Yale. Ascetismo e esforço excessivo agravaram a tuberculose. Sua missão, como as da época, misturava evangelização com a imposição de modos europeus de vida. Edwards editou o diário com critério próprio, e historiadores como Pettit e Grigg mostram que a imagem do “santo” Brainerd é em parte construção editorial.",
+        "legado": "A Vida de Brainerd, editada por Edwards (1749), e a edição resumida de John Wesley (1768) inspiraram William Carey, Henry Martyn, Thomas Coke, Robert Murray M’Cheyne e muitos missionários dos séculos XIX e XX. O irmão John Brainerd continuou a missão entre os lenapes."
+      },
+      "tags": [
+        "jejum",
+        "solitude",
+        "diario",
+        "intercessao",
+        "missoes",
+        "sofrimento",
+        "oracao-prolongada"
+      ],
+      "fontes": [
+        {
+          "titulo": "Jonathan Edwards, The Life of Rev. David Brainerd, Chiefly Extracted from His Diary (Project Gutenberg)",
+          "url": "https://gutenberg.org/files/65066/old/65066-h/65066-h.htm"
+        },
+        {
+          "titulo": "David Brainerd, Mirabilia Dei inter Indicos (1746)"
+        },
+        {
+          "titulo": "John A. Grigg, The Lives of David Brainerd: The Making of an American Evangelical Icon (2009)"
+        }
+      ]
+    },
+    {
+      "id": "fletcher",
+      "nome": "John Fletcher (Jean Guillaume de la Fléchère)",
+      "anos": "1729–1785",
+      "ano_ref": 1770,
+      "local": "Suíça (Nyon, Genebra); Inglaterra (Madeley, Shropshire)",
+      "tradicao": "Metodismo (clérigo anglicano)",
+      "papel": "destaque",
+      "avivamento": "Avivamento Evangélico Britânico",
+      "resumo": "Suíço naturalizado inglês, vigário de Madeley e o principal teólogo do metodismo wesleyano depois de Wesley, que o queria como sucessor. Sua vida de oração tornou-se proverbial e sua linguagem do “batismo do Espírito Santo” passou ao movimento de santidade.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley",
+        "como": "Depois de conhecer os metodistas em Londres, Fletcher entrou nas sociedades de Wesley, recorreu a ele como guia, ajudou-o no púlpito desde o dia da ordenação (1757) e defendeu sua teologia nos Checks to Antinomianism. Wesley o tinha por filho espiritual e sucessor e escreveu sua biografia.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "John Wesley, A Short Account of the Life and Death of the Rev. John Fletcher (1786); Luke Tyerman, Wesley’s Designated Successor (1882): https://gutenberg.org/files/66910/66910-h/66910-h.htm"
+      },
+      "outras": [
+        {
+          "id": "charles-wesley",
+          "nome": "Charles Wesley",
+          "como": "Amigo íntimo e correspondente desde os anos 1750; Fletcher lhe abria a alma em cartas e o consultava nas decisões, como a aceitação de Madeley. Charles representava para ele o lado mais sacramental e eclesiástico do metodismo.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Tyerman, Wesley’s Designated Successor (1882)."
+        },
+        {
+          "id": null,
+          "nome": "Selina Hastings, condessa de Huntingdon",
+          "como": "Patrona evangélica que o fez presidente do seu colégio de Trevecca (1768–1771) e o aproximou de Whitefield e dos metodistas calvinistas, até a ruptura na controvérsia de 1771.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Frederic W. Macdonald, Fletcher of Madeley (1885): https://gutenberg.org/files/38950/38950-h/38950-h.htm"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Nyon, na Suíça, em 12 de setembro de 1729, como Jean Guillaume de la Fléchère, de família de militares. Estudou em Genebra e pensou na carreira das armas, mas, frustradas as tentativas de servir em exércitos estrangeiros, foi para a Inglaterra por volta de 1750, aprendeu inglês e em 1752 tornou-se preceptor dos filhos de Thomas Hill, em Tern Hall, Shropshire.",
+          "Nas viagens da família a Londres conheceu os metodistas. Segundo o relato conservado por Wesley e Benson, uma senhora pobre lhe falou de Cristo com tal fervor que ele perdeu a carruagem, e o patrão comentou que o jovem acabaria metodista. Depois de meses de luta e profunda convicção de pecado, alcançou a paz da fé no início de 1755. Ordenado em março de 1757, no mesmo dia foi ajudar Wesley na capela de West Street. Em 1760 aceitou a paróquia de Madeley, região de minas e fundições, onde ficou até morrer.",
+          "Em Madeley pregava, visitava os mineiros e abriu escolas e reuniões de sociedade. De 1768 a 1771 presidiu o colégio de Trevecca, da condessa de Huntingdon, mas saiu dele na controvérsia calvinista de 1771, quando defendeu Wesley nos Checks to Antinomianism (1771–1775), sua obra principal. Tuberculoso, passou 1777–1781 em convalescença, em parte na Suíça. Em 1781 casou-se com Mary Bosanquet, que dirigia uma comunidade cristã em Yorkshire e se tornou sua parceira de ministério. Wesley o queria como sucessor, mas Fletcher morreu antes dele, em Madeley, em 14 de agosto de 1785."
+        ],
+        "encontro": "Depois de conhecer os metodistas, entrou numa longa crise: sentia-se perdido e incapaz de mudar o próprio coração, multiplicou jejuns e orações e, no início de 1755, depois de uma noite de luta em oração, recebeu a certeza do perdão em Cristo, segundo o relato autobiográfico conservado por Wesley e Benson. A busca da plenitude do Espírito tornou-se depois o centro de sua teologia: mais que Wesley, Fletcher usou a linguagem do “batismo do Espírito Santo” para a entrada na perfeição cristã e falou de uma dispensação do Espírito que completa as do Pai e do Filho.",
+        "tracos": [
+          "Humildade e mansidão reconhecidas até pelos adversários",
+          "Fervor místico em oração",
+          "Disposição de servir sem buscar posição",
+          "Firmeza polêmica temperada por cortesia"
+        ],
+        "padroes": [
+          "Visitava casa por casa os mineiros e operários da paróquia",
+          "Recusou paróquias mais rendosas para ficar em Madeley",
+          "Escrevia longas cartas de direção espiritual"
+        ],
+        "habilidades": [
+          "Polêmica teológica cortês (Checks to Antinomianism)",
+          "Pregação em inglês e francês",
+          "Direção espiritual e ensino (Trevecca)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração prolongada e vigílias",
+            "detalhe": "Segundo Wesley e o biógrafo Joseph Benson, passava noites inteiras em oração; a tradição de Madeley acrescenta que as paredes do seu quarto ficaram marcadas pelo hálito de suas orações (relato tradicional, não verificável)."
+          },
+          {
+            "nome": "Jejum e austeridade",
+            "detalhe": "No tempo da conversão jejuava com rigor; depois manteve uma dieta muito simples, que os amigos julgaram excessiva para sua saúde."
+          },
+          {
+            "nome": "Estudo noturno",
+            "detalhe": "Lia teologia, filosofia e os Pais da Igreja, muitas vezes à noite e dormindo pouco."
+          }
+        ],
+        "sombras": "Ascetismo e pouco sono, segundo os próprios amigos, agravaram a tuberculose. Nos Checks, apesar da cortesia, alimentou uma polêmica que dividiu os evangélicos ingleses entre wesleyanos e calvinistas. Sua leitura do batismo do Espírito como segunda bênção é vista por historiadores como sistematização da experiência que Wesley mantinha mais aberta.",
+        "legado": "Mary Bosanquet Fletcher, que continuou o ministério em Madeley; Joseph Benson e os pregadores metodistas que leram os Checks; o movimento de santidade do século XIX (Phoebe Palmer e outros adotaram sua linguagem do batismo do Espírito) e, por meio dele, o pentecostalismo."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "santidade",
+        "busca-espirito",
+        "jejum",
+        "servico-pobres",
+        "estudo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Frederic W. Macdonald, Fletcher of Madeley (1885), Project Gutenberg",
+          "url": "https://gutenberg.org/files/38950/38950-h/38950-h.htm"
+        },
+        {
+          "titulo": "Luke Tyerman, Wesley’s Designated Successor (1882), Project Gutenberg",
+          "url": "https://gutenberg.org/files/66910/66910-h/66910-h.htm"
+        },
+        {
+          "titulo": "John Wesley, A Short Account of the Life and Death of the Rev. John Fletcher (1786)"
+        }
+      ]
+    },
+    {
+      "id": "asbury",
+      "nome": "Francis Asbury",
+      "anos": "1745–1816",
+      "ano_ref": 1784,
+      "local": "Inglaterra (Handsworth, Staffordshire); Estados Unidos",
+      "tradicao": "Metodismo (Igreja Metodista Episcopal)",
+      "papel": "destaque",
+      "avivamento": "Expansão do metodismo na América (1771–1816)",
+      "resumo": "Pregador leigo inglês enviado por Wesley às colônias em 1771, que ficou durante a Revolução e se tornou o primeiro bispo metodista dos Estados Unidos. Com o sistema de pregadores itinerantes a cavalo, fez do metodismo a maior denominação do país.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley",
+        "como": "Asbury foi formado inteiramente dentro do sistema de Wesley: convertido nas sociedades metodistas, pregador local, admitido por Wesley como itinerante e enviado por ele à América (1771). Lia e aplicava as obras, regras e o modelo de itinerância de Wesley, embora tenha divergido dele sobre o título de bispo.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Francis Asbury, Journal and Letters (Wesley Center Online: https://wesley.nnu.edu/other-theologians/francis-asbury/); John Wigger, American Saint (2009)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Elizabeth Asbury (mãe)",
+          "como": "Depois da morte da filha pequena, aprofundou a busca religiosa, passou horas em leitura e oração e encaminhou o filho às reuniões metodistas de West Bromwich e Wednesbury.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Christian History Institute, “The unexpected leader”: https://christianhistoryinstitute.org/magazine/article/the-unexpected-leader; https://en.wikipedia.org/wiki/Francis_Asbury"
+        },
+        {
+          "id": null,
+          "nome": "A sociedade metodista de Wednesbury e West Bromwich",
+          "como": "Segundo o próprio diário, ele participou de uma classe em Bromwich Heath e de uma banda em Wednesbury, com outros rapazes que oravam juntos; ali viveu a conversão e começou a exortar.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Asbury, Journal, relato autobiográfico inicial; https://en.wikipedia.org/wiki/Francis_Asbury"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 20 de agosto de 1745 em Hamstead, paróquia de Handsworth, perto de Birmingham, filho de um jardineiro. Deixou cedo a escola, por causa de um mestre brutal, e foi aprendiz de um artesão metalúrgico. A mãe o levou às reuniões metodistas; adolescente, converteu-se, entrou numa classe e numa banda e, por volta dos 17 anos, tornou-se pregador local. Em 1767 foi admitido como pregador itinerante de Wesley.",
+          "Na conferência de Bristol de 1771 ofereceu-se para a América e desembarcou em Filadélfia em 27 de outubro. Insistiu em que os pregadores circulassem em vez de se fixar nas cidades. Na Revolução, quando os demais pregadores ingleses voltaram para casa, ficou, recusou o juramento exigido e passou um período escondido em Delaware.",
+          "Na Conferência de Natal de Baltimore (dezembro de 1784), recusou ser apenas nomeado por Wesley e foi eleito pelos pregadores superintendente, com Thomas Coke; logo passou a usar o título de bispo. Por mais de quarenta anos viajou sem casa nem família, cruzando os Apalaches dezenas de vezes, presidindo conferências, nomeando pregadores e apoiando, depois de 1800, as reuniões campais. Quando morreu, em 31 de março de 1816, em Spotsylvania, Virgínia, o metodismo americano passara de cerca de mil para mais de 200 mil membros."
+        ],
+        "encontro": "Não há uma data única. No relato autobiográfico do diário, conta que a busca começou por volta dos 13 anos, sob a influência da mãe e de um pregador piedoso, e que nas reuniões metodistas de Wednesbury e West Bromwich encontrou uma religião de oração e alegria que o atraiu. Por volta dos 15 anos, depois de intensa busca de certeza, alcançou a paz do perdão; mais tarde falou também de ter buscado e experimentado a santificação. A partir daí passou a reunir pessoas para orar e exortar, primeiro na casa dos pais.",
+        "tracos": [
+          "Autodisciplina e austeridade extremas",
+          "Senso de autoridade e firmeza administrativa",
+          "Solidão assumida: nunca se casou para não abandonar a itinerância",
+          "Tendência à melancolia, registrada no diário"
+        ],
+        "padroes": [
+          "Viajava continuamente a cavalo, pregando quase todos os dias",
+          "Nomeava e transferia pessoalmente os pregadores a cada conferência",
+          "Hospedava-se nas casas dos fiéis e orava com as famílias",
+          "Registrava as viagens e o estado da alma num diário mantido por 45 anos"
+        ],
+        "habilidades": [
+          "Administração de uma rede continental de circuitos e conferências",
+          "Discernimento e formação de pregadores jovens",
+          "Pregação simples para colonos da fronteira"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Levantar cedo para orar",
+            "detalhe": "Segundo o diário e seus biógrafos, levantava-se em regra às 4 ou 5 horas para orar e ler antes de partir a cavalo."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Seguia a regra metodista de jejum às sextas-feiras, que o diário menciona com frequência."
+          },
+          {
+            "nome": "Leitura bíblica",
+            "detalhe": "Lia as Escrituras diariamente, inclusive estudando o grego e o hebraico de forma autodidata, e lia livros durante as viagens."
+          },
+          {
+            "nome": "Diário",
+            "detalhe": "Manteve de 1771 a 1815 um diário de viagens e de autoexame, publicado como seu Journal."
+          }
+        ],
+        "sombras": "Governou de modo centralizado: o uso do título de bispo foi duramente repreendido por Wesley em carta de 1788, e a recusa em limitar seu poder de nomeação levou ao cisma de James O’Kelly (1792). As regras metodistas contra a escravidão, aprovadas em 1784, foram suspensas em poucos meses por pressão do Sul, e Asbury, embora lamentasse, aceitou a acomodação; a discriminação contra membros negros levou Richard Allen, ordenado diácono por ele, a fundar a Igreja Metodista Episcopal Africana (1816). Sua vida errante custou-lhe a saúde.",
+        "legado": "A Igreja Metodista Episcopal e o sistema de pregadores de circuito; pregadores formados ou ordenados por ele, como William McKendree, Peter Cartwright e Richard Allen; Harry Hosier, pregador negro que o acompanhou em viagens; o metodismo como força religiosa dominante dos Estados Unidos no século XIX."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "madrugada",
+        "jejum",
+        "diario",
+        "simplicidade",
+        "mentoria",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “Francis Asbury”",
+          "url": "https://www.britannica.com/biography/Francis-Asbury"
+        },
+        {
+          "titulo": "Francis Asbury, Journal and Letters (Wesley Center Online)",
+          "url": "https://wesley.nnu.edu/other-theologians/francis-asbury/"
+        },
+        {
+          "titulo": "Christian History Institute, “The unexpected leader”",
+          "url": "https://christianhistoryinstitute.org/magazine/article/the-unexpected-leader"
+        },
+        {
+          "titulo": "John Wigger, American Saint: Francis Asbury and the Methodists (2009)"
+        }
+      ]
+    },
+    {
+      "id": "carey",
+      "nome": "William Carey",
+      "anos": "1761–1834",
+      "ano_ref": 1792,
+      "local": "Inglaterra (Northamptonshire, Leicester); Índia (Bengala, Serampore)",
+      "tradicao": "Batista particular (calvinista evangélico)",
+      "papel": "destaque",
+      "avivamento": "Movimento missionário moderno (Sociedade Missionária Batista, 1792)",
+      "resumo": "Sapateiro autodidata que escreveu a Enquiry (1792), ajudou a fundar a Sociedade Missionária Batista e passou 41 anos na Índia sem voltar à Inglaterra, traduzindo a Bíblia e fundando o colégio de Serampore. É chamado de pai das missões protestantes modernas.",
+      "principal": {
+        "id": "brainerd",
+        "nome": "David Brainerd",
+        "como": "Ao lado de John Eliot e do apóstolo Paulo, Brainerd foi o modelo de vida missionária que Carey leu e admirou desde a Inglaterra: a biografia editada por Edwards uniu, para ele, oração, renúncia e missão entre povos não alcançados. O acordo dos missionários de Serampore (1805), que Carey assinou, propõe Brainerd como exemplo de oração pelos perdidos.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "New World Encyclopedia, “William Carey”: https://www.newworldencyclopedia.org/entry/William_Carey; George Smith, The Life of William Carey (1885): https://gutenberg.org/files/2056/2056-h/2056-h.htm"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Andrew Fuller",
+          "como": "Pastor em Kettering, amigo e parceiro: seu livro The Gospel Worthy of All Acceptation (1785) libertou os batistas do hipercalvinismo que impedia o apelo aos não convertidos, e ele dirigiu a Sociedade Missionária Batista até 1815, sustentando Carey da Inglaterra (a imagem de quem “segura a corda” vem da tradição sobre a fundação).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Carey Center, sobre a Enquiry e a reunião de Kettering: https://www.wmcarey.edu/carey/enquiry/enquiry.html; Michael Haykin, artigo sobre Sutcliff e o chamado à oração: https://gospelstudies.org.uk/biblicalstudies/pdf/ref-rev/01-3/1-3_haykin.pdf"
+        },
+        {
+          "id": "edwards",
+          "nome": "Jonathan Edwards (An Humble Attempt)",
+          "como": "Em 1784 o livro de Edwards em favor do concerto de oração chegou da Escócia a John Ryland, que o passou a Sutcliff e Fuller; daí nasceu o chamado à oração mensal pela propagação do evangelho (junho de 1784), no qual Carey se formou e que desaguou na fundação da Sociedade Missionária Batista (1792). A teologia de Fuller, que moldou Carey, também é edwardsiana.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Evangelical Times, “A cloud of witnesses: John Sutcliff”: https://www.evangelical-times.org/a-cloud-of-witnesses/; Haykin (artigo citado)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Paulerspury, Northamptonshire, em 17 de agosto de 1761, filho de um tecelão que se tornou mestre-escola. Em 1777 tornou-se aprendiz de sapateiro em Hackleton; o colega de oficina John Warr, dissidente, levou-o à fé evangélica (1779). Batizado por John Ryland Jr. no rio Nene em 1783, estudou sozinho latim, grego, hebraico, francês e holandês enquanto consertava sapatos, foi pastor batista em Moulton e Leicester e leu com paixão os relatos das viagens do capitão Cook.",
+          "Formado no chamado à oração de 1784, publicou em maio de 1792 An Enquiry into the Obligations of Christians to Use Means for the Conversion of the Heathens, que examina o mundo país por país e cita as missões morávias como exemplo. No fim daquele mês pregou em Nottingham sobre Isaías 54.2–3, sermão resumido na fórmula “espere grandes coisas, tente grandes coisas”, e em 2 de outubro de 1792 a Sociedade Missionária Batista foi fundada em Kettering.",
+          "Em 1793 embarcou para Bengala com a família e John Thomas. Anos de penúria, a morte de um filho e a doença mental da esposa, Dorothy, marcaram o começo; trabalhou como gerente de uma fábrica de anil. Em 1800 estabeleceu-se em Serampore, colônia dinamarquesa, com Joshua Marshman e William Ward. Ali traduziram e imprimiram a Bíblia inteira ou partes dela em dezenas de línguas, fundaram escolas e o Colégio de Serampore (1818); Carey ensinou bengali e sânscrito no Colégio de Fort William, estudou botânica e lutou pela proibição da queima de viúvas (sati), alcançada em 1829. Morreu em Serampore em 9 de junho de 1834."
+        ],
+        "encontro": "Segundo seu próprio relato, era um rapaz orgulhoso e frequentador da igreja anglicana quando as conversas com John Warr o puseram em crise; um episódio de desonestidade em que foi apanhado o humilhou. Em 10 de fevereiro de 1779, dia de jejum nacional, foi com Warr a uma reunião de oração de dissidentes e ouviu um sermão sobre Hebreus 13.13 (“saiamos, pois, a ele, fora do arraial”), que o levou a deixar a igreja estabelecida e a seguir a Cristo entre os dissidentes. A experiência posterior foi menos de êxtase que de convicção perseverante: a certeza de que a Grande Comissão continuava valendo e de que Deus ouve a oração por missões.",
+        "tracos": [
+          "Persistência obstinada (“sou capaz de perseverar”, dizia de si)",
+          "Humildade e modéstia sobre os próprios feitos",
+          "Curiosidade intelectual ampla (línguas, botânica, geografia)",
+          "Coragem para propor o que a maioria julgava impossível"
+        ],
+        "padroes": [
+          "Estudava enquanto trabalhava (livros sobre a bancada de sapateiro)",
+          "Reunia os colegas em oração mensal pela conversão do mundo",
+          "Trabalhava em equipe e vivia em comunidade de bens com os colegas de Serampore",
+          "Traduzia continuamente, revisando versões anteriores"
+        ],
+        "habilidades": [
+          "Aprendizado de línguas e tradução bíblica",
+          "Escrita persuasiva e uso de dados (a Enquiry)",
+          "Botânica e agricultura (Sociedade Agrícola e Hortícola da Índia, 1820)",
+          "Ensino universitário"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração pelas missões",
+            "detalhe": "Participava desde 1784 das reuniões mensais de oração “pela difusão do evangelho”, propostas por Sutcliff a partir de Edwards, e manteve a prática em Serampore."
+          },
+          {
+            "nome": "Leitura bíblica nas línguas originais",
+            "detalhe": "Segundo uma carta de 1806 citada por seus biógrafos, começava o dia cedo lendo um capítulo da Bíblia hebraica e orando em particular, antes do culto doméstico em bengali."
+          },
+          {
+            "nome": "Vida comunitária",
+            "detalhe": "Em Serampore as famílias missionárias tinham mesa e fundos comuns, reuniões semanais e um acordo escrito (1805) de exame e encorajamento mútuo."
+          },
+          {
+            "nome": "Jardim como lugar de oração",
+            "detalhe": "Cultivava em Serampore um grande jardim botânico, onde, segundo os biógrafos, costumava orar e meditar nas primeiras horas do dia."
+          }
+        ],
+        "sombras": "Levou a esposa, Dorothy, para a Índia contra a vontade dela; ela adoeceu mentalmente depois da morte de um filho e viveu anos em crise, e os filhos cresceram com pouca disciplina paterna. Parte das traduções, feitas às pressas, precisou de revisão profunda. Nos anos 1820 os missionários de Serampore romperam com a direção da Sociedade em Londres, num conflito de propriedade e autoridade. Sua missão dependeu da tolerância colonial dinamarquesa e britânica.",
+        "legado": "A Sociedade Missionária Batista e o impulso que gerou a Sociedade Missionária de Londres (1795), a Sociedade Missionária da Igreja (1799) e outras; Joshua Marshman e William Ward; Adoniram Judson, que passou por Serampore em 1812; o Colégio de Serampore; a ideia de que a Grande Comissão obriga cada geração de cristãos."
+      },
+      "tags": [
+        "missoes",
+        "intercessao",
+        "estudo",
+        "comunidade",
+        "escritura",
+        "sofrimento",
+        "simplicidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “William Carey”",
+          "url": "https://www.britannica.com/biography/William-Carey"
+        },
+        {
+          "titulo": "George Smith, The Life of William Carey, Shoemaker & Missionary (1885), Project Gutenberg",
+          "url": "https://gutenberg.org/files/2056/2056-h/2056-h.htm"
+        },
+        {
+          "titulo": "William Carey, An Enquiry into the Obligations of Christians (1792), William Carey University",
+          "url": "https://www.wmcarey.edu/carey/enquiry/enquiry.html"
+        },
+        {
+          "titulo": "Timothy George, Faithful Witness: The Life and Mission of William Carey (1991)"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 4 (Brainerd, Fletcher, Asbury, Carey). MUDANÇAS: (1) brainerd: principal trocado de edwards (V) para stoddard, por leitura e documentado: no próprio relato da conversão (1739), Brainerd conta que A Guide to Christ, de Stoddard, o acompanhou na convicção que precedeu a experiência de 12 de julho de 1739. Edwards o conheceu só em 1743 e o hospedou em 1747; ficou como primeira outra referência (pessoal, documentada), pois moldou mais a imagem póstuma do que a formação. [gilbert-tennent] mantido como segunda, provável (despertamento de Yale em 1740–41); Jonathan Dickinson, patrono na Sociedade Escocesa, não entrou. (2) fletcher: mantido john-wesley (documentada); acrescentei como outras [charles-wesley] e a condessa de Huntingdon, ambas documentadas (o roteiro não trazia nenhuma). (3) asbury: mantido john-wesley; [whitefield] RETIRADO das outras, porque a busca não encontrou registro de que Asbury tenha ouvido Whitefield ou lido seus sermões; no lugar entraram a mãe, Elizabeth Asbury, e a classe e banda metodistas de Bromwich Heath e Wednesbury (do próprio diário). (4) carey: mantido brainerd como principal, mas como leitura PROVÁVEL (Brainerd e Eliot eram seus heróis declarados segundo os biógrafos; o peso relativo diante de Fuller é julgamento meu); outras = Andrew Fuller (null, documentada) e [edwards] via An Humble Attempt e o chamado à oração de 1784 (documentada). Os morávios (via [zinzendorf]) aparecem no texto, citados na Enquiry, mas não entre as duas outras. Não acrescentei Andrew Fuller como pessoa do heredograma."
+}

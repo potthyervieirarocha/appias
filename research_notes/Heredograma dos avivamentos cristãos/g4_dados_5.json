@@ -1,0 +1,117 @@
+{
+  "grupo": "g4",
+  "pessoas": [
+    {
+      "id": "hauge",
+      "nome": "Hans Nielsen Hauge",
+      "anos": "1771–1824",
+      "ano_ref": 1797,
+      "local": "Noruega (Tune, Østfold; Bergen; Christiania)",
+      "tradicao": "Luteranismo pietista leigo (Igreja da Dinamarca-Noruega)",
+      "papel": "destaque",
+      "avivamento": "Despertamento haugeano na Noruega (1796–1804)",
+      "resumo": "Filho de camponeses do sudeste da Noruega que, depois de uma experiência de Deus no campo em 5 de abril de 1796, percorreu o país a pé pregando como leigo, escrevendo livros e criando empresas. Preso por anos por violar a lei que proibia reuniões religiosas sem pastor, renovou a Igreja Luterana norueguesa a partir dos leigos.",
+      "principal": {
+        "id": "arndt",
+        "nome": "Johann Arndt",
+        "como": "Os livros devocionais de Arndt, lidos em casa, deram a Hauge o contraste entre a fé morta e o “verdadeiro cristianismo” vivido no coração e na conduta, eixo de sua pregação contra a religião formal e a mundanidade. A Store norske leksikon põe Arndt entre seus modelos, e historiadores como Joar Haga e Gilje situam sua piedade na linha de Arndt e do pietismo inicial.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Store norske leksikon, “Hans Nielsen Hauge”: https://snl.no/Hans_Nielsen_Hauge; Joar Haga, Norsk Tidsskrift for Misjonsvitenskap (2021): https://journals.mf.no/ntm/article/download/5422/4429/4263"
+      },
+      "outras": [
+        {
+          "id": "lutero",
+          "nome": "Martinho Lutero",
+          "como": "A postila de igreja de Lutero era lida no lar, e Hauge claramente aprendeu com ela; citava Lutero para mostrar que não trazia doutrina nova, mas a fé luterana vivida.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Hejselbjerg Paulsen, sobre o cristianismo da infância de Hauge, Kirkehistoriske Samlinger: https://tidsskrift.dk/kirkehistoriskesamlinger/article/download/161090/202766/357664"
+        },
+        {
+          "id": null,
+          "nome": "Erik Pontoppidan",
+          "como": "A explicação do catecismo de Pontoppidan (Sandhed til Gudfrygtighed, 1737), base da instrução para a confirmação na Dinamarca-Noruega, foi o primeiro fundamento de sua compreensão da fé, antes dos livros de Lutero, Arndt e outros.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Hejselbjerg Paulsen, Kirkehistoriske Samlinger (artigo citado); Store norske leksikon: https://snl.no/Hans_Nielsen_Hauge"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 3 de abril de 1771 na fazenda Hauge, paróquia de Tune, em Østfold, filho de camponeses piedosos. Cresceu com o catecismo explicado de Pontoppidan, a postila de Lutero e livros de Arndt, e aprendeu de cor muitos hinos. Jovem sério e inquieto quanto à salvação, trabalhou na fazenda e em pequenos ofícios e negócios.",
+          "Depois da experiência de 5 de abril de 1796, escreveu seu primeiro livro, uma reflexão sobre a loucura do mundo, e foi a Christiania para imprimi-lo. A partir de 1797 percorreu grande parte da Noruega, a pé e de esqui, pregando em fazendas, publicando dezenas de escritos e reunindo os despertados em grupos de leigos, homens e mulheres. Para dar sustento aos “amigos” e mostrar que a fé se vive no trabalho, montou ou incentivou moinhos, uma fábrica de papel, oficinas e comércio, sobretudo a partir de Bergen, onde viveu de 1801 a 1804.",
+          "As reuniões sem pastor violavam a Lei dos Conventículos de 1741, e suas críticas ao clero irritavam as autoridades. Preso várias vezes, foi detido em 1804 e passou cerca de sete anos na prisão em Christiania, em condições que arruinaram sua saúde; em 1809, durante o bloqueio da guerra, foi liberado temporariamente para organizar a produção de sal no litoral. O processo só terminou em 1814, com multa. Casou-se duas vezes, viveu os últimos anos na fazenda de Bredtvet, perto de Christiania, e morreu em 29 de março de 1824."
+        ],
+        "encontro": "5 de abril de 1796, arando o campo da fazenda do pai e cantando, para sua edificação, o hino “Jesus, din søde forening at smage” (“Jesus, desejo provar tua doce comunhão”), de origem alemã (atribuído a J. L. C. Allendorf; tradução dinamarquesa de Peder Hygom). Durante a segunda estrofe, segundo o relato que ele próprio deixou, sua mente foi elevada a Deus de tal modo que não sabia o que se passava consigo nem conseguia descrevê-lo; sentiu-se transformado, com um amor ardente a Deus e ao próximo e o desejo de que outros participassem da mesma graça. Entendeu a experiência como chamado imediato a confessar Cristo e a chamar o povo ao arrependimento, e começou a fazê-lo nos dias seguintes.",
+        "tracos": [
+          "Seriedade e senso de responsabilidade desde a infância",
+          "Coragem diante de autoridades civis e eclesiásticas",
+          "Pragmatismo econômico unido a ascetismo pessoal",
+          "Paciência no sofrimento da prisão"
+        ],
+        "padroes": [
+          "Viajava a pé por longas distâncias, segundo a tradição tricotando enquanto caminhava",
+          "Pregava em casas e celeiros a quem quisesse ouvir e deixava grupos organizados",
+          "Escrevia e imprimia livros e cartas para os grupos",
+          "Criava trabalho e empresas para os seguidores"
+        ],
+        "habilidades": [
+          "Pregação leiga popular",
+          "Organização de uma rede nacional de grupos",
+          "Empreendedorismo (moinhos, papel, sal, comércio)",
+          "Escrita devocional e epistolar"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escritura e leitura devocional",
+            "detalhe": "Desde a infância lia a Bíblia, Lutero, Arndt e o catecismo de Pontoppidan, e recomendava esses livros aos grupos."
+          },
+          {
+            "nome": "Hinos",
+            "detalhe": "Aprendia hinos de cor e os cantava no trabalho; em 1799 publicou um hinário para os grupos, com cerca de metade dos hinos de Hans Adolph Brorson."
+          },
+          {
+            "nome": "Reuniões de leigos",
+            "detalhe": "Reuniões nas casas para oração, leitura, canto e exortação mútua, mantidas apesar da proibição legal."
+          },
+          {
+            "nome": "Trabalho como vocação",
+            "detalhe": "Unia oração e trabalho manual: diligência, honestidade e ajuda mútua no trabalho eram, para ele, frutos necessários da fé."
+          }
+        ],
+        "sombras": "Pregava com dureza contra o clero e contra os prazeres “mundanos”, e o movimento herdou uma marca ascética e legalista de separação do mundo. Seus negócios misturavam fé e empresa, e adversários o acusaram de enriquecer à custa dos seguidores; segundo os biógrafos, a condenação final se limitou à violação da Lei dos Conventículos e a ofensas a autoridades. Os anos de prisão o deixaram doente e mais cauteloso, e no fim da vida aconselhou os seguidores a permanecer na Igreja oficial.",
+        "legado": "Leigos haugeanos ocuparam cargos públicos e entraram no parlamento norueguês no século XIX; a Lei dos Conventículos foi revogada em 1842; o movimento alimentou as missões internas e externas norueguesas (Sociedade Missionária Norueguesa, 1842) e, entre os emigrantes, sínodos luteranos haugeanos nos Estados Unidos, como o de Elling Eielsen."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "escritura",
+        "leitura-devocional",
+        "sofrimento",
+        "comunidade",
+        "adoracao",
+        "obediencia"
+      ],
+      "fontes": [
+        {
+          "titulo": "Store norske leksikon, “Hans Nielsen Hauge”",
+          "url": "https://snl.no/Hans_Nielsen_Hauge"
+        },
+        {
+          "titulo": "Britannica, “Hans Nielsen Hauge”",
+          "url": "https://www.britannica.com/biography/Hans-Nielsen-Hauge"
+        },
+        {
+          "titulo": "Hejselbjerg Paulsen, sobre o cristianismo da infância de Hauge, Kirkehistoriske Samlinger",
+          "url": "https://tidsskrift.dk/kirkehistoriskesamlinger/article/download/161090/202766/357664"
+        },
+        {
+          "titulo": "Hymn for the Day, sobre “Jesus, I long for your blessed communion” e o episódio de 5 de abril de 1796",
+          "url": "https://www.hymnfortheday.com/post/hymn-20-jesus-i-long-for-your-blessed-communion"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 5 (Hauge), última pessoa do roteiro g4; a parte tem só uma pessoa porque o grupo soma 17. MUDANÇAS: hauge: mantido arndt como principal, por leitura, agora PROVÁVEL (a Store norske leksikon e historiadores como Haga e Gilje situam Hauge na linha de Arndt; não encontrei declaração dele próprio). Outras: [lutero] (a postila de igreja de Lutero, lida em casa, documentada por Hejselbjerg Paulsen) e Erik Pontoppidan (null; explicação do catecismo, base de sua formação, documentada). A data de 5 de abril de 1796 e o hino “Jesus, din søde forening at smage” estão confirmados; a autoria do hino varia nas fontes (Allendorf ou Arnold no original alemão; tradução de Peder Hygom)."
+}

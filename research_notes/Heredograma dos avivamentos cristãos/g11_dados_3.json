@@ -1,0 +1,352 @@
+{
+  "grupo": "g11",
+  "pessoas": [
+    {
+      "id": "harold-williams",
+      "nome": "Harold Williams",
+      "anos": "1913–2002",
+      "ano_ref": 1953,
+      "local": "Estados Unidos; Brasil (São João da Boa Vista e São Paulo)",
+      "tradicao": "Pentecostal (Igreja do Evangelho Quadrangular)",
+      "papel": "ponte",
+      "avivamento": "Cruzada Nacional de Evangelização (1953–1955)",
+      "resumo": "Missionário da Igreja do Evangelho Quadrangular que, com Raymond Boatright, lançou em 1953 as campanhas de cura em tendas que abriram a 'segunda onda' do pentecostalismo brasileiro.",
+      "principal": {
+        "id": "aimee",
+        "nome": "Aimee Semple McPherson",
+        "como": "Williams foi missionário da denominação fundada por Aimee e reproduziu no Brasil o modelo quadrangular de evangelismo de massa com oração pelos enfermos.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Religioning (Substack), 'Tracing a Key Moment in Global Pentecostalism' (https://religioning.substack.com/p/tracing-a-key-moment-in-global-pentecostalism); Foursquare, 'Miracle Stories: A Revival in Brazil (Part 3)' (https://resources.foursquare.org/miracle_stories_revival_in_brazil_part_3/). Não verifiquei se estudou no LIFE Bible College."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Raymond Boatright",
+          "como": "Parceiro de Williams nas campanhas: em 1952 ambos foram convidados a pregar em reuniões de avivamento em São Paulo e passaram 1953 e 1954 percorrendo o país com tendas lotadas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Religioning (Substack), 'Tracing a Key Moment in Global Pentecostalism' (https://religioning.substack.com/p/tracing-a-key-moment-in-global-pentecostalism)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Harold Williams, missionário norte-americano da Igreja do Evangelho Quadrangular, organizou a denominação no Brasil a partir de São João da Boa Vista (SP), no começo dos anos 1950. Em 1952 foi convidado, com Raymond Boatright, a pregar em reuniões de avivamento em São Paulo; o êxito levou os dois a passar 1953 e 1954 viajando com grandes tendas de lona, em campanhas de cura divina abertas a fiéis de todas as igrejas, sob o nome de Cruzada Nacional de Evangelização. Dessas campanhas saíram evangelistas como Manoel de Mello e o modelo de cura em massa, rádio e tenda que marcou o pentecostalismo dos anos 1950–1960. Fontes em inglês descrevem Williams como ex-ator; fontes brasileiras atribuem esse passado a Boatright, divergência que não consegui resolver."
+        ],
+        "encontro": "Não encontrei relato da conversão ou do batismo no Espírito de Williams; as fontes só tratam do seu ministério no Brasil.",
+        "tracos": [
+          "Pragmatismo missionário: usou tendas e campanhas interdenominacionais",
+          "Ousadia na oração pública pelos enfermos"
+        ],
+        "padroes": [
+          "Campanhas itinerantes de cura em tendas, de cidade em cidade"
+        ],
+        "habilidades": [
+          "Organização de grandes campanhas e de uma nova denominação"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração pelos enfermos",
+            "detalhe": "Oração pública por cura como eixo das campanhas da Cruzada."
+          }
+        ],
+        "sombras": "As campanhas atraíram acusações de curandeirismo e críticas de igrejas pentecostais já estabelecidas; os números de curas e conversões vêm de relatos denominacionais.",
+        "legado": "Igreja do Evangelho Quadrangular no Brasil; abriu caminho para O Brasil para Cristo (Manoel de Mello) e para o pentecostalismo de cura da 'segunda onda'."
+      },
+      "tags": [
+        "cura-milagres",
+        "pregacao-itinerante",
+        "missoes"
+      ],
+      "fontes": [
+        {
+          "titulo": "Religioning, 'Tracing a Key Moment in Global Pentecostalism'",
+          "url": "https://religioning.substack.com/p/tracing-a-key-moment-in-global-pentecostalism"
+        },
+        {
+          "titulo": "Foursquare, 'Miracle Stories: A Revival in Brazil (Part 3)'",
+          "url": "https://resources.foursquare.org/miracle_stories_revival_in_brazil_part_3/"
+        }
+      ]
+    },
+    {
+      "id": "manoel-mello",
+      "nome": "Manoel de Mello",
+      "anos": "1929–1990",
+      "ano_ref": 1955,
+      "local": "Pernambuco (Água Preta); São Paulo",
+      "tradicao": "Pentecostal (O Brasil para Cristo); antes Assembleia de Deus e Cruzada Nacional de Evangelização",
+      "papel": "destaque",
+      "avivamento": "Cruzada Nacional de Evangelização e 'segunda onda' pentecostal (1953–1970)",
+      "resumo": "Migrante nordestino e pedreiro que se tornou o maior nome do pentecostalismo de rádio e de cura dos anos 1950 a 1970 e fundou a Igreja Evangélica Pentecostal O Brasil para Cristo, a primeira pentecostal brasileira a entrar no Conselho Mundial de Igrejas.",
+      "principal": {
+        "id": "harold-williams",
+        "nome": "Harold Williams",
+        "como": "Mello deixou a Assembleia de Deus em 1953 para se tornar evangelista da Cruzada Nacional de Evangelização, dirigida por Williams e Boatright, e ficou com ela até o fim de 1955; dali levou o modelo de campanha de cura em tenda que usou em O Brasil para Cristo.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Artigo em Relegens Thréskeia/UFPR sobre Manoel de Mello (https://revistas.ufpr.br/relegens/article/download/31083/19957/114117); Religioning (Substack), 'Tracing a Key Moment in Global Pentecostalism' (https://religioning.substack.com/p/tracing-a-key-moment-in-global-pentecostalism). Que Williams (e não Boatright) tenha sido a referência pessoal dominante não está documentado."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Raymond Boatright",
+          "como": "Pregador das tendas da Cruzada ao lado de Williams; o estilo de evangelismo de cura em tendas que Mello reproduziu vinha dessas campanhas.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Religioning (Substack), 'Tracing a Key Moment in Global Pentecostalism' (https://religioning.substack.com/p/tracing-a-key-moment-in-global-pentecostalism)."
+        },
+        {
+          "id": "vingren",
+          "nome": "Gunnar Vingren (Assembleia de Deus)",
+          "como": "Mello iniciou a vida pentecostal e o trabalho de evangelista na Assembleia de Deus em São Paulo, antes de se desligar em 1953.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Artigo em Relegens Thréskeia/UFPR sobre Manoel de Mello (https://revistas.ufpr.br/relegens/article/download/31083/19957/114117)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Manoel de Mello nasceu em 1929 em Água Preta, Pernambuco, numa família pobre, e migrou jovem para São Paulo, onde trabalhou como pedreiro. Na capital paulista integrou-se à Assembleia de Deus e atuou como evangelista.",
+          "Em 1953 desligou-se da Assembleia e aderiu à Cruzada Nacional de Evangelização, o movimento de campanhas de cura em tendas liderado pelos missionários quadrangulares Harold Williams e Raymond Boatright. No fim de 1955 deixou a Cruzada e, no início de 1956, fundou a Igreja Evangélica Pentecostal O Brasil para Cristo; o primeiro culto oficial ocorreu em 3 de março, na Vila Barreto, em São Paulo.",
+          "O programa A Voz do Brasil para Cristo fez dele o principal nome da radiofonia pentecostal dos anos 1950 a 1970. Suas concentrações em tendas, ginásios e estádios reuniam multidões e lhe valeram prisões e processos por curandeirismo. Mello levou a igreja ao Conselho Mundial de Igrejas (1969), defendeu publicamente o envolvimento social e político dos evangélicos e construiu na Pompeia, em São Paulo, um grande templo-sede. Sua igreja apoiou candidatos a cargos eletivos, um dos primeiros ensaios de voto pentecostal organizado no Brasil.",
+          "Morreu em 1990. A igreja que fundou perdeu fôlego depois dele, e a historiografia o deixou em relativo esquecimento, apesar de seu papel pioneiro."
+        ],
+        "encontro": "Não encontrei relato verificado de sua conversão nem do batismo no Espírito; as fontes acadêmicas apenas o situam na Assembleia de Deus de São Paulo antes de 1953. O momento decisivo documentado é a passagem para a Cruzada, em 1953, onde descobriu sua vocação de evangelista de cura em massa.",
+        "tracos": [
+          "Carisma popular de migrante nordestino que falava a linguagem do povo",
+          "Independência: rompeu com a Assembleia e depois com a Cruzada",
+          "Ousadia pública diante de autoridades e da polícia",
+          "Abertura ecumênica e social incomum entre pentecostais"
+        ],
+        "padroes": [
+          "Campanhas de cura em tendas, ginásios e estádios",
+          "Uso intensivo do rádio para pregar e convocar",
+          "Envolvimento em causas sociais e políticas"
+        ],
+        "habilidades": [
+          "Comunicação radiofônica",
+          "Mobilização de massas",
+          "Construção institucional (igreja e grande templo)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração pelos enfermos",
+            "detalhe": "Oração por cura em concentrações públicas, centro de seu ministério."
+          },
+          {
+            "nome": "Pregação diária pelo rádio",
+            "detalhe": "Programa A Voz do Brasil para Cristo, mantido por décadas."
+          },
+          {
+            "nome": "Evangelismo itinerante",
+            "detalhe": "Campanhas em tendas e estádios por São Paulo e outros estados."
+          }
+        ],
+        "sombras": "Foi preso e processado várias vezes por curandeirismo durante as campanhas; críticos dentro e fora do pentecostalismo viram nele personalismo e espetáculo. Sua aproximação com o Conselho Mundial de Igrejas e com a política dividiu os pentecostais. A obra do grande templo pesou nas finanças da igreja.",
+        "legado": "O Brasil para Cristo; o modelo de pentecostalismo de rádio e de cura que inspirou David Miranda e outros fundadores da 'segunda onda'; a entrada pioneira de pentecostais brasileiros no movimento ecumênico."
+      },
+      "tags": [
+        "cura-milagres",
+        "pregacao-itinerante",
+        "sofrimento",
+        "servico-pobres"
+      ],
+      "fontes": [
+        {
+          "titulo": "Artigo sobre Manoel de Mello, Relegens Thréskeia (UFPR)",
+          "url": "https://revistas.ufpr.br/relegens/article/download/31083/19957/114117"
+        },
+        {
+          "titulo": "Brazil for Christ Pentecostal Church (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Brazil_for_Christ_Pentecostal_Church"
+        },
+        {
+          "titulo": "Manoel de Mello: expoente na radiodifusão religiosa ao anonimato na historiografia brasileira",
+          "url": "https://sumarios.org/node/172121"
+        },
+        {
+          "titulo": "Paul Freston, 'Breve história do pentecostalismo brasileiro', em Nem anjos nem demônios (Vozes, 1994)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "david-miranda",
+      "nome": "David Martins Miranda",
+      "anos": "1936–2015",
+      "ano_ref": 1962,
+      "local": "Paraná (Reserva); São Paulo",
+      "tradicao": "Pentecostal (Igreja Pentecostal Deus é Amor)",
+      "papel": "destaque",
+      "avivamento": "'Segunda onda' pentecostal: rádio, cura e libertação (1962–1990)",
+      "resumo": "Lavrador e mecânico paranaense convertido em São Paulo em 1958 que, em 1962, fundou a Igreja Pentecostal Deus é Amor, marcada pelo rádio, pela oração de cura e libertação e por um código rígido de costumes entre os mais pobres.",
+      "principal": {
+        "id": "manoel-mello",
+        "nome": "Manoel de Mello",
+        "como": "Mello criou o modelo do 'pentecostalismo de rádio' com campanhas de cura em São Paulo, onde Miranda se converteu em 1958; a Deus é Amor seguiu o mesmo formato. Nenhuma fonte consultada documenta contato pessoal ou influência declarada.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Estudos acadêmicos que tratam ambos como 'pentecostais do rádio' (Sacrilegens/UFJF, https://periodicos.ufjf.br/index.php/sacrilegens/article/download/36138/153610-1-11-20220129); ligação de influência não documentada."
+      },
+      "outras": [
+        {
+          "id": "harold-williams",
+          "nome": "Harold Williams (Cruzada Nacional de Evangelização)",
+          "como": "As campanhas de cura em tendas da Cruzada (1953–1955) criaram o ambiente do pentecostalismo de cura paulistano em que Miranda se converteu e formou seu estilo.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Paul Freston (1994); Ricardo Mariano, Neopentecostais (1999). Ligação por contexto."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "David Martins Miranda nasceu em 1936 e foi criado em sítios e fazendas de Reserva, no interior do Paraná. Trabalhou como mecânico e escriturário na fábrica de papel da Klabin. Em 1958 mudou-se para São Paulo, onde se converteu ao pentecostalismo numa pequena igreja.",
+          "Em junho de 1962 afirmou ter recebido uma revelação e um chamado de Deus para fundar sua própria denominação; a Igreja Pentecostal Deus é Amor é datada de 3 de junho de 1962. Como Manoel de Mello, apostou no rádio: o programa A Voz da Libertação levou suas orações de cura e expulsão de demônios a todo o país e depois a outros países da América do Sul e da África.",
+          "A igreja cresceu entre os mais pobres, com cultos diários de libertação, testemunhos de cura e um regulamento interno rigoroso sobre roupas, cabelo, televisão e lazer. Em 2004 inaugurou em São Paulo o grande Templo da Glória de Deus, no Glicério. Miranda dirigiu a igreja de forma centralizada até a morte, em 2015. O público era sobretudo de migrantes pobres das periferias, gente cuja origem ele conhecia por experiência própria.",
+          "Depois de sua morte a liderança passou à família, e a igreja enfrentou disputas judiciais de sucessão e de patrimônio amplamente noticiadas."
+        ],
+        "encontro": "As fontes consultadas registram apenas a conversão em São Paulo em 1958 e a 'revelação' de junho de 1962, que ele apresentava como chamado direto de Deus para fundar a igreja. Não encontrei relato em primeira pessoa verificado.",
+        "tracos": [
+          "Autoridade centralizadora e carismática",
+          "Identificação com os pobres e migrantes de onde veio",
+          "Rigor moral e disciplinar",
+          "Confiança em revelações pessoais"
+        ],
+        "padroes": [
+          "Programas de rádio diários de oração e libertação",
+          "Cultos de libertação com expulsão de demônios em público",
+          "Regulamento de costumes aplicado com rigidez aos membros"
+        ],
+        "habilidades": [
+          "Comunicação radiofônica popular",
+          "Expansão de igreja por rede de rádio e templos",
+          "Administração centralizada de uma grande denominação"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração de cura e libertação",
+            "detalhe": "Cultos diários e programa A Voz da Libertação dedicados à oração por enfermos e à expulsão de demônios."
+          },
+          {
+            "nome": "Separação do mundo",
+            "detalhe": "Regulamento interno que proibia televisão e regulava vestuário e lazer, como forma de santidade."
+          },
+          {
+            "nome": "Jejum e vigílias",
+            "detalhe": "Práticas comuns na Deus é Amor como preparação para a libertação; não há dados verificados sobre a prática pessoal de Miranda."
+          }
+        ],
+        "sombras": "Estudiosos e ex-membros criticaram o legalismo do regulamento interno, o controle autoritário e a ênfase espetacular na libertação. Depois de sua morte, a imprensa noticiou disputas milionárias na família fundadora pelo comando e pelo patrimônio da igreja (Correio Braziliense, 2024) e acusações de negócios imobiliários com dízimos envolvendo um filho (The Intercept Brasil, 2023).",
+        "legado": "Igreja Pentecostal Deus é Amor, presente em dezenas de países; consolidou, com Manoel de Mello, o modelo de pentecostalismo de rádio, cura e libertação entre os pobres urbanos, que antecipou traços do neopentecostalismo."
+      },
+      "tags": [
+        "cura-milagres",
+        "santidade",
+        "jejum",
+        "madrugada",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "God is Love Pentecostal Church (Wikipedia, inglês)",
+          "url": "https://www.wikipedia.com/wiki/David_Martins_Miranda"
+        },
+        {
+          "titulo": "Igreja Pentecostal Deus é Amor: origens, características e expansão (dissertação, Univ. Metodista)",
+          "url": "https://bdtd.ibict.br/vufind/Record/METO_78b362b1803de87e3de034d867217c70"
+        },
+        {
+          "titulo": "Correio Braziliense, 'Deus é Amor: a disputa milionária que divide a família fundadora da igreja' (jun. 2024)",
+          "url": "https://www.correiobraziliense.com.br/mundo/2024/06/6884910-deus-e-amor-a-disputa-milionaria-que-divide-a-familia-fundadora-da-igreja.html"
+        }
+      ]
+    },
+    {
+      "id": "mcalister",
+      "nome": "Robert (Walter Robert) McAlister",
+      "anos": "1931–1993",
+      "ano_ref": 1960,
+      "local": "Canadá; Brasil (Rio de Janeiro)",
+      "tradicao": "Pentecostal (Igreja de Nova Vida); origem nas Assembleias Pentecostais do Canadá",
+      "papel": "destaque",
+      "avivamento": "Igreja de Nova Vida e as origens do neopentecostalismo (1960–1980)",
+      "resumo": "Missionário pentecostal canadense que, a partir de 1960, criou no Rio de Janeiro o programa A Voz da Nova Vida e a Igreja de Nova Vida, de onde saíram Edir Macedo e R. R. Soares; é visto como precursor do neopentecostalismo brasileiro.",
+      "principal": {
+        "id": "sumrall",
+        "nome": "Lester Sumrall",
+        "como": "O roteiro propunha ligação com Sumrall (ministério de libertação e missões na Ásia nos anos 1950); não encontrei nenhuma fonte que una os dois. Mantenho a ligação apenas como contexto: ambos do circuito pentecostal norte-americano de cura e libertação dos anos 1950.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Busca sem resultado de ligação direta; biografias de Sumrall (https://feedthehungry.org/lester-sumrall-biography) não mencionam McAlister."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Família McAlister e as Assembleias Pentecostais do Canadá (R. E. McAlister)",
+          "como": "McAlister vinha de família de pastores pentecostais canadenses ligada às Assembleias Pentecostais do Canadá, das quais R. E. McAlister foi cofundador; o grau exato de parentesco não foi conferido nesta pesquisa.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Diário do Centro do Mundo, 'O pai espiritual de Malafaia, Feliciano, Edir e Pastor Lucinho' (https://www.diariodocentrodomundo.com.br/o-pai-espiritual-de-malafia-feliciano-e-edir/), que o chama de missionário canadense; sobre R. E. McAlister, https://en.wikipedia.org/wiki/R._E._McAlister."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Walter Robert McAlister nasceu no Canadá em 1931, numa família pentecostal ligada às Assembleias Pentecostais do Canadá. Jovem, trabalhou como evangelista e missionário fora do país antes de se fixar no Brasil.",
+          "Em 1960 iniciou no Rio de Janeiro o programa radiofônico A Voz da Nova Vida e, pouco depois, comprou a Rádio Relógio, uma das primeiras emissoras evangélicas do país. Em torno do programa nasceu a Igreja de Nova Vida, com sede no Rio, que combinava oração de cura, libertação de demônios e uma pregação de prosperidade e vitória pessoal. Mais tarde apareceu na televisão como 'Bispo Roberto' e deu à igreja uma estrutura episcopal.",
+          "Nos anos 1960 e 1970 a Nova Vida formou ou abrigou jovens que fundariam as igrejas neopentecostais mais influentes do país: Edir Macedo e R. R. Soares, que dela saíram para criar a Igreja Universal do Reino de Deus (1977) e a Igreja Internacional da Graça de Deus (1980). Por isso o sociólogo Ricardo Mariano e outros o tratam como precursor do neopentecostalismo.",
+          "McAlister morreu em 1993. A igreja continuou dividida em ramos, um deles dirigido por seu filho, o bispo Walter McAlister. Seu nome é pouco lembrado fora dos estudos acadêmicos, apesar do peso que teve sobre a geração seguinte de líderes pentecostais."
+        ],
+        "encontro": "Não encontrei relato verificado de sua conversão ou do batismo no Espírito. Criado em família pentecostal canadense, sua vocação aparece nas fontes já como evangelista de cura e libertação.",
+        "tracos": [
+          "Espírito empreendedor em mídia",
+          "Ênfase na autoridade espiritual sobre demônios",
+          "Capacidade de atrair e formar jovens líderes"
+        ],
+        "padroes": [
+          "Rádio como núcleo do ministério, com igreja formada em torno do programa",
+          "Cultos de cura e libertação",
+          "Formação de obreiros jovens, depois fundadores de outras igrejas"
+        ],
+        "habilidades": [
+          "Comunicação por rádio e televisão",
+          "Gestão de emissora e de igreja",
+          "Ministério de libertação"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração de libertação",
+            "detalhe": "Cultos de expulsão de demônios e cura, característicos da Nova Vida desde os anos 1960."
+          },
+          {
+            "nome": "Pregação pelo rádio",
+            "detalhe": "Programa diário A Voz da Nova Vida a partir de 1960."
+          }
+        ],
+        "sombras": "A imprensa e estudiosos atribuem a ele a introdução no Brasil da teologia da prosperidade e de uma ênfase na batalha contra demônios associados às religiões afro-brasileiras, depois radicalizadas por discípulos como Edir Macedo. As fontes sobre sua vida anterior ao Brasil são escassas.",
+        "legado": "Igreja de Nova Vida; formou ou influenciou Edir Macedo, R. R. Soares e outros líderes da 'terceira onda' (neopentecostal) brasileira, segundo a tipologia de Freston."
+      },
+      "tags": [
+        "cura-milagres",
+        "missoes",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Diário do Centro do Mundo, 'O pai espiritual de Malafaia, Feliciano, Edir e Pastor Lucinho' (2015)",
+          "url": "https://www.diariodocentrodomundo.com.br/o-pai-espiritual-de-malafia-feliciano-e-edir/"
+        },
+        {
+          "titulo": "Ricardo Mariano, Neopentecostais: sociologia do novo pentecostalismo no Brasil (Loyola, 1999)",
+          "url": ""
+        },
+        {
+          "titulo": "Paul Freston, 'Breve história do pentecostalismo brasileiro' (1994)",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 3 de 4 (segunda onda pentecostal e Nova Vida). (1) Harold Williams: mantido como ponte, com Aimee como principal por tradição (missionário quadrangular), 'provável'. Só uma outra referência (Raymond Boatright, parceiro documentado). As fontes divergem sobre quem dos dois foi ex-ator. (2) Manoel de Mello: principal Williams mantido, 'provável' (Mello foi evangelista da Cruzada de 1953 a 1955, documentado); outras: Raymond Boatright (id null) e a Assembleia de Deus (via vingren, tradição). Não criei ponte para Boatright para não ultrapassar o limite de pessoas extras. (3) David Miranda: principal Manoel de Mello mantido, mas só como 'tradição' e 'inferida': as fontes o põem no mesmo tipo de pentecostalismo de rádio, sem contato pessoal; conversão em São Paulo em 1958 documentada, igreja de origem não identificada. Uma só outra referência (Cruzada/Williams, inferida). (4) McAlister: não encontrei nenhuma fonte ligando-o a Lester Sumrall; mantive sumrall como principal apenas para não deixar a pessoa solta, marcada 'inferida' e explicada. A referência mais provável é a própria família pentecostal canadense (Assembleias Pentecostais do Canadá, R. E. McAlister), registrada como outra (id null). Se o coordenador quiser, pode criar ponte 'R. E. McAlister' (Azusa 1906, cofundador das PAOC) e trocá-la por Sumrall depois de conferir o parentesco. O nome completo aparece como Walter Robert McAlister."
+}

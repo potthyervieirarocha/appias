@@ -1,0 +1,367 @@
+{
+  "grupo": "g5",
+  "pessoas": [
+    {
+      "id": "barton-stone",
+      "nome": "Barton W. Stone",
+      "anos": "1772–1844",
+      "ano_ref": 1801,
+      "local": "Carolina do Norte, Kentucky e Illinois, EUA",
+      "tradicao": "Presbiteriano; depois Movimento Cristão (Stone-Campbell)",
+      "papel": "destaque",
+      "avivamento": "Reunião campal de Cane Ridge (1801)",
+      "resumo": "Pastor presbiteriano que convocou a reunião de Cane Ridge em 1801, o ponto alto do Grande Avivamento do Oeste. Depois rompeu com os credos, adotou o nome “cristão” e, unido a Alexander Campbell em 1832, fundou o Movimento de Restauração (Discípulos de Cristo e Igrejas de Cristo).",
+      "principal": {
+        "id": "mcgready",
+        "nome": "James McGready",
+        "como": "Na academia de David Caldwell, em 1791, a pregação de McGready lançou Stone num longo período de convicção de pecado. Em 1801 foi ao condado de Logan ver o avivamento de McGready e voltou decidido a buscar o mesmo em suas igrejas, o que resultou em Cane Ridge.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "The Biography of Eld. Barton Warren Stone, Written by Himself (1847); D. Newell Williams, Barton Stone: A Spiritual Biography (2000)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William Hodge",
+          "como": "Pregador presbiteriano cujo sermão sobre o amor de Deus levou Stone, depois de meses de angústia, à fé; Stone estudou teologia com ele.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Autobiografia de Stone (1847)."
+        },
+        {
+          "id": null,
+          "nome": "David Caldwell",
+          "como": "Pastor e mestre da academia de Guilford, Carolina do Norte, onde Stone estudou e viveu o despertamento de 1790–1791.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Autobiografia de Stone (1847)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 24 de dezembro de 1772 perto de Port Tobacco, Maryland. Órfão de pai, cresceu no condado de Pittsylvania, Virgínia. Em 1790 entrou na academia de David Caldwell, na Carolina do Norte, para estudar direito, mas um despertamento entre os alunos e a pregação de James McGready o deixaram cerca de um ano em angústia, até que um sermão de William Hodge sobre o amor de Deus o levou à fé.",
+          "Estudou teologia com Hodge e foi licenciado pelo Presbitério de Orange em 1796, já com dúvidas sobre a formulação da Trindade e sobre a predestinação na Confissão de Westminster. Em 1798 foi ordenado pastor de Cane Ridge e Concord, no Kentucky, aceitando a Confissão “até onde a vejo conforme a Palavra de Deus”, segundo sua autobiografia. Na primavera de 1801 visitou o avivamento de Logan e, em agosto, recebeu em Cane Ridge a multidão que marcou a história do avivamento americano.",
+          "Em 1803, com Richard McNemar, Robert Marshall, John Dunlavy e John Thompson, deixou o Sínodo do Kentucky e formou o Presbitério de Springfield, dissolvido em 1804 pelo “Último Testamento do Presbitério de Springfield”: só a Bíblia, nenhum credo, o nome de “cristãos”. Perdeu colegas para os shakers e de volta aos presbiterianos. Adotou o batismo por imersão e, a partir de 1826, editou o Christian Messenger.",
+          "Em 1832 seus seguidores se uniram aos “reformadores” de Alexander Campbell em Lexington. Libertou os escravos que herdara e, em 1834, mudou-se para Jacksonville, Illinois, em parte por convicção antiescravagista. Morreu em Hannibal, Missouri, em 9 de novembro de 1844."
+        ],
+        "encontro": "Em 1791, depois de ouvir McGready pintar a condição do pecador, Stone passou meses tentando produzir em si a conversão que esperava sentir, até se convencer de que estava perdido. Num sermão de William Hodge sobre “Deus é amor”, entendeu que o amor de Deus o alcançava antes de qualquer mudança nele e se entregou em fé. Em 1801, no condado de Logan, viu pessoas caírem e se levantarem louvando, e voltou convencido de que era obra do Espírito.",
+        "tracos": [
+          "Independência de consciência diante de credos e instituições",
+          "Desejo sincero de unidade entre os cristãos",
+          "Humildade e mansidão pessoal, reconhecidas até por opositores",
+          "Coragem para arcar com perdas por convicção"
+        ],
+        "padroes": [
+          "Submetia toda doutrina ao teste da Bíblia, mesmo contra a própria tradição",
+          "Abria suas reuniões a pregadores de outras denominações",
+          "Escrevia e debatia por meio de seu periódico"
+        ],
+        "habilidades": [
+          "Pregação de avivamento e condução de reuniões campais",
+          "Redação polêmica e editorial",
+          "Articulação de alianças entre grupos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escritura como única regra",
+            "detalhe": "Releitura da Bíblia contra os credos, que o levou a rever Trindade, expiação e batismo; o princípio ficou escrito no Último Testamento de 1804."
+          },
+          {
+            "nome": "Reuniões campais",
+            "detalhe": "Comunhões de vários dias ao ar livre, com pregação contínua e oração pelos que caíam sob convicção."
+          },
+          {
+            "nome": "Escrita",
+            "detalhe": "Editou o Christian Messenger de 1826 até perto da morte."
+          }
+        ],
+        "sombras": "Suas posições sobre a Trindade e a expiação foram acusadas de arianismo e socinianismo pelos presbiterianos. Defendeu os “exercícios” de Cane Ridge como obra de Deus, embora visse depois o fanatismo de parte do movimento, que perdeu líderes para os shakers. A união com Campbell foi tensa, com divergências sobre o nome do movimento e sobre o papel do Espírito na conversão.",
+        "legado": "Cofundador do Movimento de Restauração, origem dos Discípulos de Cristo, das Igrejas de Cristo e das Igrejas Cristãs independentes. Cane Ridge virou símbolo da reunião campal americana. Maria Woodworth-Etter converteu-se numa igreja desse movimento."
+      },
+      "tags": ["escritura", "pregacao-itinerante", "comunidade", "estudo", "arrependimento"],
+      "fontes": [
+        { "titulo": "The Biography of Eld. Barton Warren Stone, Written by Himself (ed. John Rogers, 1847)", "url": null },
+        { "titulo": "D. Newell Williams, Barton Stone: A Spiritual Biography (2000)", "url": null },
+        { "titulo": "Paul K. Conkin, Cane Ridge: America's Pentecost (1990)", "url": null }
+      ]
+    },
+    {
+      "id": "cartwright",
+      "nome": "Peter Cartwright",
+      "anos": "1785–1872",
+      "ano_ref": 1812,
+      "local": "Kentucky, Tennessee, Ohio, Indiana e Illinois, EUA",
+      "tradicao": "Igreja Metodista Episcopal",
+      "papel": "destaque",
+      "avivamento": "Grande Avivamento do Oeste e reuniões campais metodistas",
+      "resumo": "O mais célebre pregador de circuito metodista da fronteira americana: convertido no Grande Avivamento de 1801, pregou por quase 70 anos a cavalo, em reuniões campais e cabanas, e deixou na Autobiografia (1856) o retrato clássico do metodismo do Oeste.",
+      "principal": {
+        "id": "asbury",
+        "nome": "Francis Asbury",
+        "como": "Asbury, bispo e criador do sistema de pregadores itinerantes nos EUA, ordenou Cartwright diácono em 1806. O modelo de Asbury (celibato prático dos primeiros anos, pobreza, circuito sem descanso, disciplina metodista) moldou a vida de Cartwright; a ligação pessoal é documentada, o peso de “maior referência” é avaliação dos historiadores.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Autobiography of Peter Cartwright (1856)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William McKendree",
+          "como": "Presbítero presidente e depois bispo; orientou os estudos do jovem pregador e o ordenou presbítero em 1808. Cartwright o trata com veneração na Autobiografia.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Autobiography of Peter Cartwright (1856)."
+        },
+        {
+          "id": null,
+          "nome": "A mãe (metodista)",
+          "como": "Metodista piedosa, orou por ele durante a juventude desregrada e o acompanhou nas semanas de convicção que levaram à conversão.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Autobiography of Peter Cartwright (1856)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1º de setembro de 1785 no condado de Amherst, Virgínia, e cresceu no condado de Logan, Kentucky, região de fronteira conhecida pela violência. Na adolescência gostava de corridas de cavalo, cartas e bailes; a mãe, metodista, orava por ele.",
+          "Converteu-se em 1801, em plena onda do Grande Avivamento, depois de semanas de convicção. Uniu-se aos metodistas, recebeu licença de exortador em 1802 e logo entrou para o ministério itinerante. Percorreu circuitos no Kentucky, Tennessee, Ohio e Indiana; foi ordenado diácono por Asbury (1806) e presbítero por McKendree (1808). Casou-se em 1808 com Frances Gaines. Na Autobiografia descreve noites ao relento, rios cheios atravessados a nado, salários mínimos e reuniões campais em que desordeiros armados tentavam dispersar o culto.",
+          "Contrário à escravidão, mudou-se em 1824 para o condado de Sangamon, Illinois, onde serviu por cerca de 50 anos como presbítero presidente de distritos. Foi deputado estadual em 1828 e 1832 e perdeu para Abraham Lincoln a eleição para o Congresso em 1846. Na divisão metodista de 1844 permaneceu na Igreja Metodista Episcopal (do Norte), crítico da escravidão, e apoiou a criação de escolas metodistas em Illinois.",
+          "Publicou a Autobiography (1856) e Fifty Years as a Presiding Elder (1871). Morreu perto de Pleasant Plains, Illinois, em 25 de setembro de 1872."
+        ],
+        "encontro": "Na primavera de 1801, depois de voltar de um baile, foi tomado por convicção de pecado; passou semanas orando, com a mãe ao lado, até que numa reunião sacramental do avivamento sentiu o perdão e a alegria da salvação, segundo seu próprio relato na Autobiografia. Daí em diante tratou a conversão consciente e a santificação metodista como o centro de sua pregação.",
+        "tracos": [
+          "Resistência física e coragem diante da violência da fronteira",
+          "Humor rude e língua afiada",
+          "Lealdade total ao metodismo",
+          "Combatividade em debates e em público"
+        ],
+        "padroes": [
+          "Pregava quase diariamente em circuitos de semanas a cavalo",
+          "Enfrentava pessoalmente desordeiros que perturbavam reuniões campais",
+          "Desafiava em público pregadores de outras denominações"
+        ],
+        "habilidades": [
+          "Pregação popular e improvisada para plateias rurais",
+          "Organização de reuniões campais e de distritos",
+          "Narrativa autobiográfica viva"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Itinerância",
+            "detalhe": "Circuitos que exigiam semanas a cavalo, com pregação diária em cabanas, tribunais e clareiras, segundo o sistema de Asbury."
+          },
+          {
+            "nome": "Leitura orientada",
+            "detalhe": "Seguiu, por orientação de McKendree, um plano de leitura para suprir a falta de escola, lendo nas pausas das viagens."
+          },
+          {
+            "nome": "Reuniões de classe e campais",
+            "detalhe": "Organizava classes metodistas nas comunidades e participava de reuniões campais ao longo de toda a vida."
+          }
+        ],
+        "sombras": "Polemista sectário, atacou batistas, presbiterianos, campbellitas, shakers e mórmons; desprezava o clero formado em seminários. Na campanha de 1846 insinuou que Lincoln era descrente, o que levou Lincoln a publicar um panfleto sobre sua fé. Suas histórias de brigas e de fenômenos como os “jerks” misturam fato e exagero de contador de causos.",
+        "legado": "Símbolo do pregador de circuito, ajudou a fazer do metodismo a maior denominação do Oeste americano no séc. XIX. A Autobiografia é fonte primária indispensável sobre o Grande Avivamento e as reuniões campais."
+      },
+      "tags": ["pregacao-itinerante", "sofrimento", "simplicidade", "comunidade", "arrependimento"],
+      "fontes": [
+        { "titulo": "Autobiography of Peter Cartwright, the Backwoods Preacher (ed. W. P. Strickland, 1856)", "url": null },
+        { "titulo": "Peter Cartwright, Fifty Years as a Presiding Elder (1871)", "url": null },
+        { "titulo": "Robert Bray, Peter Cartwright, Legendary Frontier Preacher (2005)", "url": null }
+      ]
+    },
+    {
+      "id": "finney",
+      "nome": "Charles G. Finney",
+      "anos": "1792–1875",
+      "ano_ref": 1830,
+      "local": "Nova York e Ohio (Oberlin), EUA; Grã-Bretanha",
+      "tradicao": "Presbiteriano e depois congregacional (Nova Escola, perfeccionismo de Oberlin)",
+      "papel": "destaque",
+      "avivamento": "Avivamentos do oeste de Nova York (1825–1827) e de Rochester (1830–1831)",
+      "resumo": "Advogado convertido em 1821 que se tornou o maior evangelista do Segundo Grande Despertamento. Com as “novas medidas” e as Lectures on Revivals of Religion (1835), ensinou que o avivamento pode ser buscado por meios, e fez de Oberlin um centro de santidade e de abolicionismo.",
+      "principal": {
+        "id": "edwards",
+        "nome": "Jonathan Edwards",
+        "como": "Finney leu Edwards e menciona o avivamento do tempo dele como referência nas Lectures on Revivals; historiadores como Allen Guelzo e Charles Hambrick-Stowe veem continuidade entre Finney e a Nova Divindade edwardsiana. Mas Finney dizia que ao começar a pregar não tinha lido quase nada além da Bíblia, rompeu com Edwards sobre a vontade humana e negou que o avivamento fosse um milagre. Fica como principal porque nenhum mestre humano o formou de fato: a dívida é real, mas parcial e crítica.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Finney, Lectures on Revivals of Religion (1835); Christian History 20, “The Making of a Revivalist”: https://christianhistoryinstitute.org/magazine/article/finney-making-of-a-revivalist; Hambrick-Stowe, Charles G. Finney and the Spirit of American Evangelicalism (1996)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Daniel Nash (“Father Nash”)",
+          "como": "Pastor presbiteriano que, depois de uma crise de saúde, se dedicou à oração e, a partir de 1824, acompanhou Finney nos avivamentos, indo antes às cidades para orar. As Memórias o descrevem entregue quase continuamente à oração; com Abel Clary, que orou escondido em Rochester, formou o modelo de intercessão que Finney atribuía aos seus avivamentos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Memoirs of Rev. Charles G. Finney (1876), capítulos sobre Father Nash e Rochester."
+        },
+        {
+          "id": null,
+          "nome": "George W. Gale",
+          "como": "Pastor presbiteriano de Adams, em cuja igreja Finney regia o coro e sob cuja orientação estudou teologia (1822–1824). Finney rejeitou o calvinismo de Gale (as Memórias têm um capítulo de “revisão da teologia do Sr. Gale”), mas Gale acabou aderindo aos seus métodos, fundou o Oneida Institute (1827) e a cidade de Galesburg, Illinois.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Memoirs of Rev. Charles G. Finney (1876)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 29 de agosto de 1792 em Warren, Connecticut, e cresceu no interior de Nova York, longe de igrejas. Foi professor e, em 1818, aprendiz de advogado em Adams, Nova York. Comprou uma Bíblia porque os livros de direito citavam a lei de Moisés e passou a frequentar a igreja presbiteriana de George W. Gale.",
+          "Converteu-se em 10 de outubro de 1821 e largou a advocacia no dia seguinte. Estudou teologia com Gale, foi licenciado em 1823 e ordenado em 1824, quando começou como missionário no condado de Jefferson e se casou com Lydia Andrews. Entre 1825 e 1827 os avivamentos de Western, Rome, Utica, Auburn e Troy o tornaram famoso e polêmico. As “novas medidas” (reuniões prolongadas, o banco dos ansiosos, oração por nome, mulheres orando em público) foram atacadas por Nettleton e Lyman Beecher na Convenção de New Lebanon (1827). Seguiram-se Filadélfia, Nova York e Rochester (1830–1831).",
+          "Em 1832 assumiu uma igreja em Nova York, para a qual foi construído o Broadway Tabernacle (1836), e em 1835 publicou as Lectures on Revivals of Religion. No mesmo ano foi para Oberlin, Ohio, como professor de teologia; presidiu o colégio de 1851 a 1866. Com Asa Mahan ensinou a perfeição cristã, defendeu o abolicionismo e a educação de negros e mulheres, e pregou em campanhas na Grã-Bretanha (1849–1851 e 1858–1860).",
+          "Viúvo duas vezes, casou-se três vezes. Morreu em Oberlin em 16 de agosto de 1875. Suas Memórias, escritas na velhice, saíram em 1876."
+        ],
+        "encontro": "Em 10 de outubro de 1821 foi a um bosque ao norte de Adams decidido a se entregar a Deus; lutou com o orgulho de ser visto orando até se apoiar na promessa de Jeremias 29.13 e se render. Naquela noite, sozinho no escritório, teve a impressão de encontrar Cristo face a face e chorou aos seus pés. Em seguida, sem esperar nem ter ouvido falar de algo assim, segundo as Memórias, recebeu um batismo do Espírito Santo que descreveu como ondas de amor líquido atravessando corpo e alma. Na manhã seguinte disse a um cliente que tinha sido contratado pelo Senhor Jesus Cristo para defender a causa dele.",
+        "tracos": [
+          "Mente de advogado: lógica, persuasão e confronto direto",
+          "Confiança quase ilimitada na própria leitura da Bíblia",
+          "Intensidade e ousadia, às vezes autoritária",
+          "Senso de urgência moral que unia conversão e reforma social"
+        ],
+        "padroes": [
+          "Pregava como quem defende uma causa diante do júri, pedindo decisão imediata",
+          "Ia às cidades com intercessores que oravam antes e durante as reuniões",
+          "Ligava a conversão a mudanças práticas: temperança, abolição, reforma de costumes"
+        ],
+        "habilidades": [
+          "Pregação persuasiva e extemporânea",
+          "Teologia sistemática e ensino",
+          "Organização de campanhas urbanas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração a sós",
+            "detalhe": "Desde a conversão buscava lugares retirados, como bosques e quartos fechados, para longas orações; as Memórias registram vários dias inteiros de oração antes ou durante os avivamentos."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Quando sentia que o “poder” da pregação o havia deixado, separava um dia de jejum e oração privados, segundo as Memórias."
+          },
+          {
+            "nome": "Intercessão em equipe",
+            "detalhe": "Trabalhava com intercessores como Daniel Nash e Abel Clary, que oravam pelas cidades e pelas pessoas pelo nome."
+          },
+          {
+            "nome": "Estudo direto da Bíblia",
+            "detalhe": "Formou sua teologia debatendo com Gale e testando a Confissão de Westminster pela Bíblia; mais tarde escreveu as Lectures on Systematic Theology (1846–1847)."
+          },
+          {
+            "nome": "Reuniões de inquiridores",
+            "detalhe": "Reuniões de oração e conversa pessoal com os “ansiosos” depois da pregação, base do banco dos ansiosos."
+          }
+        ],
+        "sombras": "Teólogos da Velha Escola, como Charles Hodge, viram em sua ênfase na capacidade da vontade um semipelagianismo; Nettleton e Beecher temiam conversões produzidas por técnica. O oeste de Nova York ficou conhecido como “distrito queimado”, palco de excessos, cismas e cansaço espiritual. Finney admitiu depois que muitos convertidos dos anos 1830 haviam recaído. As Memórias, escritas perto dos 80 anos, são parciais e às vezes autoelogiosas.",
+        "legado": "Inspirou Theodore Weld e o abolicionismo evangélico, os Tappan, Oberlin e o perfeccionismo que alimentou o movimento de santidade. As Lectures on Revivals marcaram William e Catherine Booth, Jonathan Goforth e R. A. Torrey; o Broadway Tabernacle, construído para ele, foi a igreja em que Jeremiah Lanphier se converteu."
+      },
+      "tags": ["busca-espirito", "intercessao", "oracao-prolongada", "jejum", "pregacao-itinerante", "estudo", "santidade", "escritura"],
+      "fontes": [
+        { "titulo": "Memoirs of Rev. Charles G. Finney, Written by Himself (1876); ed. crítica de Garth M. Rosell e Richard A. G. Dupuis, The Original Memoirs of Charles G. Finney (2002)", "url": null },
+        { "titulo": "Charles G. Finney, Lectures on Revivals of Religion (1835)", "url": null },
+        { "titulo": "Christian History 20: The Making of a Revivalist", "url": "https://christianhistoryinstitute.org/magazine/article/finney-making-of-a-revivalist" },
+        { "titulo": "Charles E. Hambrick-Stowe, Charles G. Finney and the Spirit of American Evangelicalism (1996)", "url": null }
+      ]
+    },
+    {
+      "id": "bounds",
+      "nome": "E. M. Bounds",
+      "anos": "1835–1913",
+      "ano_ref": 1890,
+      "local": "Missouri, Tennessee, Alabama e Geórgia, EUA",
+      "tradicao": "Igreja Metodista Episcopal do Sul (ênfase de santidade)",
+      "papel": "destaque",
+      "avivamento": "Movimento de santidade metodista; escritos sobre oração",
+      "resumo": "Advogado que virou pastor metodista, capelão confederado e editor, passou os últimos anos orando de madrugada e escrevendo sobre oração. Seus livros, quase todos póstumos, como Power Through Prayer, tornaram-se clássicos lidos por gerações de intercessores.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley",
+        "como": "Bounds foi pregador metodista a vida inteira e seus livros recorrem constantemente a Wesley e aos primeiros metodistas como modelos de oração e santidade. A ligação é de tradição denominacional e de leitura.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "E. M. Bounds, Power Through Prayer (1907, publicado antes como Preacher and Prayer)."
+      },
+      "outras": [
+        {
+          "id": "brainerd",
+          "nome": "David Brainerd",
+          "como": "Um dos exemplos que Bounds mais usa: a oração de Brainerd nas florestas, tirada do diário editado por Edwards, aparece repetidamente em seus livros como padrão de pregador que ora.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Bounds, Power Through Prayer (1907); Prayer and Praying Men (1921)."
+        },
+        {
+          "id": "fletcher",
+          "nome": "John Fletcher",
+          "como": "Citado por Bounds entre os grandes homens de oração do metodismo primitivo, ao lado de Wesley.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Bounds, Power Through Prayer (1907)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 15 de agosto de 1835 no condado de Shelby, Missouri. Estudou direito e advogou muito jovem, mas por volta de 1859, sob a influência de reuniões de avivamento, deixou a advocacia e entrou no ministério da Igreja Metodista Episcopal do Sul, servindo primeiro em Monticello, Missouri.",
+          "Na Guerra Civil foi preso pelas forças da União por recusar o juramento de lealdade; libertado, tornou-se capelão do exército confederado e chegou a ser prisioneiro de guerra por pouco tempo. Depois da guerra pastoreou igrejas no Tennessee e no Alabama e, mais tarde, em St. Louis.",
+          "Em 1876 casou-se com Emmie Barnett, que morreu dez anos depois; casou-se em seguida com Hattie Barnett, prima dela. Trabalhou como editor do Christian Advocate metodista, mas a partir de meados dos anos 1890 fixou-se em Washington, Geórgia, onde viveu de pregação itinerante ocasional, de oração e de escrita. Ali, longe de cargos e com poucos recursos, produziu a maior parte dos manuscritos que o tornariam conhecido, convencido de que a crise da igreja era a falta de pregadores que orassem.",
+          "Publicou em vida Preacher and Prayer (1907). Morreu em Washington, Geórgia, em 24 de agosto de 1913. Homer W. Hodge, pastor no Brooklyn, e Claudius L. Chilton editaram seus manuscritos, que saíram como Purpose in Prayer, Prayer and Praying Men, The Possibilities of Prayer e outros."
+        ],
+        "encontro": "As fontes acessíveis não descrevem em detalhe sua conversão nem uma experiência datada do Espírito; situam por volta de 1859 a decisão de deixar o direito pelo ministério, no ambiente dos avivamentos metodistas. O que os editores registram é o fruto: uma vida de oração madrugadora que se intensificou na velhice e que ele considerava a verdadeira obra do pregador.",
+        "tracos": [
+          "Constância silenciosa e discreta",
+          "Seriedade e austeridade",
+          "Convicção de que o pregador é feito na oração, não no púlpito",
+          "Perseverança na obscuridade"
+        ],
+        "padroes": [
+          "Levantava-se de madrugada todos os dias para orar antes de qualquer outra coisa",
+          "Ilustrava cada ensino com biografias de homens de oração",
+          "Escrevia e reescrevia manuscritos sem pressa de publicar"
+        ],
+        "habilidades": [
+          "Escrita devocional aforística",
+          "Pregação e cuidado pastoral",
+          "Edição de periódicos religiosos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração de madrugada",
+            "detalhe": "Segundo Homer W. Hodge, levantou-se às 4 horas da manhã todos os dias durante muitos anos para orar."
+          },
+          {
+            "nome": "Oração prolongada",
+            "detalhe": "Hodge registra que, aos 75 anos, ainda orava três horas de joelhos a partir da primeira hora da quarta vigília (madrugada)."
+          },
+          {
+            "nome": "Leitura de biografias",
+            "detalhe": "Alimentava-se das vidas de Brainerd, Wesley, Fletcher, Lutero e outros, que cita em quase todas as páginas."
+          },
+          {
+            "nome": "Escrita sobre oração",
+            "detalhe": "Dedicou os últimos anos a escrever manuscritos sobre oração, depois organizados por Hodge e Chilton."
+          }
+        ],
+        "sombras": "Serviu como capelão do exército confederado, defensor de uma sociedade escravocrata. Quase toda a sua obra foi publicada depois da morte, com edição e reorganização de Hodge e Chilton, o que dificulta separar o texto de Bounds das intervenções editoriais. Sua vida pessoal é pouco documentada fora desses prefácios.",
+        "legado": "Power Through Prayer e os volumes póstumos tornaram-se clássicos da literatura sobre oração, lidos por Leonard Ravenhill e por movimentos de intercessão do séc. XX."
+      },
+      "tags": ["oracao-prolongada", "madrugada", "intercessao", "leitura-devocional", "escritura", "sofrimento"],
+      "fontes": [
+        { "titulo": "E. M. Bounds, Prayer and Praying Men (1921), introdução de Homer W. Hodge (CCEL)", "url": "https://ccel.org/ccel/bounds/prayingmen/prayingmen.i.html" },
+        { "titulo": "E. M. Bounds, Purpose in Prayer (1920), introdução de Homer W. Hodge", "url": null },
+        { "titulo": "Revival Library: E. M. Bounds 1835–1913", "url": "https://revival-library.org/david-smithers/e-m-bounds/" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "rochester-1830",
+      "nome": "Avivamento de Rochester",
+      "ano_inicio": 1830,
+      "ano_fim": 1831,
+      "local": "Rochester, Nova York, EUA",
+      "descricao": "De setembro de 1830 a março de 1831, Charles Finney pregou quase todas as noites nas igrejas de Rochester, cidade próspera do canal Erie; advogados, comerciantes e industriais se converteram, o banco dos ansiosos foi usado de forma sistemática e Abel Clary e Daniel Nash oravam nos bastidores. O movimento se espalhou pela região e pelo país, com números de convertidos que admiradores estimaram em dezenas de milhares (não verificáveis), e impulsionou a temperança e a reforma social.",
+      "pessoas": ["finney"],
+      "fonte": "Memoirs of Rev. Charles G. Finney (1876); Paul E. Johnson, A Shopkeeper's Millennium (1978); Christianity Today, “Legacy of the Rochester Revivals”: https://christianitytoday.com/ct/1981/october-23/legacy-of-rochester-revivals.html"
+    }
+  ],
+  "ajustes": "Parte 2 de 5 do g5 (Barton W. Stone, Peter Cartwright, Charles G. Finney, E. M. Bounds). MUDANÇAS: (1) barton-stone: confirmado mcgready como principal (documentado na autobiografia); outras confirmadas: William Hodge (documentada) e David Caldwell (provável como influência espiritual). (2) cartwright: mantido asbury como principal, agora provável (o vínculo pessoal documentado é a ordenação de 1806); acrescentadas William McKendree e a mãe metodista. (3) finney: mantido edwards como principal, mas como leitura e provável, não documentada; as Memórias dão peso real a Daniel Nash (intercessão) e a George W. Gale (formação por contraste); Abel Clary entra na descrição de Nash e de Rochester. A pergunta “quanto devia a Edwards” fica respondida no campo como: dívida real de leitura e de tradição, com ruptura explícita sobre a vontade e sobre o avivamento como milagre. (4) bounds: mantido john-wesley (tradição, documentada); outras: [brainerd] documentada e [fletcher] provável. Não pude confirmar o relato muito repetido de reuniões de oração em Franklin, Tennessee, depois da guerra, por isso ficou fora."
+}

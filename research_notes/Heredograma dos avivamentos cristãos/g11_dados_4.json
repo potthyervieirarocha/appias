@@ -1,0 +1,403 @@
+{
+  "grupo": "g11",
+  "pessoas": [
+    {
+      "id": "haroldo-rahm",
+      "nome": "Pe. Haroldo (Harold Joseph) Rahm, SJ",
+      "anos": "1919–2019",
+      "ano_ref": 1969,
+      "local": "Texas (EUA); Campinas, São Paulo",
+      "tradicao": "Católica (jesuíta); Renovação Carismática Católica",
+      "papel": "destaque",
+      "avivamento": "Renovação Carismática Católica no Brasil (1969– )",
+      "resumo": "Jesuíta texano, antes padre das gangues de El Paso, que em 1969 iniciou em Campinas, com o Pe. Eduardo Dougherty, a Renovação Carismática Católica no Brasil e depois dedicou décadas à recuperação de dependentes químicos.",
+      "principal": {
+        "id": "wilkerson",
+        "nome": "David Wilkerson",
+        "como": "A Renovação que Rahm trouxe ao Brasil descende do Fim de Semana de Duquesne (1967), cujos iniciadores católicos foram despertados pela leitura de A Cruz e o Punhal, de Wilkerson, e de They Speak with Other Tongues, de John Sherrill. Esse elo está documentado para Duquesne, não para Rahm: não encontrei fonte de que ele próprio tenha lido o livro ou conhecido Wilkerson.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Para Duquesne: Kevin e Dorothy Ranaghan, Catholic Pentecostals (1969); Patti Gallagher Mansfield, As By a New Pentecost (1992); capítulo 'The Origins of the Catholic Charismatic Renewal in the United States' (https://iris.unive.it/bitstream/10278/3729494/5/Transatlantic%20Charismatic%20Renewal%2c%20c.1950-2000%5dChapter%207%20The%20Origins%20of%20the%20Catholic%20Charismatic%20Renewal%20in%20the%20United%20States%20open%20access.pdf)."
+      },
+      "outras": [
+        {
+          "id": "dougherty",
+          "nome": "Pe. Eduardo Dougherty, SJ",
+          "como": "Confrade jesuíta norte-americano com quem Rahm lançou e difundiu a RCC a partir de Campinas; Sofiati atribui a Rahm o início (1969, Vila Brandina) e a Dougherty o impulso de expansão.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Flávio Munhoz Sofiati, artigo sobre a origem da RCC no Brasil (Estudos de Religião, v. 23, n. 37, 2009; https://dialnet.unirioja.es/descarga/articulo/6342469.pdf), lido por resumo de busca; Eduardo Dougherty (Wikipedia, https://en.wikipedia.org/wiki/Eduardo_Dougherty)."
+        },
+        {
+          "id": "inacio-loyola",
+          "nome": "Inácio de Loyola",
+          "como": "Rahm era jesuíta; a disciplina dos Exercícios Espirituais e a tradição de retiros da Companhia formam o pano de fundo dos retiros de 'Experiência de Oração' com que ele espalhou a RCC.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Pertença à Companhia de Jesus documentada; a relação com o formato dos retiros é inferência."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Harold Joseph Rahm nasceu em 1919 em Tyler, no Texas, entrou na Companhia de Jesus e foi ordenado padre. Nos anos 1950 trabalhou no bairro pobre do sul de El Paso, junto à fronteira com o México, com jovens de gangues e famílias migrantes; criou um centro de juventude e registrou a experiência no livro Office in the Alley (1958).",
+          "Em 1964 foi enviado ao Brasil e fixou-se em Campinas. Em 1969, dois anos depois de Duquesne, começou ali a Renovação Carismática Católica, a partir do trabalho na Vila Brandina, com grupos de oração e retiros chamados 'Experiência de Oração', em que leigos e religiosos pediam o batismo no Espírito Santo. Com o confrade Eduardo Dougherty, levou o movimento a dioceses de todo o país; seu livro Sereis batizados no Espírito (1972) tornou-se um manual da RCC brasileira. A partir de Campinas, padres, religiosas e leigos que passaram por esses retiros levaram os grupos de oração a outras dioceses.",
+          "Nas décadas seguintes concentrou-se na recuperação de dependentes químicos: fundou comunidades terapêuticas em Campinas, hoje reunidas no Instituto Padre Haroldo, e trouxe ao Brasil o programa Amor-Exigente, de apoio a famílias.",
+          "Morreu em Campinas em 2019, aos 100 anos, depois de mais de meio século no Brasil."
+        ],
+        "encontro": "Não encontrei relato em primeira pessoa verificado de seu batismo no Espírito Santo. As fontes registram apenas que, em 1969, ele já promovia em Campinas a experiência pentecostal católica nascida em Duquesne, e que a transmitia em retiros de oração com imposição de mãos.",
+        "tracos": [
+          "Coragem pastoral nas periferias, das gangues de El Paso às drogas em Campinas",
+          "Pioneirismo e iniciativa empreendedora",
+          "Simplicidade e longevidade de serviço",
+          "Abertura a experiências espirituais novas dentro da Igreja"
+        ],
+        "padroes": [
+          "Criava obras para jovens em risco onde quer que estivesse",
+          "Formava leigos para conduzir grupos de oração e retiros",
+          "Escrevia manuais práticos para multiplicar o que fazia"
+        ],
+        "habilidades": [
+          "Trabalho com juventude marginalizada e dependentes químicos",
+          "Condução de retiros e grupos de oração",
+          "Escrita pastoral de divulgação"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Retiros de oração",
+            "detalhe": "Retiros 'Experiência de Oração', com ensino sobre o Espírito Santo e oração pelo batismo no Espírito."
+          },
+          {
+            "nome": "Grupos de oração",
+            "detalhe": "Reuniões semanais de louvor, leitura bíblica e oração carismática conduzidas por leigos."
+          },
+          {
+            "nome": "Exercícios espirituais",
+            "detalhe": "Vida de oração própria de jesuíta, na tradição inaciana; não há dados verificados de horários."
+          },
+          {
+            "nome": "Serviço aos pobres",
+            "detalhe": "Comunidades terapêuticas para dependentes químicos e apoio a famílias (Amor-Exigente)."
+          }
+        ],
+        "sombras": "No início, bispos e teólogos da linha da Teologia da Libertação viram a RCC como espiritualização alienante e importação norte-americana; houve tensão com parte da hierarquia até o reconhecimento oficial. Detalhes da experiência pessoal de Rahm e de sua ligação direta com Duquesne não foram verificados.",
+        "legado": "Iniciou a RCC brasileira, de onde saíram Jonas Abib e a Canção Nova, comunidades como Shalom e redes de mídia católicas; deixou o Instituto Padre Haroldo e o Amor-Exigente no campo da dependência química."
+      },
+      "tags": [
+        "busca-espirito",
+        "servico-pobres",
+        "mentoria",
+        "comunidade",
+        "estudo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Flávio Munhoz Sofiati, sobre a RCC no Brasil (Estudos de Religião, 2009)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6342469.pdf"
+        },
+        {
+          "titulo": "Eduardo Dougherty (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Eduardo_Dougherty"
+        },
+        {
+          "titulo": "Brenda Carranza, Renovação Carismática Católica: origens, mudanças e tendências (Santuário, 2000)",
+          "url": ""
+        },
+        {
+          "titulo": "Haroldo J. Rahm, Sereis batizados no Espírito (1972)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dougherty",
+      "nome": "Pe. Eduardo (Edward) Dougherty, SJ",
+      "anos": "n. 1941 (não conferido)",
+      "ano_ref": 1970,
+      "local": "Estados Unidos; Campinas e Valinhos, São Paulo",
+      "tradicao": "Católica (jesuíta); Renovação Carismática Católica",
+      "papel": "ponte",
+      "avivamento": "Renovação Carismática Católica no Brasil (1969– )",
+      "resumo": "Jesuíta norte-americano naturalizado brasileiro que, ao lado de Haroldo Rahm, difundiu a Renovação Carismática Católica pelo Brasil e criou meios de comunicação católicos carismáticos.",
+      "principal": {
+        "id": "haroldo-rahm",
+        "nome": "Pe. Haroldo Rahm",
+        "como": "Fixado em Campinas, passou a colaborar com Rahm, confrade mais velho que já iniciara a RCC na cidade, e assumiu a expansão nacional do movimento.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Eduardo Dougherty (Wikipedia, https://en.wikipedia.org/wiki/Eduardo_Dougherty); Flávio Munhoz Sofiati, artigo sobre a origem da RCC no Brasil (Estudos de Religião, v. 23, n. 37, 2009; https://dialnet.unirioja.es/descarga/articulo/6342469.pdf), lido por resumo de busca."
+      },
+      "outras": [
+        {
+          "id": "inacio-loyola",
+          "nome": "Inácio de Loyola",
+          "como": "Formação jesuíta, comum aos dois iniciadores da RCC no Brasil.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Pertença à Companhia de Jesus (Wikipedia)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Eduardo Dougherty é um jesuíta nascido nos Estados Unidos e radicado no Brasil desde os anos 1960. Estabelecido em Campinas, colaborou com o Pe. Haroldo Rahm no início da Renovação Carismática Católica e, segundo Sofiati, foi quem deu ao movimento o impulso de expansão para outras dioceses. Tornou-se conhecido como 'Padre Eduardo', pregador de grandes encontros e pioneiro da comunicação católica carismática por televisão, com uma associação de evangelização e uma emissora sediadas na região de Campinas. Datas e detalhes de sua experiência pessoal com o Espírito Santo não foram conferidos nesta pesquisa."
+        ],
+        "encontro": "Não encontrei relato verificado de seu batismo no Espírito Santo.",
+        "tracos": [
+          "Energia de divulgador e organizador",
+          "Visão de comunicação de massa a serviço da evangelização"
+        ],
+        "padroes": [
+          "Levava a RCC a novas dioceses por encontros e meios de comunicação"
+        ],
+        "habilidades": [
+          "Comunicação televisiva e organização de eventos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Grupos de oração carismáticos",
+            "detalhe": "Promoção de grupos de oração e encontros de batismo no Espírito em paróquias."
+          }
+        ],
+        "sombras": "Como outros pioneiros da RCC, foi criticado por setores da Igreja ligados à Teologia da Libertação pelo caráter intimista e midiático do movimento; não localizei controvérsias pessoais documentadas.",
+        "legado": "Expansão nacional da RCC e pioneirismo da TV católica carismática no Brasil."
+      },
+      "tags": [
+        "busca-espirito",
+        "pregacao-itinerante",
+        "comunidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Eduardo Dougherty (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Eduardo_Dougherty"
+        },
+        {
+          "titulo": "Flávio Munhoz Sofiati (Estudos de Religião, 2009)",
+          "url": "https://dialnet.unirioja.es/descarga/articulo/6342469.pdf"
+        }
+      ]
+    },
+    {
+      "id": "jonas-abib",
+      "nome": "Mons. Jonas Abib",
+      "anos": "1936–2022",
+      "ano_ref": 1978,
+      "local": "Elias Fausto, Lorena e Cachoeira Paulista, São Paulo",
+      "tradicao": "Católica (salesiano); Renovação Carismática Católica",
+      "papel": "destaque",
+      "avivamento": "Renovação Carismática Católica no Brasil (1969– )",
+      "resumo": "Padre salesiano, compositor e pregador que, depois de sua experiência no Espírito Santo na RCC, fundou em 1978 a Comunidade Canção Nova, hoje uma das maiores redes católicas de rádio, TV e internet do mundo.",
+      "principal": {
+        "id": "haroldo-rahm",
+        "nome": "Pe. Haroldo Rahm",
+        "como": "Abib teve no início dos anos 1970 a experiência do batismo no Espírito Santo no ambiente dos retiros e grupos de oração da RCC iniciada por Rahm; a Canção Nova nasceu desse tronco.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Narrativa institucional da Canção Nova e da RCC Brasil; não conferi nesta rodada o texto em que Abib nomeia Rahm, por isso rebaixei de 'documentada' para 'provável'."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Papa Paulo VI (Evangelii Nuntiandi, 1975)",
+          "como": "A exortação apostólica sobre a evangelização, que pede o uso dos meios de comunicação social, é apresentada pela Canção Nova como inspiração da missão de evangelizar pelo rádio e pela TV.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Histórico institucional da Canção Nova (cancaonova.com); não conferido nesta rodada."
+        },
+        {
+          "id": null,
+          "nome": "São João Bosco (tradição salesiana)",
+          "como": "Abib era salesiano e trabalhou como educador de jovens; o carisma de Dom Bosco, voltado à juventude e à alegria, marca a pedagogia e os acampamentos da Canção Nova.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Pertença à Congregação Salesiana amplamente documentada."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Jonas Abib nasceu em 1936 em Elias Fausto, interior de São Paulo, entrou na Congregação Salesiana e foi ordenado padre em 1964. Trabalhou como educador e animador de jovens em obras salesianas do Vale do Paraíba, onde já compunha canções e organizava encontros de juventude.",
+          "No início dos anos 1970 encontrou a Renovação Carismática Católica, que chegara a Campinas pelas mãos de Haroldo Rahm, e viveu a experiência do batismo no Espírito Santo, que reorientou seu ministério para a evangelização e o louvor. Tornou-se um dos principais pregadores e compositores da RCC brasileira.",
+          "Em 1978 fundou a Comunidade Canção Nova, comunidade de vida e aliança que se fixou em Cachoeira Paulista (SP). Inspirada pela Evangelii Nuntiandi, a comunidade lançou rádio (1980), televisão (1989) e depois portal de internet, sustentados por doações de 'sócios' evangelizadores, e grandes acampamentos de oração que reúnem dezenas de milhares de pessoas. Abib recebeu o título de monsenhor e escreveu dezenas de livros de espiritualidade popular. Suas pregações e livros, transmitidos diariamente, popularizaram entre católicos práticas antes associadas ao pentecostalismo, como a oração em línguas e a oração de cura.",
+          "Morreu em Cachoeira Paulista em 12 de dezembro de 2022, aos 85 anos."
+        ],
+        "encontro": "A Canção Nova narra que, no início dos anos 1970, ao participar de encontros da RCC, Abib experimentou o batismo no Espírito Santo, que ele descrevia como um 'novo Pentecostes' pessoal e como a origem de sua vocação de evangelizador pelos meios de comunicação. Não conferi nesta rodada o relato em primeira pessoa nem a data exata.",
+        "tracos": [
+          "Paternidade espiritual afetuosa, especialmente com jovens",
+          "Criatividade musical e comunicativa",
+          "Fé ousada para empreender obras grandes sem patrocínio comercial",
+          "Linguagem simples e direta"
+        ],
+        "padroes": [
+          "Compunha e cantava para ensinar e evangelizar",
+          "Reunia multidões em acampamentos de oração e louvor",
+          "Sustentava as obras com pequenas doações de muitos ('sócios')",
+          "Formava comunidades de vida consagrada de leigos"
+        ],
+        "habilidades": [
+          "Composição musical e animação de louvor",
+          "Pregação popular",
+          "Fundação e governo de comunidade e rede de mídia"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Louvor e adoração",
+            "detalhe": "Louvor carismático e adoração eucarística como centro dos encontros e da vida da comunidade."
+          },
+          {
+            "nome": "Oração carismática",
+            "detalhe": "Oração em línguas, oração de cura e libertação nos acampamentos da Canção Nova."
+          },
+          {
+            "nome": "Vida comunitária",
+            "detalhe": "Comunidade de vida e aliança com regra própria, partilha de bens e missão comum."
+          },
+          {
+            "nome": "Fé para o sustento",
+            "detalhe": "Obras mantidas por doações de sócios, sem publicidade comercial, segundo o modelo que ele defendia."
+          }
+        ],
+        "sombras": "Seu livro Sim, sim! Não, não! foi alvo, em 2008, de ação penal na Bahia por suposta intolerância contra o espiritismo e religiões afro-brasileiras; em 2016 o Supremo Tribunal Federal encerrou a ação, entendendo tratar-se de liberdade religiosa. A RCC e a Canção Nova também foram criticadas por setores católicos pela ênfase midiática e pela espiritualidade de massa.",
+        "legado": "Comunidade Canção Nova, com rádio, TV e portal de alcance internacional e casas em vários países; formou pregadores e músicos católicos carismáticos e consolidou a RCC como o movimento católico de maior presença midiática no Brasil."
+      },
+      "tags": [
+        "adoracao",
+        "busca-espirito",
+        "comunidade",
+        "fe-provisao",
+        "mentoria",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Canção Nova, biografia de Mons. Jonas Abib (cancaonova.com)",
+          "url": ""
+        },
+        {
+          "titulo": "Brenda Carranza, Renovação Carismática Católica: origens, mudanças e tendências (2000)",
+          "url": ""
+        },
+        {
+          "titulo": "STF, RHC 134.682 (2016), sobre o livro Sim, sim! Não, não!",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ana-valadao",
+      "nome": "Ana Paula Valadão",
+      "anos": "1976–",
+      "ano_ref": 1998,
+      "local": "Belo Horizonte, Minas Gerais; Dallas, EUA (estudos)",
+      "tradicao": "Batista renovada (Igreja Batista da Lagoinha); carismática",
+      "papel": "destaque",
+      "avivamento": "Movimento de louvor e adoração do Diante do Trono (1998– )",
+      "resumo": "Cantora, compositora e pastora da Lagoinha que, depois de estudar no Christ for the Nations Institute, fundou o ministério Diante do Trono (1997–1998), cujas gravações ao vivo reuniram multidões e redefiniram o louvor congregacional evangélico de língua portuguesa.",
+      "principal": {
+        "id": "marcio-valadao",
+        "nome": "Márcio Valadão",
+        "como": "Filha do pastor da Lagoinha, cresceu na igreja e lançou o Diante do Trono como ministério da própria Lagoinha, sob a cobertura pastoral do pai, que abriu espaço para o louvor como eixo da igreja.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Lagoinha Church (Wikipedia, https://en.wikipedia.org/wiki/Lagoinha_Church); The Intercept Brasil (https://intercept.com.br/2023/07/19/lagoinha-conheca-familia-valadao-cla-por-tras-da-igreja/)."
+      },
+      "outras": [
+        {
+          "id": "lindsay",
+          "nome": "Gordon Lindsay (Christ for the Nations)",
+          "como": "Ana Paula estudou no Christ for the Nations Institute, em Dallas, escola fundada por Gordon e Freda Lindsay, conhecida por sua formação em louvor e missões; o modelo de escola de adoração do Diante do Trono deve algo a essa experiência.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Biografias do Diante do Trono e da Lagoinha; não conferi nesta rodada as datas exatas dos estudos."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Ana Paula Valadão nasceu em Belo Horizonte em 1976, filha de Márcio e Renata Valadão, e cresceu na Igreja Batista da Lagoinha, onde o pai era pastor desde 1972. Ainda jovem foi estudar no Christ for the Nations Institute, em Dallas, escola bíblica fundada por Gordon e Freda Lindsay, conhecida pela ênfase em louvor, adoração e missões.",
+          "De volta a Belo Horizonte, passou a liderar o louvor da Lagoinha e, em 1997–1998, formou o Diante do Trono, cujo primeiro álbum, gravado ao vivo, foi lançado em 1998. Nos anos seguintes o grupo fez gravações ao vivo em espaços abertos e em outras cidades, com públicos muito grandes, e suas canções passaram a ser cantadas em igrejas de quase todas as denominações do Brasil.",
+          "O ministério ampliou-se com um centro de treinamento para músicos e líderes de louvor, gravações para crianças e viagens missionárias. Ana Paula tornou-se também pastora e pregadora em conferências, ao lado do marido, Gustavo Bessa, e dos irmãos André e Mariana Valadão, também ligados ao louvor.",
+          "Continuava ativa em 2026. Seu nome é um dos mais citados quando se fala de 'avivamento' no meio evangélico brasileiro das décadas de 2000 e 2010, sobretudo por causa da cultura de adoração prolongada que o Diante do Trono difundiu."
+        ],
+        "encontro": "Não encontrei relato verificado de uma experiência datada. Em entrevistas e canções ela apresenta o período de estudos em Dallas e a vida de adoração na Lagoinha como o processo em que descobriu o chamado para o louvor; não consegui conferir trechos exatos.",
+        "tracos": [
+          "Intensidade devocional transmitida em canções",
+          "Capacidade de liderar multidões no louvor",
+          "Visão de formação de adoradores",
+          "Ligação estreita com a família e a igreja de origem"
+        ],
+        "padroes": [
+          "Gravações ao vivo em grandes reuniões públicas de louvor",
+          "Compunha canções a partir de textos bíblicos e da oração pessoal",
+          "Formava músicos e líderes de louvor em escolas próprias"
+        ],
+        "habilidades": [
+          "Composição e interpretação de canções congregacionais",
+          "Condução de louvor para grandes públicos",
+          "Pregação em conferências"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Adoração prolongada",
+            "detalhe": "Cultos e gravações com longos períodos de louvor e oração cantada, marca do Diante do Trono."
+          },
+          {
+            "nome": "Escritura cantada",
+            "detalhe": "Canções construídas sobre salmos e textos bíblicos."
+          },
+          {
+            "nome": "Formação de adoradores",
+            "detalhe": "Centro de treinamento ministerial do Diante do Trono, no modelo das escolas bíblicas de louvor como a do CFNI."
+          }
+        ],
+        "sombras": "A sociologia da religião situa o Diante do Trono no 'mercado gospel' dos anos 2000 e critica a fusão entre culto e indústria fonográfica. A Lagoinha, de que ela faz parte, é criticada pela imprensa pelo caráter familiar da liderança e pelo alinhamento político com Jair Bolsonaro em 2022. Não localizei, nesta pesquisa, controvérsia pessoal dela documentada em fonte que pudesse conferir.",
+        "legado": "Diante do Trono, um dos ministérios de louvor mais influentes da língua portuguesa; difundiu nas igrejas brasileiras a cultura de adoração prolongada e de escolas de louvor; abriu caminho para outros ministérios de adoração ligados à Lagoinha."
+      },
+      "tags": [
+        "adoracao",
+        "escritura",
+        "mentoria",
+        "missoes"
+      ],
+      "fontes": [
+        {
+          "titulo": "Lagoinha Church (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Lagoinha_Church"
+        },
+        {
+          "titulo": "The Intercept Brasil, 'Lagoinha: conheça a família Valadão, clã por trás da igreja' (2023)",
+          "url": "https://intercept.com.br/2023/07/19/lagoinha-conheca-familia-valadao-cla-por-tras-da-igreja/"
+        },
+        {
+          "titulo": "Gazeta do Povo, 'Como a igreja Lagoinha se tornou tão influente'",
+          "url": "https://www.gazetadopovo.com.br/ideias/como-igreja-lagoinha-tornou-tao-influente"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "louvor-adoracao-1998",
+      "nome": "Movimento de louvor e adoração do Diante do Trono",
+      "ano_inicio": 1998,
+      "ano_fim": 2012,
+      "local": "Belo Horizonte (Igreja Batista da Lagoinha), depois todo o Brasil",
+      "descricao": "A partir de 1998 o Diante do Trono, ministério de louvor da Lagoinha, gravou ao vivo álbuns em reuniões públicas com multidões, com longos períodos de adoração e oração cantada. Participantes descrevem a fase como um avivamento do louvor; sociólogos a situam no auge do 'mercado gospel'. Suas canções e escolas de louvor mudaram o culto de igrejas de várias denominações. O ano final é aproximado.",
+      "pessoas": [
+        "ana-valadao",
+        "marcio-valadao"
+      ],
+      "fonte": "Lagoinha Church (https://en.wikipedia.org/wiki/Lagoinha_Church); Gazeta do Povo (https://www.gazetadopovo.com.br/ideias/como-igreja-lagoinha-tornou-tao-influente)."
+    },
+    {
+      "id": "nova-vida-1960",
+      "nome": "Igreja de Nova Vida e as origens do neopentecostalismo",
+      "ano_inicio": 1960,
+      "ano_fim": 1980,
+      "local": "Rio de Janeiro, depois todo o Brasil",
+      "descricao": "O programa A Voz da Nova Vida (1960) e a Igreja de Nova Vida, de Robert McAlister, uniram rádio, cura, libertação e pregação de prosperidade. Dela saíram Edir Macedo e R. R. Soares, fundadores da Igreja Universal (1977) e da Internacional da Graça (1980), marcos da 'terceira onda' pentecostal na tipologia de Freston. Incluído como movimento de massa, não como avivamento no sentido clássico.",
+      "pessoas": [
+        "mcalister"
+      ],
+      "fonte": "Ricardo Mariano, Neopentecostais (1999); Diário do Centro do Mundo (https://www.diariodocentrodomundo.com.br/o-pai-espiritual-de-malafia-feliciano-e-edir/)."
+    }
+  ],
+  "ajustes": "Parte 4 de 4 (RCC e Diante do Trono). (1) Haroldo Rahm: mantive David Wilkerson como principal, mas como 'tradição' e 'inferida'. O elo com A Cruz e o Punhal está documentado para os iniciadores de Duquesne (1967), não para Rahm; não achei fonte de que ele tenha lido o livro ou conhecido Wilkerson. Outras: Eduardo Dougherty (documentada) e Inácio de Loyola (tradição jesuíta, inferida). (2) Acrescentei Pe. Eduardo Dougherty como ponte (uma das 3 pessoas extras permitidas), porque é co-iniciador da RCC brasileira e a pergunta de pesquisa o nomeia; principal Rahm ('provável'); datas não conferidas. (3) Jonas Abib: principal Rahm mantido, rebaixado de 'documentada' para 'provável' (não conferi o relato em primeira pessoa). Outras: Paulo VI (Evangelii Nuntiandi, leitura) e Dom Bosco (tradição salesiana), ambos id null. (4) Ana Paula Valadão: troquei o principal de Gordon Lindsay para o pai, Márcio Valadão (pessoal, documentada): o ministério nasceu na Lagoinha sob a liderança dele. Lindsay passou a outra referência, por tradição (CFNI), 'provável'. Só uma outra referência por falta de fonte. Acrescentei dois movimentos: louvor-adoracao-1998 e nova-vida-1960."
+}

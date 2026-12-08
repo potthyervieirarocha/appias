@@ -1,0 +1,573 @@
+{
+  "grupo": "g4",
+  "pessoas": [
+    {
+      "id": "zinzendorf",
+      "nome": "Nikolaus Ludwig von Zinzendorf",
+      "anos": "1700–1760",
+      "ano_ref": 1727,
+      "local": "Saxônia (Dresden, Herrnhut); Wetterau; Londres; Pensilvânia",
+      "tradicao": "Igreja Morávia (Unitas Fratrum renovada), de raiz luterana pietista",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Herrnhut (1727) e missões morávias",
+      "resumo": "Conde saxão educado no pietismo de Halle que acolheu em suas terras os refugiados da antiga Unidade dos Irmãos e se tornou o pastor de Herrnhut. Do avivamento de 13 de agosto de 1727 nasceram a vigília de oração contínua e o primeiro movimento missionário protestante em larga escala, que tocaria os Wesley e, mais tarde, William Carey.",
+      "principal": {
+        "id": "francke",
+        "nome": "August Hermann Francke",
+        "como": "Zinzendorf passou seis anos (1710–1716) no Pädagogium de Francke, em Halle. Ali conviveu com o ambiente da missão dinamarquesa-halense de Tranquebar e fundou com colegas a Ordem do Grão de Mostarda, dedicada à conversão dos povos; a vocação missionária e os pequenos grupos de piedade vêm dessa escola. A convivência teve atritos, e depois ele rejeitou o “combate de penitência” (Bußkampf) exigido em Halle, mas nenhum outro mestre teve contato tão longo e formador com ele.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Britannica, verbete Zinzendorf e “18th-century Pietism”: https://www.britannica.com/biography/Nikolaus-Ludwig-Graf-von-Zinzendorf; J. E. Hutton, A History of the Moravian Church (1909), livro II."
+      },
+      "outras": [
+        {
+          "id": "spener",
+          "nome": "Philipp Jakob Spener",
+          "como": "Amigo da família e, segundo a Britannica, padrinho de batismo. Morreu em 1705, quando o menino tinha cinco anos; sua influência chegou sobretudo pela avó, Henriette Katharina von Gersdorf, pietista ligada a Spener, que criou Zinzendorf em Gross-Hennersdorf. Hutton observa que o nome de Spener não aparece no registro de batismo, por isso o apadrinhamento é discutido.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Britannica (Protestantism: 18th-century Pietism): https://www.britannica.com/topic/Protestantism/18th-century-Pietism-in-central-Europe-and-England; Hutton, A History of the Moravian Church, livro II, cap. 1 (contesta o registro)."
+        },
+        {
+          "id": "hus",
+          "nome": "Jan Hus (a antiga Unidade dos Irmãos, via Christian David e Comênio)",
+          "como": "Os refugiados trazidos a Berthelsdorf a partir de 1722 pelo carpinteiro Christian David guardavam a memória da Unitas Fratrum, nascida do movimento hussita. Em julho de 1727 Zinzendorf leu em Zittau a Ratio Disciplinae de Comênio, sobre a ordem da antiga Unidade, e passou a ver Herrnhut como sua renovação; em 1737 foi sagrado bispo por Daniel Ernst Jablonski, neto de Comênio.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Hutton, A History of the Moravian Church (1909), livro II; Christian History, n. 1 (1982), “Zinzendorf’s chronology”: https://www.christianitytoday.com/1982/01/zinzendorfs-chronology/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Dresden em 26 de maio de 1700, filho de um alto funcionário da corte saxã que morreu semanas depois. Com o novo casamento da mãe, foi criado pela avó, Henriette Katharina von Gersdorf, em Gross-Hennersdorf, num ambiente de oração e leitura pietista. Estudou no Pädagogium de Francke, em Halle (1710–1716), e Direito em Wittenberg (1716–1719), por exigência da família. Na viagem de formação de 1719, segundo relato tradicional, parou em Düsseldorf diante de um Ecce Homo com a inscrição “Isto fiz por ti; que fazes tu por mim?”.",
+          "Em 1722, já conselheiro na corte de Dresden e casado com Erdmuthe Dorothea Reuss, comprou da avó a propriedade de Berthelsdorf e permitiu que o carpinteiro Christian David instalasse ali famílias protestantes fugidas da Morávia: nascia Herrnhut, “a guarda do Senhor”. A aldeia atraiu também pietistas e radicais de várias origens e em 1727 estava dividida. Zinzendorf licenciou-se da corte, visitou as casas uma a uma e redigiu com os moradores os Estatutos e o Acordo Fraterno de 12 de maio de 1727, que prepararam o avivamento de agosto.",
+          "Dali saíram as missões: em 1732 Leonhard Dober e David Nitschmann partiram para os escravizados de Saint Thomas, no Caribe, e logo vieram Groenlândia, Suriname, sul da África e as colônias inglesas da América. Banido da Saxônia em 1736, Zinzendorf fez-se peregrino: foi sagrado bispo em 1737, visitou Saint Thomas (1739), esteve na Pensilvânia (1741–1743), onde tentou unir as igrejas alemãs e visitou aldeias indígenas, e viveu anos em Londres.",
+          "Entre 1743 e 1750, o “tempo da peneira” (Sichtungszeit) levou parte das comunidades, sobretudo Herrnhaag, a exageros na devoção às chagas de Cristo e a uma linguagem infantilizada, que ele próprio acabou repreendendo em 1749. Perdeu o filho Christian Renatus (1752) e a esposa (1756), casou-se com Anna Nitschmann (1757) e morreu em Herrnhut em 9 de maio de 1760, deixando um vasto hinário."
+        ],
+        "encontro": "Herrnhut, 13 de agosto de 1727. Depois de meses de visitas pastorais e do pacto de maio, a comunidade foi à igreja paroquial de Berthelsdorf para um culto de Santa Ceia conduzido pelo pastor Johann Andreas Rothe. Os participantes descreveram uma presença do Espírito que os levou ao quebrantamento, à reconciliação e a um amor mútuo novo, e os morávios passaram a lembrar o dia como seu “Pentecostes”. Duas semanas depois, 24 irmãos e 24 irmãs se dividiram nas 24 horas do dia para uma intercessão contínua que, segundo a tradição morávia, durou cerca de cem anos. A piedade de Zinzendorf, porém, vinha da infância: segundo suas próprias lembranças, desde menino cultivava uma relação afetiva e pessoal com o Salvador, que ele chamava de amizade com Cristo.",
+        "tracos": [
+          "Afetividade intensa centrada no Cristo crucificado (“religião do coração”)",
+          "Senso de responsabilidade de nobre-patrono, que facilmente virava autoritarismo",
+          "Ecumenismo prático: buscava unir os “filhos de Deus” de todas as confissões",
+          "Inquietude e energia de peregrino",
+          "Criatividade poética e litúrgica"
+        ],
+        "padroes": [
+          "Visitava casa por casa e organizava os fiéis em pequenos grupos (bandas) e em “coros” por idade, sexo e estado civil",
+          "Decidia questões importantes, inclusive casamentos, pelo sorteio (o “lote”), crendo que Cristo dirigia a comunidade por ele",
+          "Improvisava hinos e encadeava estrofes nas reuniões de canto",
+          "Mudava-se com sua “congregação peregrina” em vez de se fixar"
+        ],
+        "habilidades": [
+          "Organização comunitária e redação de regras de vida em comum",
+          "Diplomacia junto a cortes e governos (reconhecimento da Unitas Fratrum pelo Parlamento britânico em 1749)",
+          "Hinódia e criação litúrgica (ágape, vigílias, textos diários)",
+          "Visão e logística de missões transculturais"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Intercessão contínua",
+            "detalhe": "A partir do fim de agosto de 1727, 24 irmãos e 24 irmãs assumiram cada um uma hora do dia e da noite, em escala, para orar; a corrente, depois ampliada, é lembrada pela tradição morávia como tendo durado cerca de cem anos."
+          },
+          {
+            "nome": "Palavra diária (Losungen)",
+            "detalhe": "Desde 3 de maio de 1728 Zinzendorf dava à comunidade, a cada noite, um versículo ou estrofe como “senha” para o dia seguinte; a prática virou o livro anual de textos diários morávios, impresso desde 1731 e publicado até hoje."
+          },
+          {
+            "nome": "Bandas e coros",
+            "detalhe": "Pequenos grupos do mesmo sexo para confissão mútua e oração, e a divisão da comunidade em coros (crianças, solteiros, solteiras, casados, viúvos) com cultos, casas e responsáveis próprios."
+          },
+          {
+            "nome": "Ágape e Ceia",
+            "detalhe": "Festas de amor (Liebesmahl) com pão, bebida simples e cânticos, introduzidas em 1727, e celebração frequente da Santa Ceia, às vezes precedida de lava-pés."
+          },
+          {
+            "nome": "Horas de canto",
+            "detalhe": "Reuniões de canto (Singstunde) em que Zinzendorf encadeava estrofes de hinos diferentes para formar uma pregação cantada."
+          }
+        ],
+        "sombras": "Governou com mão de aristocrata e acumulou dívidas enormes, que quase arruinaram a Unidade nos anos 1750. Durante o “tempo da peneira” (1743–1750) estimulou uma devoção às chagas e ao “lado ferido” de Cristo carregada de imagens sensuais e de linguagem infantil, que só corrigiu depois de escândalos em Herrnhaag. Rompeu com Halle, foi atacado por luteranos ortodoxos, teve com John Wesley em Londres (setembro de 1741) uma discussão áspera sobre a perfeição cristã e foi denunciado nas colônias por Gilbert Tennent e outros. O uso do sorteio para decisões e casamentos também foi muito criticado.",
+        "legado": "Formou Peter Böhler e trabalhou com August Gottlieb Spangenberg; pelos morávios influenciou diretamente John e Charles Wesley (Böhler, a sociedade de Fetter Lane, a visita de John Wesley a Herrnhut em 1738) e, pelo exemplo missionário, William Carey, que citou as missões morávias em sua Enquiry (1792). A vigília de cem anos inspirou movimentos de oração contínua, como o 24-7 Prayer de Pete Greig. As Losungen e hinos como “Jesu, geh voran” continuam em uso."
+      },
+      "tags": [
+        "intercessao",
+        "comunidade",
+        "missoes",
+        "adoracao",
+        "mentoria",
+        "escritura"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “Nikolaus Ludwig, count von Zinzendorf”",
+          "url": "https://www.britannica.com/biography/Nikolaus-Ludwig-Graf-von-Zinzendorf"
+        },
+        {
+          "titulo": "J. E. Hutton, A History of the Moravian Church (1909)",
+          "url": "https://www.ccel.org/ccel/hutton/moravian.v.i.html"
+        },
+        {
+          "titulo": "Christian History, n. 1 (1982), “The Lord’s Watch” e cronologia de Zinzendorf",
+          "url": "https://www.christianitytoday.com/1986/01/lords-watch-moravians/"
+        },
+        {
+          "titulo": "Christian History Institute, “The rich young ruler who said yes”",
+          "url": "https://christianhistoryinstitute.org/magazine/article/the-rich-young-ruler"
+        }
+      ]
+    },
+    {
+      "id": "bohler",
+      "nome": "Peter Böhler",
+      "anos": "1712–1775",
+      "ano_ref": 1738,
+      "local": "Alemanha (Frankfurt, Jena); Inglaterra; Geórgia e Pensilvânia",
+      "tradicao": "Igreja Morávia",
+      "papel": "destaque",
+      "avivamento": "Avivamento Evangélico Britânico (1738) e missões morávias na América",
+      "resumo": "Jovem teólogo morávio que, em poucos meses de 1738 em Londres e Oxford, convenceu John e Charles Wesley de que a fé salvadora é confiança pessoal em Cristo, recebida como dom e acompanhada de certeza. Ajudou a fundar a sociedade de Fetter Lane, berço do Avivamento Evangélico.",
+      "principal": {
+        "id": "zinzendorf",
+        "nome": "Nikolaus Ludwig von Zinzendorf",
+        "como": "Böhler chegou aos morávios pelo círculo de estudantes despertados de Jena, ligado a Herrnhut; Zinzendorf o ordenou em dezembro de 1737 e o enviou à América. A teologia que ele ensinou aos Wesley, centrada no sangue de Cristo e na certeza da fé, é a de Zinzendorf.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Christianity.com, “Zinzendorf Ordained Peter Bohler”: https://www.christianity.com/church/church-history/timeline/1701-1800/zinzendorf-ordained-peter-bohler-11630224.html; https://en.wikipedia.org/wiki/Peter_Boehler"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "August Gottlieb Spangenberg",
+          "como": "Docente em Jena desde a década de 1720 e centro do grupo de estudantes piedosos que Böhler encontrou ao chegar à universidade, em 1731; por esse grupo ele foi levado aos morávios. Depois foram colegas de liderança na América.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "BU School of Theology, History of Missiology, “Spangenberg, August Gottlieb”: https://www.bu.edu/missiology/missionary-biography/r-s/spangenberg-august-gottlieb-1704-1792/; Hutton, A History of the Moravian Church."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Frankfurt am Main em 31 de dezembro de 1712. Em 1731 entrou na Universidade de Jena para estudar teologia; ali se ligou a um grupo de estudantes despertados em torno de August Gottlieb Spangenberg e, por esse círculo, chegou a Zinzendorf e à comunidade de Herrnhut. Foi ordenado pelo conde em dezembro de 1737 e destinado à Geórgia, para servir aos colonos morávios e evangelizar os escravizados.",
+          "À espera do navio, passou cerca de três meses em Londres e Oxford, de fevereiro a maio de 1738. Em 7 de fevereiro conheceu John Wesley, recém-chegado da Geórgia e abatido pelo fracasso de sua missão. Nas conversas que se seguiram, Böhler insistiu em que a fé viva é confiança e entrega pessoal a Cristo, que pode ser recebida num instante e traz paz e domínio sobre o pecado, e apresentou testemunhas que a tinham experimentado. Acompanhou também Charles Wesley, doente em Oxford. Em 1º de maio de 1738, por conselho seu, formou-se a sociedade religiosa de Fetter Lane, organizada em bandas; dias depois ele embarcou.",
+          "Na América trabalhou em Savannah e, em 1740, conduziu os morávios que deixaram a Geórgia rumo à Pensilvânia, onde surgiram Nazaré e Belém. Voltou várias vezes à Inglaterra, foi sagrado bispo em 1748 e dirigiu por anos o trabalho morávio inglês e americano. Morreu em Londres em 27 de abril de 1775."
+        ],
+        "encontro": "O processo decisivo ocorreu em Jena, entre 1731 e 1737, no convívio com os estudantes despertados e com os morávios; não encontrei relato detalhado dele em fontes acessíveis. O que está bem documentado é como ele transmitia o que vivera: em março de 1738, quando John Wesley, convencido de que não tinha fé, pensou em deixar de pregar, Böhler respondeu que de modo nenhum, e que pregasse a fé até tê-la. Em abril levou a Wesley pessoas que testemunharam conversões instantâneas, o que desfez as últimas objeções dele.",
+        "tracos": [
+          "Convicção serena e argumentação persuasiva",
+          "Paciência pastoral com homens mais velhos e mais eruditos (John Wesley era quase dez anos mais velho)",
+          "Alegria e certeza de perdão que impressionavam os ouvintes",
+          "Disponibilidade missionária"
+        ],
+        "padroes": [
+          "Conversava longamente, um a um, com os que buscavam a fé",
+          "Organizava os despertados em pequenos grupos de confissão mútua (bandas)",
+          "Usava testemunhos pessoais de convertidos como argumento"
+        ],
+        "habilidades": [
+          "Aconselhamento espiritual",
+          "Organização de sociedades e bandas",
+          "Liderança de colônias missionárias"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Bandas",
+            "detalhe": "Nas regras de Fetter Lane (maio de 1738), os membros se reuniam semanalmente em pequenos grupos para confessar as faltas uns aos outros e orar uns pelos outros, conforme Tiago 5.16."
+          },
+          {
+            "nome": "Ágape e Ceia",
+            "detalhe": "Seguia o costume de Herrnhut de festas de amor (ágapes) e Ceia frequente, que a sociedade de Fetter Lane adotou."
+          },
+          {
+            "nome": "Palavra diária e sorteio",
+            "detalhe": "Como os demais morávios, usava os textos diários (Losungen) e recorria ao sorteio para discernir decisões."
+          }
+        ],
+        "frase": {
+          "texto": "Pregue a fé até que você a tenha; e então, porque você a tem, pregará a fé.",
+          "fonte": "Conselho de Böhler registrado no Diário de John Wesley, março de 1738 (tradução)"
+        },
+        "sombras": "Sua ênfase em que a fé verdadeira vem sempre num instante, com plena certeza e libertação do pecado, deixou Wesley e outros inseguros quando a experiência não correspondia; o próprio Wesley depois passou a admitir graus de fé. Depois da partida de Böhler, a sociedade de Fetter Lane, sob o morávio Philipp Molther, caiu na controvérsia da “quietude” (1739–1740), e os metodistas se separaram dos morávios.",
+        "legado": "As conversões de John e Charles Wesley (maio de 1738); a sociedade de Fetter Lane, de onde vieram as bandas metodistas e a vigília de 1º de janeiro de 1739; as colônias morávias de Nazaré e Belém, na Pensilvânia; a liderança episcopal morávia na Inglaterra e na América."
+      },
+      "tags": [
+        "mentoria",
+        "comunidade",
+        "missoes",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Peter Boehler (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Peter_Boehler"
+        },
+        {
+          "titulo": "Christian History Institute, “The Moravians and John Wesley”",
+          "url": "https://christianhistoryinstitute.org/magazine/article/moravians-and-wesley"
+        },
+        {
+          "titulo": "John Wesley, Journal, fevereiro a maio de 1738 (Wesley Center Online)"
+        }
+      ]
+    },
+    {
+      "id": "john-wesley",
+      "nome": "John Wesley",
+      "anos": "1703–1791",
+      "ano_ref": 1739,
+      "local": "Inglaterra (Epworth, Oxford, Londres, Bristol); Geórgia",
+      "tradicao": "Metodismo (dentro da Igreja da Inglaterra)",
+      "papel": "destaque",
+      "avivamento": "Avivamento Evangélico Britânico (1738–1791)",
+      "resumo": "Clérigo anglicano, fundador do metodismo. Depois da experiência de Aldersgate (1738), pregou ao ar livre por mais de cinquenta anos e organizou os convertidos em sociedades, classes e bandas, o que deu forma duradoura ao Avivamento Evangélico.",
+      "principal": {
+        "id": "bohler",
+        "nome": "Peter Böhler",
+        "como": "Entre fevereiro e maio de 1738, Böhler o convenceu, contra suas próprias objeções, de que lhe faltava a fé salvadora, de que ela é confiança pessoal em Cristo recebida como dom e de que pode vir num instante. Wesley escreveu que foi por meio de Böhler, “nas mãos do grande Deus”, que se convenceu de sua incredulidade; esse convencimento preparou Aldersgate.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "John Wesley, Journal, 7 de fevereiro a 24 de maio de 1738; Christian History Institute, “The Moravians and John Wesley”: https://christianhistoryinstitute.org/magazine/article/moravians-and-wesley"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Susanna Wesley",
+          "como": "A mãe educou os filhos com método rigoroso, instrução individual semanal e oração. Depois do incêndio da casa paroquial de Epworth (1709), do qual John foi retirado por pouco, ela anotou o propósito de cuidar mais particularmente da alma dele. Suas cartas orientaram as leituras de 1725 (Taylor, Kempis) e a decisão de ordenar-se.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Cartas de Susanna Wesley; Henry D. Rack, Reasonable Enthusiast: John Wesley and the Rise of Methodism (1989)."
+        },
+        {
+          "id": null,
+          "nome": "William Law",
+          "como": "Os livros Christian Perfection (1726) e A Serious Call to a Devout and Holy Life (1729) o convenceram, como escreveu depois, “da absoluta impossibilidade de ser meio cristão”; visitou Law em busca de conselho. Rompeu com ele por carta em maio de 1738, censurando-o por nunca lhe ter ensinado a fé em Cristo.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "John Wesley, A Plain Account of Christian Perfection (1766); carta de Wesley a Law, 14 de maio de 1738."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 17 de junho de 1703 em Epworth, Lincolnshire, filho do reitor Samuel Wesley e de Susanna Annesley. Aos cinco anos foi salvo do incêndio da casa paroquial (1709) e passou a ver-se como “um tição tirado do fogo” (Zacarias 3.2). Estudou em Charterhouse e em Christ Church, Oxford. Em 1725, ano de sua ordenação como diácono, a leitura de Jeremy Taylor (Holy Living and Holy Dying), seguida de Tomás de Kempis e de William Law, levou-o a decidir dedicar toda a vida a Deus. Fellow do Lincoln College desde 1726, liderou a partir de 1729 o “Clube Santo” iniciado pelo irmão Charles.",
+          "Em 1735 partiu como missionário para a Geórgia. Na travessia, a calma dos morávios durante uma tempestade o envergonhou; na colônia, seu rigor ritualista e o caso com Sophia Hopkey terminaram em processo e fuga, em dezembro de 1737. De volta a Londres, conheceu Peter Böhler e, em 24 de maio de 1738, viveu a experiência de Aldersgate; no verão visitou Herrnhut.",
+          "Em abril de 1739, a convite de Whitefield, começou a pregar ao ar livre em Bristol. Daí em diante percorreu as Ilhas Britânicas a cavalo, pregando, segundo estimativas tradicionais, mais de 40 mil sermões, e organizou os convertidos em sociedades unidas (1739), classes (1742), bandas, conferências anuais de pregadores (1744) e circuitos. Rompeu com os morávios (1740) e, sobre a predestinação, com Whitefield, sem perder a amizade com ele.",
+          "Escreveu e editou centenas de obras, da Christian Library a tratados de medicina popular, e ensinou a perfeição cristã como amor perfeito a Deus e ao próximo. Em 1784 ordenou pregadores para os Estados Unidos, gesto que preparou a separação metodista da Igreja da Inglaterra, à qual ele pertenceu até morrer, em Londres, em 2 de março de 1791."
+        ],
+        "encontro": "Aldersgate Street, Londres, 24 de maio de 1738, numa reunião de sociedade religiosa em que alguém lia o Prefácio de Lutero à Epístola aos Romanos. Wesley anotou: “Por volta de quinze para as nove, enquanto ele descrevia a mudança que Deus opera no coração pela fé em Cristo, senti meu coração estranhamente aquecido. Senti que confiava em Cristo, só em Cristo, para a salvação; e me foi dada a certeza de que ele havia tirado os meus pecados, sim, os meus.” O segundo marco foi comunitário e ligado ao Espírito: na festa de amor da sociedade de Fetter Lane que virou o ano de 1739, com Charles, Whitefield e cerca de sessenta irmãos, “por volta das três da manhã, enquanto continuávamos perseverantes em oração, o poder de Deus veio poderosamente sobre nós”; muitos clamaram de alegria, muitos caíram ao chão, e todos irromperam no Te Deum. Três meses depois começou a pregação ao ar livre.",
+        "tracos": [
+          "Disciplina metódica levada ao detalhe",
+          "Racionalidade prática unida a fervor experiencial",
+          "Coragem física diante de turbas hostis (Wednesbury, 1743)",
+          "Autoridade centralizadora sobre suas sociedades e pregadores",
+          "Compaixão prática com os pobres"
+        ],
+        "padroes": [
+          "Pregava às 5 da manhã, antes do trabalho dos ouvintes, e de novo ao longo do dia",
+          "Viajava sem parar por circuitos, visitando cada sociedade regularmente",
+          "Publicava diários, sermões e resumos de clássicos a preço baixo para os pobres",
+          "Examinava pessoalmente os membros das sociedades e excluía os que não seguiam as regras"
+        ],
+        "habilidades": [
+          "Organização de redes (sociedades, classes, bandas, circuitos, conferência)",
+          "Pregação clara e breve para ouvintes sem instrução",
+          "Edição e tradução (hinos alemães, Christian Library)",
+          "Administração de obras sociais (escola de Kingswood, dispensários, fundo de empréstimos)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Levantar cedo",
+            "detalhe": "Tinha o hábito de levantar por volta das 4 horas para oração e leitura e manteve por décadas a pregação matinal das 5 horas."
+          },
+          {
+            "nome": "Diário e autoexame",
+            "detalhe": "Desde 1725 manteve diários cifrados em que anotava, hora a hora, o uso do tempo e o estado espiritual; no Clube Santo usava listas de perguntas de autoexame. O Journal publicado é a versão pública desses registros."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "No Clube Santo jejuava às quartas e sextas, segundo o costume da Igreja antiga, e recomendou o jejum semanal, sobretudo às sextas, aos metodistas."
+          },
+          {
+            "nome": "Ceia frequente",
+            "detalhe": "Comunhão semanal desde Oxford; mais tarde pregou o dever da “comunhão constante” e recebeu a Ceia com grande frequência a vida inteira."
+          },
+          {
+            "nome": "Bandas e classes",
+            "detalhe": "Reuniões semanais de prestação de contas: nas bandas, confissão mútua com perguntas fixas; nas classes, grupos de cerca de doze membros sob um líder."
+          },
+          {
+            "nome": "Renovação da aliança",
+            "detalhe": "Desde 1755 promoveu o culto anual de Renovação da Aliança, adaptado de Joseph e Richard Alleine."
+          }
+        ],
+        "frase": {
+          "texto": "Senti meu coração estranhamente aquecido.",
+          "fonte": "John Wesley, Journal, 24 de maio de 1738 (tradução)"
+        },
+        "sombras": "Na Geórgia mostrou rigidez e imaturidade pastoral: o caso com Sophia Hopkey terminou em processo e fuga. O casamento com Mary Vazeille (1751) foi infeliz e terminou em separação; antes disso, em 1749, Charles interveio para impedir sua união com Grace Murray. Governou o movimento de modo autocrático, rompeu com os morávios e polemizou duramente com os calvinistas. Seu panfleto contra a independência americana (1775) reproduzia em boa parte Samuel Johnson e prejudicou os metodistas na América. Recorria a sortes bíblicas e aceitava facilmente relatos sobrenaturais, o que os críticos chamaram de credulidade.",
+        "legado": "Formou Francis Asbury, John Fletcher, Thomas Coke e centenas de pregadores leigos. Ao morrer deixou dezenas de milhares de metodistas nas Ilhas Britânicas e nos Estados Unidos. A herança metodista desaguou no movimento de santidade do século XIX (Phoebe Palmer), no Exército de Salvação (William Booth) e, por meio deles, no pentecostalismo."
+      },
+      "tags": [
+        "diario",
+        "jejum",
+        "madrugada",
+        "comunidade",
+        "pregacao-itinerante",
+        "santidade",
+        "servico-pobres",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “John Wesley”",
+          "url": "https://www.britannica.com/biography/John-Wesley"
+        },
+        {
+          "titulo": "John Wesley, Journal (1735–1790) e A Plain Account of Christian Perfection (1766), Wesley Center Online"
+        },
+        {
+          "titulo": "Henry D. Rack, Reasonable Enthusiast: John Wesley and the Rise of Methodism (1989)"
+        }
+      ]
+    },
+    {
+      "id": "charles-wesley",
+      "nome": "Charles Wesley",
+      "anos": "1707–1788",
+      "ano_ref": 1739,
+      "local": "Inglaterra (Oxford, Londres, Bristol); Geórgia",
+      "tradicao": "Metodismo (anglicano)",
+      "papel": "destaque",
+      "avivamento": "Avivamento Evangélico Britânico (1738–1788)",
+      "resumo": "O hinógrafo do metodismo: reuniu em Oxford o grupo que viria a ser o “Clube Santo”, converteu-se três dias antes do irmão, em maio de 1738, e escreveu milhares de hinos que puseram a teologia do avivamento na boca do povo.",
+      "principal": {
+        "id": "bohler",
+        "nome": "Peter Böhler",
+        "como": "Böhler o visitou durante uma pleurisia em Oxford, em fevereiro e março de 1738, e o confrontou: quando Charles disse esperar a salvação por ter feito seus melhores esforços para servir a Deus, Böhler balançou a cabeça e não disse mais nada, o que o perturbou profundamente. Foi Böhler quem lhe ensinou que a fé é confiança pessoal em Cristo, e a conversão de Charles veio entre os amigos morávios de Londres.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "The Journal of Charles Wesley, fevereiro a maio de 1738 (ed. Thomas Jackson, 1849); John R. Tyson, Assist Me to Proclaim: The Life and Hymns of Charles Wesley (2007)."
+      },
+      "outras": [
+        {
+          "id": "lutero",
+          "nome": "Martinho Lutero",
+          "como": "Em 17 de maio de 1738, ainda doente, leu o Comentário de Lutero à Epístola aos Gálatas e anotou que passou algumas horas a sós com Martinho Lutero, que lhe foi de grande bênção, sobretudo a conclusão do capítulo 2 (“o qual me amou e se entregou por mim”). Quatro dias depois veio a certeza.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "The Journal of Charles Wesley, 17 de maio de 1738."
+        },
+        {
+          "id": "john-wesley",
+          "nome": "John Wesley",
+          "como": "Irmão mais velho, tutor em Oxford e parceiro de vida inteira: John assumiu e deu forma ao grupo que Charles reuniu em Oxford, levou-o à Geórgia e foi seu companheiro de ministério e de controvérsias. Foi uma relação de cooperação e tensão, não de discipulado simples.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Britannica, “Charles Wesley”: https://www.britannica.com/biography/Charles-Wesley; Tyson, Assist Me to Proclaim."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Epworth em 18 de dezembro de 1707, um dos filhos mais novos de Samuel e Susanna Wesley. Estudou em Westminster School e, a partir de 1726, em Christ Church, Oxford. Em 1729 começou a reunir alguns colegas para estudo, comunhão semanal e vida regrada; sob a liderança de John, o grupo recebeu dos estudantes os apelidos de “Clube Santo” e “metodistas”.",
+          "Ordenado em 1735, acompanhou John à Geórgia como secretário do governador Oglethorpe; doente e envolvido em intrigas, voltou à Inglaterra em 1736. Na primavera de 1738, enfermo em Oxford e depois em Londres, foi acompanhado por Peter Böhler e hospedado pelo artesão John Bray, membro da sociedade de Fetter Lane. Em 21 de maio, domingo de Pentecostes, encontrou a paz com Deus e logo começou a escrever um hino sobre sua conversão.",
+          "Desde 1739 pregou ao ar livre e itinerou pela Inglaterra, por Gales e pela Irlanda, enfrentando turbas como a de Devizes (1747); visitava condenados na prisão de Newgate e os acompanhava ao patíbulo. Casou-se em 1749 com a galesa Sarah Gwynne e, a partir de 1756, deixou a itinerância, fixando-se em Bristol e, depois de 1771, em Londres.",
+          "Publicou com John coletâneas sucessivas de hinos, a partir de Hymns and Sacred Poems (1739), e escreveu, segundo as contagens usuais, mais de seis mil hinos, entre eles “And can it be”, “O for a thousand tongues”, “Hark! the herald angels sing” e “Love divine, all loves excelling”. Fiel à Igreja da Inglaterra, opôs-se às ordenações feitas por John em 1784. Morreu em Londres em 29 de março de 1788 e foi sepultado, a pedido seu, no cemitério paroquial anglicano de Marylebone."
+        ],
+        "encontro": "Domingo de Pentecostes, 21 de maio de 1738, na casa de John Bray, em Little Britain, Londres. Depois de dias de oração e de leitura de Lutero, ouviu uma voz (era a sra. Turner, irmã de Bray, que se sentira movida a falar-lhe) dizer: “Em nome de Jesus de Nazaré, levanta-te e crê, e serás curado de todas as tuas enfermidades.” Abriu a Bíblia em textos que o consolaram e registrou no diário que agora se achava em paz com Deus e se alegrava na esperança de amar a Cristo. Atribuiu a mudança ao Espírito, que lhe dera a certeza da fé. Três dias depois, quando John chegou à mesma casa dizendo “eu creio”, cantaram juntos o hino que Charles começara a escrever.",
+        "tracos": [
+          "Sensibilidade poética e emocional intensa",
+          "Lealdade à Igreja da Inglaterra e aos sacramentos",
+          "Vivacidade e impulsividade (intervinha com veemência, como no caso Grace Murray)",
+          "Ternura pastoral com presos, doentes e moribundos"
+        ],
+        "padroes": [
+          "Compunha hinos em qualquer circunstância, inclusive a cavalo, segundo relatos de contemporâneos, anotando-os em taquigrafia",
+          "Visitava prisões e acompanhava condenados até a execução",
+          "Defendia a permanência dos metodistas na Igreja Anglicana e examinava com rigor os pregadores leigos"
+        ],
+        "habilidades": [
+          "Poesia hínica: teologia bíblica em versos de métricas variadas",
+          "Pregação itinerante e ao ar livre",
+          "Cuidado pastoral pessoal"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Diário espiritual",
+            "detalhe": "Manteve um diário (Journal) desde 1736, em parte em taquigrafia, registrando lutas interiores, pregações e visitas."
+          },
+          {
+            "nome": "Escritura cantada",
+            "detalhe": "Transformava textos bíblicos em hinos, muitos deles orações em primeira pessoa; os Short Hymns on Select Passages of the Holy Scriptures (1762) versificam passagens de toda a Bíblia."
+          },
+          {
+            "nome": "Comunhão e jejum",
+            "detalhe": "Desde o grupo de Oxford, comunhão semanal e jejum às quartas e sextas."
+          },
+          {
+            "nome": "Visitação de presos",
+            "detalhe": "Em julho de 1738 passou dias com condenados em Newgate, orou com eles e os acompanhou até Tyburn."
+          }
+        ],
+        "frase": {
+          "texto": "Minhas correntes caíram, meu coração ficou livre; levantei-me, saí e te segui.",
+          "fonte": "Hino “And can it be”, em John e Charles Wesley, Hymns and Sacred Poems (1739), tradução livre"
+        },
+        "sombras": "Sofria crises frequentes de saúde e de ânimo. Tratou com dureza pregadores leigos que julgava despreparados e afastou vários deles. Em 1749 interveio para que Grace Murray se casasse com John Bennet, ferindo profundamente John Wesley. Seu apego à Igreja Anglicana o pôs em choque com o irmão e com muitos metodistas, e ele condenou as ordenações de 1784.",
+        "legado": "Seus hinos são cantados em quase todas as tradições cristãs e moldaram a teologia popular do metodismo. Influenciou diretamente George Whitefield, a quem emprestou os livros que o levaram à conversão em Oxford, e John Fletcher, de quem foi amigo e correspondente. Os filhos Charles Jr. e Samuel foram músicos de renome."
+      },
+      "tags": [
+        "adoracao",
+        "diario",
+        "pregacao-itinerante",
+        "servico-pobres",
+        "comunidade",
+        "leitura-devocional"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “Charles Wesley”",
+          "url": "https://www.britannica.com/biography/Charles-Wesley"
+        },
+        {
+          "titulo": "The Journal of the Rev. Charles Wesley, ed. Thomas Jackson (1849)"
+        },
+        {
+          "titulo": "John R. Tyson, Assist Me to Proclaim: The Life and Hymns of Charles Wesley (2007)"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "herrnhut-1727",
+      "nome": "Avivamento de Herrnhut",
+      "ano_inicio": 1727,
+      "ano_fim": 1727,
+      "local": "Herrnhut e Berthelsdorf, Saxônia",
+      "descricao": "Depois de meses de conflitos entre refugiados morávios e outros moradores, a comunidade aceitou o Acordo Fraterno (12 de maio) e viveu, na Ceia de 13 de agosto de 1727 em Berthelsdorf, uma experiência coletiva de quebrantamento e unidade lembrada como o “Pentecostes morávio”. Seguiram-se a vigília de intercessão contínua (desde o fim de agosto), as bandas e os coros, as Losungen e, a partir de 1732, missões no Caribe, na Groenlândia e na América.",
+      "pessoas": [
+        "zinzendorf"
+      ],
+      "fonte": "Hutton, A History of the Moravian Church (1909); Christian History, “The Lord’s Watch”: https://www.christianitytoday.com/1986/01/lords-watch-moravians/"
+    },
+    {
+      "id": "northampton-1734",
+      "nome": "Despertamento de Northampton e do vale do Connecticut",
+      "ano_inicio": 1734,
+      "ano_fim": 1735,
+      "local": "Northampton, Massachusetts, e cidades do vale do Connecticut",
+      "descricao": "Começou no fim de 1734, depois de mortes súbitas de jovens e de sermões de Jonathan Edwards sobre a justificação pela fé; segundo Edwards, mais de 300 pessoas foram convertidas em Northampton em cerca de meio ano, e o despertar alcançou dezenas de cidades. Esfriou em 1735, depois do suicídio de Joseph Hawley, parente de Edwards. O relato A Faithful Narrative (1737) circulou na Grã-Bretanha e serviu de modelo e estímulo para os avivamentos seguintes.",
+      "pessoas": [
+        "edwards"
+      ],
+      "fonte": "Jonathan Edwards, A Faithful Narrative of the Surprising Work of God (1737); Jonathan Edwards Center, Yale: https://edwards.yale.edu"
+    },
+    {
+      "id": "grande-despertamento",
+      "nome": "Primeiro Grande Despertamento",
+      "ano_inicio": 1739,
+      "ano_fim": 1742,
+      "local": "Colônias britânicas da América do Norte (Nova Inglaterra e colônias centrais)",
+      "descricao": "Precedido pelos despertamentos de Frelinghuysen no vale do Raritan (desde 1726), dos Tennent e de Northampton (1734–35), explodiu com as viagens de Whitefield (1739–1740) e a turnê de Gilbert Tennent pela Nova Inglaterra (1740–41). Marcas: pregação itinerante e ao ar livre, ênfase no novo nascimento, manifestações físicas e cisões entre “novas luzes” e “velhas luzes” (entre os presbiterianos, New Side e Old Side, 1741). Deixou novas igrejas, faculdades como a de Nova Jersey (Princeton, 1746) e as missões de Brainerd.",
+      "pessoas": [
+        "whitefield",
+        "edwards",
+        "gilbert-tennent",
+        "frelinghuysen",
+        "brainerd"
+      ],
+      "fonte": "Britannica, “Great Awakening”: https://www.britannica.com/event/Great-Awakening; Thomas S. Kidd, The Great Awakening (2007)."
+    },
+    {
+      "id": "avivamento-evangelico-britanico",
+      "nome": "Avivamento Evangélico (Metodista) Britânico",
+      "ano_inicio": 1738,
+      "ano_fim": 1791,
+      "local": "Inglaterra, Gales, Escócia e Irlanda",
+      "descricao": "Começou com as conversões dos Wesley (maio de 1738), a pregação de Whitefield e a vigília de Fetter Lane (1º de janeiro de 1739), e alcançou as massas com a pregação ao ar livre em Bristol e Londres a partir de 1739. Wesley o organizou em sociedades, classes e conferências; Whitefield, a Condessa de Huntingdon e clérigos anglicanos evangélicos como Fletcher formaram outras correntes. Deu origem ao metodismo e à ala evangélica anglicana e alimentou reformas sociais como o abolicionismo.",
+      "pessoas": [
+        "john-wesley",
+        "charles-wesley",
+        "whitefield",
+        "bohler",
+        "fletcher"
+      ],
+      "fonte": "Britannica, “Methodism”: https://www.britannica.com/topic/Methodism; David W. Bebbington, Evangelicalism in Modern Britain (1989)."
+    },
+    {
+      "id": "avivamento-metodista-gales",
+      "nome": "Avivamento Metodista Galês",
+      "ano_inicio": 1735,
+      "ano_fim": 1790,
+      "local": "País de Gales",
+      "descricao": "Nasceu em 1735 com as conversões independentes de Howell Harris e Daniel Rowland, num terreno preparado pela pregação de Griffith Jones e por suas escolas circulantes de leitura (desde 1731). Harris organizou sociedades (seiadau) e, a partir de 1742–43, associações, com Whitefield como moderador; Rowland fez de Llangeitho um centro de comunhões mensais com multidões. Com os hinos de William Williams Pantycelyn, teve ondas sucessivas (como a de 1762) e deu origem, em 1811, à Igreja Metodista Calvinista de Gales.",
+      "pessoas": [
+        "howell-harris",
+        "daniel-rowland",
+        "griffith-jones",
+        "whitefield"
+      ],
+      "fonte": "Dictionary of Welsh Biography: https://biography.wales; Eifion Evans, Daniel Rowland and the Great Evangelical Awakening in Wales (1985)."
+    },
+    {
+      "id": "cambuslang-1742",
+      "nome": "Avivamento de Cambuslang (Cambuslang Wark)",
+      "ano_inicio": 1742,
+      "ano_fim": 1742,
+      "local": "Cambuslang, Kilsyth e arredores de Glasgow, Escócia",
+      "descricao": "Começou em fevereiro de 1742 na paróquia de William McCulloch, depois de meses de leitura pública de notícias de avivamentos e de reuniões de oração; centenas de pessoas procuraram o pastor sob convicção de pecado. Whitefield chegou em julho e pregou nas grandes comunhões ao ar livre de julho e agosto, com multidões estimadas em dezenas de milhares. O movimento se espalhou por Kilsyth e outras paróquias, e McCulloch recolheu por escrito depoimentos de convertidos que se preservaram.",
+      "pessoas": [
+        "whitefield"
+      ],
+      "fonte": "Arthur Fawcett, The Cambuslang Revival (1971); George Whitefield, cartas de 1742."
+    },
+    {
+      "id": "crossweeksung-1745",
+      "nome": "Despertamento entre os lenapes de Crossweeksung",
+      "ano_inicio": 1745,
+      "ano_fim": 1746,
+      "local": "Crossweeksung (Crosswicks) e Cranbury, Nova Jersey",
+      "descricao": "Em agosto de 1745, depois de dois anos de trabalho quase infrutífero, a pregação de David Brainerd entre os delawares (lenapes) provocou choro, convicção de pecado e conversões; em 8 de agosto, segundo seu diário, o poder de Deus pareceu descer sobre a assembleia “como um vento forte e impetuoso”. Formou-se uma igreja indígena, transferida em 1746 para Cranbury, com batismos, escola e lavoura comum. O diário publicado (Mirabilia Dei inter Indicos, 1746) e a Vida de Brainerd editada por Edwards (1749) fizeram do episódio uma referência missionária.",
+      "pessoas": [
+        "brainerd"
+      ],
+      "fonte": "David Brainerd, Mirabilia Dei inter Indicos (1746); Jonathan Edwards, An Account of the Life of the Late Reverend Mr. David Brainerd (1749)."
+    },
+    {
+      "id": "llangeitho-1762",
+      "nome": "Avivamento de Llangeitho",
+      "ano_inicio": 1762,
+      "ano_fim": 1764,
+      "local": "Llangeitho, Cardiganshire, e todo o País de Gales",
+      "descricao": "Depois da crise aberta pela ruptura entre Harris e Rowland (1750), a obra galesa renasceu em 1762 a partir de Llangeitho, associada aos novos hinos de William Williams Pantycelyn e marcada por cantos prolongados, saltos de alegria (daí o apelido de “jumpers”) e grandes comunhões. O despertar se estendeu por Gales e reaproximou as alas do metodismo galês.",
+      "pessoas": [
+        "daniel-rowland",
+        "howell-harris"
+      ],
+      "fonte": "Dictionary of Welsh Biography, verbetes de Daniel Rowland e William Williams: https://biography.wales; Eifion Evans, Daniel Rowland (1985)."
+    },
+    {
+      "id": "metodismo-americano",
+      "nome": "Expansão do metodismo na América",
+      "ano_inicio": 1771,
+      "ano_fim": 1816,
+      "local": "Colônias britânicas e Estados Unidos (Maryland, Delaware, Virgínia, fronteira oeste)",
+      "descricao": "Iniciado na década de 1760 por pregadores leigos imigrantes como Philip Embury e Robert Strawbridge e organizado pelos pregadores enviados por Wesley, sobretudo Francis Asbury (desde 1771). Teve surtos de avivamento na Virgínia (1775–76, com o clérigo anglicano Devereux Jarratt) e na península de Delmarva, e a Conferência de Natal (Baltimore, 1784) fundou a Igreja Metodista Episcopal. Com o sistema de pregadores itinerantes a cavalo, o metodismo passou de algumas centenas de membros a mais de 200 mil em 1816.",
+      "pessoas": [
+        "asbury",
+        "john-wesley"
+      ],
+      "fonte": "Britannica, “Francis Asbury”: https://www.britannica.com/biography/Francis-Asbury; John Wigger, American Saint: Francis Asbury and the Methodists (2009)."
+    },
+    {
+      "id": "hauge-noruega",
+      "nome": "Despertamento haugeano na Noruega",
+      "ano_inicio": 1796,
+      "ano_fim": 1804,
+      "local": "Noruega",
+      "descricao": "Depois da experiência de Hans Nielsen Hauge na primavera de 1796, ele percorreu a pé grande parte da Noruega até ser preso em 1804, pregando, publicando livros e formando grupos de leigos (“amigos”) que se reuniam para oração e leitura, apesar da Lei dos Conventículos de 1741. O movimento renovou a Igreja Luterana norueguesa por dentro, gerou iniciativas econômicas de leigos e moldou a cultura política camponesa do século XIX.",
+      "pessoas": [
+        "hauge"
+      ],
+      "fonte": "Britannica, “Hans Nielsen Hauge”: https://www.britannica.com/biography/Hans-Nielsen-Hauge; Store norske leksikon."
+    }
+  ],
+  "ajustes": "Parte 1 (Zinzendorf, Böhler, John e Charles Wesley) e todos os avivamentos do grupo. LIMITES: a leitura direta de páginas estava bloqueada pela rede (ccel.org, studylight.org e outros); usei resumos de buscas e obras clássicas, e rebaixei a confiança quando não pude reconferir. MUDANÇAS: (1) zinzendorf: principal trocado de spener (V) para francke. Spener morreu quando Zinzendorf tinha cinco anos e o próprio apadrinhamento é contestado por Hutton (o nome não consta do registro de batismo); Francke o teve como aluno por seis anos em Halle, onde nasceram a vocação missionária e a Ordem do Grão de Mostarda. Spener ficou em “outras” como ligação de tradição, mediada pela avó Henriette von Gersdorf; [hus] mantido como herança da Unitas Fratrum via Christian David e a Ratio Disciplinae de Comênio (julho de 1727). (2) bohler: mantido zinzendorf como principal; registrei só UMA outra referência (Spangenberg, provável), porque não encontrei fonte acessível que sustente uma segunda influência formadora identificável. (3) john-wesley: mantido bohler; as duas outras são Susanna Wesley e William Law (ambas documentadas), em vez de [kempis]. Kempis e Jeremy Taylor aparecem na trajetória: o próprio Wesley (Plain Account, 1766) cita Taylor (1725), Kempis (1726) e Law como a trinca que o levou a buscar a santidade, mas a mãe pesou desde a infância e Law, além de livros, foi conselheiro pessoal. (4) charles-wesley: principal trocado de john-wesley (V) para bohler (documentado no diário de Charles: a conversa de fevereiro de 1738 e o acompanhamento na doença); outras: [lutero] (Comentário a Gálatas, 17 de maio de 1738) e [john-wesley]."
+}

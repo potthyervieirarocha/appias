@@ -1,0 +1,333 @@
+{
+  "grupo": "g7",
+  "pessoas": [
+    {
+      "id": "mason",
+      "nome": "Charles H. Mason",
+      "anos": "1864 (ou 1866)–1961",
+      "ano_ref": 1907,
+      "local": "Tennessee, Arkansas e Mississippi; Memphis, Estados Unidos",
+      "tradicao": "Batista, depois santidade; Igreja de Deus em Cristo (pentecostal)",
+      "papel": "destaque",
+      "avivamento": "Avivamento da Rua Azusa (1907) e reorganização da Igreja de Deus em Cristo",
+      "resumo": "Filho de ex-escravizados, pregador batista que abraçou a santidade e, depois de receber o batismo no Espírito em Azusa em 1907, reorganizou a Igreja de Deus em Cristo (COGIC) como igreja pentecostal, hoje a maior denominação pentecostal negra dos Estados Unidos. Nos primeiros anos credenciou também pastores brancos.",
+      "principal": {
+        "id": "seymour",
+        "nome": "William J. Seymour",
+        "como": "Em março de 1907 Mason foi a Los Angeles com D. J. Young e J. A. Jeter e passou cerca de cinco semanas nas reuniões de Seymour; ali recebeu o batismo no Espírito com línguas, que entendeu como obra mais profunda que a santificação, e voltou a Memphis pregando a nova experiência.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Testemunho de Mason (Azusa Street Testimonies: https://azusastreet.org/Testimony%20Mason.htm); https://en.wikipedia.org/wiki/Charles_Harrison_Mason"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Charles Price Jones",
+          "como": "Pastor batista de Jackson, Mississippi, com quem Mason pregou santidade a partir de meados da década de 1890; expulsos juntos dos batistas, fundaram a Igreja de Deus em Cristo em 1897. Romperam em 1907 por causa das línguas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Ithiel C. Clemmons, Bishop C. H. Mason and the Roots of the Church of God in Christ (1996); https://encyclopediaofarkansas.net/entries/charles-harrison-mason-1866-1961-4003/"
+        },
+        {
+          "id": "amanda-smith",
+          "nome": "Amanda Berry Smith",
+          "como": "A leitura da autobiografia da evangelista negra de santidade levou Mason a buscar e a testemunhar a santificação, no começo da década de 1890; a data exata (1893, segundo alguns) não foi conferida.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Charles_Harrison_Mason; Clemmons (1996)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu perto de Memphis, Tennessee, em 8 de setembro de 1864 (algumas fontes dão 1866), filho de Jerry e Eliza Mason, ex-escravizados. Em 1878 a família foi para Plumerville, Arkansas, fugindo da febre amarela; o pai morreu pouco depois, e Charles, recuperado de uma doença grave que atribuiu à oração, foi batizado numa igreja batista em 1880.",
+          "Licenciado como pregador batista em 1891, viu o primeiro casamento terminar porque a esposa rejeitava seu ministério. A autobiografia de Amanda Smith o levou à santificação; estudou poucos meses no Arkansas Baptist College e saiu por discordar da crítica bíblica ali ensinada. Com Charles Price Jones pregou santidade no Mississippi; expulsos dos batistas, fundaram em 1897 a Igreja de Deus em Cristo, nome que Mason disse ter recebido por revelação numa rua de Little Rock.",
+          "Em 1907 foi a Azusa e recebeu o batismo no Espírito; em agosto foi afastado pela facção de Jones e, em novembro, reorganizou em Memphis a Igreja de Deus em Cristo como igreja pentecostal, depois de uma disputa judicial pelo nome. Como a COGIC tinha registro legal, credenciou nos anos seguintes muitos pastores, inclusive brancos que em 1914 formariam as Assembleias de Deus.",
+          "Na Primeira Guerra Mundial pregou que os cristãos não deviam derramar sangue; foi investigado pelo governo federal e detido brevemente no Mississippi em 1918. Construiu em Memphis o Mason Temple (1945) e governou a igreja como bispo até morrer em Detroit, em 17 de novembro de 1961."
+        ],
+        "encontro": "Santificado havia mais de uma década, Mason chegou a Azusa em março de 1907 e, ouvindo Seymour, concluiu que ainda não tinha o batismo no Espírito. Buscou em oração por dias nas reuniões e, segundo seu testemunho, sentiu-se tomado por uma glória que não sabia descrever e começou a falar em línguas. Passou a ensinar que o batismo não era a santificação, mas uma obra posterior de poder.",
+        "tracos": [
+          "Piedade simples, enraizada na religião dos escravizados do Sul",
+          "Autoridade paternal de bispo, exercida por mais de cinco décadas",
+          "Coragem moral: pacifismo em plena guerra e acolhimento de negros e brancos",
+          "Curiosidade pela natureza como linguagem de Deus"
+        ],
+        "padroes": [
+          "Usava raízes, galhos e legumes de formas estranhas como ilustrações nas pregações",
+          "Conduzia cultos com cânticos, oração em voz alta e a espontaneidade da tradição afro-americana",
+          "Reunia a igreja em convocações anuais em Memphis"
+        ],
+        "habilidades": [
+          "Organização eclesiástica (convocações, bispados estaduais)",
+          "Pregação de avivamento oral e cheia de imagens",
+          "Credenciamento e formação de ministros de várias raças"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração",
+            "detalhe": "Lembrado pelos seguidores como homem de oração; em Azusa buscou o batismo em oração por dias seguidos antes de recebê-lo."
+          },
+          {
+            "nome": "Busca de santificação",
+            "detalhe": "Desde os anos 1890 pregava e exigia vida santa, com rompimento com o álcool, o fumo e os divertimentos mundanos."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Praticava jejuns como preparação para o ministério, segundo a memória da COGIC; não encontrei descrição detalhada em fonte primária."
+          }
+        ],
+        "sombras": "Governo centralizado e personalista da igreja; a ruptura de 1907 com Charles Price Jones foi amarga e acabou nos tribunais, pelo nome e pelas propriedades. Seu pacifismo foi tratado como subversão pelo governo federal em 1918. A integração racial inicial não durou: os ministros brancos saíram para formar as Assembleias de Deus.",
+        "legado": "A COGIC tornou-se a maior denominação pentecostal negra dos Estados Unidos e uma das maiores do país. Pastores brancos credenciados por Mason ajudaram a fundar as Assembleias de Deus; o Mason Temple, em Memphis, recebeu em 1968 o último discurso de Martin Luther King Jr."
+      },
+      "tags": ["busca-espirito", "santidade", "oracao-prolongada", "adoracao", "sofrimento", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Ithiel C. Clemmons, Bishop C. H. Mason and the Roots of the Church of God in Christ (1996)", "url": null },
+        { "titulo": "Wikipedia (en): Charles Harrison Mason", "url": "https://en.wikipedia.org/wiki/Charles_Harrison_Mason" },
+        { "titulo": "Encyclopedia of Arkansas: Charles Harrison Mason", "url": "https://encyclopediaofarkansas.net/entries/charles-harrison-mason-1866-1961-4003/" },
+        { "titulo": "Azusa Street Testimonies: Mason", "url": "https://azusastreet.org/Testimony%20Mason.htm" }
+      ]
+    },
+    {
+      "id": "durham",
+      "nome": "William H. Durham",
+      "anos": "1873–1912",
+      "ano_ref": 1910,
+      "local": "Kentucky; Chicago e Los Angeles, Estados Unidos",
+      "tradicao": "Batista, depois santidade; pentecostal (Obra Consumada)",
+      "papel": "destaque",
+      "avivamento": "Missão da North Avenue (1907–1911)",
+      "resumo": "Pastor de santidade em Chicago que recebeu o batismo no Espírito em Azusa em 1907 e fez da Missão da North Avenue o centro pentecostal do Meio-Oeste. Sua doutrina da “obra consumada” (1910), que negava a santificação como segunda bênção instantânea, dividiu o movimento e moldou as Assembleias de Deus e boa parte do pentecostalismo mundial, inclusive o brasileiro.",
+      "principal": {
+        "id": "seymour",
+        "nome": "William J. Seymour",
+        "como": "Durham foi a Los Angeles cético no início de 1907 e, depois de semanas nas reuniões de Seymour, recebeu o batismo com línguas em 2 de março; seu testemunho saiu no The Apostolic Faith e, segundo relatos, Seymour profetizou que o Espírito cairia onde ele pregasse. Voltou a Chicago como o maior divulgador de Azusa no Meio-Oeste; em 1911 os dois romperam.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Testemunho de Durham, The Apostolic Faith (fev.–mar. 1907), em https://azusastreet.org/Testimony%20Durham.htm; https://en.wikipedia.org/wiki/William_Howard_Durham"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Herança batista e espiritualidade de Keswick",
+          "como": "Ex-batista, Durham entendia a santificação como posição já dada em Cristo e crescimento progressivo, linha próxima da teologia de Keswick; historiadores veem nessa herança a raiz da “obra consumada”. Não encontrei mestre pessoal identificado antes de Azusa.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Edith Blumhofer, Restoring the Faith (1993); verbete Durham no New International Dictionary of Pentecostal and Charismatic Movements (2002)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Kentucky em 10 de janeiro de 1873 e entrou numa igreja batista em 1891, mas datava sua conversão verdadeira de 1898. Passou a pregar no movimento de santidade e, em 1901, assumiu em Chicago a pequena Missão da North Avenue.",
+          "As notícias de Azusa dividiram a congregação; no início de 1907 ele foi a Los Angeles e, em 2 de março, recebeu o batismo no Espírito. De volta a Chicago, reuniões diárias atraíram gente de várias nacionalidades, e no fim de 1907 a North Avenue era o centro pentecostal do Meio-Oeste; seu jornal, The Pentecostal Testimony, espalhou a mensagem. Ali recebeu o batismo, em 1907, o italiano Luigi Francescon, e no mesmo círculo estiveram Robert e Aimee Semple.",
+          "Em 1910, numa convenção em Chicago, pregou a “obra consumada do Calvário”: a santificação é recebida na conversão, pela obra completa de Cristo, e cresce depois, sem uma segunda bênção instantânea. A doutrina dividiu os pentecostais de origem wesleyana. Em 1911 mudou-se para Los Angeles, pregou em Azusa na ausência de Seymour e foi barrado em maio; abriu outra missão e levou muitos fiéis. Morreu em Los Angeles, de pneumonia, em 7 de julho de 1912, aos 39 anos, no auge da controvérsia."
+        ],
+        "encontro": "Durham já pregava santidade, mas viu em Azusa algo que não tinha. Buscou por semanas nas reuniões até 2 de março de 1907, quando, segundo seu testemunho no The Apostolic Faith, ficou longo tempo prostrado sob o poder de Deus, sentindo o corpo trabalhado pelo Espírito, e falou em línguas.",
+        "tracos": [
+          "Pregador incisivo e polemista",
+          "Convicção teológica inflexível",
+          "Energia incansável, à custa da saúde"
+        ],
+        "padroes": [
+          "Reuniões diárias e longas na North Avenue, com oração pelos que buscavam o batismo",
+          "Divulgava as ideias pelo próprio jornal e por convenções",
+          "Enfrentava abertamente líderes que discordavam dele"
+        ],
+        "habilidades": [
+          "Pregação expositiva e argumentação doutrinária",
+          "Formação de líderes de várias nacionalidades (italianos, escandinavos, canadenses)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Busca do batismo",
+            "detalhe": "Semanas de busca nas reuniões de Azusa antes de receber a experiência, em março de 1907."
+          },
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Na North Avenue, cultos diários com oração prolongada pelos que buscavam o batismo no Espírito."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Pregação expositiva sobre a obra de Cristo, publicada em The Pentecostal Testimony."
+          }
+        ],
+        "sombras": "Travou a polêmica da obra consumada com dureza, atacando a doutrina wesleyana da segunda bênção, e tentou assumir a congregação de Seymour, que o barrou em 1911. A divisão que deixou separou os pentecostais wesleyanos (Igreja de Deus, Igreja Pentecostal de Santidade, COGIC) dos de linha batista-reformada.",
+        "legado": "A doutrina da obra consumada foi adotada pelas Assembleias de Deus (1914) e pela maior parte do pentecostalismo mundial. Da North Avenue saíram Luigi Francescon (Congregação Cristã no Brasil e na Itália) e o casal Semple, que levou Aimee Semple McPherson ao pentecostalismo; a tradição das Assembleias de Deus no Brasil liga também Gunnar Vingren e Daniel Berg ao círculo de Durham em Chicago."
+      },
+      "tags": ["busca-espirito", "escritura", "estudo", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): William Howard Durham", "url": "https://en.wikipedia.org/wiki/William_Howard_Durham" },
+        { "titulo": "Azusa Street Testimonies: Durham", "url": "https://azusastreet.org/Testimony%20Durham.htm" },
+        { "titulo": "Edith L. Blumhofer, Restoring the Faith: The Assemblies of God, Pentecostalism, and American Culture (1993)", "url": null },
+        { "titulo": "Apostolic Archives: William H. Durham", "url": "https://apostolicarchives.com/articles/article/8801925/173917.htm" }
+      ]
+    },
+    {
+      "id": "barratt",
+      "nome": "Thomas Ball Barratt",
+      "anos": "1862–1940",
+      "ano_ref": 1907,
+      "local": "Cornualha (Inglaterra) e Noruega (Kristiania/Oslo)",
+      "tradicao": "Metodista episcopal; depois pentecostal (congregação Filadelfia, Oslo)",
+      "papel": "destaque",
+      "avivamento": "Avivamento pentecostal de Kristiania (1906–1907)",
+      "resumo": "Pastor metodista anglo-norueguês que recebeu o batismo no Espírito em Nova York em 1906, sem nunca ter ido a Azusa, e, de volta a Kristiania (Oslo), iniciou o primeiro avivamento pentecostal da Europa. Chamado de apóstolo do pentecostalismo europeu, influenciou diretamente Boddy, Pethrus e os pioneiros da Alemanha e da Escandinávia.",
+      "principal": {
+        "id": "seymour",
+        "nome": "William J. Seymour (Missão da Rua Azusa)",
+        "como": "Em Nova York, no outono de 1906, Barratt leu o jornal The Apostolic Faith e escreveu à missão de Seymour em Los Angeles, que lhe respondeu com orientações para buscar o batismo; foi seguindo esse ensino, à distância, que recebeu a experiência. A ligação é por correspondência e leitura, sem encontro pessoal.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "T. B. Barratt, When the Fire Fell and an Outline of My Life (1927); David Bundy, Visions of Apostolic Mission (2009)"
+      },
+      "outras": [
+        {
+          "id": "john-wesley",
+          "nome": "John Wesley (metodismo)",
+          "como": "Criado e ordenado no metodismo, Barratt buscava a perfeição cristã wesleyana e interpretou o batismo no Espírito dentro desse quadro de santidade; permaneceu metodista até 1916.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Thomas_Ball_Barratt; Bundy (2009)"
+        },
+        {
+          "id": "evan-roberts",
+          "nome": "Evan Roberts (Avivamento Galês)",
+          "como": "O Avivamento Galês de 1904–1905 despertou nos metodistas noruegueses e em Barratt a expectativa de um avivamento semelhante; não encontrei contato pessoal documentado com Roberts.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Allan Anderson, An Introduction to Pentecostalism (2004), sobre o pano de fundo galês dos primeiros pentecostais europeus"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Albaston, Cornualha, em 22 de julho de 1862; criança ainda, mudou-se com a família para a Noruega, onde o pai dirigia uma mina. Estudou numa escola wesleyana na Inglaterra, estudou música com Edvard Grieg e começou jovem a pregar como leigo metodista. Ordenado na Igreja Metodista Episcopal da Noruega, pastoreou em Kristiania e fundou em 1902 a Missão da Cidade.",
+          "Em 1906 foi aos Estados Unidos levantar fundos para um grande prédio da missão. Fracassou na coleta, mas em Nova York leu sobre Azusa, escreveu a Los Angeles e passou semanas em oração; teve em outubro de 1906 uma experiência que chamou de batismo e, em novembro, numa reunião em Nova York, falou em línguas.",
+          "De volta a Kristiania em dezembro, começou reuniões que lotaram salões e atraíram visitantes de toda a Europa, entre eles Alexander Boddy, da Inglaterra, e Lewi Pethrus, da Suécia. Em 1907 pregou na Suécia, na Dinamarca e na Inglaterra (Sunderland), e seu jornal tornou-se porta-voz do movimento.",
+          "Adotou o batismo de crentes em 1913, deixou o metodismo em 1916 e fundou a congregação Filadelfia, de Oslo, base do movimento pentecostal norueguês, organizado em igrejas locais autônomas. Escreveu hinos e livros e morreu em Oslo em 29 de janeiro de 1940."
+        ],
+        "encontro": "Barratt já tivera uma experiência de santificação no metodismo, mas buscava poder. Em Nova York, depois de semanas de oração e da correspondência com Azusa, sentiu em 7 de outubro de 1906 uma unção que tomou por batismo; como não falou em línguas, continuou buscando até 15 de novembro, quando, numa reunião com poucos crentes, falou em línguas que julgou serem idiomas estrangeiros. As duas datas aparecem em fontes diferentes, e ele próprio relatou o episódio de modos não idênticos.",
+        "tracos": [
+          "Temperamento ardente e comunicativo",
+          "Ecumênico no início, querendo renovar as igrejas existentes",
+          "Firmeza para romper com a própria denominação quando julgou necessário"
+        ],
+        "padroes": [
+          "Saía em viagens de pregação por vários países logo depois de cada avivamento",
+          "Usava jornal e hinos para difundir o movimento",
+          "Defendia igrejas locais autônomas contra estruturas centralizadas"
+        ],
+        "habilidades": [
+          "Música e composição de hinos",
+          "Pregação em inglês e norueguês",
+          "Escrita e edição de periódicos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração prolongada",
+            "detalhe": "Semanas de oração diária em Nova York, no outono de 1906, à espera do batismo."
+          },
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Em Kristiania, reuniões que avançavam pela noite para os que buscavam o batismo."
+          },
+          {
+            "nome": "Adoração",
+            "detalhe": "Compunha e traduzia hinos para as reuniões pentecostais."
+          }
+        ],
+        "sombras": "A ideia inicial de línguas como idiomas estrangeiros não se confirmou. Críticos contemporâneos, como G. H. Lang, questionaram a experiência de Nova York e o emocionalismo das reuniões. A saída do metodismo e a adoção do batismo de crentes provocaram rupturas dolorosas.",
+        "legado": "Influenciou diretamente Alexander Boddy (Inglaterra), Lewi Pethrus (Suécia), Jonathan Paul (Alemanha) e os pioneiros dinamarqueses e finlandeses; obreiras de seu círculo levaram o pentecostalismo à Alemanha em 1907. O modelo de igrejas locais autônomas, defendido por ele e por Pethrus, marcou o pentecostalismo escandinavo e, por meio de missionários suecos, as Assembleias de Deus no Brasil."
+      },
+      "tags": ["busca-espirito", "oracao-prolongada", "adoracao", "pregacao-itinerante", "santidade", "missoes"],
+      "fontes": [
+        { "titulo": "T. B. Barratt, When the Fire Fell and an Outline of My Life (1927)", "url": null },
+        { "titulo": "David Bundy, Visions of Apostolic Mission: Scandinavian Pentecostal Mission to 1935 (2009)", "url": null },
+        { "titulo": "Wikipedia (en): Thomas Ball Barratt", "url": "https://en.wikipedia.org/wiki/Thomas_Ball_Barratt" },
+        { "titulo": "G. H. Lang, crítica à experiência de Barratt (SermonIndex)", "url": "https://sermonindex.net/books/writings-of-george-h-lang/56" }
+      ]
+    },
+    {
+      "id": "boddy",
+      "nome": "Alexander A. Boddy",
+      "anos": "1854–1930",
+      "ano_ref": 1908,
+      "local": "Sunderland, Inglaterra",
+      "tradicao": "Anglicano evangélico; pentecostal",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Sunderland e Convenções de Pentecostes (1907–1914)",
+      "resumo": "Vigário anglicano de All Saints, em Sunderland, que trouxe o pentecostalismo à Grã-Bretanha depois de visitar Barratt em 1907, promoveu as convenções anuais de Pentecostes e editou a revista Confidence, primeira voz do movimento britânico, sem nunca deixar a Igreja da Inglaterra.",
+      "principal": {
+        "id": "barratt",
+        "nome": "Thomas Ball Barratt",
+        "como": "Em março de 1907 Boddy visitou as reuniões de Barratt em Kristiania e o convidou a Sunderland; a pregação de Barratt na paróquia, em setembro e outubro de 1907, trouxe o batismo no Espírito à família Boddy e à congregação.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Gavin Wakefield, Alexander Boddy: Pentecostal Anglican Pioneer (2007); https://en.wikipedia.org/wiki/Alexander_Boddy"
+      },
+      "outras": [
+        {
+          "id": "evan-roberts",
+          "nome": "Evan Roberts (Avivamento Galês)",
+          "como": "Boddy foi ver o Avivamento Galês em 1904–1905 e voltou orando por um avivamento semelhante em Sunderland; depois de Kristiania, apresentou o pentecostalismo como continuação de Gales.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Wakefield (2007); Revival Library: https://revival-library.org/histories/1907-european-pentecostal-revival/"
+        },
+        {
+          "id": null,
+          "nome": "Mary Boddy (esposa)",
+          "como": "Colaboradora e mestra de cura divina, foi das primeiras da casa a receber o batismo, em setembro de 1907, com as duas filhas do casal; em 28 de outubro de 1907 impôs as mãos sobre Smith Wigglesworth.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Alexander_Boddy"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Red Bank, Manchester, em 15 de novembro de 1854. Começou carreira no direito, mas estudou teologia na Universidade de Durham e foi ordenado no início da década de 1880. Em 1886 tornou-se vigário de All Saints, em Monkwearmouth, bairro operário de Sunderland, onde ficou até 1922. Viajante incansável, escreveu livros de viagem e foi membro da Royal Geographical Society.",
+          "Ligado ao evangelicalismo de Keswick, visitou o Avivamento Galês e, em março de 1907, as reuniões de Barratt em Kristiania. Trouxe Barratt a Sunderland em setembro de 1907; houve línguas e reuniões até de madrugada, e a imprensa nacional cobriu o caso. Boddy recebeu as línguas no fim daquele ano, depois da esposa e das filhas.",
+          "De 1908 a 1914 promoveu as Convenções de Pentecostes de Sunderland, que reuniram os pioneiros britânicos e europeus, e editou a revista Confidence (1908–1926). Em 1909 fundou com Cecil Polhill a Pentecostal Missionary Union. Queria que o batismo no Espírito renovasse as igrejas históricas, e não que gerasse novas denominações.",
+          "A Primeira Guerra, que ele apoiou contra o pacifismo de muitos pentecostais, encerrou as convenções, e os pentecostais britânicos se organizaram em denominações (Elim, Assembleias de Deus) sem ele. Em 1922 passou à paróquia rural de Pittington, perto de Durham, e morreu em 10 de setembro de 1930."
+        ],
+        "encontro": "Boddy viveu primeiro uma consagração evangélica no estilo de Keswick e, em 1904–1905, o impacto do Avivamento Galês. O passo pentecostal veio em 1907: depois de ver Kristiania e de semanas de reuniões com Barratt em sua paróquia, recebeu o falar em línguas no fim de 1907, algumas semanas depois de Mary Boddy e das filhas.",
+        "tracos": [
+          "Erudito e viajante, de mente curiosa",
+          "Anglicano leal, avesso a divisões",
+          "Organizador cordial, capaz de reunir pessoas de várias igrejas"
+        ],
+        "padroes": [
+          "Abria a casa paroquial a reuniões de espera e a hóspedes",
+          "Registrava e publicava testemunhos em Confidence",
+          "Ia ver de perto cada avivamento antes de promovê-lo (Gales, Kristiania)"
+        ],
+        "habilidades": [
+          "Edição de revista e jornalismo de viagem",
+          "Organização de convenções internacionais",
+          "Mediação entre pentecostais e igrejas históricas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Reuniões noturnas de oração na igreja e na casa paroquial para os que buscavam o batismo, às vezes até a madrugada."
+          },
+          {
+            "nome": "Cura divina",
+            "detalhe": "Com Mary Boddy, oração e imposição de mãos sobre os doentes, com os relatos publicados em Confidence."
+          },
+          {
+            "nome": "Registro e escrita",
+            "detalhe": "Edição regular de Confidence, com testemunhos, cartas e estudos."
+          }
+        ],
+        "sombras": "Seu apoio à Primeira Guerra o distanciou de muitos pentecostais pacifistas, e a decisão de permanecer na Igreja da Inglaterra o deixou à margem quando o movimento se organizou em denominações. Parte do meio anglicano e da imprensa tratou as manifestações de 1907 como fanatismo.",
+        "legado": "Sunderland foi o berço do pentecostalismo britânico: ali Smith Wigglesworth recebeu o batismo, e as convenções e a revista Confidence formaram a primeira geração de líderes e a Pentecostal Missionary Union, com Cecil Polhill."
+      },
+      "tags": ["busca-espirito", "cura-milagres", "comunidade", "missoes", "estudo"],
+      "fontes": [
+        { "titulo": "Gavin Wakefield, Alexander Boddy: Pentecostal Anglican Pioneer (2007)", "url": null },
+        { "titulo": "Wikipedia (en): Alexander Boddy", "url": "https://en.wikipedia.org/wiki/Alexander_Boddy" },
+        { "titulo": "Revival Library: European Pentecostal Revival 1907", "url": "https://revival-library.org/histories/1907-european-pentecostal-revival/" }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 2 de 5 do g7 (Mason, Durham, Barratt, Boddy); os avivamentos estão todos na parte 1. (1) mason: seymour confirmado (documentada); outras Charles Price Jones e amanda-smith, ambas documentadas; a data de 1893 para a santificação após ler Amanda Smith não foi confirmada. Nascimento em 1864 ou 1866, conforme a fonte. (2) durham: seymour confirmado (documentada; batismo em 2 de março de 1907). O roteiro não tinha outras referências e não encontrei mestre pessoal anterior a Azusa: registrei só uma, a herança batista e de Keswick, como inferida. Mantive ano_ref 1910 (obra consumada); o início público pentecostal é 1907. (3) barratt: seymour mantido como principal, mas como ligação de leitura e correspondência com a missão de Azusa, provável (Barratt nunca esteve em Los Angeles); outras: john-wesley (tradição, documentada) e evan-roberts (tradição, inferida, sem contato pessoal comprovado). As datas de Nova York (7 de outubro e 15 de novembro de 1906) vêm de fontes diferentes. A participação de Lucy Leatherman na experiência de Barratt não apareceu nas fontes e foi omitida. (4) boddy: barratt confirmado (documentada; Kristiania em março de 1907); outras evan-roberts (provável) e Mary Boddy, que ocupa o lugar vago do roteiro."
+}

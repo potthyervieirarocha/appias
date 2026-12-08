@@ -1,0 +1,347 @@
+{
+  "grupo": "g9",
+  "pessoas": [
+    {
+      "id": "du-plessis",
+      "nome": "David du Plessis",
+      "anos": "1905–1987",
+      "ano_ref": 1952,
+      "local": "África do Sul; Estados Unidos (Pasadena); conferências na Europa e no Vaticano",
+      "tradicao": "Pentecostal (Missão da Fé Apostólica; Assembleias de Deus)",
+      "papel": "destaque",
+      "avivamento": "Renovação carismática nas igrejas históricas (1952–1987)",
+      "resumo": "Pastor pentecostal sul-africano, apelidado 'Senhor Pentecostes', que levou o testemunho do batismo no Espírito Santo ao Conselho Mundial de Igrejas e ao Vaticano. Foi o principal embaixador do pentecostalismo junto às igrejas históricas e abriu o diálogo católico-pentecostal.",
+      "principal": {
+        "id": "wigglesworth",
+        "nome": "Smith Wigglesworth",
+        "como": "Em 1936, em Johannesburgo, Wigglesworth entrou no escritório de du Plessis, então secretário-geral da Missão da Fé Apostólica, e profetizou que Deus derramaria o Espírito sobre as igrejas tradicionais e o usaria para levar a mensagem pentecostal a elas. Du Plessis considerou essa profecia o roteiro da sua vida e só começou a cumpri-la em 1951.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "David du Plessis, A Man Called Mr. Pentecost (Logos, 1977, com Bob Slosser); NIDPCM (2002), verbete 'Du Plessis, David Johannes'."
+      },
+      "outras": [
+        {
+          "id": "lake",
+          "nome": "John G. Lake",
+          "como": "Du Plessis cresceu na Missão da Fé Apostólica, a igreja nascida do trabalho de Lake na África do Sul (1908–1913); a família aderiu ao movimento pentecostal nessa época, e ele se converteu e foi batizado no Espírito dentro dela.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Du Plessis, A Man Called Mr. Pentecost (1977); NIDPCM (2002)."
+        },
+        {
+          "id": null,
+          "nome": "P. L. le Roux",
+          "como": "Presidente da Missão da Fé Apostólica, ex-missionário reformado holandês que aderira a Lake, foi o líder sob o qual du Plessis serviu como pastor e depois secretário-geral da igreja.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "NIDPCM (2002), verbetes 'Apostolic Faith Mission of South Africa' e 'Du Plessis, David Johannes'."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "David Johannes du Plessis nasceu em 7 de fevereiro de 1905, perto de Cape Town, numa família de origem huguenote. Os pais aderiram à Missão da Fé Apostólica (AFM), fruto do trabalho de John G. Lake, quando ele era criança. Converteu-se aos 11 anos e, em 1918, recebeu o batismo no Espírito Santo. Tornou-se pastor da AFM e, de 1936 a 1947, seu secretário-geral.",
+          "Em 1936 Smith Wigglesworth profetizou sobre ele em Johannesburgo. Du Plessis organizou a primeira Conferência Pentecostal Mundial (Zurique, 1947) e em 1948 mudou-se para os Estados Unidos. Depois de sobreviver a um grave acidente de carro, decidiu em 1951 visitar, sem convite, a sede do Conselho Mundial de Igrejas e líderes protestantes como John Mackay, do Seminário de Princeton, testemunhando-lhes do Espírito Santo.",
+          "Daí em diante foi convidado a conferências ecumênicas, assembleias do Conselho Mundial de Igrejas e, em 1964, à terceira sessão do Concílio Vaticano II, como observador. As Assembleias de Deus, desconfiadas do ecumenismo, levaram-no a deixar as credenciais em 1962; foram restauradas em 1980. Em 1972 ajudou a iniciar o diálogo oficial entre a Igreja Católica e pentecostais, que copresidiu por anos.",
+          "Recebeu honrarias católicas (prêmio Pax Christi, 1976; medalha Benemerenti, 1983). Morreu em Pasadena, Califórnia, em 2 de fevereiro de 1987; seus arquivos estão no Seminário Fuller."
+        ],
+        "encontro": "Converteu-se aos 11 anos e recebeu o batismo no Espírito Santo em 1918, aos 13, no ambiente da Missão da Fé Apostólica. O momento que redefiniu sua vocação foi a profecia de Wigglesworth em 1936: o velho evangelista o empurrou contra a parede do escritório e anunciou que Deus faria nas igrejas históricas um avivamento maior que o pentecostal e que du Plessis teria parte nele. O relato é do próprio du Plessis, em A Man Called Mr. Pentecost.",
+        "tracos": [
+          "Afabilidade e humor que desarmavam opositores",
+          "Coragem para atravessar fronteiras eclesiásticas sem pedir licença",
+          "Convicção pentecostal firme somada a abertura ecumênica",
+          "Disposição de pagar o preço da rejeição pela própria denominação"
+        ],
+        "padroes": [
+          "Ia pessoalmente ao encontro de líderes de outras igrejas, sem convite, para dar testemunho",
+          "Recusava-se a pedir que carismáticos deixassem suas igrejas: incentivava a renovação de dentro",
+          "Falava do Espírito Santo em linguagem testemunhal, sem polêmica"
+        ],
+        "habilidades": [
+          "Diplomacia eclesiástica",
+          "Organização de conferências internacionais",
+          "Ensino pentecostal adaptado a teólogos e clérigos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Obediência a direções interiores",
+            "detalhe": "Contava ter decidido a visita de 1951 ao Conselho Mundial de Igrejas em oração, como obediência à profecia de 1936."
+          },
+          {
+            "nome": "Perdão",
+            "detalhe": "Ensinava o perdão incondicional como chave do ecumenismo e da vida no Espírito, inclusive em relação à própria denominação que o afastou."
+          },
+          {
+            "nome": "Testemunho pessoal",
+            "detalhe": "Fazia do relato da própria experiência com o Espírito a forma principal de comunicação nas reuniões ecumênicas."
+          }
+        ],
+        "sombras": "Pentecostais clássicos o acusaram de transigir com o liberalismo teológico e com o catolicismo, e as Assembleias de Deus o pressionaram a deixar o ministério credenciado em 1962. Do outro lado, evangélicos conservadores criticaram sua aceitação de católicos carismáticos sem exigir mudança doutrinária.",
+        "legado": "Abriu o caminho institucional da renovação carismática nas igrejas históricas e do diálogo católico-pentecostal, que continua até hoje. Sua profecia de origem, de Wigglesworth, tornou-se parte da memória carismática. Seus papéis formam o Centro David du Plessis, no Seminário Fuller."
+      },
+      "tags": ["busca-espirito", "obediencia", "comunidade", "pregacao-itinerante", "mentoria"],
+      "fontes": [
+        { "titulo": "David du Plessis e Bob Slosser, A Man Called Mr. Pentecost (Logos, 1977)", "url": "" },
+        { "titulo": "Stanley M. Burgess (org.), NIDPCM (Zondervan, 2002), verbete 'Du Plessis, David Johannes'", "url": "" },
+        { "titulo": "Peter Hocken, Streams of Renewal (Paternoster, 1986)", "url": "" }
+      ]
+    },
+    {
+      "id": "shakarian",
+      "nome": "Demos Shakarian",
+      "anos": "1913–1993",
+      "ano_ref": 1951,
+      "local": "Estados Unidos (Downey e Los Angeles, Califórnia)",
+      "tradicao": "Pentecostal armênio; leigo interdenominacional",
+      "papel": "destaque",
+      "avivamento": "Renovação carismática (1951–1993)",
+      "resumo": "Leiteiro armênio-americano da Califórnia que em 1951 fundou a Associação dos Homens de Negócio do Evangelho Pleno (FGBMFI), rede de cafés da manhã de leigos que espalhou o batismo no Espírito Santo entre empresários de todas as igrejas e preparou o terreno para a renovação carismática.",
+      "principal": {
+        "id": "price",
+        "nome": "Charles S. Price",
+        "como": "Shakarian organizou e financiou campanhas de Price nos anos 1940; Price observou com ele que quase não havia homens nos avivamentos, o que plantou a ideia de uma associação de homens, e, segundo relatos, anunciou-lhe um avivamento mundial iminente.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Demos Shakarian, The Happiest People on Earth (Chosen, 1975, com John e Elizabeth Sherrill); Pneuma Review, 'Demos Shakarian and His Ecumenical Businessmen' (https://pneumareview.com/demos-shakarian-and-his-ecumenical-businessmen/). A previsão de avivamento mundial aparece só em fonte jornalística nigeriana."
+      },
+      "outras": [
+        {
+          "id": "oral-roberts",
+          "nome": "Oral Roberts",
+          "como": "No outono de 1951 Shakarian presidiu a cruzada de Roberts em Los Angeles; Roberts confirmou que o sonho da associação vinha de Deus e foi o primeiro orador, no encontro de outubro de 1951 no Clifton's Cafeteria, ao qual vieram apenas dezenove pessoas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Shakarian, The Happiest People on Earth (1975); Pneuma Review (https://pneumareview.com/demos-shakarian-and-his-ecumenical-businessmen/)."
+        },
+        {
+          "id": null,
+          "nome": "Isaac Shakarian e a tradição pentecostal armênia de Kara Kala",
+          "como": "A família emigrou da aldeia de Kara Kala, na Armênia, em 1905, por causa de uma antiga profecia de um 'menino profeta' que mandava os crentes fugirem para a América; o pai, Isaac, e o avô Demos mantiveram a igreja pentecostal armênia de Los Angeles, onde Demos cresceu e foi curado de surdez aos 13 anos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Shakarian, The Happiest People on Earth (1975), relato familiar."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Demos Shakarian nasceu em 21 de julho de 1913, em Downey, Califórnia, numa família armênia pentecostal que deixara Kara Kala em 1905, segundo a tradição da família, em obediência a uma profecia que previa massacres. O pai, Isaac, construiu um grande negócio de laticínios, a Reliance Dairy. Aos 13 anos Demos recebeu o batismo no Espírito Santo e foi curado de uma surdez. Em 1933 casou-se com Rose Gabrielian.",
+          "Nos anos 1940, enquanto administrava a empresa da família, passou a organizar e financiar campanhas evangelísticas na Califórnia, sobretudo com Charles S. Price, e depois com outros evangelistas do avivamento de cura. Notou que os homens quase não vinham aos cultos e concebeu um grupo em que leigos de negócios dessem testemunho a outros homens.",
+          "Em outubro de 1951, com o apoio de Oral Roberts, fez o primeiro café da manhã da FGBMFI no Clifton's Cafeteria, em Los Angeles. Por um ano o grupo não cresceu; em dezembro de 1952, depois de uma noite de oração, relatou uma visão de homens de todas as nações transformados, e a associação decolou. A revista Voice, as convenções anuais e os capítulos locais espalharam-na por dezenas de países.",
+          "Nos anos 1960 e 1970 a FGBMFI foi uma das principais portas de entrada de episcopais, luteranos, presbiterianos e católicos na experiência pentecostal. Shakarian presidiu a associação até perto da morte, em 23 de julho de 1993."
+        ],
+        "encontro": "Shakarian recebeu o batismo no Espírito Santo aos 13 anos, na igreja pentecostal armênia, e relatou ter sido curado de surdez na mesma época. O momento decisivo do seu ministério foi a noite de oração de dezembro de 1952, quando, desanimado com o fracasso da associação, disse ter tido uma visão de multidões de homens de todo o mundo, primeiro sem vida e depois transfigurados pelo Espírito; no dia seguinte, segundo seu relato, o grupo começou a crescer.",
+        "tracos": [
+          "Mentalidade de empresário aplicada ao Reino",
+          "Humildade de leigo que preferia dar o palco a outros",
+          "Perseverança diante do fracasso inicial",
+          "Abertura a cristãos de todas as denominações"
+        ],
+        "padroes": [
+          "Cafés da manhã e jantares em hotéis, com testemunhos de leigos em vez de sermões de clérigos",
+          "Patrocínio financeiro e organizacional de evangelistas",
+          "Oração por batismo no Espírito e por cura ao fim dos encontros"
+        ],
+        "habilidades": [
+          "Organização e gestão de uma rede internacional de leigos",
+          "Captação de recursos e mobilização de empresários",
+          "Mediação entre pentecostais e protestantes históricos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração noturna",
+            "detalhe": "A virada da associação veio depois de uma noite inteira de oração com a esposa, em dezembro de 1952, segundo The Happiest People on Earth."
+          },
+          {
+            "nome": "Testemunho pessoal",
+            "detalhe": "Fazia do testemunho de leigos, e não da pregação, o centro de cada encontro."
+          },
+          {
+            "nome": "Generosidade",
+            "detalhe": "Usou os recursos da empresa familiar para financiar campanhas evangelísticas."
+          }
+        ],
+        "sombras": "Críticos apontaram que a FGBMFI deu palco a evangelistas de prosperidade e a testemunhos de sucesso financeiro pouco verificados. Nos anos 1980 a associação sofreu disputas internas de liderança e perda de membros, e houve conflitos na sucessão depois da morte de Shakarian.",
+        "legado": "A FGBMFI levou o batismo no Espírito Santo a homens de negócios de todas as confissões e a dezenas de países, inclusive o Brasil (ADHONEP). Abriu plataforma para evangelistas como Tommy Hicks (ver g10) e Oral Roberts e para a renovação carismática."
+      },
+      "tags": ["busca-espirito", "comunidade", "intercessao", "simplicidade", "cura-milagres"],
+      "fontes": [
+        { "titulo": "Demos Shakarian, John e Elizabeth Sherrill, The Happiest People on Earth (Chosen, 1975)", "url": "" },
+        { "titulo": "Pneuma Review, 'Demos Shakarian and His Ecumenical Businessmen'", "url": "https://pneumareview.com/demos-shakarian-and-his-ecumenical-businessmen/" },
+        { "titulo": "Christianity Today (1969), 'Exercising Charisma'", "url": "https://www.christianitytoday.com/1969/08/exercising-charisma/" }
+      ]
+    },
+    {
+      "id": "hagin",
+      "nome": "Kenneth E. Hagin",
+      "anos": "1917–2003",
+      "ano_ref": 1962,
+      "local": "Estados Unidos (McKinney, Texas; Tulsa e Broken Arrow, Oklahoma)",
+      "tradicao": "Pentecostal (Assembleias de Deus); depois independente, movimento da Palavra da Fé",
+      "papel": "destaque",
+      "avivamento": "Movimento da Palavra da Fé (1962–2003)",
+      "resumo": "Ex-batista curado de uma doença cardíaca em 1934, pastor das Assembleias de Deus e depois mestre itinerante, considerado o pai do movimento da Palavra da Fé. Por meio do Rhema Bible Training Center e de livretos distribuídos aos milhões, difundiu o ensino da fé que declara as promessas bíblicas, da cura e da prosperidade.",
+      "principal": {
+        "id": "kenyon",
+        "nome": "E. W. Kenyon",
+        "como": "Grande parte do vocabulário e da estrutura do ensino de Hagin (identidade do crente em Cristo, confissão da Palavra, autoridade do crente) vem dos livros de Kenyon, que ele leu e dos quais reproduziu trechos quase literais; Hagin, porém, atribuía seu ensino a revelações e visões recebidas de Jesus.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "D. R. McConnell, A Different Gospel (Hendrickson, 1988), com comparação textual lado a lado; resposta em Joe McIntyre, E. W. Kenyon and His Message of Faith: The True Story (Creation House, 1997); Christian Research Institute, 'What's Wrong with the Word Faith Movement?' (https://www.equip.org/articles/whats-wrong-with-the-word-faith-movement-part-one/)."
+      },
+      "outras": [
+        {
+          "id": "wigglesworth",
+          "nome": "Smith Wigglesworth",
+          "como": "Hagin citava com frequência histórias e frases atribuídas a Wigglesworth como modelo de fé ousada, sem tê-lo conhecido pessoalmente.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Livretos e sermões de Hagin (Kenneth Hagin Ministries); NIDPCM (2002), verbete 'Hagin, Kenneth E.'."
+        },
+        {
+          "id": "lindsay",
+          "nome": "Gordon Lindsay",
+          "como": "Nos anos 1950 Hagin deixou o pastorado e entrou como evangelista no circuito do avivamento de cura organizado em torno da rede The Voice of Healing, de Lindsay, que lhe deu plataforma antes de criar sua própria organização (1963).",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Harrell, All Things Are Possible (1975)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Kenneth Erwin Hagin nasceu em 20 de agosto de 1917, em McKinney, Texas, prematuro e com um problema cardíaco congênito. Aos 15 anos ficou acamado e desenganado; em abril de 1933, segundo seu relato, experimentou três vezes a descida ao inferno e voltou, e entregou a vida a Cristo. Em agosto de 1934, depois de meses meditando em Marcos 11.23–24, levantou-se da cama e declarou-se curado.",
+          "Começou a pregar como jovem batista, mas, depois de conviver com pentecostais, recebeu o batismo no Espírito Santo em 1937 e foi pastor das Assembleias de Deus no Texas por doze anos; casou-se com Oretha Rooker em 1938. Em 1949 tornou-se evangelista itinerante e mestre bíblico, e na década de 1950 relatou uma série de visões de Jesus que, dizia, lhe confirmaram o ministério de mestre e profeta.",
+          "Em 1963 fundou a Kenneth E. Hagin Evangelistic Association e, em 1966, mudou-se para Tulsa. O programa de rádio Faith Seminar of the Air, a revista The Word of Faith (1968) e livretos de preço baixo difundiram seu ensino. Em 1974 abriu o Rhema Bible Training Center, em Broken Arrow, que formou dezenas de milhares de obreiros; as Campmeetings anuais reuniam multidões.",
+          "Nos últimos anos, em The Midas Touch (2000), criticou excessos do ensino da prosperidade de alguns discípulos. Morreu em 19 de setembro de 2003, em Tulsa; o filho, Kenneth W. Hagin, continuou a obra."
+        ],
+        "encontro": "Hagin narra a conversão em 22 de abril de 1933, no leito, depois de três experiências de quase morte em que se viu descendo ao inferno. A cura veio em agosto de 1934: entendeu que devia crer que já havia recebido (Marcos 11.24) e agir de acordo, e levantou-se da cama. O batismo no Espírito Santo, com línguas, veio em 1937, já entre pentecostais. Todos esses relatos estão em seus livretos autobiográficos (I Believe in Visions, 1972) e não têm verificação independente.",
+        "tracos": [
+          "Estilo de mestre caseiro, com humor e histórias do Texas",
+          "Confiança literal nas promessas bíblicas",
+          "Persistência na fé contra o diagnóstico médico",
+          "Tendência a apresentar suas ideias como revelação direta"
+        ],
+        "padroes": [
+          "Ensino em séries sobre fé, cura, autoridade do crente e Espírito Santo, seguido de oração com imposição de mãos",
+          "Publicação dos ensinos em livretos baratos e amplamente distribuídos",
+          "Relatos de visões e visitas de Jesus para fundamentar instruções",
+          "Formação de obreiros em escola bíblica própria"
+        ],
+        "habilidades": [
+          "Didática simples para leigos",
+          "Produção editorial em massa",
+          "Formação de ministros e redes de igrejas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Meditação e confissão das Escrituras",
+            "detalhe": "Ensinava a meditar repetidamente em promessas bíblicas (como Marcos 11.23–24) e a declará-las em voz alta até que a fé se firmasse, como fizera no leito entre 1933 e 1934."
+          },
+          {
+            "nome": "Oração em línguas",
+            "detalhe": "Ensinava a orar em línguas por longos períodos para edificação pessoal e busca de direção."
+          },
+          {
+            "nome": "Estudo do Novo Testamento",
+            "detalhe": "Concentrava o estudo nas epístolas de Paulo, sobretudo nas expressões 'em Cristo' e 'nele', base do seu ensino sobre a identidade do crente."
+          }
+        ],
+        "sombras": "D. R. McConnell (A Different Gospel, 1988) demonstrou que Hagin reproduziu, quase palavra por palavra, trechos de livros de E. W. Kenyon sem citar a fonte, embora apresentasse o ensino como revelação recebida; defensores responderam que Kenyon tinha raízes evangélicas e não metafísicas (Joe McIntyre, 1997), mas a dependência textual ficou estabelecida. Teólogos evangélicos e pentecostais criticaram a teologia da confissão positiva e da prosperidade e a ideia de que a doença revela falta de fé.",
+        "legado": "É considerado o pai do movimento da Palavra da Fé. Kenneth Copeland, Frederick Price, Ray McCauley e Rodney Howard-Browne (ver g10) foram formados ou marcados por ele; o Rhema tem escolas em muitos países. No Brasil, seus livretos circularam amplamente e influenciaram o neopentecostalismo."
+      },
+      "tags": ["escritura", "cura-milagres", "busca-espirito", "estudo", "sofrimento", "mentoria"],
+      "fontes": [
+        { "titulo": "Kenneth E. Hagin, I Believe in Visions (Revell, 1972)", "url": "" },
+        { "titulo": "D. R. McConnell, A Different Gospel (Hendrickson, 1988)", "url": "" },
+        { "titulo": "Joe McIntyre, E. W. Kenyon and His Message of Faith: The True Story (Creation House, 1997)", "url": "" },
+        { "titulo": "Christian Research Institute, 'What's Wrong with the Word Faith Movement? (Part One)'", "url": "https://www.equip.org/articles/whats-wrong-with-the-word-faith-movement-part-one/" }
+      ]
+    },
+    {
+      "id": "sumrall",
+      "nome": "Lester Sumrall",
+      "anos": "1913–1996",
+      "ano_ref": 1957,
+      "local": "Estados Unidos (Nova Orleans; South Bend, Indiana); Filipinas (Manila); Hong Kong; viagens a dezenas de países",
+      "tradicao": "Pentecostal (Assembleias de Deus); depois independente",
+      "papel": "destaque",
+      "avivamento": "Avivamento de cura do pós-guerra e campanha de Manila (1953); mídia cristã (1957–1996)",
+      "resumo": "Pregador pentecostal curado de tuberculose aos 17 anos que viajou o mundo com Howard Carter, conviveu com Smith Wigglesworth e, em 1953, ganhou fama em Manila ao libertar uma jovem presa tida por possessa, o que abriu um avivamento nas Filipinas. Depois fundou igrejas, uma rede de rádio e televisão (LeSEA) e uma obra de combate à fome.",
+      "principal": {
+        "id": "wigglesworth",
+        "nome": "Smith Wigglesworth",
+        "como": "Nos anos 1930, enquanto viajava com Howard Carter, Sumrall visitou Wigglesworth em Bradford várias vezes e o apresentou depois como o maior modelo de fé e de ousadia no sobrenatural que conheceu; escreveu sobre ele em Pioneers of Faith e repetia que o velho evangelista lhe anunciara um grande avivamento que ele mesmo não veria.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Lester Sumrall, Pioneers of Faith (Harrison House, 1995); Revival Library, 'Lester Sumrall – 1913-1996' (https://revival-library.org/heroes/lester-sumrall/). A profecia de Wigglesworth a Sumrall não foi confirmada por fonte independente nesta rodada."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Howard Carter",
+          "como": "Mestre pentecostal britânico, diretor da escola bíblica de Hampstead, que conheceu Sumrall em Eureka Springs, Arkansas, e, segundo Sumrall, recebeu de Deus a indicação de que aquele era o jovem que devia acompanhá-lo numa viagem missionária ao redor do mundo; viajaram juntos por anos (Austrália, Ásia, Europa, América do Sul).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Lester Sumrall, Pioneers of Faith (1995); Healing and Revival, 'Lester Sumrall: Evangelism, Healing, and Deliverance' (https://healingandrevival.com/BioLSumrall.htm)."
+        },
+        {
+          "id": null,
+          "nome": "Betty Sumrall (mãe)",
+          "como": "A mãe, cristã pentecostal fervorosa, orou pelo filho desenganado pela tuberculose em 1930, no episódio que ele contou como sua cura e seu chamado.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Revival Library, 'Lester Sumrall – 1913-1996' (https://revival-library.org/heroes/lester-sumrall/)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Lester Frank Sumrall nasceu em 15 de fevereiro de 1913, em Nova Orleans. Aos 17 anos, desenganado por tuberculose, teve segundo seu relato uma visão de um caixão de um lado da cama e de uma Bíblia do outro, e prometeu pregar se Deus o curasse; recuperou-se e começou a pregar em 1931.",
+          "Em meados dos anos 1930 conheceu o britânico Howard Carter e com ele percorreu durante anos a Austrália, as Índias Orientais Holandesas, a China, o Tibete, a Manchúria, o Japão, a Coreia, a Europa e a América do Sul. Na Inglaterra conviveu com Smith Wigglesworth. Casou-se em 1944 com Louise Layman e pastoreou em South Bend, Indiana.",
+          "Em 1952 mudou-se para Manila. Em maio de 1953, depois de orar por Clarita Villanueva, jovem presa que dizia ser mordida por seres invisíveis e cujo caso estava nos jornais, a libertação foi noticiada no país inteiro; seguiu-se uma grande campanha de evangelização e a fundação da igreja Bethel Temple. Depois atuou em Hong Kong.",
+          "De volta a South Bend em 1957, fundou a igreja Cathedral of Praise e a Lester Sumrall Evangelistic Association (LeSEA), que montou emissoras de rádio e televisão, o World Harvest Bible College e, em 1987, a obra humanitária Feed the Hungry. Escreveu mais de cem livros. Morreu em 28 de abril de 1996."
+        ],
+        "encontro": "Sumrall situava a conversão e o chamado no leito de doença, em 1930: diante da visão do caixão e da Bíblia, escolheu pregar, e se declarou curado. Recebeu o batismo no Espírito Santo no ambiente pentecostal da família. Os anos com Howard Carter e Wigglesworth formaram sua compreensão dos dons do Espírito e da autoridade espiritual; o episódio de Manila (1953) foi o marco público do seu ministério de libertação.",
+        "tracos": [
+          "Ousadia diante de situações extremas, como o caso de Manila",
+          "Espírito aventureiro e missionário",
+          "Disciplina de trabalho e longevidade ministerial",
+          "Visão prática: unia pregação, mídia e assistência aos pobres"
+        ],
+        "padroes": [
+          "Viagens missionárias contínuas a países pouco evangelizados",
+          "Oração por libertação de pessoas atormentadas, com ordem direta em nome de Jesus",
+          "Fundação de igrejas locais que permaneciam depois das campanhas",
+          "Uso de emissoras próprias de rádio e televisão"
+        ],
+        "habilidades": [
+          "Ministério de libertação e cura",
+          "Fundação de igrejas e instituições",
+          "Comunicação em rádio e televisão",
+          "Escrita de livros de ensino popular"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração e jejum antes de confrontos espirituais",
+            "detalhe": "No caso de Manila, relatou ter passado a noite em oração e jejum antes de ir à prisão orar por Clarita Villanueva."
+          },
+          {
+            "nome": "Estudo e escrita",
+            "detalhe": "Escreveu mais de cem livros e manteve uma escola bíblica, preparando cursos de ensino sobre dons espirituais, demonologia e vida cristã."
+          },
+          {
+            "nome": "Generosidade com os pobres",
+            "detalhe": "Fundou em 1987 a Feed the Hungry, que distribuiu alimentos em vários países."
+          }
+        ],
+        "sombras": "Seus relatos de visões, libertações e profecias são autobiográficos e nem sempre verificáveis; a profecia que diz ter recebido de Wigglesworth, por exemplo, só é conhecida pela sua própria narrativa. Críticos evangélicos questionaram o foco em demonologia e a associação com pregadores da prosperidade nas emissoras da LeSEA.",
+        "legado": "Fundou igrejas nas Filipinas e em Hong Kong, a rede LeSEA de mídia cristã e a Feed the Hungry. Transmitiu a memória de Wigglesworth e Carter à geração carismática americana e formou pregadores na sua escola bíblica; o roteiro liga a ele, a verificar, Robert McAlister, fundador da Igreja de Nova Vida no Brasil (ver g11)."
+      },
+      "tags": ["missoes", "cura-milagres", "pregacao-itinerante", "jejum", "servico-pobres", "mentoria"],
+      "fontes": [
+        { "titulo": "Lester Sumrall, Pioneers of Faith (Harrison House, 1995)", "url": "" },
+        { "titulo": "Revival Library, 'Lester Sumrall – 1913-1996'", "url": "https://revival-library.org/heroes/lester-sumrall/" },
+        { "titulo": "Healing and Revival, 'Lester Sumrall: Evangelism, Healing, and Deliverance'", "url": "https://healingandrevival.com/BioLSumrall.htm" }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 3 de 5 do grupo g9. (1) David du Plessis: confirmado Wigglesworth (profecia de 1936, documentada pelo próprio du Plessis); Lake fica como 'outra' por tradição (Missão da Fé Apostólica) e P. L. le Roux como 'provável'. (2) Demos Shakarian: confirmado Charles S. Price (documentado: Shakarian organizou e financiou campanhas de Price, que lhe sugeriu a ideia de uma associação de homens) e Oral Roberts (primeiro orador da FGBMFI, outubro de 1951, no Clifton's Cafeteria). Acrescentei como segunda 'outra' a família e a tradição pentecostal armênia (pai Isaac). (3) Kenneth Hagin: confirmado Kenyon como principal por leitura, 'documentada' pela comparação textual de McConnell (1988), com registro da resposta de McIntyre (1997); Wigglesworth como leitura 'provável'; Gordon Lindsay entrou como 'tradição/provável' (circuito da Voice of Healing nos anos 1950) para completar as duas 'outras'. (4) Lester Sumrall: mantive Wigglesworth como principal, mas rebaixei para 'provável'. O mestre com quem ele de fato conviveu e viajou por anos foi Howard Carter (documentado pelo próprio Sumrall em Pioneers of Faith), que fica como primeira 'outra'; não o acrescentei como pessoa nova para não gastar a cota de pessoas extras, e porque Sumrall apresentava Wigglesworth como seu grande modelo de fé. A profecia de Wigglesworth sobre Sumrall não foi confirmada por fonte independente."
+}

@@ -1,0 +1,502 @@
+{
+  "grupo": "g3",
+  "pessoas": [
+    {
+      "id": "menno",
+      "nome": "Menno Simons",
+      "anos": "1496–1561",
+      "ano_ref": 1536,
+      "local": "Frísia (Witmarsum), Groningen, Frísia Oriental e Holstein",
+      "tradicao": "Anabatista (menonita)",
+      "papel": "destaque",
+      "avivamento": "Renovação anabatista nos Países Baixos (1536–1561)",
+      "resumo": "Padre frísio que deixou Roma em 1536 e reuniu os anabatistas dispersos depois da catástrofe de Münster numa igreja pacífica, disciplinada e bíblica. Dele vêm os menonitas e boa parte da tradição das igrejas livres.",
+      "principal": {
+        "id": "lutero",
+        "nome": "Martinho Lutero",
+        "como": "Em dúvida sobre a transubstanciação desde 1525–26, Menno passou a ler o Novo Testamento e, segundo o próprio relato, foi ajudado pelos escritos de Lutero a entender que mandamentos humanos não podem obrigar a consciência sob pena de condenação eterna. Mais tarde rejeitou a defesa luterana do batismo infantil.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Menno Simons, Resposta a Gellius Faber (1554), relato autobiográfico; https://www.britannica.com/biography/Menno-Simons; https://en.wikipedia.org/wiki/Menno_Simons"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Obbe Philips",
+          "como": "Líder dos anabatistas pacíficos da Frísia; provavelmente batizou Menno em 1536 e o ordenou ancião (bispo) por volta de 1537, entregando-lhe o cuidado das congregações dispersas.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/Obbe_Philips; Britannica (Menno Simons). As fontes divergem sobre a data do batismo."
+        },
+        {
+          "id": null,
+          "nome": "Sicke Freerks Snijder (martírio)",
+          "como": "A notícia de que esse alfaiate fora decapitado em Leeuwarden, em 20 de março de 1531, por ter sido rebatizado levou Menno a examinar a Escritura sobre o batismo e a descobrir que não havia nela batismo de crianças.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Menno, Resposta a Gellius Faber (1554); https://en.wikipedia.org/wiki/Menno_Simons"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Witmarsum, na Frísia, em 1496, foi ordenado padre em 1524 e serviu como vigário em Pingjum e, a partir de 1531, em sua aldeia natal. Desde 1525 duvidava que o pão e o vinho se tornassem corpo e sangue de Cristo; começou a ler o Novo Testamento, que confessa nunca ter lido antes, e ganhou fama de pregador evangélico sem deixar a missa.",
+          "A execução de Sicke Freerks (1531) o fez estudar o batismo. A crise veio com o movimento revolucionário de Münster: em abril de 1535 cerca de trezentos anabatistas, entre eles provavelmente seu irmão Pieter, morreram no Oude Klooster, perto de Bolsward. Menno escreveu que o sangue deles lhe caía quente sobre o coração, por ter visto o erro e se calado.",
+          "Em janeiro de 1536 renunciou ao sacerdócio, foi batizado e, por volta de 1537, ordenado ancião por Obbe Philips. Casou-se com Geertruydt e passou 25 anos fugindo e pregando em casas, à noite, na Frísia, em Groningen, na Frísia Oriental, na região de Colônia e no Báltico; em 1542 Carlos V pôs preço em sua cabeça. Seu Fundamento da Doutrina Cristã (1539–40) deu forma ao movimento.",
+          "Morreu em 31 de janeiro de 1561 em Wüstenfelde, Holstein, onde uma gráfica imprimia seus livros."
+        ],
+        "encontro": "Depois do massacre do Oude Klooster (1535), Menno diz ter clamado a Deus com suspiros e lágrimas pedindo perdão e um coração limpo, e pedindo coragem para pregar o nome e a Palavra de Deus sem medo. Escreveu nesse período a Meditação sobre o Salmo 25, oração penitencial em primeira pessoa. A ruptura de 1536 foi vivida como nova vida (“nascer de novo”), que ele entendia como obra do Espírito que transforma a conduta, tema central de seu tratado sobre o novo nascimento.",
+        "tracos": [
+          "Humildade penitente, consciente da própria covardia passada",
+          "Firmeza pastoral sob perseguição permanente",
+          "Biblicismo radical (lema: 1 Coríntios 3.11)",
+          "Mansidão e rejeição da violência"
+        ],
+        "padroes": [
+          "Pregar e batizar às escondidas, de casa em casa, mudando sempre de lugar",
+          "Responder a adversários por escrito, apelando só à Escritura",
+          "Visitar e ordenar líderes para congregações dispersas"
+        ],
+        "habilidades": [
+          "Pastor e organizador de igrejas perseguidas",
+          "Escritor popular em holandês e baixo-alemão",
+          "Mediador entre grupos anabatistas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Estudo da Escritura",
+            "detalhe": "Fez do Novo Testamento a regra exclusiva de fé e vida; seus escritos são tecidos de citações bíblicas."
+          },
+          {
+            "nome": "Oração penitencial",
+            "detalhe": "A Meditação sobre o Salmo 25 (c. 1537) mostra a oração de confissão e entrega que marcou sua conversão."
+          },
+          {
+            "nome": "Disciplina comunitária",
+            "detalhe": "Praticava a admoestação fraterna e o banimento (exclusão) dos que viviam em pecado, para manter uma igreja “sem mancha”."
+          },
+          {
+            "nome": "Não resistência",
+            "detalhe": "Recusa de armas e juramentos, aceitando a perseguição sem revide."
+          }
+        ],
+        "sombras": "Defendeu uma cristologia incomum (a carne celeste de Cristo, que não teria vindo de Maria), criticada por todos os reformadores. Endureceu o banimento e a evitação social, inclusive entre cônjuges, contribuindo para cismas entre frísios, flamengos e waterlandeses. Como padre, calou-se por anos apesar das convicções, o que ele mesmo confessou.",
+        "legado": "Deu nome e forma aos menonitas, que se espalharam pela Holanda, Prússia, Rússia e Américas; influenciou os primeiros batistas ingleses (John Smyth em Amsterdã) e a tradição das igrejas livres e da paz."
+      },
+      "tags": [
+        "escritura",
+        "arrependimento",
+        "sofrimento",
+        "pregacao-itinerante",
+        "comunidade",
+        "santidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Menno Simons, Complete Writings (ed. J. C. Wenger, 1956)",
+          "url": ""
+        },
+        {
+          "titulo": "Menno Simons, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Menno-Simons"
+        },
+        {
+          "titulo": "Menno Simons (verbete)",
+          "url": "https://en.wikipedia.org/wiki/Menno_Simons"
+        },
+        {
+          "titulo": "Christian History Institute, Menno Simons and the Mennonites",
+          "url": "https://christianhistoryinstitute.org/study/module/menno-simons"
+        }
+      ]
+    },
+    {
+      "id": "inacio-loyola",
+      "nome": "Inácio de Loyola",
+      "anos": "1491–1556",
+      "ano_ref": 1540,
+      "local": "País Basco, Manresa, Paris e Roma",
+      "tradicao": "Católica (fundador da Companhia de Jesus)",
+      "papel": "destaque",
+      "avivamento": "Companhia de Jesus e os Exercícios Espirituais (1534–1556)",
+      "resumo": "Fidalgo basco convertido numa convalescença, criou os Exercícios Espirituais e fundou a Companhia de Jesus, motor da renovação católica, da educação e das missões dos séculos XVI e XVII.",
+      "principal": {
+        "id": "kempis",
+        "nome": "Tomás de Kempis (Imitação de Cristo)",
+        "como": "Inácio conheceu a Imitação de Cristo em Manresa (1522–23), chamava-a carinhosamente de “Gersoncito” e a leu diariamente pelo resto da vida; nos Exercícios recomenda lê-la a partir da segunda semana (n. 100).",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Exercícios Espirituais, n. 100; https://www.stmarysinverness.co.uk/wp-content/uploads/2021/07/NINTH-REFLECTION-Manresa-and-The-Imitation-of-Christ-1.pdf; Memorial de Luís Gonçalves da Câmara (1555)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Ludolfo da Saxônia (Vita Christi)",
+          "como": "Em Loyola, em 1521, sem os romances de cavalaria que pedira, recebeu a Vida de Cristo do cartuxo Ludolfo e um Flos Sanctorum; foi lendo-os que se converteu, e o método de Ludolfo de entrar com a imaginação nas cenas do Evangelho reaparece nas contemplações dos Exercícios.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Autobiografia (Relato do Peregrino), n. 5–11."
+        },
+        {
+          "id": "francisco",
+          "nome": "Francisco de Assis (e Domingos)",
+          "como": "Lendo a vida dos santos, pensava: “São Domingos fez isto, então eu também devo fazer; São Francisco fez isto, então eu também devo fazer”. Os dois foram o primeiro modelo concreto de sua conversão.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Autobiografia, n. 7."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Íñigo López de Loyola nasceu em 1491 no solar de Loyola, Guipúzcoa, caçula de família nobre, e cresceu como pajem e soldado, ávido de fama e galanteios. Em 20 de maio de 1521 uma bala de canhão despedaçou-lhe a perna na defesa de Pamplona.",
+          "Na convalescença em Loyola, lendo Ludolfo e a vida dos santos, notou que os sonhos mundanos o deixavam seco e os de seguir a Cristo o deixavam alegre: começo do discernimento dos espíritos. Em março de 1522 fez a vigília de armas em Montserrat, deixou a espada diante da Virgem e deu as roupas a um pobre. Passou quase um ano em Manresa, entre penitências extremas, escrúpulos e iluminações, e esboçou os Exercícios.",
+          "Peregrinou a Jerusalém (1523) e, para “ajudar as almas”, estudou em Barcelona, Alcalá, Salamanca (onde foi preso pela Inquisição) e Paris (1528–35). Ali reuniu Pedro Fabro, Francisco Xavier e outros, com quem fez votos em Montmartre (15 de agosto de 1534). Ordenado em Veneza (1537), foi para Roma; Paulo III aprovou a Companhia de Jesus em 27 de setembro de 1540.",
+          "Eleito geral em 1541, governou de Roma até a morte, escrevendo as Constituições e milhares de cartas, enquanto a Companhia abria colégios na Europa e missões na Ásia, África e Brasil. Morreu em 31 de julho de 1556."
+        ],
+        "encontro": "Em Manresa, à margem do rio Cardoner (1522), teve uma iluminação que, diz a Autobiografia, abriu os olhos de seu entendimento: sem ver visão alguma, compreendeu muitas coisas da fé e do espírito com tal clareza que tudo lhe pareceu novo. Em 1537, na capela de La Storta, a caminho de Roma, sentiu que o Pai o colocava junto de Cristo, seu Filho. Seu Diário Espiritual (1544–45) registra lágrimas quase diárias na missa e consolações ligadas à Trindade.",
+        "tracos": [
+          "Determinação de soldado convertida em obediência",
+          "Discernimento atento aos movimentos interiores",
+          "Sobriedade e controle das emoções em público, com lágrimas na oração",
+          "Senso prático de organizador"
+        ],
+        "padroes": [
+          "Examinar a consciência várias vezes ao dia",
+          "Conduzir pessoas, uma a uma, pelos Exercícios",
+          "Decidir por eleição em oração, pesando razões a favor e contra",
+          "Governar por cartas, pedindo relatórios regulares"
+        ],
+        "habilidades": [
+          "Diretor espiritual e autor dos Exercícios",
+          "Fundador e legislador (Constituições)",
+          "Formador de líderes missionários e educadores"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração prolongada",
+            "detalhe": "Em Manresa perseverava sete horas por dia de oração de joelhos, levantando-se à meia-noite (Autobiografia, n. 23)."
+          },
+          {
+            "nome": "Exame de consciência",
+            "detalhe": "Os Exercícios prescrevem o exame particular três vezes ao dia (ao levantar, depois do almoço e depois do jantar) e o exame geral diário (n. 24–43)."
+          },
+          {
+            "nome": "Contemplação imaginativa do Evangelho",
+            "detalhe": "Colocar-se nas cenas da vida de Cristo com os cinco sentidos, método herdado de Ludolfo."
+          },
+          {
+            "nome": "Diário espiritual",
+            "detalhe": "Anotava as consolações, moções e lágrimas ao discernir decisões, como no Diário de 1544–45 sobre a pobreza da Companhia."
+          },
+          {
+            "nome": "Penitência e jejum",
+            "detalhe": "Em Manresa jejuava e se flagelava a ponto de pôr a saúde em risco; depois moderou e ensinou moderação."
+          },
+          {
+            "nome": "Leitura diária da Imitação",
+            "detalhe": "Lia todos os dias capítulos da Imitação de Cristo."
+          }
+        ],
+        "sombras": "As penitências de Manresa arruinaram sua saúde e ele chegou a pensar em suicídio no auge dos escrúpulos (Autobiografia, n. 24). Sua ênfase na obediência total ao superior e ao papa foi criticada como autoritária. A Companhia que fundou esteve no centro da Contrarreforma e de choques com protestantes; numa carta a Pedro Canísio (1554) o próprio Inácio defendeu medidas duras contra hereges obstinados na Alemanha.",
+        "legado": "Pedro Fabro, Francisco Xavier, Pedro Canísio e os jesuítas que levaram missões ao Oriente e ao Brasil (Nóbrega, Anchieta); os Exercícios formaram Teresa de Ávila por meio de seus confessores jesuítas, Francisco de Sales e gerações de católicos."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "diario",
+        "jejum",
+        "leitura-devocional",
+        "mentoria",
+        "missoes",
+        "obediencia"
+      ],
+      "fontes": [
+        {
+          "titulo": "Inácio de Loyola, Autobiografia (Relato do Peregrino), ditada a Luís Gonçalves da Câmara (1553–55)",
+          "url": ""
+        },
+        {
+          "titulo": "Inácio de Loyola, Exercícios Espirituais",
+          "url": ""
+        },
+        {
+          "titulo": "John W. O'Malley, The First Jesuits (Harvard, 1993)",
+          "url": ""
+        },
+        {
+          "titulo": "Manresa and The Imitation of Christ (St Mary's Inverness)",
+          "url": "https://www.stmarysinverness.co.uk/wp-content/uploads/2021/07/NINTH-REFLECTION-Manresa-and-The-Imitation-of-Christ-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "teresa-avila",
+      "nome": "Teresa de Ávila (Teresa de Jesus)",
+      "anos": "1515–1582",
+      "ano_ref": 1562,
+      "local": "Ávila e Castela",
+      "tradicao": "Católica (Carmelitas Descalças)",
+      "papel": "destaque",
+      "avivamento": "Reforma Carmelita (1562–1591)",
+      "resumo": "Monja carmelita que, depois de 18 anos de oração difícil, viveu uma segunda conversão em 1554 e fundou 17 mosteiros de Carmelitas Descalças. Doutora da Igreja, é a grande mestra da oração interior.",
+      "principal": {
+        "id": "agostinho",
+        "nome": "Agostinho de Hipona (Confissões)",
+        "como": "Na Quaresma de 1554, pouco depois de se comover diante de uma imagem de Cristo muito chagado, leu as Confissões, recém-traduzidas; ao chegar à conversão de Agostinho no jardim, sentiu que era a ela que o Senhor chamava e desfez-se em lágrimas. Marca o fim de anos de divisão interior.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Teresa de Jesus, Livro da Vida, cap. 9."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Francisco de Osuna (Terceiro Abecedário)",
+          "como": "Em 1538 o tio Pedro deu-lhe o Terceiro Abecedário Espiritual do franciscano Osuna, que ensina a oração de recolhimento; Teresa diz que tomou aquele livro por mestre, porque não tinha quem a guiasse.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Livro da Vida, cap. 4."
+        },
+        {
+          "id": null,
+          "nome": "Pedro de Alcântara",
+          "como": "O frade franciscano descalço, célebre penitente, examinou suas experiências em 1560, garantiu que eram de Deus e apoiou a fundação de São José sem rendas, na pobreza estrita.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Livro da Vida, caps. 27, 30 e 35."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Teresa de Ahumada nasceu em Ávila em 28 de março de 1515, neta de um converso judeu. Órfã de mãe aos 13 anos, entrou no mosteiro carmelita da Encarnação em 1535, contra a vontade do pai. Em 1538–39 adoeceu gravemente, ficou quatro dias em coma e quase três anos paralisada.",
+          "Seguiram-se quase 18 anos de oração difícil, dividida entre Deus e as conversas do locutório. A conversão de 1554 abriu um período de graças místicas (locuções, visões intelectuais, a transverberação) examinadas com desconfiança por confessores, até que os jesuítas Diego de Cetina e Baltasar Álvarez, Francisco de Borja e, por fim, Pedro de Alcântara as aprovaram.",
+          "Em 24 de agosto de 1562 fundou o pequeno mosteiro de São José, em Ávila, voltando à Regra primitiva, com clausura, pobreza e oração. A partir de 1567 percorreu Castela e Andaluzia em carroças, fundando 17 mosteiros, e atraiu João da Cruz para iniciar a reforma masculina (1568). Escreveu a Vida, o Caminho de Perfeição, as Fundações e o Castelo Interior (1577).",
+          "Enfrentou a Inquisição, que reteve a Vida, e a guerra entre calçados e descalços. Morreu em Alba de Tormes em 4 de outubro de 1582; foi canonizada em 1622 e declarada doutora da Igreja em 1970."
+        ],
+        "encontro": "Dois momentos. Em 1554, diante da imagem de Cristo chagado e da leitura das Confissões, a segunda conversão (Vida 9). Por volta de 1556, aconselhada por um confessor jesuíta a pedir a Deus que a livrasse de amizades que a prendiam, passou um dia rezando o hino Veni Creator Spiritus; enquanto o cantava, teve o primeiro arrebatamento e ouviu: “Já não quero que fales com homens, mas com anjos” (Vida 24). Desde então se sentiu livre dos apegos que tentara quebrar por anos.",
+        "tracos": [
+          "Determinação (“determinada determinação”) e coragem empreendedora",
+          "Humor, afabilidade e realismo",
+          "Humildade e desconfiança das próprias experiências",
+          "Amizade como forma de relação com Deus e com as irmãs"
+        ],
+        "padroes": [
+          "Submeter suas experiências a confessores letrados",
+          "Fundar comunidades pequenas, pobres e de oração",
+          "Escrever por obediência, para as irmãs e confessores",
+          "Viajar sem descanso apesar da saúde frágil"
+        ],
+        "habilidades": [
+          "Mestra da oração e escritora clássica do castelhano",
+          "Fundadora e administradora (negociava com bispos, nobres e comerciantes)",
+          "Diretora espiritual e formadora de prioras"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração mental diária",
+            "detalhe": "As Constituições de 1567 prescrevem duas horas diárias de oração mental, uma de manhã e outra à tarde."
+          },
+          {
+            "nome": "Recolhimento",
+            "detalhe": "Aprendido em Osuna: recolher os sentidos e olhar para Cristo presente dentro da alma (Caminho de Perfeição, caps. 26–29)."
+          },
+          {
+            "nome": "Leitura espiritual",
+            "detalhe": "Lia livros espirituais para começar a oração e exigiu que cada mosteiro tivesse, entre outros, a Vita Christi do Cartuxo, o Flos Sanctorum, a Imitação de Cristo e os livros de Luís de Granada e Pedro de Alcântara."
+          },
+          {
+            "nome": "Pobreza e clausura",
+            "detalhe": "Mosteiros sem rendas fixas, vivendo de esmolas e trabalho manual, com número reduzido de monjas."
+          },
+          {
+            "nome": "Jejum da Regra",
+            "detalhe": "A Regra primitiva carmelita, que ela restaurou, impõe jejum de setembro à Páscoa e abstinência perpétua de carne."
+          },
+          {
+            "nome": "Contas de consciência",
+            "detalhe": "Relatava por escrito aos confessores o estado da alma (as Cuentas de conciencia)."
+          }
+        ],
+        "frase": {
+          "texto": "A oração mental não é outra coisa senão tratar de amizade, estando muitas vezes a sós com quem sabemos que nos ama.",
+          "fonte": "Livro da Vida, cap. 8, n. 5."
+        },
+        "sombras": "O núncio Felipe Sega a chamou de “fêmina inquieta e andarilha” e a Inquisição examinou e reteve a Vida. Os conflitos da reforma com os carmelitas calçados levaram à prisão de João da Cruz. Historiadores discutem a autenticidade e a interpretação de seus fenômenos místicos; ela mesma desconfiava deles e recomendava não buscá-los.",
+        "legado": "João da Cruz e a Ordem dos Carmelitas Descalços (mais tarde Irmão Lourenço, Teresa de Lisieux, Edith Stein); Francisco de Sales e a escola francesa a leram; o Castelo Interior tornou-se referência ecumênica sobre oração."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "solitude",
+        "santidade",
+        "comunidade",
+        "simplicidade",
+        "leitura-devocional",
+        "sofrimento",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Teresa de Jesus, Livro da Vida (1565)",
+          "url": ""
+        },
+        {
+          "titulo": "Teresa de Jesus, Castelo Interior (1577) e Caminho de Perfeição",
+          "url": ""
+        },
+        {
+          "titulo": "Efrén de la Madre de Dios e Otger Steggink, Tiempo y vida de Santa Teresa (BAC, 1968)",
+          "url": ""
+        },
+        {
+          "titulo": "Saint Teresa of Ávila, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Saint-Teresa-of-Avila"
+        }
+      ]
+    },
+    {
+      "id": "joao-cruz",
+      "nome": "João da Cruz",
+      "anos": "1542–1591",
+      "ano_ref": 1578,
+      "local": "Castela e Andaluzia",
+      "tradicao": "Católica (Carmelitas Descalços)",
+      "papel": "destaque",
+      "avivamento": "Reforma Carmelita (1562–1591)",
+      "resumo": "Frade carmelita, cofundador com Teresa da reforma descalça, prisioneiro dos próprios irmãos em Toledo e poeta da “noite escura”. Doutor da Igreja, descreveu como ninguém a purificação da alma e a união com Deus.",
+      "principal": {
+        "id": "teresa-avila",
+        "nome": "Teresa de Ávila",
+        "como": "Teresa o conheceu em Medina del Campo em 1567, quando ele pensava em ir para os cartuxos, e o convenceu a iniciar a reforma masculina; fundou com ele Duruelo (1568), levou-o como confessor da Encarnação de Ávila (1572–77) e o apreciava como homem santo e mestre de oração.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Teresa de Jesus, Livro das Fundações, caps. 3 e 13–14; cartas de Teresa."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Pseudo-Dionísio, o Areopagita",
+          "como": "João cita explicitamente o “raio de treva” de Dionísio para explicar que a contemplação é luz divina que, por excesso, cega o entendimento; é a principal fonte da sua teologia mística da noite.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Subida do Monte Carmelo II, 8; Noite Escura II, 5."
+        },
+        {
+          "id": "tauler",
+          "nome": "João Tauler",
+          "como": "Estudiosos como Jean Orcibal apontaram paralelos com a mística renano-flamenga (Tauler, na tradução latina de Surius, 1548), em temas como o fundo da alma e a passividade; a influência é discutida.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "Jean Orcibal, La rencontre du Carmel thérésien avec les mystiques du Nord (1959). Hipótese acadêmica, não declaração do autor."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Juan de Yepes nasceu em Fontiveros, Castela, em 1542; o pai morreu cedo e a mãe criou os filhos na miséria. Em Medina del Campo foi aprendiz de ofícios, enfermeiro num hospital e aluno dos jesuítas. Entrou para os carmelitas em 1563 e estudou em Salamanca (1564–68). Ordenado sacerdote em 1567, pensava em passar à Cartuxa em busca de mais solidão.",
+          "Em 1567 Teresa o atraiu para a reforma; em novembro de 1568 iniciou em Duruelo, com dois companheiros, a vida dos Descalços, como Frei João da Cruz. Foi mestre de noviços, reitor em Alcalá e, de 1572 a 1577, confessor do mosteiro da Encarnação, em Ávila.",
+          "Na noite de 2 para 3 de dezembro de 1577 foi sequestrado pelos carmelitas calçados e encarcerado em Toledo numa cela minúscula, com açoites regulares, por cerca de nove meses. Ali compôs de memória a maior parte do Cântico Espiritual. Fugiu em agosto de 1578.",
+          "Na Andaluzia foi prior e diretor espiritual (El Calvario, Baeza, Granada) e escreveu os comentários: Subida do Monte Carmelo, Noite Escura, Cântico e Chama Viva de Amor. Afastado dos cargos em 1591 por divergir do novo governo da ordem, morreu em Úbeda em 14 de dezembro de 1591."
+        ],
+        "encontro": "A prisão de Toledo foi a sua noite escura vivida: despojado de tudo, sentiu Deus presente na escuridão e transformou a experiência em poesia. Na Chama Viva de Amor identifica a chama que consome e transforma a alma com o Espírito Santo, que fere a alma de amor até a união com Deus.",
+        "tracos": [
+          "Desapego radical (“nada”) unido a grande ternura",
+          "Serenidade e paciência diante de perseguições dentro da própria ordem",
+          "Sensibilidade poética e amor à natureza",
+          "Humildade e preferência pelos trabalhos humildes"
+        ],
+        "padroes": [
+          "Retirar-se para orar ao ar livre e à noite",
+          "Dirigir pessoas por bilhetes, conselhos breves (Ditos de luz e amor) e cartas",
+          "Escrever poesia primeiro e comentá-la depois"
+        ],
+        "habilidades": [
+          "Poeta maior da língua castelhana",
+          "Teólogo místico de linguagem precisa (formado em Salamanca)",
+          "Diretor espiritual de monjas e leigos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Contemplação silenciosa",
+            "detalhe": "Ensinou a deixar a meditação discursiva quando Deus conduz à contemplação, permanecendo em atenção amorosa e quieta (Subida II, 13–15)."
+          },
+          {
+            "nome": "Despojamento",
+            "detalhe": "O desenho do Monte Carmelo marca o caminho com “nada, nada, nada” até o cume: renúncia a apegos para chegar ao Todo."
+          },
+          {
+            "nome": "Penitência",
+            "detalhe": "Vida austera de Descalço: jejuns da Regra, cama dura e pobreza."
+          },
+          {
+            "nome": "Escritura cantada e memorizada",
+            "detalhe": "O Cântico Espiritual parte do Cântico dos Cânticos; nas últimas horas pediu que lhe lessem o Cântico dos Cânticos em vez das orações dos agonizantes, segundo testemunhas do processo."
+          }
+        ],
+        "frase": {
+          "texto": "Ao entardecer da vida te examinarão no amor.",
+          "fonte": "Ditos de luz e amor, n. 59 (60 em algumas edições)."
+        },
+        "sombras": "Foi perseguido dentro da própria reforma: Nicolás Doria o afastou dos cargos e houve tentativas de difamá-lo. Sua linguagem de “nada” e “noite” foi às vezes lida como desprezo da criação ou quietismo, leitura que os intérpretes contestam. Os relatos de milagres das primeiras biografias são hagiográficos.",
+        "legado": "Formou monjas e frades descalços (Ana de Jesus, a quem dedicou o Cântico); influenciou a mística francesa, Irmão Lourenço, Fénelon e Madame Guyon, e leitores protestantes e modernos, de Edith Stein a Thomas Merton."
+      },
+      "tags": [
+        "solitude",
+        "santidade",
+        "sofrimento",
+        "simplicidade",
+        "jejum",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "João da Cruz, Obras completas (Subida, Noite Escura, Cântico Espiritual, Chama Viva de Amor)",
+          "url": ""
+        },
+        {
+          "titulo": "Crisógono de Jesús, Vida de San Juan de la Cruz (BAC)",
+          "url": ""
+        },
+        {
+          "titulo": "Saint John of the Cross, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Saint-John-of-the-Cross"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "anabatismo-paises-baixos",
+      "nome": "Renovação anabatista nos Países Baixos",
+      "ano_inicio": 1536,
+      "ano_fim": 1561,
+      "local": "Frísia, Groningen, Frísia Oriental e costa do Báltico",
+      "descricao": "Depois do desastre de Münster (1535), Menno Simons, Obbe e Dirk Philips reuniram os anabatistas pacíficos em congregações de crentes batizados, disciplinadas e não violentas, sob perseguição constante. O movimento sobreviveu a centenas de execuções, deu origem aos menonitas e influenciou os primeiros batistas ingleses.",
+      "pessoas": [
+        "menno"
+      ],
+      "fonte": "Britannica, Menno Simons: https://www.britannica.com/biography/Menno-Simons; Christian History Institute: https://christianhistoryinstitute.org/study/module/menno-simons"
+    },
+    {
+      "id": "companhia-jesus",
+      "nome": "Companhia de Jesus e os Exercícios Espirituais",
+      "ano_inicio": 1534,
+      "ano_fim": 1556,
+      "local": "Paris, Roma e missões (Índia, Japão, Brasil)",
+      "descricao": "Os votos de Montmartre (1534) e a aprovação papal (1540) lançaram uma ordem de padres móveis, formados pelos Exercícios, que se dedicaram à pregação, confissão, educação e missões. Na morte de Inácio, a Companhia tinha cerca de mil membros e colégios por toda a Europa católica; foi peça central da renovação católica.",
+      "pessoas": [
+        "inacio-loyola"
+      ],
+      "fonte": "John W. O'Malley, The First Jesuits (1993); Britannica, Saint Ignatius of Loyola: https://www.britannica.com/biography/Saint-Ignatius-of-Loyola"
+    },
+    {
+      "id": "reforma-carmelita",
+      "nome": "Reforma Carmelita (Descalços)",
+      "ano_inicio": 1562,
+      "ano_fim": 1591,
+      "local": "Ávila, Castela e Andaluzia",
+      "descricao": "A partir de São José de Ávila (1562), Teresa fundou mosteiros pequenos, pobres e dedicados à oração mental; com João da Cruz (Duruelo, 1568) estendeu a reforma aos frades. Apesar da oposição dos calçados, os Descalços tornaram-se ordem autônoma (1593) e escola de oração contemplativa para toda a Igreja.",
+      "pessoas": [
+        "teresa-avila",
+        "joao-cruz"
+      ],
+      "fonte": "Teresa de Jesus, Livro das Fundações; Britannica, Saint Teresa of Ávila: https://www.britannica.com/biography/Saint-Teresa-of-Avila"
+    }
+  ],
+  "ajustes": "Parte 2 de 6 do g3 (Menno, Inácio, Teresa, João da Cruz). MUDANÇAS: (1) menno (opcional, incluído): principal lutero confirmado como leitura documentada pelo relato do próprio Menno (Resposta a Gellius Faber, 1554), sem que Lutero tenha sido mestre pessoal; outras: Obbe Philips (provável, as fontes divergem sobre o batismo) e o martírio de Sicke Freerks (tradição, documentado). (2) inacio-loyola: kempis confirmado como principal (leitura diária da Imitação desde Manresa, recomendada nos Exercícios n. 100). A conversão de 1521, porém, veio da Vita Christi de Ludolfo da Saxônia e da vida de Francisco e Domingos; Ludolfo entrou como primeira das outras (id null) e Francisco como segunda; Domingos foi trocado por essa combinação. (3) teresa-avila: agostinho confirmado e subido de V para documentada (Vida 9); Osuna e Pedro de Alcântara confirmados como documentados. (4) joao-cruz: teresa-avila confirmada (pessoal, documentada); Pseudo-Dionísio (documentado, citado por ele) passou à frente de Tauler, que ficou como inferido (tese de Orcibal)."
+}

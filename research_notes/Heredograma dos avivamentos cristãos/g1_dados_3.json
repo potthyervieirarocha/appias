@@ -1,0 +1,312 @@
+{
+  "grupo": "g1",
+  "pessoas": [
+    {
+      "id": "hilario",
+      "nome": "Hilário de Poitiers",
+      "anos": "c. 310–367",
+      "ano_ref": 353,
+      "local": "Poitiers (Gália) e exílio na Frígia",
+      "tradicao": "Igreja latina da Gália (nicena)",
+      "papel": "ponte",
+      "avivamento": "Monaquismo e evangelização da Gália de Martinho (361–397)",
+      "resumo": "Bispo de Poitiers convertido na idade adulta pela leitura da Bíblia, exilado por defender a fé de Niceia e chamado “Atanásio do Ocidente”. Acolheu Martinho de Tours e tornou possível a fundação de Ligugé, o primeiro mosteiro conhecido da Gália.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (as Escrituras lidas diretamente)",
+        "como": "No primeiro livro de Sobre a Trindade, Hilário narra que, depois de buscar na filosofia o sentido da vida, encontrou nos livros de Moisés e dos profetas o nome de Deus, “Eu sou o que sou” (Êx 3.14), e depois o prólogo de João, e assim chegou à fé. Não menciona mestre humano.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Hilário, Sobre a Trindade I.1–14: https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2851"
+      },
+      "outras": [
+        {
+          "id": "atanasio",
+          "nome": "Atanásio de Alexandria",
+          "como": "Hilário recusou-se a condenar Atanásio e rompeu com os bispos arianos da Gália, o que lhe custou o exílio (356); escreveu em defesa da mesma fé nicena e por isso foi comparado a ele. Os dois não se conheceram pessoalmente, até onde se sabe: a ligação é de causa comum.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Hilário, Contra Constâncio e Fragmentos históricos; Britannica, “Saint Hilary of Poitiers”"
+        },
+        {
+          "id": null,
+          "nome": "Orígenes",
+          "como": "Jerônimo registra que, nos comentários aos Salmos, Hilário imitou Orígenes; no exílio oriental ele aprofundou a exegese e a teologia gregas.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Jerônimo, Sobre os Homens Ilustres 100"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Poitiers numa família pagã abastada, recebeu formação clássica de corte neoplatônico e se converteu na idade adulta pela leitura das Escrituras, sendo batizado já casado e pai de uma filha. Por volta de 350–353 foi eleito bispo de Poitiers. Opôs-se aos bispos favoráveis ao arianismo apoiados pelo imperador Constâncio e, depois do sínodo de Béziers (356), foi exilado para a Frígia, onde conheceu a teologia grega e escreveu Sobre a Trindade e Sobre os Sínodos. Voltou à Gália por volta de 360–361, quando Martinho veio de novo procurá-lo e fundou perto de Poitiers a comunidade de Ligugé. Jerônimo lhe atribui um livro de hinos, o que o faz um dos primeiros autores de hinos latinos conhecidos. Morreu em Poitiers em 367."
+        ],
+        "encontro": "Narrado por ele mesmo no começo de Sobre a Trindade: insatisfeito com as respostas filosóficas sobre Deus e a vida, encontrou na Bíblia um Deus que se define “Eu sou o que sou” e, no Evangelho de João, o Verbo feito carne, e entendeu a fé como dom a ser recebido, não conquista da razão.",
+        "tracos": [
+          "Firmeza doutrinária sob exílio",
+          "Mente especulativa colocada a serviço da fé simples"
+        ],
+        "padroes": [
+          "Escrever teologia a partir da meditação dos Salmos e dos Evangelhos",
+          "Acolher e ordenar vocações, como a de Martinho"
+        ],
+        "habilidades": [
+          "Teologia trinitária latina",
+          "Composição de hinos"
+        ],
+        "disciplinas": [
+          { "nome": "Meditação dos Salmos", "detalhe": "Seus Tratados sobre os Salmos são comentários pastorais pregados e escritos para a igreja." },
+          { "nome": "Hinos", "detalhe": "Compôs hinos para o culto, segundo Jerônimo, antes de Ambrósio." }
+        ],
+        "sombras": "Seus escritos polêmicos contra o imperador Constâncio são de grande violência verbal. Detalhes de sua biografia (o nome da filha, a data exata da eleição) vêm de tradições tardias.",
+        "legado": "Martinho de Tours, a quem fez exorcista e cuja fundação monástica protegeu; a teologia nicena latina, que Agostinho cita com respeito. Declarado doutor da Igreja em 1851."
+      },
+      "tags": ["estudo", "escritura", "sofrimento", "adoracao", "mentoria"],
+      "fontes": [
+        { "titulo": "Hilário de Poitiers, Sobre a Trindade, livro I", "url": "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2851" },
+        { "titulo": "Encyclopaedia Britannica, “Saint Hilary of Poitiers”", "url": "https://www.britannica.com/biography/Saint-Hilary-of-Poitiers" }
+      ]
+    },
+    {
+      "id": "martinho-tours",
+      "nome": "Martinho de Tours",
+      "anos": "c. 316 (ou 336)–397",
+      "ano_ref": 371,
+      "local": "Panônia (Savária), Itália, Gália (Ligugé, Tours, Marmoutier)",
+      "tradicao": "Monaquismo gaulês; Igreja latina",
+      "papel": "destaque",
+      "avivamento": "Monaquismo e evangelização rural da Gália (361–397)",
+      "resumo": "Soldado romano que repartiu o manto com um mendigo, fundou os primeiros mosteiros da Gália e, como bispo de Tours, levou o cristianismo aos campos ainda pagãos com pregação, curas e exorcismos. Tornou-se o santo mais popular do Ocidente latino.",
+      "principal": {
+        "id": "hilario",
+        "nome": "Hilário de Poitiers",
+        "como": "Ao deixar o exército, Martinho foi a Poitiers procurar Hilário, que quis ordená-lo diácono; Martinho recusou por humildade e aceitou apenas o ofício de exorcista. Quando Hilário voltou do exílio, Martinho voltou a ele e fundou Ligugé, perto de Poitiers.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Sulpício Severo, Vida de Martinho 5–7 (Nicene and Post-Nicene Fathers, série 2, vol. 11)"
+      },
+      "outras": [
+        {
+          "id": "antao",
+          "nome": "Antão do Egito (o modelo do deserto)",
+          "como": "Sulpício conta que aos 12 anos Martinho já desejava o deserto, e nos Diálogos compara o santo aos monges do Egito para mostrar que a Gália tinha um asceta à altura deles. Nenhuma fonte diz que Martinho leu a Vida de Antão; a ligação é com o ideal do monaquismo egípcio.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Sulpício Severo, Vida de Martinho 2; Diálogos I"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Savária, na Panônia (atual Szombathely, Hungria), filho de um oficial pagão, e cresceu em Pavia. Aos 10 anos, contra a vontade dos pais, pediu para ser catecúmeno; aos 15 foi alistado à força, como filho de veterano, na cavalaria imperial. A data de nascimento é discutida: 316 segundo Gregório de Tours, por volta de 336 segundo a cronologia de Sulpício.",
+          "Em Amiens, num inverno rigoroso, cortou ao meio o manto militar para cobrir um mendigo nu; na noite seguinte viu Cristo vestido com a metade do manto e foi batizado. Antes de uma batalha perto de Worms (356) pediu baixa ao césar Juliano dizendo-se soldado de Cristo, a quem não era lícito combater, e ofereceu-se para ficar desarmado na linha de frente (Vida 4).",
+          "Foi para junto de Hilário em Poitiers, visitou a Panônia (onde converteu a mãe), enfrentou arianos que o açoitaram, viveu como eremita em Milão e na ilha de Gallinaria e, por volta de 361, fundou Ligugé. Em 371 o povo de Tours o fez bispo, contra bispos que desprezavam sua aparência pobre. Perto da cidade fundou Marmoutier, onde cerca de 80 monges viviam em celas e grutas, sem posses, e de onde saíram vários bispos (Vida 10).",
+          "Percorreu os campos destruindo templos e árvores sagradas, fundando igrejas e mosteiros rurais, com fama de curas e exorcismos. Em Tréveris (385) pediu ao usurpador Máximo que não executasse Prisciliano; depois, para salvar outras vidas, aceitou comungar com os bispos que o haviam acusado e sentiu, segundo Sulpício, diminuir o seu poder (Diálogos III.13). Morreu em Candes em 8 de novembro de 397."
+        ],
+        "encontro": "Na noite seguinte ao episódio de Amiens, Martinho viu em sonho Cristo coberto com a metade do manto dada ao mendigo, dizendo aos anjos que Martinho, ainda catecúmeno, o havia vestido; Sulpício diz que ele não se envaideceu, mas reconheceu a bondade de Deus e correu a receber o batismo, aos 18 anos (Vida 3). Sua vida no Espírito aparece depois na oração que, segundo Sulpício, nunca cessava.",
+        "tracos": [
+          "Humildade (recusou o diaconato; lavava as mãos e os pés dos hóspedes)",
+          "Compaixão concreta com pobres e condenados",
+          "Coragem diante de imperadores e usurpadores",
+          "Aparência pobre e desprezo pelo prestígio episcopal"
+        ],
+        "padroes": [
+          "Retirar-se a Marmoutier entre as tarefas de bispo",
+          "Percorrer as aldeias para substituir santuários pagãos por igrejas",
+          "Prostrar-se em oração sobre o doente ou o morto até receber resposta",
+          "Interceder junto às autoridades pelos condenados"
+        ],
+        "habilidades": [
+          "Evangelização rural e fundação de comunidades no campo",
+          "Ministério de cura e exorcismo",
+          "Formação de monges que se tornaram bispos"
+        ],
+        "disciplinas": [
+          { "nome": "Oração incessante", "detalhe": "Segundo Sulpício, não havia hora em que não estivesse orando ou lendo, e mesmo lendo ou trabalhando não afastava a mente da oração (Vida 26)." },
+          { "nome": "Jejum comunitário", "detalhe": "Em Marmoutier ninguém comia antes da hora do jejum; a refeição era comum e ninguém bebia vinho, salvo por doença (Vida 10)." },
+          { "nome": "Solidão", "detalhe": "Vivia numa cela de madeira em Marmoutier; os monges raramente saíam de suas celas, exceto para a oração comum (Vida 10)." },
+          { "nome": "Pobreza", "detalhe": "Nada era próprio; vestiam-se com roupas grosseiras de pelo de camelo, e não havia comércio além da cópia de livros pelos mais jovens (Vida 10)." },
+          { "nome": "Oração prostrada", "detalhe": "Em Ligugé estendeu-se sobre o corpo de um catecúmeno morto e orou até que voltasse à vida, segundo a Vida 7." }
+        ],
+        "frase": { "texto": "Senhor, se ainda sou necessário ao teu povo, não recuso o trabalho; seja feita a tua vontade.", "fonte": "Sulpício Severo, Carta 3 (a Bássula)" },
+        "sombras": "A Vida foi escrita por um admirador ainda em vida de Martinho (c. 396), e o próprio Sulpício admite que muitos duvidavam dos milagres; a crítica moderna (Stancliffe) a lê como hagiografia com núcleo histórico. A destruição de templos e árvores sagradas impôs a fé pela força simbólica e às vezes física. O compromisso com os bispos que levaram Prisciliano à morte o perturbou até o fim.",
+        "legado": "Sulpício Severo e Paulino de Nola; os monges de Marmoutier que se tornaram bispos; o monaquismo gaulês e a rede de igrejas rurais. Gregório de Tours fez de Tours o maior santuário da Gália. Seu manto (cappa) guardado pelos reis francos deu origem à palavra “capela”. A ligação com Patrício da Irlanda é lenda posterior."
+      },
+      "tags": ["pregacao-itinerante", "cura-milagres", "simplicidade", "solitude", "oracao-prolongada", "servico-pobres", "missoes", "mentoria"],
+      "fontes": [
+        { "titulo": "Sulpício Severo, Vida de Martinho, Diálogos e Cartas (Nicene and Post-Nicene Fathers, série 2, vol. 11)", "url": "https://www.ccel.org/ccel/schaff/npnf211.ii.html" },
+        { "titulo": "Encyclopaedia Britannica, “Saint Martin of Tours”", "url": "https://www.britannica.com/biography/Saint-Martin-of-Tours" },
+        { "titulo": "Clare Stancliffe, St. Martin and His Hagiographer (Oxford, 1983)", "url": "" }
+      ]
+    },
+    {
+      "id": "macrina",
+      "nome": "Macrina, a Jovem",
+      "anos": "c. 327–379/380",
+      "ano_ref": 352,
+      "local": "Annisa, às margens do rio Íris (Ponto, Ásia Menor)",
+      "tradicao": "Monaquismo capadócio",
+      "papel": "ponte",
+      "avivamento": "Monaquismo capadócio (c. 341–379)",
+      "resumo": "Irmã mais velha de Basílio e de Gregório de Nissa, transformou a casa da família numa comunidade ascética em Annisa, onde a mãe e as antigas servas viviam como iguais. Segundo Gregório, foi ela quem levou Basílio à vida ascética.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (as Escrituras e a vida comum de Atos)",
+        "como": "Gregório diz que a mãe a educou só nas Escrituras (Sabedoria e Salmos) e não nas letras pagãs; a comunidade que ela formou, com bens e trabalho em comum e sem distinção entre senhoras e servas, retoma a vida comum de Atos. Não se conhece mestre ascético dela fora da família.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Gregório de Nissa, Vida de Macrina 3 e 11: https://sourcebooks.web.fordham.edu/basis/macrina.asp"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Emélia (mãe)",
+          "como": "Ensinou-lhe as Escrituras desde pequena; Macrina nunca a deixou e, depois, a convenceu a viver com as servas como irmãs na comunidade de Annisa.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Gregório de Nissa, Vida de Macrina 3–5 e 11"
+        },
+        {
+          "id": null,
+          "nome": "Macrina, a Velha (avó)",
+          "como": "Confessora da fé na perseguição e transmissora, na família, da tradição de Gregório Taumaturgo, segundo Basílio. A influência sobre a neta é inferida pelo ambiente familiar.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Basílio, Cartas 204.6 e 223.3"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Primogênita de dez filhos de uma família cristã rica do Ponto, nasceu por volta de 327; antes do parto a mãe sonhou que a criança se chamava Tecla, a virgem companheira de Paulo nos Atos apócrifos. Aos 12 anos perdeu o noivo e recusou outros casamentos. Depois da morte do pai, ajudou a criar os irmãos, especialmente o caçula Pedro, futuro bispo de Sebaste, e transformou com a mãe a propriedade de Annisa numa comunidade de virgens e viúvas, com trabalho manual, salmodia e vida comum, enquanto o irmão Naucrácio e depois Basílio viviam como ascetas do outro lado do rio. Segundo Gregório, quando Basílio voltou dos estudos “inchado” de orgulho da retórica, ela o conduziu à “filosofia”, isto é, à vida ascética. Morreu em 379 ou 380, poucos meses depois de Basílio, com Gregório a seu lado, que escreveu a Vida e o diálogo Sobre a Alma e a Ressurreição, em que ela aparece como mestra."
+        ],
+        "encontro": "Gregório não narra conversão: apresenta a consagração dela depois da morte do noivo e uma vida inteira de oração que culmina na longa oração de agradecimento e entrega, feita no leito de morte (Vida de Macrina 24).",
+        "tracos": [
+          "Autoridade espiritual serena sobre a família",
+          "Desapego radical de posição social e riqueza"
+        ],
+        "padroes": [
+          "Converter a casa e os bens da família em comunidade",
+          "Corrigir e orientar os irmãos homens"
+        ],
+        "habilidades": [
+          "Direção de comunidade feminina",
+          "Ensino espiritual em forma de diálogo"
+        ],
+        "disciplinas": [
+          { "nome": "Salmodia ao longo do dia", "detalhe": "Segundo Gregório, cantava salmos em cada momento do dia: ao levantar, no trabalho, no descanso, às refeições e ao deitar (Vida 3)." },
+          { "nome": "Trabalho manual e serviço", "detalhe": "Fazia com as próprias mãos o pão da mãe e partilhava o trabalho das servas (Vida 5 e 11)." }
+        ],
+        "sombras": "Tudo o que se sabe vem do irmão Gregório, que a idealiza; Basílio não a menciona em nenhum de seus escritos, silêncio notado pelos estudiosos.",
+        "legado": "Basílio, Gregório de Nissa e Pedro de Sebaste; o modelo de comunidade feminina e familiar do monaquismo capadócio."
+      },
+      "tags": ["comunidade", "simplicidade", "escritura", "adoracao", "mentoria"],
+      "fontes": [
+        { "titulo": "Gregório de Nissa, Vida de Macrina", "url": "https://sourcebooks.web.fordham.edu/basis/macrina.asp" },
+        { "titulo": "Anna M. Silvas, Macrina the Younger, Philosopher of God (Brepols, 2008)", "url": "" }
+      ]
+    },
+    {
+      "id": "basilio",
+      "nome": "Basílio de Cesareia (Basílio Magno)",
+      "anos": "c. 330–379",
+      "ano_ref": 364,
+      "local": "Cesareia da Capadócia, Atenas e Annisa (Ponto)",
+      "tradicao": "Igreja grega (Padres Capadócios)",
+      "papel": "destaque",
+      "avivamento": "Monaquismo capadócio (c. 341–379)",
+      "resumo": "Retórico formado em Atenas que se converteu à vida ascética, escreveu as regras que ainda organizam o monaquismo ortodoxo, fundou a Basilíada (hospital e albergue para pobres) e defendeu a divindade do Espírito Santo. Uniu oração comunitária, serviço aos pobres e teologia.",
+      "principal": {
+        "id": "macrina",
+        "nome": "Macrina, a Jovem (irmã)",
+        "como": "Segundo Gregório de Nissa, quando Basílio voltou dos estudos orgulhoso de sua eloquência, Macrina o atraiu tão depressa à vida ascética que ele renunciou à glória mundana e passou a viver do trabalho das próprias mãos. Basílio mesmo nunca a menciona, por isso a ligação fica como provável.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Gregório de Nissa, Vida de Macrina 6: https://sourcebooks.web.fordham.edu/basis/macrina.asp"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Eustácio de Sebaste",
+          "como": "Líder do movimento ascético da Armênia Menor e do Ponto; Basílio admite, na carta escrita a ele depois da ruptura, que procurou homens desse caminho em sua terra e os tomou como guias, e por anos foi seu discípulo e amigo. Sozomeno chega a atribuir a Eustácio escritos ascéticos que circulavam sob o nome de Basílio.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Basílio, Carta 223.2–3; Sozomeno, História Eclesiástica III.14"
+        },
+        {
+          "id": "antao",
+          "nome": "Antão e os monges do Egito",
+          "como": "Por volta de 357, Basílio viajou à procura de ascetas e encontrou muitos em Alexandria e no resto do Egito, na Palestina, na Celessíria e na Mesopotâmia; admirou sua continência, sua perseverança na oração e sua vitória sobre o sono. Antão morrera em 356; a ligação é com a tradição monástica que ele inaugurou.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Basílio, Carta 223.2: https://ccel.org/ccel/schaff/npnf208.ix.ccxxiv.html"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu por volta de 330 numa família cristã rica do Ponto e da Capadócia: a avó Macrina sofrera na perseguição, o pai era retórico, e entre os irmãos estavam Macrina, Gregório de Nissa e Pedro de Sebaste. Estudou em Cesareia, Constantinopla e Atenas (c. 350–355), onde se tornou amigo íntimo de Gregório de Nazianzo.",
+          "De volta por volta de 355–356, ensinou retórica por pouco tempo. Depois, segundo conta, como quem desperta de um sono profundo, viu a inutilidade da sabedoria do mundo, chorou sua vida passada, leu no Evangelho o chamado a vender os bens e pediu um guia. Batizado (c. 357), visitou ascetas do Egito, da Palestina, da Síria e da Mesopotâmia, ligou-se ao movimento de Eustácio de Sebaste e retirou-se para Annisa, perto da comunidade da irmã, onde com Gregório de Nazianzo escreveu as primeiras regras ascéticas (o Asceticon).",
+          "Ordenado presbítero em Cesareia (c. 364), na fome de 368 vendeu sua herança, organizou a distribuição de alimentos e pregou duras homilias contra a acumulação de riquezas. Bispo de Cesareia desde 370, construiu fora da cidade a Basilíada, complexo de hospital, albergue, asilo de pobres e leprosário, e enfrentou o imperador ariano Valente e o prefeito Modesto.",
+          "Por volta de 373 rompeu com Eustácio, que negava a plena divindade do Espírito Santo, e escreveu Sobre o Espírito Santo (375). Morreu em Cesareia, segundo a data tradicional, em 1º de janeiro de 379; sua teologia preparou o Concílio de Constantinopla (381)."
+        ],
+        "encontro": "Narrado na Carta 223: depois de muito tempo gasto em vaidades, “como alguém que desperta de um sono profundo”, voltou os olhos para a luz admirável da verdade do Evangelho, chorou sua vida miserável e orou pedindo direção; ao ler que o caminho da perfeição passava por vender os bens e repartir com os pobres, procurou irmãos que vivessem assim. Gregório de Nissa atribui a virada à insistência de Macrina.",
+        "tracos": [
+          "Energia organizadora que transformava convicção em instituição",
+          "Compaixão prática e indignação contra a avareza",
+          "Firmeza diante do poder imperial",
+          "Saúde frágil e temperamento às vezes áspero"
+        ],
+        "padroes": [
+          "Escrever regras em forma de perguntas e respostas a partir dos problemas reais das comunidades",
+          "Pregar sobre a riqueza e, em seguida, organizar a partilha",
+          "Manter vasta correspondência para unir as igrejas do Oriente",
+          "Retirar-se para a solidão de Annisa e voltar ao serviço da Igreja"
+        ],
+        "habilidades": [
+          "Legislação monástica comunitária",
+          "Administração de assistência social em grande escala",
+          "Teologia do Espírito Santo",
+          "Pregação bíblica para o povo (Hexameron)"
+        ],
+        "disciplinas": [
+          { "nome": "Horas de oração comum", "detalhe": "As Regras Maiores (37) fixam a oração ao amanhecer, na terceira hora (lembrando o Espírito dado aos apóstolos nessa hora, em Pentecostes), na sexta e na nona, ao fim do dia, ao início da noite, à meia-noite (como Paulo e Silas, At 16.25) e antes da aurora." },
+          { "nome": "Trabalho manual com oração", "detalhe": "As Regras pedem que o monge trabalhe com as mãos e ore durante o trabalho, para sustentar-se e dar aos necessitados." },
+          { "nome": "Escritura como norma", "detalhe": "Nas Regras Morais cada preceito é apoiado em textos do Novo Testamento, não em costumes." },
+          { "nome": "Pobreza e austeridade", "detalhe": "Gregório de Nazianzo (Discurso 43) descreve sua vida com uma só túnica e um manto, cama no chão, vigílias e alimentação de pão, sal e água." },
+          { "nome": "Revelação do coração", "detalhe": "As Regras mandam abrir os pensamentos secretos a irmãos experientes, prática que fundou a direção espiritual oriental." }
+        ],
+        "frase": { "texto": "Como alguém que desperta de um sono profundo, voltei os olhos para a luz admirável da verdade do Evangelho.", "fonte": "Basílio, Carta 223.2 (a Eustácio de Sebaste)" },
+        "sombras": "Rompeu de forma amarga com Eustácio, a quem devia sua formação ascética. Impôs ao amigo Gregório de Nazianzo o bispado da pobre Sasima (372), ferindo profundamente a amizade. Suas cartas mostram dureza com adversários e ressentimento com Roma; o silêncio sobre Macrina continua sem explicação.",
+        "legado": "Gregório de Nissa, Gregório de Nazianzo, Pedro de Sebaste e Evágrio Pôntico, que ele ordenou leitor. Suas regras moldaram o monaquismo bizantino e eslavo; traduzidas por Rufino (397), foram recomendadas pela Regra de Bento (73). Ambrósio usou seu Hexameron, e a Basilíada tornou-se modelo de hospital cristão."
+      },
+      "tags": ["comunidade", "servico-pobres", "simplicidade", "oracao-prolongada", "madrugada", "escritura", "estudo", "mentoria"],
+      "fontes": [
+        { "titulo": "Basílio, Carta 223 (Nicene and Post-Nicene Fathers, série 2, vol. 8)", "url": "https://ccel.org/ccel/schaff/npnf208.ix.ccxxiv.html" },
+        { "titulo": "Gregório de Nissa, Vida de Macrina; Gregório de Nazianzo, Discurso 43", "url": "https://sourcebooks.web.fordham.edu/basis/macrina.asp" },
+        { "titulo": "Philip Rousseau, Basil of Caesarea (University of California Press, 1994); Anna M. Silvas, The Asketikon of St Basil the Great (Oxford, 2005)", "url": "" },
+        { "titulo": "Encyclopaedia Britannica, “Saint Basil the Great”", "url": "https://www.britannica.com/biography/Saint-Basil-the-Great" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "monaquismo-capadocio",
+      "nome": "Monaquismo capadócio",
+      "ano_inicio": 341,
+      "ano_fim": 379,
+      "local": "Armênia Menor, Ponto e Capadócia (Sebaste, Annisa, Cesareia)",
+      "descricao": "Um movimento ascético liderado por Eustácio de Sebaste espalhou-se pela Ásia Menor nos anos 340; seus excessos (rejeição do casamento, escravos abandonando senhores) foram condenados no sínodo de Gangra (c. 341). Macrina e Basílio canalizaram esse fervor para comunidades familiares e regradas em Annisa, com oração em horas fixas, trabalho manual e obediência, e Basílio o voltou para o serviço social com a Basilíada de Cesareia (c. 372). Desse movimento saíram as regras que estruturam até hoje o monaquismo ortodoxo.",
+      "pessoas": ["macrina", "basilio"],
+      "fonte": "Basílio, Carta 223; Sozomeno, História Eclesiástica III.14; cânones do sínodo de Gangra; Silvas, The Asketikon of St Basil the Great (2005)"
+    },
+    {
+      "id": "galia-martinho",
+      "nome": "Monaquismo e evangelização rural da Gália de Martinho",
+      "ano_inicio": 361,
+      "ano_fim": 397,
+      "local": "Ligugé, Tours, Marmoutier e campos do centro e oeste da Gália",
+      "descricao": "Com o apoio de Hilário, Martinho fundou Ligugé (c. 361), o primeiro mosteiro conhecido da Gália, e depois Marmoutier (c. 372), comunidade pobre e orante que forneceu bispos a várias cidades. Como bispo de Tours (371–397), percorreu o campo ainda pagão destruindo santuários, fundando igrejas e mosteiros rurais e ganhando fama de curas e exorcismos. A Vida escrita por Sulpício Severo fez desse modelo o padrão do bispo-monge no Ocidente.",
+      "pessoas": ["hilario", "martinho-tours"],
+      "fonte": "Sulpício Severo, Vida de Martinho e Diálogos; Stancliffe, St. Martin and His Hagiographer (1983)"
+    }
+  ],
+  "ajustes": "Parte 3 de 5 do g1 (hilario, martinho-tours, macrina, basilio). (1) hilario: principal trocado de atanasio (V) para pentecostes por leitura, porque Hilário narra em Sobre a Trindade I que chegou à fé lendo Êxodo 3.14 e o prólogo de João, sem mestre humano; Atanásio passou para outras como causa comum (não se conheceram, até onde se sabe) e Orígenes entrou por leitura (Jerônimo, Homens Ilustres 100). (2) martinho-tours: mantido hilario como principal (documentado, Vida 5). Só uma outra referência se sustenta: Antão, como ideal do deserto, com confiança inferida; não encontrei nas fontes um segundo formador identificável, por isso registrei uma só. (3) macrina: PESSOA NOVA (ponte), acrescentada porque é a referência pessoal de Basílio segundo Gregório de Nissa e estava nos opcionais do roteiro; o principal dela é pentecostes por leitura (formação só nas Escrituras e vida comum de Atos), pois a mestra humana real, a mãe Emélia, não está no roteiro (fica em outras). (4) basilio: principal trocado de antao (V) para macrina, com confiança provável, porque Basílio nunca a menciona; Eustácio de Sebaste entra como outra documentada (Carta 223) e Antão como tradição dos monges do Egito que Basílio visitou c. 357 (Carta 223, conferida por busca). Avivamentos desta parte: monaquismo capadócio e Gália de Martinho."
+}

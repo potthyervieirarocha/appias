@@ -1,0 +1,410 @@
+{
+  "grupo": "g3",
+  "pessoas": [
+    {
+      "id": "francisco-sales",
+      "nome": "Francisco de Sales",
+      "anos": "1567–1622",
+      "ano_ref": 1609,
+      "local": "Saboia (Annecy, Chablais) e Paris",
+      "tradicao": "Católica (bispo de Genebra; fundador da Visitação)",
+      "papel": "ponte",
+      "avivamento": "Renovação da devoção leiga na França e Saboia (Introdução à Vida Devota, 1609)",
+      "resumo": "Bispo de Genebra exilado em Annecy, autor da Introdução à Vida Devota e do Tratado do Amor de Deus. Levou a vida de oração para leigos casados e trabalhadores e formou, com Joana de Chantal, a Ordem da Visitação.",
+      "principal": {
+        "id": "inacio-loyola",
+        "nome": "Inácio de Loyola (formação jesuíta)",
+        "como": "Estudou com os jesuítas no Colégio de Clermont, em Paris (anos 1580), e teve em Pádua como diretor o jesuíta Antonio Possevino; o método de meditação da Introdução (preparação, consideração, afetos, resoluções, ramalhete espiritual) segue o modelo dos Exercícios.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Wendy M. Wright, Francis de Sales: Introduction to the Devout Life and Treatise on the Love of God (Crossroad, 1993); Introdução à Vida Devota, parte II."
+      },
+      "outras": [
+        {
+          "id": "teresa-avila",
+          "nome": "Teresa de Ávila",
+          "como": "No Tratado do Amor de Deus (1616) cita a “bem-aventurada Madre Teresa” repetidas vezes como autoridade sobre a oração e a união; conheceu em Paris (1602) o círculo de Madame Acarie que trazia as carmelitas descalças para a França.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Tratado do Amor de Deus, livros VI e VII."
+        },
+        {
+          "id": null,
+          "nome": "Lorenzo Scupoli (O Combate Espiritual)",
+          "como": "O pequeno tratado do teatino Scupoli foi, segundo os biógrafos, seu livro de cabeceira por muitos anos e o recomendava aos dirigidos.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Biografias clássicas (Hamon, Vie de saint François de Sales, 1854); sem declaração conferida."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu no castelo de Sales, em Thorens (Saboia), em 21 de agosto de 1567, primogênito de família nobre. Em Paris, por volta de 1586, viveu meses de terror por achar-se predestinado à condenação, até que, na igreja de Saint-Étienne-des-Grès, rezou diante da imagem de Nossa Senhora e entregou-se ao amor de Deus, fosse qual fosse seu destino. Doutorou-se em direito em Pádua (1591), foi ordenado em 1593 e passou quatro anos (1594–98) reconquistando o Chablais calvinista com pregação e folhetos passados por baixo das portas. Bispo de Genebra (residente em Annecy) a partir de 1602, publicou a Introdução à Vida Devota (1609), fundou com Joana de Chantal a Visitação (1610) e escreveu o Tratado do Amor de Deus (1616). Morreu em Lyon em 28 de dezembro de 1622."
+        ],
+        "encontro": "A crise de Paris (c. 1586–87): convencido de que estava condenado, decidiu amar a Deus ao menos nesta vida, já que talvez não pudesse amá-lo na outra; ao rezar o “Lembrai-vos” em Saint-Étienne-des-Grès a angústia desapareceu. Desse abandono nasceu sua doutrina da “santa indiferença”.",
+        "tracos": [
+          "Mansidão (“doçura”) cultivada contra um temperamento colérico",
+          "Otimismo sobre a santidade possível em todos os estados de vida"
+        ],
+        "padroes": [
+          "Direção espiritual por cartas, sobretudo de mulheres leigas",
+          "Pregação e catequese simples, adaptada ao ouvinte"
+        ],
+        "habilidades": [
+          "Escritor e diretor espiritual",
+          "Controvertista persuasivo, sem violência"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Meditação diária",
+            "detalhe": "Recomendava uma hora de oração mental por dia, de manhã, com o “ramalhete espiritual” para lembrar ao longo do dia."
+          },
+          {
+            "nome": "Jaculatórias e retiro interior",
+            "detalhe": "Ensinava a voltar a Deus muitas vezes ao dia com breves orações e a manter um “oratório” interior em meio às ocupações."
+          },
+          {
+            "nome": "Exame da noite",
+            "detalhe": "Exame de consciência breve antes de dormir, parte do programa da Introdução."
+          }
+        ],
+        "sombras": "Sua missão no Chablais beneficiou-se da pressão do duque de Saboia sobre os protestantes; sua doutrina do abandono seria usada, de forma discutida, por Guyon e Fénelon na querela do quietismo.",
+        "legado": "Joana de Chantal e a Visitação (de onde viria Margarida Maria Alacoque); por leitura, Madame Guyon e Fénelon; a espiritualidade leiga moderna e os salesianos de Dom Bosco."
+      },
+      "tags": [
+        "mentoria",
+        "leitura-devocional",
+        "santidade",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Francisco de Sales, Introdução à Vida Devota (1609) e Tratado do Amor de Deus (1616)",
+          "url": ""
+        },
+        {
+          "titulo": "Saint Francis de Sales, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Saint-Francis-de-Sales"
+        }
+      ]
+    },
+    {
+      "id": "lourenco",
+      "nome": "Irmão Lourenço da Ressurreição",
+      "anos": "c. 1614–1691",
+      "ano_ref": 1666,
+      "local": "Lorena e Paris",
+      "tradicao": "Católica (irmão leigo carmelita descalço)",
+      "papel": "destaque",
+      "avivamento": "Renovação da oração contínua (A Prática da Presença de Deus, publicada em 1692–94)",
+      "resumo": "Ex-soldado e cozinheiro de convento cujas conversas e cartas, publicadas depois da morte, ensinaram a viver em conversa contínua com Deus no meio do trabalho comum. É lido por católicos e protestantes como mestre da oração simples.",
+      "principal": {
+        "id": "teresa-avila",
+        "nome": "Teresa de Ávila (Carmelo Descalço)",
+        "como": "Passou 51 anos no convento dos Carmelitas Descalços da rua de Vaugirard, em Paris, formado pela Regra e pelo noviciado da reforma teresiana, que fazia da oração mental e do recolhimento o centro do dia.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Joseph de Beaufort, Mœurs et entretiens du Frère Laurent (1694); Conrad De Meester (ed.), Écrits et entretiens sur la pratique de la présence de Dieu (1991). Ele não cita Teresa nas conversas preservadas: a ligação é institucional."
+      },
+      "outras": [
+        {
+          "id": "joao-cruz",
+          "nome": "João da Cruz",
+          "como": "Sua passagem de métodos de oração para uma simples atenção amorosa a Deus e o despojamento que pregava correspondem à doutrina de João da Cruz, lida no Carmelo; não há citação direta nas fontes.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Inferência a partir das Conversas e Cartas; De Meester (1991)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nicolas Herman nasceu em Hériménil, perto de Lunéville, na Lorena, por volta de 1614 (as fontes divergem entre 1605 e 1614), de família camponesa pobre. Aos 18 anos, num inverno, olhando uma árvore sem folhas e pensando que ela logo voltaria a dar folhas, flores e frutos, recebeu uma visão tão alta da providência e do poder de Deus que, segundo ele, nunca se apagou.",
+          "A pobreza o levou ao exército na Guerra dos Trinta Anos; ferido, ficou coxo pelo resto da vida. Trabalhou como lacaio, tentou a vida de eremita e, em 1640, entrou como irmão leigo nos Carmelitas Descalços de Paris, tomando o nome de Lourenço da Ressurreição.",
+          "Por cerca de quinze anos serviu na cozinha, trabalho que detestava por natureza; depois, por causa das úlceras na perna, passou à oficina de sandálias. Viveu dez anos de angústia e dúvida sobre a salvação antes de entrar numa paz que não o deixou mais. Sua fama de sabedoria fez com que visitantes o procurassem.",
+          "Entre 1666 e 1667 o abade Joseph de Beaufort, vigário-geral do arcebispo de Paris, registrou quatro conversas com ele. Morreu em 12 de fevereiro de 1691; Beaufort publicou suas Máximas e Cartas (1692) e os Costumes e Conversas (1694), que se tornaram A Prática da Presença de Deus."
+        ],
+        "encontro": "A árvore de inverno, aos 18 anos, foi a conversão. A virada interior veio depois de cerca de dez anos de medo de não ser salvo: decidiu fazer tudo por amor a Deus, renunciar a tudo o que não fosse Deus e viver como se só existissem Deus e ele no mundo, conversando com Ele continuamente. Diz que daí em diante sua vida foi uma contínua alegria na presença de Deus.",
+        "tracos": [
+          "Simplicidade e franqueza de camponês",
+          "Alegria serena, mesmo doente e coxo",
+          "Humildade que não se perturbava com as próprias faltas",
+          "Desapego de métodos e penitências quando não levavam ao amor"
+        ],
+        "padroes": [
+          "Começar cada tarefa oferecendo-a a Deus e, ao terminar, agradecer ou pedir perdão",
+          "Confessar a falta e voltar logo a Deus, sem se inquietar",
+          "Fazer pequenas coisas (virar uma omelete, pegar uma palha do chão) por amor a Deus"
+        ],
+        "habilidades": [
+          "Conselheiro espiritual de leigos e religiosos por conversas e cartas",
+          "Trabalho manual (cozinha, sandálias, compras para o convento)",
+          "Ensinar a oração de forma simples e acessível"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Prática da presença de Deus",
+            "detalhe": "Conversa interior contínua com Deus durante o trabalho, com atos breves de amor e adoração; dizia que o tempo do trabalho não diferia do tempo da oração."
+          },
+          {
+            "nome": "Oração comunitária",
+            "detalhe": "Mantinha as horas de oração da comunidade carmelita, mas dizia que nelas fazia o mesmo que no resto do dia."
+          },
+          {
+            "nome": "Autoexame simples",
+            "detalhe": "Ao fim de cada tarefa, examinava como a fizera; se falhara, pedia perdão e retomava, sem discursos."
+          },
+          {
+            "nome": "Renúncia a métodos",
+            "detalhe": "Depois de usar livros e métodos de oração, abandonou-os por uma simples atenção amorosa a Deus."
+          }
+        ],
+        "frase": {
+          "texto": "O tempo do trabalho não é diferente, para mim, do tempo da oração; no barulho e na confusão da minha cozinha, enquanto várias pessoas me pedem coisas diferentes ao mesmo tempo, possuo a Deus com tanta tranquilidade como se estivesse de joelhos diante do Santíssimo Sacramento.",
+          "fonte": "Quarta conversa registrada por Joseph de Beaufort (A Prática da Presença de Deus)."
+        },
+        "sombras": "Praticamente tudo o que sabemos vem de Beaufort, que editou e organizou o material com fins edificantes. Na época da condenação do quietismo (anos 1690), sua doutrina do amor puro e do abandono foi vista com reserva em parte do clero, e o livro ficou mais popular entre protestantes do que entre católicos franceses.",
+        "legado": "A Prática da Presença de Deus foi traduzida e reeditada sobretudo por protestantes; A. W. Tozer, Frank Laubach e o movimento de santidade a recomendaram. Influenciou gerações de leigos que buscam oração contínua no trabalho."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "simplicidade",
+        "santidade",
+        "sofrimento",
+        "comunidade",
+        "obediencia"
+      ],
+      "fontes": [
+        {
+          "titulo": "Joseph de Beaufort, Maximes spirituelles (1692) e Mœurs et entretiens du Frère Laurent (1694)",
+          "url": ""
+        },
+        {
+          "titulo": "Conrad De Meester (ed.), Écrits et entretiens sur la pratique de la présence de Dieu (Cerf, 1991)",
+          "url": ""
+        },
+        {
+          "titulo": "Brother Lawrence (CCEL)",
+          "url": "https://ccel.org/ccel/lawrence"
+        },
+        {
+          "titulo": "Brother Lawrence (verbete)",
+          "url": "https://en.wikipedia.org/wiki/Brother_Lawrence"
+        }
+      ]
+    },
+    {
+      "id": "guyon",
+      "nome": "Madame Guyon (Jeanne-Marie Bouvier de La Motte)",
+      "anos": "1648–1717",
+      "ano_ref": 1685,
+      "local": "França (Montargis, Paris, Blois), Saboia, Piemonte e Grenoble",
+      "tradicao": "Católica (mística leiga)",
+      "papel": "destaque",
+      "avivamento": "Movimento de oração interior na França e na Saboia (1681–1695)",
+      "resumo": "Viúva e mística leiga que ensinou a oração simples de entrega a todos, inclusive artesãos e crianças, por meio do Moyen court (1685). Presa por anos durante a querela do quietismo, tornou-se leitura favorita de pietistas, metodistas e do movimento de vida mais profunda.",
+      "principal": {
+        "id": "francisco-sales",
+        "nome": "Francisco de Sales (e Joana de Chantal)",
+        "como": "Ainda menina, leu as obras de Francisco de Sales e a Vida de Joana de Chantal, quis ser religiosa da Visitação e imitou as devoções de Chantal; adulta, defendeu sua doutrina do abandono e do amor puro apelando aos dois como autoridades.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Madame Guyon, La Vie par elle-même, parte I; https://www.britannica.com/print/article/250076"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Archange Enguerrand",
+          "como": "Franciscano recoleto a quem confiou, aos 19 anos (1668), a dificuldade de orar; ele lhe disse que buscava fora o que estava dentro e que se acostumasse a buscar a Deus no próprio coração. A frase despertou-a para a vida interior.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "La Vie par elle-même, parte I, cap. 8; https://hozana.org/en/miracles-and-apparitions/mystics/madame-guyon"
+        },
+        {
+          "id": null,
+          "nome": "Jacques Bertot",
+          "como": "Membro do círculo místico do Ermitage de Caen (discípulos de Jean de Bernières) e confessor da abadia de Montmartre, foi seu diretor espiritual, recomendado pela beneditina Geneviève Granger, até morrer em 1681; depois dele, François La Combe assumiu a direção.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Jeanne_Guyon; Universalis: https://www.universalis.fr/encyclopedie/guyon-de-chesnoy-jeanne-marie-bouvier-de-la-motte-dite-madame/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Montargis em 13 de abril de 1648 e foi educada em conventos. Aos 15 anos casou-se com Jacques Guyon du Chesnoy, 22 anos mais velho; o casamento foi infeliz, sob o domínio da sogra, e ela perdeu filhos e a beleza (varíola, 1670). Em 1668 a conversa com o franciscano Enguerrand a levou à oração interior; seguiram-se anos de “privação” espiritual, que ela descreve como uma morte interior.",
+          "Viúva em 1676, rica e livre, partiu em 1681 para a Saboia com o barnabita François La Combe, seu diretor e logo seu discípulo. Em Gex, Thonon, Turim, Grenoble e Vercelli formou círculos de oração entre religiosas, artesãos e leigos; em Grenoble publicou o Moyen court et très facile de faire oraison (1685) e um comentário ao Cântico dos Cânticos.",
+          "De volta a Paris (1686), La Combe foi preso (1687) e ela confinada num convento (1688). Libertada, conheceu Fénelon em 1688 e influenciou a casa de Saint-Cyr de Madame de Maintenon. As conferências de Issy (1694–95), com Bossuet, condenaram proposições de sua doutrina; foi presa em Vincennes e depois na Bastilha (1698–1703).",
+          "Exilada em Blois a partir de 1703, recebeu visitantes protestantes e católicos de vários países, escreveu cartas e poesias e viu Pierre Poiret publicar suas obras na Holanda. Morreu em Blois em 9 de junho de 1717."
+        ],
+        "encontro": "Em 1668, ao ouvir de Enguerrand que buscasse a Deus dentro do próprio coração, sentiu, conta na autobiografia, uma ferida de amor que mudou sua oração: passou a experimentar a presença de Deus no íntimo, sem esforço de raciocínio. Depois de anos de aridez, diz que em 22 de julho de 1680, festa de Madalena, recebeu uma libertação e paz duradouras, que interpretou como passagem a uma vida movida por Deus.",
+        "tracos": [
+          "Ardor e capacidade de atrair discípulos",
+          "Coragem e constância em prisões e interrogatórios",
+          "Tendência a ver-se como instrumento especial de Deus (maternidade espiritual)",
+          "Generosidade com pobres e doentes"
+        ],
+        "padroes": [
+          "Ensinar a oração a pessoas simples, em pequenos grupos",
+          "Escrever com rapidez, “sob moção”, longos comentários e poemas",
+          "Submeter-se às autoridades sem renegar a experiência"
+        ],
+        "habilidades": [
+          "Autora espiritual de grande difusão (Moyen court)",
+          "Comentadora da Bíblia inteira (publicada por Poiret, 1713–15)",
+          "Poeta e diretora espiritual por cartas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração do coração",
+            "detalhe": "No Moyen court ensina a ler devagar um trecho da Escritura ou de um livro devoto, parar quando o coração for tocado e permanecer em presença amorosa e silenciosa."
+          },
+          {
+            "nome": "Abandono",
+            "detalhe": "Entrega da vontade a Deus em tudo, inclusive no sofrimento, como caminho para o amor puro e desinteressado."
+          },
+          {
+            "nome": "Mortificação",
+            "detalhe": "Na juventude praticou penitências severas; depois as relativizou em favor da renúncia interior."
+          },
+          {
+            "nome": "Caridade",
+            "detalhe": "Em Gex e Thonon cuidava de doentes e pobres, preparando remédios e dando esmolas."
+          }
+        ],
+        "sombras": "Bossuet e as conferências de Issy viram em sua doutrina o quietismo condenado em Miguel de Molinos (1687): passividade que dispensaria atos de virtude e a esperança da salvação. A relação com La Combe gerou acusações (não provadas) de imoralidade. Sua autobiografia mostra autoestima espiritual elevada e relatos de fenômenos que mesmo admiradores, como John Wesley, julgaram exagerados.",
+        "legado": "Fénelon e o círculo de Saint-Cyr; Pierre Poiret e os pietistas de língua alemã que a leram, como Gerhard Tersteegen; John Wesley publicou um resumo de sua vida (1776); William Cowper traduziu seus poemas; quacres, Jessie Penn-Lewis e Watchman Nee a leram."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "solitude",
+        "santidade",
+        "sofrimento",
+        "leitura-devocional",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Madame Guyon, La Vie de Madame Guyon écrite par elle-même (ed. Poiret, 1720)",
+          "url": ""
+        },
+        {
+          "titulo": "Madame Guyon, Moyen court et très facile de faire oraison (Grenoble, 1685)",
+          "url": ""
+        },
+        {
+          "titulo": "Jeanne-Marie Bouvier de La Motte Guyon, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/print/article/250076"
+        },
+        {
+          "titulo": "Guyon de Chesnoy, Encyclopædia Universalis",
+          "url": "https://www.universalis.fr/encyclopedie/guyon-de-chesnoy-jeanne-marie-bouvier-de-la-motte-dite-madame/"
+        }
+      ]
+    },
+    {
+      "id": "fenelon",
+      "nome": "François Fénelon",
+      "anos": "1651–1715",
+      "ano_ref": 1695,
+      "local": "Paris, Versalhes e Cambrai",
+      "tradicao": "Católica (arcebispo de Cambrai)",
+      "papel": "destaque",
+      "avivamento": "Movimento de oração interior e do amor puro (1688–1699)",
+      "resumo": "Preceptor do neto de Luís XIV e arcebispo de Cambrai, discípulo e defensor de Madame Guyon, condenado em Roma pela doutrina do amor puro. Suas cartas de direção espiritual se tornaram clássicos lidos também por protestantes.",
+      "principal": {
+        "id": "guyon",
+        "nome": "Madame Guyon",
+        "como": "Conheceu Guyon em outubro de 1688 e, depois de uma resistência inicial, aceitou dela a orientação para a oração de simples entrega e o amor puro; trocaram centenas de cartas e ele a defendeu até ser condenado, embora sem aprovar tudo o que ela escreveu.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Correspondência Fénelon–Guyon (ed. Benjamin Sahler, 1982); https://www.britannica.com/biography/Francois-de-Salignac-de-La-Mothe-Fenelon"
+      },
+      "outras": [
+        {
+          "id": "francisco-sales",
+          "nome": "Francisco de Sales",
+          "como": "Na Explication des maximes des saints (1697) apoiou a doutrina do amor desinteressado sobretudo em Francisco de Sales e Joana de Chantal, citados como mestres da santa indiferença.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Fénelon, Explication des maximes des saints sur la vie intérieure (1697)."
+        },
+        {
+          "id": null,
+          "nome": "Louis Tronson",
+          "como": "Superior do seminário de Saint-Sulpice, foi seu diretor durante a formação (anos 1670) e conselheiro por anos; participou das conferências de Issy.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Correspondance de Fénelon (ed. Jean Orcibal); biografias clássicas."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "François de Salignac de La Mothe-Fénelon nasceu no castelo de Fénelon, Périgord, em 6 de agosto de 1651, de família nobre e empobrecida. Estudou em Cahors e Paris e formou-se no seminário de Saint-Sulpice, sob Louis Tronson; foi ordenado por volta de 1675.",
+          "Dirigiu de 1678 a 1689 as Nouvelles Catholiques, casa para jovens protestantes convertidas, participou de missões entre huguenotes de Saintonge depois da revogação do Édito de Nantes (1685) e escreveu o Tratado da Educação das Moças (1687). Ligado ao círculo devoto dos duques de Beauvilliers e Chevreuse, tornou-se em 1689 preceptor do duque de Borgonha, neto de Luís XIV e provável herdeiro do trono.",
+          "Conheceu Madame Guyon em 1688 e se tornou seu discípulo e protetor. Nomeado arcebispo de Cambrai (1695), defendeu-a contra Bossuet e publicou as Maximes des saints (1697). Em 12 de março de 1699 o papa Inocêncio XII condenou 23 proposições do livro; Fénelon submeteu-se publicamente no púlpito. No mesmo ano saiu sem sua autorização o Telêmaco, lido como crítica ao rei, e ele foi confinado à diocese.",
+          "Em Cambrai foi pastor dedicado: visitava aldeias, catequizava e, na guerra e na fome de 1709, abriu o palácio a feridos e refugiados. Morreu em 7 de janeiro de 1715."
+        ],
+        "encontro": "Fénelon não deixou relato de conversão. A virada foi o encontro com Guyon (1688), que o levou da piedade intelectual a uma oração de entrega; nas cartas descreve a necessidade de morrer ao amor-próprio e deixar o Espírito agir na alma, em silêncio e pequenez.",
+        "tracos": [
+          "Inteligência fina e charme social",
+          "Fidelidade aos amigos, mesmo com custo de carreira",
+          "Docilidade: submeteu-se à condenação sem rebelião",
+          "Sensibilidade psicológica aguda"
+        ],
+        "padroes": [
+          "Dirigir pessoas da corte por cartas, com conselhos breves e concretos",
+          "Defender por escrito seus mestres e amigos",
+          "Visitar pessoalmente as paróquias da diocese"
+        ],
+        "habilidades": [
+          "Diretor espiritual e escritor de prosa clássica francesa",
+          "Educador de príncipes (Telêmaco, Fábulas, Diálogos dos Mortos)",
+          "Polemista teológico"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração de silêncio e entrega",
+            "detalhe": "Recomendava aos dirigidos breves tempos de oração silenciosa e o recolhimento contínuo no meio das obrigações, sem esforço ansioso."
+          },
+          {
+            "nome": "Renúncia ao amor-próprio",
+            "detalhe": "Exame constante dos motivos e aceitação das humilhações como remédio contra o eu."
+          },
+          {
+            "nome": "Direção espiritual escrita",
+            "detalhe": "Correspondência regular com o duque de Beauvilliers, o duque de Chevreuse e suas esposas, entre outros."
+          },
+          {
+            "nome": "Caridade episcopal",
+            "detalhe": "Esmolas e acolhida de soldados e camponeses em Cambrai durante a Guerra de Sucessão Espanhola."
+          }
+        ],
+        "sombras": "Trabalhou na conversão de protestantes num regime de perseguição (embora pedisse brandura e menos dragões). Sua proximidade com Guyon e as Maximes levaram à condenação romana de 1699. Críticos apontam ambição cortesã nos anos de Versalhes e excessiva sutileza teológica.",
+        "legado": "Os duques de Beauvilliers e Chevreuse e o círculo de Cambrai; leitores protestantes de suas cartas, como John Wesley, os quacres e, no século XX, A. W. Tozer; a Carta a Luís XIV e o Telêmaco influenciaram o pensamento político do Iluminismo."
+      },
+      "tags": [
+        "solitude",
+        "simplicidade",
+        "mentoria",
+        "estudo",
+        "servico-pobres",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Fénelon, Explication des maximes des saints (1697) e Lettres spirituelles",
+          "url": ""
+        },
+        {
+          "titulo": "Jean Orcibal (ed.), Correspondance de Fénelon (Droz)",
+          "url": ""
+        },
+        {
+          "titulo": "François de Salignac de La Mothe-Fénelon, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Francois-de-Salignac-de-La-Mothe-Fenelon"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 3 de 6 do g3 (Francisco de Sales, Irmão Lourenço, Madame Guyon, Fénelon). Nenhum avivamento novo nesta parte: os místicos franceses formam um movimento de oração interior, não um avivamento com data e lugar. MUDANÇAS: (1) francisco-sales: principal trocado de teresa-avila para inacio-loyola (tradição, provável): a formação dele foi jesuíta (Clermont, Possevino) e o método da Introdução é inaciano; Teresa ficou como primeira das outras (leitura, documentada pelo Tratado do Amor de Deus) e Scupoli como segunda (provável). (2) lourenco: mantida teresa-avila, mas como tradição e provável (ele não cita Teresa nas conversas); só uma outra referência se sustenta (João da Cruz, inferida); não há segunda referência humana documentada além da conversão pela árvore de inverno. Datas de nascimento divergem (1605–1614) e as de entrada no Carmelo também; adotei 1640. (3) guyon: mantido francisco-sales como principal e elevado para documentada (ela leu Sales e a Vida de Chantal na infância); Joana de Chantal foi absorvida na principal; La Combe saiu das outras (era mais discípulo que mestre) e entraram Archange Enguerrand (o franciscano da virada de 1668) e Jacques Bertot (seu diretor até 1681), ambos documentados. (4) fenelon: guyon confirmada (pessoal, documentada); acrescentei Francisco de Sales (leitura, documentada) e Louis Tronson (pessoal, documentada)."
+}

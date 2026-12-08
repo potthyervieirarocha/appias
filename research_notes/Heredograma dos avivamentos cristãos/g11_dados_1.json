@@ -1,0 +1,530 @@
+{
+  "grupo": "g11",
+  "pessoas": [
+    {
+      "id": "kalley",
+      "nome": "Robert Reid Kalley",
+      "anos": "1809–1888",
+      "ano_ref": 1855,
+      "local": "Escócia; Ilha da Madeira (Funchal); Brasil (Petrópolis e Rio de Janeiro)",
+      "tradicao": "Presbiteriano escocês (Igreja Livre da Escócia); fundador do congregacionalismo de língua portuguesa",
+      "papel": "destaque",
+      "avivamento": "Despertamento da Madeira (1839–1846); início da Igreja Evangélica Fluminense (1855–1858)",
+      "resumo": "Médico e missionário escocês cujo trabalho na Madeira provocou o primeiro despertamento evangélico de língua portuguesa e cuja igreja no Rio de Janeiro (1858) foi a primeira igreja evangélica de fala portuguesa organizada no Brasil.",
+      "principal": {
+        "id": "chalmers",
+        "nome": "Thomas Chalmers",
+        "como": "Kalley pertenceu ao evangelicalismo escocês que Chalmers liderou e aderiu à Igreja Livre da Escócia nascida da Ruptura de 1843; a Igreja Livre enviou à Madeira o pastor W. H. Hewitson (1845) para organizar os convertidos. Não há registro de contato pessoal nem de que Kalley tenha apontado Chalmers como seu mestre.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Artigo da Sociedade Bíblica de Portugal, que o descreve como calvinista fervoroso da Igreja Livre da Escócia (https://www.bhsportugal.org/library/articles/protestants-and-catholics); ligação a Chalmers é inferência de contexto, sem fonte direta."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Paciente anônima de Kilmarnock",
+          "como": "Os biógrafos contam que o jovem médico, até então cético, foi abalado pela paz cristã de uma paciente pobre à beira da morte, o que o levou à leitura da Bíblia e à conversão por volta de 1834–1835.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Tradição biográfica registrada em Michael P. Testa, O Apóstolo da Madeira (1963) e em W. B. Forsyth, Jornada no Império; não conferi o trecho original."
+        },
+        {
+          "id": "calvino",
+          "nome": "João Calvino",
+          "como": "Formação reformada escocesa: Kalley pregava a doutrina calvinista, organizou a disciplina da igreja e resumiu a fé dos convertidos brasileiros nos 28 artigos da Breve Exposição das Doutrinas Fundamentais do Cristianismo (1876).",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Sociedade Bíblica de Portugal (https://www.bhsportugal.org/library/articles/protestants-and-catholics); Douglas Nassif Cardoso, Robert Reid Kalley: médico, missionário e profeta (2001)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Robert Reid Kalley nasceu em Glasgow em setembro de 1809 (as fontes divergem entre os dias 6 e 8). Formou-se em medicina e cirurgia em Glasgow, foi médico de navio numa viagem a Bombaim e clinicou em Kilmarnock. Na juventude era cético; converteu-se por volta de 1834–1835 e quis servir como médico-missionário na China. O casamento com Margaret Crawford, em 1838, mudou o rumo: a saúde frágil dela levou o casal à Madeira em outubro daquele ano.",
+          "No Funchal, Kalley atendia pobres de graça, abriu um pequeno hospital e escolas onde se aprendia a ler com a Bíblia em português. A partir de 1839–1840 passou a pregar e ensinar as Escrituras a multidões de camponeses. O clero e as autoridades reagiram: em 1843 ele ficou preso cerca de seis meses, e em 1844 uma convertida, Maria Joaquina Alves, chegou a ser condenada à morte por heresia, sentença anulada em recurso. Em agosto de 1846 uma turba atacou sua casa e ele fugiu para um navio britânico; cerca de dois mil madeirenses protestantes exilaram-se em Trinidad e, depois, em Illinois.",
+          "Viúvo em 1851, casou-se em 1852 com Sarah Poulton Wilson. Em 1855 o casal chegou ao Rio de Janeiro e se fixou em Petrópolis, onde em 19 de agosto de 1855 abriu uma escola dominical. Em 11 de julho de 1858 Kalley organizou no Rio a Igreja Evangélica Fluminense, com o batismo de Pedro Nolasco de Andrade. Sarah e ele publicaram o hinário Salmos e Hinos (1861), e Kalley usou pareceres de juristas brasileiros para defender a liberdade de culto dos não católicos.",
+          "Em 1876 deixou a igreja a pastores brasileiros e voltou a Edimburgo, onde morreu em 17 de janeiro de 1888. Sua obra deu origem às igrejas congregacionais do Brasil e de Portugal."
+        ],
+        "encontro": "Não há relato em primeira pessoa verificado. A tradição biográfica (Testa, Forsyth) situa a conversão por volta de 1834–1835, em Kilmarnock: o médico cético viu uma paciente pobre morrer em paz e confiança em Cristo, voltou-se para a leitura da Bíblia e entregou-se à fé evangélica, decidindo usar a medicina como meio de missão. Não há registro de uma experiência carismática; a marca dele é a consagração da vida e da profissão às Escrituras e à pregação.",
+        "tracos": [
+          "Coragem cívica diante de prisão, processos e turbas",
+          "Persistência metódica: recomeçou a obra em três países",
+          "Compaixão prática de médico pelos pobres",
+          "Rigor doutrinário e disciplinar de calvinista escocês"
+        ],
+        "padroes": [
+          "Unia consulta médica, alfabetização e leitura bíblica no mesmo atendimento",
+          "Formava leigos nativos para ensinar e liderar, em vez de depender de missionários estrangeiros",
+          "Recorria à lei e a juristas para defender a liberdade religiosa dos convertidos",
+          "Usava o hino e o canto congregacional como veículo de doutrina"
+        ],
+        "habilidades": [
+          "Medicina clínica e organização hospitalar",
+          "Pregação e ensino bíblico em português",
+          "Redação de confissões de fé e de hinos",
+          "Argumentação jurídica em favor da liberdade de culto"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escritura",
+            "detalhe": "Ensinava a ler pela Bíblia em português e fazia da leitura e explicação do texto bíblico o centro das reuniões na Madeira e no Brasil."
+          },
+          {
+            "nome": "Guarda do domingo",
+            "detalhe": "Seguia e ensinava a observância escocesa do Dia do Senhor, com culto, escola dominical (Petrópolis, 1855) e descanso."
+          },
+          {
+            "nome": "Hinodia",
+            "detalhe": "Com Sarah Kalley, compôs e traduziu hinos reunidos em Salmos e Hinos (1861), usados no culto doméstico e congregacional."
+          },
+          {
+            "nome": "Serviço aos pobres",
+            "detalhe": "Atendimento médico gratuito e escolas para camponeses madeirenses, como parte integrante do testemunho cristão."
+          }
+        ],
+        "sombras": "Seu calvinismo rígido e a disciplina severa das congregações foram criticados por contemporâneos; na Madeira, a pregação em choque aberto com o catolicismo local alimentou a violência contra os convertidos, que pagaram o preço do exílio. Detalhes de sua conversão e da fuga de 1846 (inclusive o disfarce de mulher) vêm sobretudo de biografias de tom apologético.",
+        "legado": "Igreja Evangélica Fluminense (1858), matriz das igrejas congregacionais brasileiras; a Igreja Evangélica Pernambucana (Recife, 1873); o hinário Salmos e Hinos; as comunidades de exilados madeirenses em Trinidad e Illinois. Influenciou diretamente Sarah Kalley, Pedro Nolasco de Andrade e os primeiros pastores brasileiros congregacionais."
+      },
+      "tags": [
+        "escritura",
+        "servico-pobres",
+        "sofrimento",
+        "missoes",
+        "adoracao",
+        "estudo",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Michael P. Testa, O Apóstolo da Madeira (1963)",
+          "url": "https://archive.org/download/oapostolodamadei00test/oapostolodamadei00test.pdf"
+        },
+        {
+          "titulo": "Robert Reid Kalley (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Robert_Reid_Kalley"
+        },
+        {
+          "titulo": "Sociedade Bíblica de Portugal, Protestants and Catholics",
+          "url": "https://www.bhsportugal.org/library/articles/protestants-and-catholics"
+        },
+        {
+          "titulo": "William B. Forsyth, Jornada no Império: vida e obra do Dr. Kalley no Brasil (Editora Fiel)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "francescon",
+      "nome": "Luigi (Louis) Francescon",
+      "anos": "1866–1964",
+      "ano_ref": 1910,
+      "local": "Itália (Friuli); Chicago, EUA; Argentina; Brasil (São Paulo e Paraná)",
+      "tradicao": "Pentecostal (da obra consumada, de Durham); antes valdense e presbiteriano italiano",
+      "papel": "destaque",
+      "avivamento": "Origem da Congregação Cristã no Brasil (1910)",
+      "resumo": "Imigrante italiano em Chicago, batizado no Espírito Santo na missão de William Durham, que levou o pentecostalismo à Argentina (1909) e ao Brasil (1910), onde nasceu a Congregação Cristã no Brasil, a primeira igreja pentecostal do país.",
+      "principal": {
+        "id": "durham",
+        "nome": "William H. Durham",
+        "como": "Francescon recebeu o batismo no Espírito Santo em 1907 na North Avenue Mission de Durham, em Chicago, e dali saiu o primeiro núcleo pentecostal italiano; a doutrina da 'obra consumada' de Durham marcou a Congregação Cristã.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Testemunho do próprio Francescon, Resumo de uma ramificação da obra de Deus, pelo Espírito Santo, no século atual (1942; ed. rev. 1952); Revival Library, William H. Durham (https://revival-library.org/heroes/william-durham/)."
+      },
+      "outras": [
+        {
+          "id": "valdo",
+          "nome": "Pedro Valdo (tradição valdense)",
+          "como": "Francescon converteu-se em 1891 entre valdenses italianos de Chicago, antes de ajudar a fundar a Primeira Igreja Presbiteriana Italiana da cidade; dessa matriz herdou a leitura bíblica leiga e o calvinismo moderado.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Louis Francescon (Wikipedia, https://en.wikipedia.org/wiki/Louis_Francescon); Explorations in Italian Protestantism (https://sites.google.com/view/explorations-in-italian-protes/f-j/francescon-luigi-1866-1964)."
+        },
+        {
+          "id": null,
+          "nome": "Pietro Ottolini",
+          "como": "Companheiro de Francescon na igreja presbiteriana italiana e no pentecostes de 1907; os dois dirigiram a primeira assembleia pentecostal italiana de Chicago (W. Grand Avenue), Ottolini oficiando e Francescon pregando.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Pneuma Review, The Emergence of Italian Pentecostalism (https://pneumareview.com/the-emergence-of-italian-pentecostalism-affectivity-and-aesthetic-worship-practices/), lida por resumo de busca."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Luigi Francescon nasceu em 1866 em Cavasso Nuovo, no Friuli, e trabalhava como mosaicista. Emigrou para Chicago em 1890 e, em 1891, converteu-se entre valdenses italianos; no ano seguinte ajudou a fundar a Primeira Igreja Presbiteriana Italiana de Chicago, onde serviu como leigo. Por volta de 1903 convenceu-se de que devia ser batizado por imersão, o que o afastou da igreja presbiteriana.",
+          "Em 1907 frequentou a North Avenue Mission de William Durham, poucos quarteirões adiante, e ali recebeu o batismo no Espírito Santo (as fontes dão 25 de agosto ou 15 de setembro de 1907). Com Pietro Ottolini formou a primeira assembleia pentecostal italiana de Chicago, base de uma rede de congregações italianas nos Estados Unidos.",
+          "Movido pelo que entendia ser direção divina, partiu em 1909 para a Argentina com Giacomo Lombardi e Lucia Menna. Em março de 1910 chegou a São Paulo; em abril batizou os primeiros convertidos em Santo Antônio da Platina (PR) e, a partir de junho, no bairro do Brás, entre imigrantes italianos, nasceu a Congregação Cristã no Brasil. Voltou ao Brasil várias vezes até o fim dos anos 1940, sempre como leigo que se sustentava pelo próprio trabalho.",
+          "Morreu em Oak Park, Illinois, em setembro de 1964, aos 98 anos. A Congregação Cristã, sem pastores assalariados, sem propaganda e governada por anciães, chegou a cerca de 2,3 milhões de membros no Censo de 2010."
+        ],
+        "encontro": "Francescon descreve sua vida como uma série de direções diretas de Deus: a conversão entre os valdenses (1891), a convicção do batismo por imersão (c. 1903) e, em 1907, o batismo no Espírito Santo com línguas na missão de Durham, que ele entendeu como a 'promessa' de Atos 2. A partida para a Argentina e o Brasil é narrada no seu Resumo como obediência a uma ordem do Espírito, sem plano missionário prévio.",
+        "tracos": [
+          "Obediência literal ao que entendia como direção do Espírito",
+          "Desconfiança de clero profissional, propaganda e instituições",
+          "Perseverança longeva: ativo até perto dos 90 anos",
+          "Simplicidade de artesão imigrante"
+        ],
+        "padroes": [
+          "Viajava sem sustento de missão, pagando as viagens com seu ofício",
+          "Começava a obra entre imigrantes italianos e deixava anciães locais à frente",
+          "Fixava a doutrina em poucos pontos simples e uniformes",
+          "Evitava publicidade, rádio e campanhas, confiando no testemunho pessoal"
+        ],
+        "habilidades": [
+          "Pregação simples em italiano para imigrantes",
+          "Organização de igrejas por anciães leigos",
+          "Redação doutrinária concisa (os Pontos de Doutrina)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração e espera",
+            "detalhe": "Buscava direção em oração antes de cada passo e descreve as viagens como resposta a ordens recebidas em oração."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Leitura bíblica pública feita por leigos nos cultos, sem sermão preparado, herança do protestantismo leigo valdense."
+          },
+          {
+            "nome": "Trabalho manual",
+            "detalhe": "Manteve-se como mosaicista e sustentou suas viagens missionárias com recursos próprios."
+          },
+          {
+            "nome": "Canto congregacional",
+            "detalhe": "Hinário próprio usado de forma uniforme em todas as congregações."
+          }
+        ],
+        "sombras": "A Congregação Cristã que ele moldou é criticada pelo isolamento em relação a outras igrejas, pela rejeição da formação teológica e por um sistema de anciães pouco transparente. Houve atritos com outros grupos pentecostais italianos. As datas do pentecostes de 1907 divergem entre as fontes, e o testemunho de Francescon é a principal (e apologética) fonte sobre sua vida.",
+        "legado": "Congregação Cristã no Brasil e congregações irmãs na Argentina, nos Estados Unidos e na Itália; formou anciães como Giacomo Lombardi e Lucia Menna. Foi o primeiro elo da 'primeira onda' pentecostal brasileira, segundo a tipologia de Paul Freston."
+      },
+      "tags": [
+        "busca-espirito",
+        "obediencia",
+        "simplicidade",
+        "fe-provisao",
+        "missoes",
+        "escritura",
+        "comunidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Louis Francescon, Resumo de uma ramificação da obra de Deus, pelo Espírito Santo, no século atual (1942/1952)",
+          "url": ""
+        },
+        {
+          "titulo": "Louis Francescon (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Louis_Francescon"
+        },
+        {
+          "titulo": "Christian Congregation in the United States, Church History",
+          "url": "https://ccus.org/institutional/history"
+        },
+        {
+          "titulo": "Explorations in Italian Protestantism: Francescon, Luigi",
+          "url": "https://sites.google.com/view/explorations-in-italian-protes/f-j/francescon-luigi-1866-1964"
+        }
+      ]
+    },
+    {
+      "id": "vingren",
+      "nome": "Gunnar Vingren",
+      "anos": "1879–1933",
+      "ano_ref": 1911,
+      "local": "Suécia; EUA (Chicago, Menominee, South Bend); Brasil (Belém e Rio de Janeiro)",
+      "tradicao": "Pentecostal (antes batista sueco)",
+      "papel": "destaque",
+      "avivamento": "Avivamento pentecostal de Belém e origem da Assembleia de Deus (1911)",
+      "resumo": "Pastor batista sueco batizado no Espírito Santo nos Estados Unidos que, com Daniel Berg, levou o pentecostalismo a Belém do Pará em 1910 e fundou em 1911 a igreja que viria a ser a Assembleia de Deus, hoje a maior denominação evangélica do Brasil.",
+      "principal": {
+        "id": "durham",
+        "nome": "William H. Durham",
+        "como": "Vingren tornou-se pentecostal em 1909–1910 no meio sueco de Chicago irradiado pela North Avenue Mission de Durham, e a Assembleia de Deus brasileira herdou a doutrina da 'obra consumada' de Durham (dois estágios, sem a santificação como segunda bênção). Não encontrei registro de encontro pessoal entre os dois.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Revival Library, William H. Durham (https://revival-library.org/heroes/william-durham/), sobre o papel da missão como centro pentecostal do Meio-Oeste e entre minorias étnicas; ligação a Vingren por contexto."
+      },
+      "outras": [
+        {
+          "id": "pethrus",
+          "nome": "Lewi Pethrus",
+          "como": "A partir de 1913 a igreja Filadélfia de Estocolmo, pastoreada por Pethrus, sustentou a missão no Brasil e enviou os missionários suecos; Vingren correspondia-se com ele e voltou doente a Estocolmo, onde morreu em 1933.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Ivar Vingren (org.), Diário do Pioneiro Gunnar Vingren (CPAD); Gunnar Vingren (Wikipedia, https://en.wikipedia.org/wiki/Gunnar_Vingren)."
+        },
+        {
+          "id": null,
+          "nome": "Adolf Ulldin",
+          "como": "Membro da igreja de South Bend, Indiana, que em 1910 profetizou que Vingren e Berg deveriam ir a um lugar chamado 'Pará'; os dois só descobriram numa biblioteca onde ficava.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Diário do Pioneiro (CPAD); Christian History Institute, Two Swedes took Pentecostalism from the US to Brazil (https://christianhistoryinstitute.org/dailystory/permalink/two-swedes-took-pentecostalism-from-the-us-to-brazil). O prenome aparece como Adolf ou Olof."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Gunnar Vingren nasceu em 8 de agosto de 1879 em Östra Husby, na Suécia, filho de jardineiro e criado em ambiente batista. Emigrou para os Estados Unidos em 1903, estudou no seminário batista sueco de Chicago e, por volta de 1909, assumiu uma igreja batista sueca em Menominee, Michigan.",
+          "Em 1909, numa conferência em Chicago, buscou e recebeu o batismo no Espírito Santo (as fontes divergem entre 1909 e 1910). A igreja de Menominee não aceitou a novidade e ele passou a pastorear a igreja batista sueca de South Bend, Indiana, que a abraçou. Ali, em 1910, Adolf Ulldin profetizou que ele e Daniel Berg, a quem conhecera numa conferência pentecostal em Chicago, deveriam ir ao 'Pará'.",
+          "Os dois partiram de Nova York em 5 de novembro de 1910 e chegaram a Belém em 19 de novembro. Hospedados pela Igreja Batista local, ensinaram sobre o batismo no Espírito; em junho de 1911 Celina Albuquerque foi a primeira a recebê-lo. O grupo foi excluído da igreja batista e, em 18 de junho de 1911, fundou a Missão da Fé Apostólica, registrada como Assembleia de Deus em 1918. Vingren evangelizou pela Amazônia e pelo Nordeste, casou-se em 1917 com Frida Strandberg e mudou-se para o Rio de Janeiro em 1924.",
+          "Nos anos 1920 entrou em atrito com missionários suecos sobre o ministério de Frida e a liderança da obra; a convenção de Natal (1930) entregou o comando a pastores brasileiros. Doente, voltou à Suécia em 1932 e morreu em Estocolmo em 29 de junho de 1933."
+        ],
+        "encontro": "Segundo o Diário do Pioneiro, Vingren buscou durante dias o batismo no Espírito Santo numa conferência em Chicago e o recebeu falando em línguas, experiência que lhe custou o pastorado em Menominee. O chamado ao Brasil veio pouco depois, em South Bend, por meio da profecia de Adolf Ulldin sobre o 'Pará', que ele e Berg receberam como ordem direta de Deus.",
+        "tracos": [
+          "Obediência pronta a direções proféticas",
+          "Fervor evangelístico e resistência física em viagens pela Amazônia",
+          "Sensibilidade pastoral, registrada no diário",
+          "Abertura ao ministério feminino, rara em seu meio"
+        ],
+        "padroes": [
+          "Reunia pequenos grupos para orar pelo batismo no Espírito",
+          "Formava obreiros brasileiros e os enviava a novas cidades",
+          "Registrava fatos e experiências espirituais em diário",
+          "Pregava em viagens fluviais e ao longo da ferrovia Belém–Bragança"
+        ],
+        "habilidades": [
+          "Pregação e ensino bíblico em português aprendido em campo",
+          "Plantação de igrejas em rede",
+          "Música e redação de hinos (contribuiu para a Harpa Cristã)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões de oração",
+            "detalhe": "Cultos de oração noturnos em casas de Belém pela 'promessa do Pai'; foi num deles que Celina Albuquerque recebeu o batismo no Espírito em junho de 1911."
+          },
+          {
+            "nome": "Diário",
+            "detalhe": "Manteve um diário espiritual e de ministério, publicado pelo filho Ivar como Diário do Pioneiro."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Ensino bíblico sistemático aos primeiros crentes e obreiros brasileiros."
+          },
+          {
+            "nome": "Evangelização itinerante",
+            "detalhe": "Viagens pelos rios da Amazônia e pelo interior do Pará, em condições de doença tropical."
+          }
+        ],
+        "sombras": "O conflito com Samuel Nyström e outros missionários suecos sobre o papel de Frida Vingren e sobre a direção da obra marcou seus últimos anos e terminou com seu afastamento. A historiografia oficial da CPAD tende ao tom hagiográfico; Gedeon Alencar mostra como a Assembleia de Deus, depois dele, consolidou um modelo centralizador de liderança pastoral.",
+        "legado": "Assembleia de Deus no Brasil (mais de 12 milhões de membros no Censo de 2010), com a rede de convenções que dela nasceu; formou ou lançou Paulo Leivas Macalão, Frida Vingren e os primeiros pastores brasileiros. Influência continuada pela Harpa Cristã e pelo Mensageiro da Paz."
+      },
+      "tags": [
+        "busca-espirito",
+        "obediencia",
+        "missoes",
+        "pregacao-itinerante",
+        "diario",
+        "sofrimento",
+        "adoracao"
+      ],
+      "fontes": [
+        {
+          "titulo": "Ivar Vingren (org.), Diário do Pioneiro Gunnar Vingren (CPAD)",
+          "url": ""
+        },
+        {
+          "titulo": "Gedeon Freire de Alencar, Assembleias de Deus: origem, implantação e militância (1911–1946)",
+          "url": ""
+        },
+        {
+          "titulo": "Christian History Institute, Two Swedes took Pentecostalism from the US to Brazil",
+          "url": "https://christianhistoryinstitute.org/dailystory/permalink/two-swedes-took-pentecostalism-from-the-us-to-brazil"
+        },
+        {
+          "titulo": "Gunnar Vingren (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Gunnar_Vingren"
+        }
+      ]
+    },
+    {
+      "id": "berg",
+      "nome": "Daniel Berg",
+      "anos": "1884–1963",
+      "ano_ref": 1911,
+      "local": "Suécia; EUA; Brasil (Belém e Amazônia)",
+      "tradicao": "Pentecostal (antes batista sueco)",
+      "papel": "destaque",
+      "avivamento": "Avivamento pentecostal de Belém e origem da Assembleia de Deus (1911)",
+      "resumo": "Operário batista sueco, amigo de infância de Lewi Pethrus, que com Gunnar Vingren foi ao Pará em 1910 e sustentou com o próprio trabalho e com a venda de Bíblias o início da Assembleia de Deus.",
+      "principal": {
+        "id": "vingren",
+        "nome": "Gunnar Vingren",
+        "como": "Berg conheceu Vingren numa conferência pentecostal em Chicago, recebeu com ele a profecia do 'Pará' e foi seu companheiro de missão: trabalhou numa fundição em Belém para pagar as aulas de português de Vingren e evangelizava como colportor enquanto o amigo pregava.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Daniel Berg, Enviado por Deus: memórias de Daniel Berg (CPAD); Diário do Pioneiro (CPAD)."
+      },
+      "outras": [
+        {
+          "id": "pethrus",
+          "nome": "Lewi Pethrus",
+          "como": "Numa visita à Suécia (1908 ou 1909, conforme a fonte), Berg reencontrou o amigo de infância Pethrus, já pentecostal, e foi por meio dele que conheceu e buscou o batismo no Espírito Santo.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Daniel Berg (Wikipedia, https://en.wikipedia.org/wiki/Daniel_Berg_(evangelist)); Enviado por Deus (CPAD)."
+        },
+        {
+          "id": null,
+          "nome": "Adolf Ulldin",
+          "como": "A profecia de Ulldin em South Bend (1910) sobre o 'Pará' foi, para Berg, a ordem que definiu o resto da vida.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Enviado por Deus (CPAD); Christian History Institute (https://christianhistoryinstitute.org/dailystory/permalink/two-swedes-took-pentecostalism-from-the-us-to-brazil)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Daniel Berg nasceu em 19 de abril de 1884 em Vargön, na Suécia, numa família batista, e foi batizado ainda adolescente. Emigrou para os Estados Unidos em 1902 e trabalhou como operário de fundição. Numa visita à Suécia, por volta de 1909, reencontrou Lewi Pethrus e tomou contato com o movimento pentecostal; de volta aos Estados Unidos, conheceu Gunnar Vingren numa conferência pentecostal em Chicago.",
+          "Em 1910, em South Bend, os dois receberam a profecia de Adolf Ulldin sobre o 'Pará'. Partiram de Nova York em 5 de novembro e chegaram a Belém em 19 de novembro de 1910. Berg empregou-se numa fundição para sustentar a dupla e pagar as aulas de português de Vingren, e começou a vender Bíblias e folhetos de porta em porta.",
+          "Depois da exclusão da Igreja Batista e da fundação da Missão da Fé Apostólica (18 de junho de 1911), Berg tornou-se o colportor e desbravador da obra: percorreu os rios da Amazônia e a ferrovia Belém–Bragança, abrindo caminho para novas congregações. Casou-se em 1920 com Sara, também sueca, e continuou no Brasil por décadas, com períodos na Suécia.",
+          "Voltou definitivamente à Suécia no fim da vida e morreu em 27 de maio de 1963. Suas memórias, Enviado por Deus, tornaram-se leitura de referência nas Assembleias de Deus."
+        ],
+        "encontro": "Berg conta que conheceu o pentecostalismo pelo testemunho de Lewi Pethrus durante a visita à Suécia e que passou a buscar o batismo no Espírito Santo, que recebeu nessa fase (as fontes divergem entre 1908 e 1909). O momento decisivo de sua vocação foi a profecia de Ulldin em 1910, que ele e Vingren receberam como ordem direta para o Pará.",
+        "tracos": [
+          "Humildade de operário, disposto ao papel secundário",
+          "Perseverança física em viagens pela floresta e pelos rios",
+          "Fé prática, traduzida em trabalho manual",
+          "Lealdade ao companheiro de missão"
+        ],
+        "padroes": [
+          "Trabalhava com as mãos para sustentar a missão",
+          "Vendia e distribuía Bíblias de casa em casa e de vila em vila",
+          "Abria caminho em lugares novos e deixava o pastoreio a outros"
+        ],
+        "habilidades": [
+          "Colportagem e evangelismo pessoal",
+          "Ofício de fundidor",
+          "Adaptação a viagens fluviais e à vida no interior amazônico"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Distribuição das Escrituras",
+            "detalhe": "Colportagem sistemática de Bíblias e porções bíblicas em Belém, no interior do Pará e nos rios amazônicos."
+          },
+          {
+            "nome": "Oração",
+            "detalhe": "Participava dos cultos de oração pelo batismo no Espírito nas casas de Belém em 1911."
+          },
+          {
+            "nome": "Trabalho como serviço",
+            "detalhe": "Emprego numa fundição em Belém para custear a missão, sem sustento garantido de igreja."
+          }
+        ],
+        "sombras": "Teve pouca formação teológica e papel menor na liderança, ofuscado por Vingren e, depois, pelos missionários suecos e pastores brasileiros. Quase tudo o que se sabe dele vem das próprias memórias e de histórias denominacionais da CPAD, de tom hagiográfico; as datas da conversão pentecostal variam entre as fontes.",
+        "legado": "Cofundador da Assembleia de Deus no Brasil; modelo do missionário colportor e do obreiro leigo que sustenta a obra. É lembrado no Museu Daniel Berg e nos aniversários de 18 de junho de 1911."
+      },
+      "tags": [
+        "missoes",
+        "obediencia",
+        "pregacao-itinerante",
+        "busca-espirito",
+        "simplicidade",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Daniel Berg, Enviado por Deus: memórias de Daniel Berg (CPAD)",
+          "url": ""
+        },
+        {
+          "titulo": "Daniel Berg (evangelist) (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Berg_(evangelist)"
+        },
+        {
+          "titulo": "Christian History Institute, Two Swedes took Pentecostalism from the US to Brazil",
+          "url": "https://christianhistoryinstitute.org/dailystory/permalink/two-swedes-took-pentecostalism-from-the-us-to-brazil"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "madeira-1839",
+      "nome": "Despertamento da Madeira",
+      "ano_inicio": 1839,
+      "ano_fim": 1846,
+      "local": "Ilha da Madeira (Funchal e interior), Portugal",
+      "descricao": "A medicina gratuita, as escolas e a pregação bíblica de Robert Kalley em português atraíram milhares de camponeses madeirenses. A reação do clero e das autoridades trouxe prisões (1843), uma condenação à morte anulada (1844) e o ataque de 1846; cerca de dois mil protestantes exilaram-se em Trinidad e Illinois. Foi o primeiro despertamento evangélico de língua portuguesa.",
+      "pessoas": [
+        "kalley"
+      ],
+      "fonte": "Michael P. Testa, O Apóstolo da Madeira (https://archive.org/download/oapostolodamadei00test/oapostolodamadei00test.pdf); Sociedade Bíblica de Portugal (https://www.bhsportugal.org/library/articles/prosecution-of-the-protestants-in-madeira)."
+    },
+    {
+      "id": "fluminense-1855",
+      "nome": "Início do protestantismo de língua portuguesa no Brasil (Petrópolis e Rio de Janeiro)",
+      "ano_inicio": 1855,
+      "ano_fim": 1876,
+      "local": "Petrópolis e Rio de Janeiro, Brasil",
+      "descricao": "Kalley abriu em Petrópolis a primeira escola dominical (19 de agosto de 1855) e organizou no Rio a Igreja Evangélica Fluminense (11 de julho de 1858), com exilados madeirenses e brasileiros convertidos. O hinário Salmos e Hinos (1861) e a defesa jurídica da liberdade de culto prepararam o terreno para as missões protestantes do Império. Mais semeadura que avivamento de massa.",
+      "pessoas": [
+        "kalley"
+      ],
+      "fonte": "W. B. Forsyth, Jornada no Império; Robert Reid Kalley (https://en.wikipedia.org/wiki/Robert_Reid_Kalley)."
+    },
+    {
+      "id": "ccb-1910",
+      "nome": "Pentecostes entre imigrantes italianos e origem da Congregação Cristã no Brasil",
+      "ano_inicio": 1910,
+      "ano_fim": 1930,
+      "local": "Santo Antônio da Platina (PR) e São Paulo (Brás), Brasil",
+      "descricao": "Luigi Francescon batizou os primeiros convertidos no Paraná em abril de 1910 e reuniu em São Paulo, a partir de junho, imigrantes italianos vindos sobretudo do presbiterianismo. A Congregação Cristã cresceu sem clero pago nem propaganda, por testemunho familiar e operário, e é a primeira igreja pentecostal do Brasil.",
+      "pessoas": [
+        "francescon",
+        "durham"
+      ],
+      "fonte": "Louis Francescon (https://en.wikipedia.org/wiki/Louis_Francescon); Paul Freston, 'Breve história do pentecostalismo brasileiro', em Nem anjos nem demônios (Vozes, 1994)."
+    },
+    {
+      "id": "belem-1911",
+      "nome": "Avivamento pentecostal de Belém e expansão da Assembleia de Deus",
+      "ano_inicio": 1911,
+      "ano_fim": 1930,
+      "local": "Belém do Pará, Amazônia e Nordeste, depois todo o Brasil",
+      "descricao": "Em junho de 1911 membros da Igreja Batista de Belém receberam o batismo no Espírito sob o ensino de Vingren e Berg e foram excluídos; em 18 de junho fundaram a Missão da Fé Apostólica, depois Assembleia de Deus. A obra se espalhou por migrantes nordestinos da borracha, pelos rios e pela ferrovia, e chegou ao Rio (1924) e a todo o país, tornando-se a maior denominação evangélica brasileira.",
+      "pessoas": [
+        "vingren",
+        "berg"
+      ],
+      "fonte": "Christian History Institute (https://christianhistoryinstitute.org/dailystory/permalink/two-swedes-took-pentecostalism-from-the-us-to-brazil); Gedeon F. de Alencar, Assembleias de Deus: origem, implantação e militância (1911–1946)."
+    },
+    {
+      "id": "cruzada-1953",
+      "nome": "Cruzada Nacional de Evangelização e a 'segunda onda' pentecostal",
+      "ano_inicio": 1953,
+      "ano_fim": 1965,
+      "local": "São Paulo e interior paulista, depois todo o Brasil",
+      "descricao": "Missionários da Igreja do Evangelho Quadrangular (Harold Williams, Raymond Boatright) lançaram em 1953 campanhas de cura divina em tendas, praças e estádios, abertas a fiéis de várias igrejas. Delas saíram ou se inspiraram O Brasil para Cristo (Manoel de Mello, 1955–1956) e Deus é Amor (David Miranda, 1962). Paul Freston chama essa fase, marcada pela cura e pelo rádio, de 'segunda onda' do pentecostalismo brasileiro.",
+      "pessoas": [
+        "harold-williams",
+        "manoel-mello",
+        "david-miranda"
+      ],
+      "fonte": "Paul Freston, 'Breve história do pentecostalismo brasileiro' (1994); Ricardo Mariano, Neopentecostais: sociologia do novo pentecostalismo no Brasil (Loyola, 1999)."
+    },
+    {
+      "id": "renovacao-batista-1958",
+      "nome": "Renovação Espiritual entre os batistas brasileiros",
+      "ano_inicio": 1958,
+      "ano_fim": 1967,
+      "local": "Belo Horizonte (Lagoinha), São Paulo e outras cidades, Brasil",
+      "descricao": "Movimento de oração, jejum e busca do enchimento do Espírito Santo entre pastores batistas, inspirado pelo ensino de vida mais profunda da missionária Rosalee Appleby. As igrejas que aderiram aos dons espirituais foram excluídas da Convenção Batista Brasileira (1965) e formaram a Convenção Batista Nacional (1967). É a principal porta de entrada do carismatismo nas denominações históricas do Brasil.",
+      "pessoas": [
+        "appleby",
+        "rego-nascimento",
+        "tognini"
+      ],
+      "fonte": "Convenção Batista Nacional, histórico institucional; Paul Freston (1994)."
+    },
+    {
+      "id": "rcc-brasil-1969",
+      "nome": "Renovação Carismática Católica no Brasil",
+      "ano_inicio": 1969,
+      "ano_fim": 2026,
+      "local": "Campinas (SP), depois todo o Brasil",
+      "descricao": "Os jesuítas norte-americanos Haroldo Rahm e Eduardo Dougherty trouxeram a experiência de Duquesne (1967) para Campinas em 1969, com retiros de 'Experiência de Oração' e grupos de oração. O movimento cresceu nos anos 1970–1990, gerou comunidades de vida e aliança como a Canção Nova (1978) e redes de rádio e TV, e tornou-se a maior expressão carismática do catolicismo brasileiro.",
+      "pessoas": [
+        "haroldo-rahm",
+        "jonas-abib"
+      ],
+      "fonte": "RCC Brasil, histórico oficial; Brenda Carranza, Renovação Carismática Católica: origens, mudanças e tendências (Santuário, 2000)."
+    }
+  ],
+  "ajustes": "Parte 1 de 4 (Kalley, Francescon, Vingren, Berg); todos os avivamentos do grupo foram postos aqui. (1) Kalley: mantive Thomas Chalmers como principal, mas rebaixei para 'tradição' e 'inferida': não achei contato pessoal nem declaração; a ligação é a Igreja Livre da Escócia, à qual Kalley pertencia. As outras referências passaram a ser a paciente anônima de Kilmarnock ligada à conversão (provável, tradição biográfica) e a herança calvinista (João Calvino, tradição). (2) Francescon: principal Durham confirmado (documentado pelo próprio testemunho). Acrescentei a tradição valdense (id valdo, provável) e Pietro Ottolini (id null). As datas do batismo no Espírito divergem (25/8 ou 15/9/1907). (3) Vingren: mantive Durham como principal, mas como 'tradição' e 'inferida': as fontes situam o batismo no Espírito numa conferência em Chicago e não na missão de Durham; a herança é a doutrina da obra consumada. Outras: Lewi Pethrus (documentada) e Adolf Ulldin (id null; o prenome aparece como Adolf ou Olof). (4) Berg: principal Vingren, agora 'documentada'. A referência espiritual mais forte de Berg talvez seja Pethrus (por ele conheceu o pentecostalismo), mas Pethrus tem ano_ref 1913 no roteiro, posterior ao de Berg (1911); se o coordenador baixar o ano_ref de Pethrus para 1907 (quando já era pastor pentecostal), Pethrus pode passar a principal de Berg. Não adicionei Ulldin como ponte por não ser central."
+}

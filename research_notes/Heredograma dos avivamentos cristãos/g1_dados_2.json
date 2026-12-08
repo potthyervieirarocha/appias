@@ -1,0 +1,461 @@
+{
+  "grupo": "g1",
+  "pessoas": [
+    {
+      "id": "policarpo",
+      "nome": "Policarpo de Esmirna",
+      "anos": "c. 69–155/156",
+      "ano_ref": 110,
+      "local": "Esmirna (Ásia Menor)",
+      "tradicao": "Igreja da Ásia Menor (era pós-apostólica)",
+      "papel": "destaque",
+      "avivamento": "Tradição joanina da Ásia e testemunho dos mártires (séc. II)",
+      "resumo": "Bispo de Esmirna por meio século, elo vivo entre a geração apostólica e Ireneu. Seu martírio, narrado na mais antiga ata de mártir que se conservou, fixou para a Igreja o modelo da fidelidade até a morte.",
+      "principal": {
+        "id": "joao-apostolo",
+        "nome": "Apóstolo João",
+        "como": "Ireneu, que o ouviu quando menino, diz na carta a Florino que Policarpo contava “o seu convívio com João e com os outros que tinham visto o Senhor” e repetia as palavras deles; em Contra as Heresias afirma que Policarpo foi instruído por apóstolos e posto bispo de Esmirna por apóstolos da Ásia. Parte dos estudiosos pensa que esse João pode ser “João, o Presbítero”, e não o filho de Zebedeu.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Ireneu, Carta a Florino, em Eusébio, História Eclesiástica V.20.5–7; Ireneu, Contra as Heresias III.3.4: https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/136/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Inácio de Antioquia",
+          "como": "A caminho do martírio em Roma (c. 107–110), Inácio passou por Esmirna e depois escreveu a Policarpo uma carta de conselhos pastorais (“mantém-te firme como a bigorna sob o martelo”). Policarpo reuniu as cartas de Inácio e as enviou aos filipenses.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Inácio, Carta a Policarpo; Policarpo, Carta aos Filipenses 13"
+        },
+        {
+          "id": "paulo",
+          "nome": "Apóstolo Paulo",
+          "como": "Na Carta aos Filipenses, Policarpo lembra “o bem-aventurado e glorioso Paulo” e as cartas que ele escreveu àquela igreja, e cita ou ecoa repetidamente as epístolas paulinas.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Policarpo, Carta aos Filipenses 3.2 e 11.3"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nada se sabe com segurança de sua origem. Como declarou no martírio que servia a Cristo havia 86 anos, deve ter nascido por volta de 69–70, talvez já em família cristã. Segundo Ireneu, conviveu com João e outros que tinham visto o Senhor e foi posto bispo de Esmirna por apóstolos.",
+          "Por volta de 107–110 recebeu Inácio de Antioquia, levado preso a Roma, que lhe escreveu uma carta. Pouco depois escreveu aos filipenses a única obra sua que se conservou, simples e cheia de citações do Novo Testamento, contra a avareza e o docetismo.",
+          "Já idoso, foi a Roma (c. 154–155) tratar com o bispo Aniceto da data da Páscoa: nenhum convenceu o outro, mas Aniceto o deixou presidir a Eucaristia e se despediram em paz (Ireneu, em Eusébio, HE V.24). Ireneu conta que, ao encontrar Marcião, Policarpo o chamou de “primogênito de Satanás” (Contra as Heresias III.3.4).",
+          "Numa perseguição em Esmirna, foi procurado, preso numa casa de campo e levado ao estádio, onde recusou jurar pela fortuna de César; foi queimado e, como o fogo não o consumia, morto a punhal. A data tradicional é 22 de fevereiro de 155 ou 156; Eusébio a situa mais tarde, c. 167. O Martírio de Policarpo, carta da igreja de Esmirna, é o mais antigo relato de martírio conservado fora do Novo Testamento."
+        ],
+        "encontro": "Não há relato de conversão: Policarpo aparece já como cristão formado pela geração apostólica. O ponto culminante de sua vida com Deus é o martírio: três dias antes da prisão viu em visão o travesseiro em chamas e disse aos companheiros que seria queimado vivo; ao ser preso pediu uma hora para orar e, “cheio da graça de Deus”, orou de pé durante duas horas, lembrando todos os que tinha conhecido e a Igreja inteira (Martírio de Policarpo 5 e 7).",
+        "tracos": [
+          "Mansidão e hospitalidade: mandou servir comida aos que vinham prendê-lo",
+          "Firmeza doutrinária contra Marcião e o docetismo",
+          "Fidelidade à tradição recebida dos apóstolos",
+          "Espírito de paz na divergência com Aniceto sobre a Páscoa"
+        ],
+        "padroes": [
+          "Repetir o que tinha ouvido dos que viram o Senhor",
+          "Escrever às igrejas para exortar e unir",
+          "Interceder nominalmente por todos que conhecia"
+        ],
+        "habilidades": [
+          "Pastoreio de longa duração numa grande cidade",
+          "Transmissão oral da tradição apostólica",
+          "Uso pastoral das Escrituras e das cartas apostólicas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração prolongada e intercessão",
+            "detalhe": "Ao ser preso orou de pé duas horas seguidas por todos os que conhecera e pela Igreja católica espalhada pelo mundo (Martírio 7–8); antes, escondido no campo, passava noite e dia orando por todos (Martírio 5)."
+          },
+          {
+            "nome": "Escrituras",
+            "detalhe": "Sua carta aos filipenses é um mosaico de citações e alusões a Paulo, 1 Pedro e aos Evangelhos."
+          },
+          {
+            "nome": "Jejum e vigilância",
+            "detalhe": "Exorta os filipenses a “perseverar no jejum” e a vigiar em oração contra a tentação (Filipenses 7.2)."
+          }
+        ],
+        "frase": {
+          "texto": "Há oitenta e seis anos eu o sirvo, e ele não me fez mal algum. Como posso blasfemar contra o meu Rei, que me salvou?",
+          "fonte": "Martírio de Policarpo 9.3"
+        },
+        "sombras": "Quase tudo o que se sabe dele vem de Ireneu e do Martírio, textos de admiradores; o Martírio tem traços de embelezamento (a pomba que sai do corpo é provavelmente corrupção do texto). A identificação do João que ele conheceu é discutida, e a data do martírio também. A dureza com Marcião mostra o lado polêmico de sua firmeza.",
+        "legado": "Ireneu de Lião e Florino, que o ouviram jovens; a igreja de Esmirna; o culto aos mártires e a ideia de sucessão apostólica, que Ireneu construiu em parte sobre o seu exemplo."
+      },
+      "tags": [
+        "intercessao",
+        "oracao-prolongada",
+        "sofrimento",
+        "mentoria",
+        "escritura",
+        "jejum"
+      ],
+      "fontes": [
+        {
+          "titulo": "Martírio de Policarpo; Policarpo, Carta aos Filipenses (Pais Apostólicos)",
+          "url": ""
+        },
+        {
+          "titulo": "Eusébio, História Eclesiástica V.20 (carta de Ireneu a Florino) e V.24",
+          "url": "https://bkv.unifr.ch/works/cpg-3495/versions/the-church-history-of-eusebius/divisions/136/"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Polycarp”",
+          "url": "https://www.britannica.com/biography/Saint-Polycarp"
+        }
+      ]
+    },
+    {
+      "id": "ireneu",
+      "nome": "Ireneu de Lião",
+      "anos": "c. 130/140–c. 202",
+      "ano_ref": 180,
+      "local": "Ásia Menor (Esmirna) e Lião, Gália",
+      "tradicao": "Igreja católica antiga (Ásia e Gália)",
+      "papel": "destaque",
+      "avivamento": "Igreja mártir de Lião e Vienne (177) e debate da Nova Profecia",
+      "resumo": "Discípulo de Policarpo quando menino, bispo de Lião depois da perseguição de 177 e primeiro grande teólogo da Igreja. É testemunha preciosa para a história dos avivamentos: afirma que no seu tempo ainda havia profecias, línguas, curas, exorcismos e até ressurreições de mortos na Igreja.",
+      "principal": {
+        "id": "policarpo",
+        "nome": "Policarpo de Esmirna",
+        "como": "Ireneu lembra, na carta a Florino, que ainda menino ouvia Policarpo na Ásia e guardava tudo “não em papel, mas no coração”: o lugar onde ele se sentava para ensinar, seu modo de andar, sua aparência e as lembranças que contava de João e dos que viram o Senhor. Em Contra as Heresias diz que viu Policarpo “na primeira juventude”.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Ireneu, Carta a Florino, em Eusébio, História Eclesiástica V.20.5–7; Contra as Heresias III.3.4: https://earlychristianwritings.com/text/irenaeus-eusebius.html"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Potino de Lião",
+          "como": "Bispo nonagenário de Lião, morto na prisão na perseguição de 177. Ireneu era presbítero de sua igreja, foi enviado por ela a Roma e o sucedeu como bispo; a convivência é certa, mas nenhum texto descreve Potino como mestre espiritual de Ireneu.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Eusébio, História Eclesiástica V.1, V.4 e V.5.8"
+        },
+        {
+          "id": null,
+          "nome": "Justino Mártir",
+          "como": "Ireneu leu e citou Justino pelo nome em Contra as Heresias e aproveitou seus argumentos contra Marcião e sobre a recapitulação em Cristo.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Ireneu, Contra as Heresias IV.6.2 e V.26.2; Eusébio, HE IV.18"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu na Ásia Menor, provavelmente em Esmirna ou perto dela, por volta de 130–140, e ainda menino ouviu o velho bispo Policarpo. Não se sabe quando nem por que foi para a Gália, onde comunidades de origem asiática viviam no vale do Ródano.",
+          "Era presbítero em Lião quando, em 177, a perseguição matou dezenas de cristãos de Lião e Vienne, entre eles o bispo Potino e a escrava Blandina. Os confessores presos o enviaram a Roma com cartas ao bispo Eleutério, recomendando-o como “zeloso da aliança de Cristo” (Eusébio, HE V.4); segundo Eusébio, eles também deram seu parecer sobre a profecia de Montano. De volta, sucedeu Potino como bispo.",
+          "Entre c. 180 e 189 escreveu os cinco livros de Contra as Heresias, refutação dos sistemas gnósticos que opõe às “genealogias” secretas a fé pública transmitida pelas igrejas apostólicas, e depois a Demonstração da Pregação Apostólica. Dizia viver entre os celtas e usar habitualmente uma “língua bárbara”.",
+          "Por volta de 190 escreveu ao bispo Vítor de Roma pedindo que não excomungasse as igrejas da Ásia pela data da Páscoa, lembrando a paz entre Policarpo e Aniceto; Eusébio diz que fez jus ao nome, “pacificador” (HE V.24). Morreu por volta de 202; seu martírio só é afirmado por fontes tardias, como Gregório de Tours (séc. VI)."
+        ],
+        "encontro": "Não há relato de conversão; a experiência que ele mesmo descreve é a da Igreja viva no Espírito. Afirma que os verdadeiros discípulos, recebendo graça de Cristo, expulsam demônios, têm conhecimento do futuro, visões e palavras proféticas, curam pela imposição de mãos e que “até mortos foram ressuscitados e permaneceram entre nós muitos anos” (Contra as Heresias II.32.4). Diz ouvir “muitos irmãos na Igreja” que têm dons proféticos e “pelo Espírito falam todo tipo de línguas” (V.6.1, citado por Eusébio, HE V.7) e conta que mortos voltaram à vida quando a igreja local inteira pediu com jejum e súplica (II.31.2).",
+        "tracos": [
+          "Pacificador nas disputas entre igrejas",
+          "Fidelidade à memória dos que conheceram os apóstolos",
+          "Polemista paciente, que estudou a fundo os sistemas que refutava",
+          "Pastor de fronteira entre gregos e celtas"
+        ],
+        "padroes": [
+          "Apelar à tradição pública das igrejas apostólicas contra ensinos secretos",
+          "Escrever cartas de mediação a bispos de outras regiões",
+          "Defender os dons do Espírito contra quem queria expulsar a profecia da Igreja (III.11.9)"
+        ],
+        "habilidades": [
+          "Síntese teológica da história da salvação (recapitulação em Cristo)",
+          "Refutação documentada de heresias",
+          "Leitura unificada do Antigo e do Novo Testamento"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Memória da tradição oral",
+            "detalhe": "Guardava as palavras de Policarpo “não em papel, mas no coração” e as “ruminava” fielmente (Carta a Florino)."
+          },
+          {
+            "nome": "Escrituras",
+            "detalhe": "Contra as Heresias é dos primeiros escritos a usar os quatro Evangelhos como conjunto fechado e a ler toda a Bíblia como uma só história."
+          },
+          {
+            "nome": "Jejum e súplica comunitária",
+            "detalhe": "Registra a prática de igrejas locais que jejuavam e oravam juntas por curas e até pela volta de mortos (II.31.2)."
+          }
+        ],
+        "frase": {
+          "texto": "A glória de Deus é o homem vivo, e a vida do homem é a visão de Deus.",
+          "fonte": "Contra as Heresias IV.20.7"
+        },
+        "sombras": "Sua visão dos gnósticos é polêmica e às vezes caricatural, como mostrou a descoberta dos textos de Nag Hammadi. Defendeu um milenarismo literal (Contra as Heresias V.32–36) depois abandonado pela maior parte da Igreja. Sua afirmação de ressurreições recentes não traz nomes nem lugares.",
+        "legado": "Hipólito de Roma, que a tradição faz seu ouvinte; a teologia da tradição e da sucessão apostólica; a leitura da história da salvação como recapitulação, retomada por muitos teólogos. Suas passagens sobre os dons ainda ativos foram citadas por defensores da continuidade dos carismas, de Eusébio a autores pentecostais."
+      },
+      "tags": [
+        "estudo",
+        "escritura",
+        "mentoria",
+        "busca-espirito",
+        "cura-milagres",
+        "jejum",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Ireneu de Lião, Contra as Heresias II.31–32, III.3.4, III.11.9, IV.20.7, V.6.1 (Ante-Nicene Fathers, vol. 1)",
+          "url": "https://sacred-texts.com/chr/ecf/201/2010148.htm"
+        },
+        {
+          "titulo": "Eusébio, História Eclesiástica V.4, V.7, V.20 e V.24",
+          "url": "https://earlychristianwritings.com/text/irenaeus-eusebius.html"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Irenaeus”",
+          "url": "https://www.britannica.com/biography/Saint-Irenaeus"
+        }
+      ]
+    },
+    {
+      "id": "antao",
+      "nome": "Antão do Egito",
+      "anos": "c. 251–356",
+      "ano_ref": 285,
+      "local": "Coma, Pispir e monte Colzim (Egito)",
+      "tradicao": "Monaquismo eremítico egípcio",
+      "papel": "destaque",
+      "avivamento": "Despertamento monástico do deserto egípcio (c. 270–400)",
+      "resumo": "Camponês copta que, ao ouvir Mateus 19.21 na igreja, vendeu tudo e foi para o deserto; tornou-se o “pai dos monges”. A biografia escrita por Atanásio espalhou o seu exemplo pelo Império e esteve no centro da conversão de Agostinho.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (o Evangelho e a comunidade de Atos)",
+        "como": "Segundo Atanásio, Antão ia à igreja pensando em como os apóstolos deixaram tudo para seguir o Salvador e em como os crentes de Atos vendiam seus bens e os depositavam aos pés dos apóstolos; ao entrar, ouviu ler Mateus 19.21 e tomou a palavra como dirigida a ele. Não teve mestre humano que o enviasse.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Atanásio, Vida de Antão 2: https://www.ccel.org/ccel/schaff/npnf204.xvi.ii.ii.html"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Ancião asceta da aldeia vizinha",
+          "como": "No começo, como ainda não havia mosteiros, Antão imitou um ancião que vivia em solidão desde a juventude numa aldeia próxima; depois visitava outros ascetas e aprendia de cada um uma virtude (a amabilidade de um, a oração de outro, a vigília, o jejum).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Atanásio, Vida de Antão 3–4"
+        },
+        {
+          "id": null,
+          "nome": "Paulo de Tebas",
+          "como": "Jerônimo (Vida de Paulo, c. 375) conta que Antão, já idoso, foi guiado ao eremita Paulo, que vivia no deserto havia décadas, e o sepultou. A historicidade de Paulo é duvidosa: é tradição piedosa, não fonte para a formação de Antão.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Jerônimo, Vida de Paulo, primeiro eremita"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu por volta de 251 numa família cristã de agricultores abastados do Médio Egito (Coma, segundo Sozomeno). Ficou órfão entre 18 e 20 anos, encarregado de uma irmã mais nova. Seis meses depois ouviu na igreja “Se queres ser perfeito, vai, vende o que tens e dá aos pobres”; vendeu as terras herdadas, deixou a irmã aos cuidados de virgens consagradas e começou a vida ascética perto da aldeia.",
+          "Depois se encerrou num túmulo afastado, onde, segundo a Vida, sofreu ataques violentos de demônios. Por volta de 285 atravessou o Nilo e se fechou num forte abandonado em Pispir, onde passou cerca de vinte anos quase sem ver ninguém. Quando os amigos arrombaram a porta, por volta de 305, saiu “como de um santuário, iniciado nos mistérios e cheio do Espírito de Deus” (Vida 14), curou doentes e reuniu discípulos: “o deserto tornou-se uma cidade”.",
+          "Em 311 foi a Alexandria servir os confessores na perseguição de Maximino, desejando o martírio. Depois se retirou para o “monte interior”, perto do mar Vermelho (Colzim), onde cultivava uma horta e recebia visitantes. Por volta de 338 voltou a Alexandria para apoiar Atanásio contra os arianos.",
+          "Morreu em 356, com cerca de 105 anos, pedindo sepultura em lugar secreto e deixando uma pele de ovelha ao bispo Atanásio. Sete cartas atribuídas a ele, de autenticidade discutida, mostram um mestre mais letrado do que a Vida sugere."
+        ],
+        "encontro": "Dois momentos. Na igreja, por volta de 270, ouviu Mateus 19.21 como palavra pessoal e obedeceu no mesmo dia (Vida 2). No túmulo, depois de uma noite de ataques, viu uma luz e perguntou onde Deus estava no começo da luta; a voz respondeu que estava ali, observando o combate, e que seria seu auxílio para sempre (Vida 10).",
+        "tracos": [
+          "Obediência literal e imediata à palavra ouvida",
+          "Rosto sereno e alegre que impressionava os visitantes",
+          "Humildade diante do clero e firmeza diante dos poderosos",
+          "Discernimento dos espíritos"
+        ],
+        "padroes": [
+          "Retirar-se cada vez mais longe quando a fama crescia",
+          "Voltar à cidade só por causa de necessidade da Igreja (perseguição, arianismo)",
+          "Aprender com outros ascetas e depois ensinar os discípulos"
+        ],
+        "habilidades": [
+          "Direção espiritual e discernimento dos pensamentos",
+          "Oração por cura e libertação",
+          "Ensino simples, de memória, sem livros"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração contínua",
+            "detalhe": "Orava muitas vezes, tendo aprendido que é preciso orar em segredo sem cessar (Vida 3)."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Comia uma vez por dia, depois do pôr do sol, às vezes só a cada dois ou quatro dias: pão, sal e água (Vida 7)."
+          },
+          {
+            "nome": "Vigílias",
+            "detalhe": "Passava muitas vezes a noite inteira sem dormir; dormia numa esteira de junco ou no chão (Vida 7)."
+          },
+          {
+            "nome": "Escritura memorizada",
+            "detalhe": "Ouvia as Escrituras com tal atenção que a memória lhe servia de livros (Vida 3)."
+          },
+          {
+            "nome": "Trabalho manual e esmola",
+            "detalhe": "Trabalhava com as mãos, guardava o necessário para o pão e dava o resto aos pobres (Vida 3)."
+          },
+          {
+            "nome": "Solidão",
+            "detalhe": "Cerca de vinte anos de reclusão em Pispir antes de receber discípulos (Vida 12–14)."
+          }
+        ],
+        "sombras": "Quase tudo vem da Vida escrita por Atanásio, obra hagiográfica com propósito doutrinal (o santo antiariano e obediente aos bispos); o Antão das cartas é mais origenista. Os longos combates com demônios e a ascese extrema, que trata o corpo com dureza, levantam leituras críticas. O relato sobre Paulo de Tebas é lendário.",
+        "legado": "Atanásio, que escreveu sua Vida; Hilarião de Gaza e Macário, o Egípcio, segundo a tradição; os eremitas de Nítria, Kellia e Scetis. A Vida de Antão foi lida por Basílio, Martinho, Agostinho e pelos monges do Ocidente e se tornou o modelo do gênero hagiográfico."
+      },
+      "tags": [
+        "solitude",
+        "jejum",
+        "madrugada",
+        "oracao-prolongada",
+        "simplicidade",
+        "escritura",
+        "obediencia",
+        "cura-milagres"
+      ],
+      "fontes": [
+        {
+          "titulo": "Atanásio, Vida de Antão (Nicene and Post-Nicene Fathers, série 2, vol. 4)",
+          "url": "https://www.ccel.org/ccel/schaff/npnf204.xvi.ii.ii.html"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Anthony of Egypt”",
+          "url": "https://www.britannica.com/biography/Saint-Anthony-of-Egypt"
+        },
+        {
+          "titulo": "Derwas J. Chitty, The Desert a City (Oxford, 1966); Samuel Rubenson, The Letters of St. Antony (1990)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "atanasio",
+      "nome": "Atanásio de Alexandria",
+      "anos": "c. 296–373",
+      "ano_ref": 328,
+      "local": "Alexandria (Egito) e exílios em Tréveris, Roma e no deserto",
+      "tradicao": "Igreja de Alexandria (nicena)",
+      "papel": "destaque",
+      "avivamento": "Despertamento monástico do deserto egípcio (c. 270–400)",
+      "resumo": "Bispo de Alexandria por 45 anos, cinco vezes exilado, defensor da fé de Niceia contra o arianismo. Com a Vida de Antão levou o ideal monástico do deserto ao mundo inteiro e uniu a Igreja episcopal ao movimento dos monges.",
+      "principal": {
+        "id": "antao",
+        "nome": "Antão do Egito",
+        "como": "No prólogo da Vida de Antão, Atanásio diz que o viu muitas vezes e, numa das versões do texto, que foi seu acompanhante por longo tempo e lhe “derramou água nas mãos”; outros manuscritos dizem apenas que aprendeu de quem o servia. Antão foi a Alexandria apoiá-lo contra os arianos e, ao morrer, deixou-lhe sua pele de ovelha e o manto.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Atanásio, Vida de Antão, prólogo, 69–71 e 91: https://sacred-texts.com/chr/ecf/204/2040213.htm"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Alexandre de Alexandria",
+          "como": "O bispo que o formou: Atanásio foi seu diácono e secretário, acompanhou-o ao Concílio de Niceia (325) e o sucedeu em 328, segundo os historiadores da Igreja, por indicação dele. A história do menino Atanásio “batizando” colegas na praia, vista por Alexandre, é lenda contada por Rufino.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Sócrates, História Eclesiástica I.15; Rufino, História Eclesiástica X.15 (lenda); Britannica, “Saint Athanasius”"
+        },
+        {
+          "id": null,
+          "nome": "Orígenes",
+          "como": "Atanásio cresceu na tradição teológica alexandrina e cita “o laborioso Orígenes” em apoio à eternidade do Filho, embora tenha corrigido a herança origenista em pontos centrais.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Atanásio, Sobre os Decretos de Niceia 27"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Alexandria por volta de 296, de família cristã. Gregório de Nazianzo, no discurso fúnebre que lhe dedicou (Discurso 21), diz que estudou só modestamente as letras e a filosofia gregas e se dedicou desde cedo às Escrituras e à vida religiosa. Diácono e secretário do bispo Alexandre, acompanhou-o ao Concílio de Niceia (325), que condenou Ário. Em 328 foi eleito bispo de Alexandria, ainda jovem, contestado pelos melecianos e pelos partidários de Ário.",
+          "Entre 335 e 366 foi exilado cinco vezes: em Tréveris (335–337), em Roma (339–346), no deserto egípcio entre os monges (356–362) e duas vezes mais sob Juliano e Valente. Nesses anos escreveu Contra os Arianos, as cartas festais e, por volta de 357–362, a Vida de Antão.",
+          "Na terceira fuga, escondido pelos monges, viveu o ideal que descreveu: a Igreja do bispo e a do deserto como uma só. Visitou a Tebaida, apoiou Pacômio e os mosteiros e escreveu a virgens consagradas. Sua Carta Festal 39 (367) é a primeira lista conhecida que coincide com os 27 livros do Novo Testamento.",
+          "Voltou definitivamente em 366 e morreu em Alexandria em 2 de maio de 373. Antes da morte, sua teologia do Espírito Santo (Cartas a Serapião) preparou o terreno para os capadócios e para o Concílio de Constantinopla (381)."
+        ],
+        "encontro": "Atanásio não deixou relato de conversão. O núcleo de sua experiência é a convicção de que em Cristo Deus mesmo veio salvar, e de que o Espírito é Deus que santifica: se o Filho e o Espírito fossem criaturas, não poderiam divinizar o ser humano. A Vida de Antão revela o que ele via como o fruto pleno disso: um homem “cheio do Espírito de Deus” no deserto.",
+        "tracos": [
+          "Tenacidade inquebrantável sob perseguição e exílio",
+          "Combatividade, às vezes áspera, na polêmica",
+          "Capacidade de unir bispos, monges e povo",
+          "Lealdade a uma única convicção central (a divindade de Cristo)"
+        ],
+        "padroes": [
+          "Fugir e esconder-se entre os monges quando ameaçado, e voltar ao rebanho assim que possível",
+          "Escrever cartas pastorais anuais para orientar a Quaresma e a Páscoa",
+          "Apresentar a vida dos santos como prova viva da doutrina"
+        ],
+        "habilidades": [
+          "Teologia da encarnação e da Trindade",
+          "Escrita hagiográfica que criou um gênero",
+          "Articulação política e eclesiástica entre Oriente e Ocidente"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Salmos como escola de oração",
+            "detalhe": "Na Carta a Marcelino ensina a orar com os Salmos, escolhendo para cada situação da alma o salmo correspondente."
+          },
+          {
+            "nome": "Jejum quaresmal",
+            "detalhe": "Suas cartas festais anunciavam a cada ano a data da Páscoa e o jejum preparatório, que nelas aparece como jejum de quarenta dias."
+          },
+          {
+            "nome": "Vida ascética entre os monges",
+            "detalhe": "No exílio de 356–362 viveu escondido nas comunidades do deserto egípcio."
+          }
+        ],
+        "frase": {
+          "texto": "Ele se fez homem para que nós fôssemos feitos Deus.",
+          "fonte": "Atanásio, Sobre a Encarnação do Verbo 54.3"
+        },
+        "sombras": "Seus adversários o acusaram de violência contra os melecianos, e papiros da época (o Papiro de Londres 1914) parecem confirmar intimidações praticadas por partidários seus. Sua polêmica antiariana é dura e simplificadora, e a Vida de Antão serve a seus interesses de política eclesiástica.",
+        "legado": "Antão ganhou fama mundial pela Vida que ele escreveu, lida por Basílio, Gregório de Nazianzo, Martinho de Tours e Agostinho. Basílio o tratou como pai na fé nicena. A ortodoxia de Niceia e o cânon do Novo Testamento devem muito a ele."
+      },
+      "tags": [
+        "sofrimento",
+        "estudo",
+        "escritura",
+        "jejum",
+        "solitude",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Atanásio, Vida de Antão; Sobre a Encarnação do Verbo; Carta a Marcelino; Carta Festal 39",
+          "url": "https://www.ccel.org/ccel/schaff/npnf204.xvi.ii.ii.html"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Athanasius”",
+          "url": "https://www.britannica.com/biography/Saint-Athanasius"
+        },
+        {
+          "titulo": "David Brakke, Athanasius and the Politics of Asceticism (Oxford, 1995)",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "nova-profecia",
+      "nome": "Nova Profecia (montanismo)",
+      "ano_inicio": 157,
+      "ano_fim": 250,
+      "local": "Frígia (Ardabau, Pepuza), depois Roma e Cartago",
+      "descricao": "Montano começou a profetizar em êxtase na Frígia (c. 156/157 segundo Epifânio, c. 172 segundo Eusébio), com as profetisas Priscila e Maximila, falando em nome do Paráclito, pregando jejuns rigorosos, disciplina severa e a descida da Nova Jerusalém em Pepuza. Foi condenado por sínodos da Ásia, mas atraiu Tertuliano em Cartago (c. 207) e sobreviveu em grupos até o séc. VI. A crise levou parte da Igreja a desconfiar da profecia; Ireneu e os confessores de Lião estiveram entre as vozes que defendiam os dons sem aprovar os excessos. O ano final é aproximado.",
+      "pessoas": [
+        "ireneu"
+      ],
+      "fonte": "Eusébio, História Eclesiástica V.3 e V.14–19; Britannica, “Montanism”: https://www.britannica.com/topic/Montanism"
+    },
+    {
+      "id": "despertar-deserto",
+      "nome": "Despertamento monástico do deserto egípcio",
+      "ano_inicio": 270,
+      "ano_fim": 400,
+      "local": "Pispir e monte Colzim, Tabennisi (Tebaida), Nítria, Kellia e Scetis (Egito)",
+      "descricao": "Depois que Antão foi para o deserto (c. 270) e saiu de sua reclusão (c. 305), milhares de homens e mulheres deixaram as cidades para viver em oração, jejum e trabalho manual. Pacômio criou mosteiros comunitários na Tebaida (c. 320–346); Amun, Macário e outros povoaram Nítria, Kellia e Scetis. A Vida de Antão (c. 357–362), a História Lausíaca de Paládio e os Ditos dos Pais espalharam o movimento; a crise origenista (399–400) dispersou parte dos monges e levou essa tradição ao Ocidente por meio de Cassiano.",
+      "pessoas": [
+        "antao",
+        "atanasio",
+        "cassiano"
+      ],
+      "fonte": "Atanásio, Vida de Antão; Paládio, História Lausíaca; Derwas J. Chitty, The Desert a City (1966); Britannica, “monasticism”: https://www.britannica.com/topic/monasticism"
+    }
+  ],
+  "ajustes": "Parte 2 de 5 do g1 (policarpo, ireneu, antao, atanasio). (1) policarpo: mantido joao-apostolo como principal, documentado por Ireneu (Carta a Florino, em Eusébio HE V.20, e Contra as Heresias III.3.4); registrei no texto a discussão moderna sobre a identidade desse João. Outras: Inácio de Antioquia (pessoal, documentada pela carta de Inácio a Policarpo) e Paulo (leitura, documentada pela Carta aos Filipenses 3.2). (2) ireneu: mantido policarpo como principal (documentado). Potino ficou como provável, pois só há convivência e sucessão, não discipulado registrado; Justino como leitura documentada. Sobre os dons, conferi por busca o texto de Contra as Heresias II.32.4 (mortos ressuscitados, profecias, curas) e a citação de V.6.1 (línguas) em Eusébio HE V.7. (3) antao: mantido pentecostes por leitura (Mt 19.21 e Atos 4, Vida 2); outras: o ancião da aldeia vizinha (documentada pela Vida 3) e Paulo de Tebas, rebaixado a inferida, porque a Vida de Paulo de Jerônimo é lendária. Sem frase verificada, omiti o campo. (4) atanasio: mantido antao como principal, mas com confiança provável, porque a frase do prólogo da Vida (“fui seu acompanhante e derramei água em suas mãos”) tem variante de manuscritos que diz só que aprendeu de quem o servia. Alexandre de Alexandria entra como mestre pessoal documentado e Orígenes por leitura. Avivamentos desta parte: Nova Profecia e despertamento do deserto egípcio."
+}

@@ -1,0 +1,489 @@
+{
+ "grupo": "g6",
+ "pessoas": [
+  {
+   "id": "chalmers",
+   "nome": "Thomas Chalmers",
+   "anos": "1780–1847",
+   "ano_ref": 1815,
+   "local": "Escócia (Kilmany, Glasgow, St Andrews, Edimburgo)",
+   "tradicao": "Presbiteriano (Igreja da Escócia; depois Igreja Livre da Escócia)",
+   "papel": "destaque",
+   "avivamento": "Despertamento evangélico escocês e Disrupção de 1843",
+   "resumo": "Pastor, matemático e economista político que, convertido pela leitura de Wilberforce, tornou-se o líder do partido evangélico escocês, mestre de uma geração de pregadores de avivamento (Irving, M’Cheyne, os Bonar) e chefe da Disrupção de 1843, que criou a Igreja Livre da Escócia.",
+   "principal": {
+    "id": "wilberforce",
+    "nome": "William Wilberforce (A Practical View, 1797)",
+    "como": "Depois de uma doença grave e da morte de parentes, Chalmers tentou agradar a Deus pelo esforço moral e descobriu que, quanto mais tentava, mais a lei exigia; a leitura de A Practical View of Christianity, de Wilberforce (c. 1810–1811), pôs fim a essa tentativa e o levou a confiar na justiça de Cristo. Mais tarde os dois se corresponderam.",
+    "ligacao": "leitura",
+    "confianca": "documentada",
+    "fonte": "William Hanna, Memoirs of the Life and Writings of Thomas Chalmers (1849–1852); Donald Macleod, “The Spiritual Life of Thomas Chalmers”: https://donaldmacleod.org.uk/dm/the-spiritual-life-of-thomas-chalmers-part-1/; carta de Chalmers a Wilberforce, 18 abr. 1820: https://books.openedition.org/pus/10013"
+   },
+   "outras": [
+    {
+     "id": "edwards",
+     "nome": "Jonathan Edwards",
+     "como": "Ainda estudante em St Andrews, leu A Liberdade da Vontade, de Edwards, e viveu um período de encantamento com a soberania e a grandeza de Deus que Hanna descreve como o primeiro despertar religioso dele; Edwards permaneceu sua referência teológica, mas a conversão evangélica só veio com Wilberforce, cerca de quinze anos depois.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "William Hanna, Memoirs of the Life and Writings of Thomas Chalmers, vol. 1"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Anstruther, Fife, em 17 de março de 1780, numa família numerosa de comerciantes calvinistas. Entrou na Universidade de St Andrews aos 11 anos, apaixonou-se pela matemática e foi licenciado para pregar em 1799. Em 1803 tornou-se ministro de Kilmany, perto de St Andrews, mas dava mais atenção às aulas de matemática e química do que à paróquia, e chegou a escrever que um ministro diligente teria cinco dias livres por semana para outros estudos.",
+     "Entre 1809 e 1811, a morte de parentes, uma doença longa (descrita ora como infecção hepática, ora como tuberculose) e um verbete sobre o cristianismo que escrevia para a Edinburgh Encyclopaedia o levaram a uma busca religiosa que terminou na leitura de Wilberforce. A pregação em Kilmany mudou: ele próprio contou depois que as reformas morais que anos de sermões éticos não produziram só apareceram quando passou a pregar a reconciliação com Deus por Cristo.",
+     "Em 1815 foi para a Tron Church de Glasgow e os Discursos Astronômicos (1817) o tornaram célebre em toda a Grã-Bretanha. Na nova paróquia de St John (1819–1823), com Edward Irving como assistente, testou um sistema de cuidado dos pobres por diáconos, com visitação por distritos e escolas. Professor de filosofia moral em St Andrews (1823) e de teologia em Edimburgo (1828), formou Alexander Duff, Robert Murray M’Cheyne e os irmãos Bonar.",
+     "Liderou a campanha de construção de igrejas e a luta pela liberdade da Igreja diante dos patronos e do Estado, que terminou na Disrupção de 18 de maio de 1843: mais de 450 ministros deixaram a Igreja oficial e formaram a Igreja Livre da Escócia, da qual foi o primeiro moderador e o diretor do New College. Criou o Fundo de Sustento que manteve os pastores da nova igreja. Morreu dormindo, em Edimburgo, em 31 de maio de 1847."
+    ],
+    "encontro": "Foi um processo, não um instante. Entre 1809 e 1811, doente e enlutado, Chalmers se esforçou para cumprir a lei divina e se viu cada vez mais longe dela; a leitura de Wilberforce o levou a abandonar a própria justiça e descansar na obra de Cristo. Não há relato de êxtase nem de linguagem de batismo no Espírito: para ele, a obra do Espírito apareceu como o que chamou, no título de seu sermão mais conhecido, “a força expulsiva de um novo afeto”, o amor a Cristo que desaloja o amor ao mundo.",
+    "tracos": [
+     "Inteligência científica e matemática posta a serviço da fé",
+     "Eloquência arrebatadora, apesar do forte sotaque de Fife e da leitura do manuscrito",
+     "Energia organizadora quase inesgotável",
+     "Humildade para admitir o erro: em 1825, na Assembleia Geral, renegou publicamente o que escrevera sobre o tempo livre do ministro"
+    ],
+    "padroes": [
+     "Dividir a paróquia em distritos, cada um com presbíteros e diáconos responsáveis por visitar as famílias",
+     "Transformar convicção em instituição: escolas, diaconias, igrejas novas, fundos de sustento",
+     "Escolher jovens ministros como assistentes e formá-los na prática pastoral"
+    ],
+    "habilidades": [
+     "Pregação apologética para públicos instruídos",
+     "Economia política e administração do cuidado social",
+     "Ensino universitário de teologia e de filosofia moral",
+     "Liderança eclesiástica e captação de recursos"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Leitura bíblica diária com anotações",
+      "detalhe": "Nos últimos anos lia um capítulo por dia e escrevia reflexões e orações sobre ele; os textos foram publicados depois da morte como Horae Biblicae Quotidianae (leituras diárias) e Horae Biblicae Sabbaticae (leituras de domingo)."
+     },
+     {
+      "nome": "Diário e autoexame",
+      "detalhe": "Depois da conversão manteve um diário com resoluções, confissões e exame da própria conduta, que o genro William Hanna usou amplamente nas Memoirs."
+     },
+     {
+      "nome": "Visitação pastoral",
+      "detalhe": "Em Glasgow visitava sistematicamente as famílias da paróquia, distrito por distrito, e exigia o mesmo dos presbíteros e diáconos."
+     }
+    ],
+    "sombras": "Na juventude negligenciou a paróquia por ambição acadêmica. Sua teoria social, hostil à assistência pública aos pobres e marcada por Malthus, foi criticada como dura e pouco realista, e o “experimento de St John” dependeu de condições excepcionais. Liderou a Disrupção, que dividiu a Igreja da Escócia. Em 1844–1846, a Igreja Livre aceitou doações de igrejas do sul escravocrata dos Estados Unidos e Chalmers defendeu a comunhão com elas, o que provocou a campanha abolicionista “Send back the money”, da qual participou Frederick Douglass.",
+    "legado": "Formou ou lançou Edward Irving, Alexander Duff, Robert Murray M’Cheyne e Andrew e Horatius Bonar, e deu ao evangelicalismo escocês sua geração de pregadores de avivamento (Kilsyth e Dundee, 1839). Seu modelo de paróquia, visitação e diaconia influenciou o trabalho social cristão na Grã-Bretanha e nos Estados Unidos. A Igreja Livre da Escócia e o New College de Edimburgo são herança direta."
+   },
+   "tags": [
+    "escritura",
+    "diario",
+    "estudo",
+    "servico-pobres",
+    "comunidade",
+    "mentoria"
+   ],
+   "fontes": [
+    {
+     "titulo": "William Hanna, Life of Thomas Chalmers (versão abreviada das Memoirs, 1849–1852)",
+     "url": "https://archive.org/download/lifeofthomaschal00hann/lifeofthomaschal00hann.pdf"
+    },
+    {
+     "titulo": "Donald Macleod, “The Spiritual Life of Thomas Chalmers”",
+     "url": "https://donaldmacleod.org.uk/dm/the-spiritual-life-of-thomas-chalmers-part-1/"
+    },
+    {
+     "titulo": "Christianity Today, “Thomas Chalmers”",
+     "url": "https://www.christianitytoday.com/2008/08/thomas-chalmers"
+    },
+    {
+     "titulo": "Stewart J. Brown, Thomas Chalmers and the Godly Commonwealth in Scotland (Oxford, 1982)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "wilberforce",
+   "nome": "William Wilberforce",
+   "anos": "1759–1833",
+   "ano_ref": 1787,
+   "local": "Inglaterra (Hull, Londres, Clapham)",
+   "tradicao": "Anglicano evangélico (Seita de Clapham)",
+   "papel": "ponte",
+   "avivamento": "Avivamento Evangélico na Igreja da Inglaterra (Seita de Clapham)",
+   "resumo": "Deputado convertido em 1785–1786 que liderou no Parlamento a campanha contra o tráfico de escravos (abolido em 1807). Seu livro A Practical View (1797) converteu Thomas Chalmers e marcou o evangelicalismo britânico do século XIX.",
+   "principal": {
+    "id": "john-newton",
+    "nome": "John Newton",
+    "como": "Wilberforce ouviu Newton na infância, quando morava com os tios evangélicos, e em dezembro de 1785, no meio da crise espiritual, foi procurá-lo em segredo; Newton o aconselhou a não deixar a política e foi seu conselheiro espiritual por mais de vinte anos.",
+    "ligacao": "pessoal",
+    "confianca": "documentada",
+    "fonte": "R. I. e S. Wilberforce, The Life of William Wilberforce (1838); Bruce Hindmarsh, John Newton and the English Evangelical Tradition (1996)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Isaac Milner",
+     "como": "Companheiro das viagens ao continente em 1784–1785; leu com ele o Novo Testamento grego e respondeu às suas dúvidas sobre a fé evangélica.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "R. I. e S. Wilberforce, The Life of William Wilberforce (1838)"
+    },
+    {
+     "id": null,
+     "nome": "Philip Doddridge",
+     "como": "The Rise and Progress of Religion in the Soul (1745), lido durante a viagem com Milner, desencadeou a “grande mudança” de 1785.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "R. I. e S. Wilberforce, The Life of William Wilberforce (1838)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Hull em 24 de agosto de 1759, filho de comerciante rico. Órfão de pai aos 9 anos, viveu alguns anos com os tios William e Hannah Wilberforce, evangélicos ligados a John Thornton e a John Newton, até a mãe retirá-lo por medo do “metodismo”. Entrou no Parlamento em 1780 e era amigo íntimo de William Pitt. Em 1784–1785, viajando pelo continente com Isaac Milner, leu Doddridge e o Novo Testamento grego e passou pela “grande mudança”; Newton o convenceu a servir a Deus na política. A partir de 1787 liderou, com os amigos da chamada Seita de Clapham, a campanha contra o tráfico de escravos, abolido em 1807; a lei que aboliu a escravidão no Império passou poucos dias antes de sua morte, em 29 de julho de 1833. A Practical View (1797) foi um dos livros evangélicos mais lidos de sua geração."
+    ],
+    "encontro": "Entre o outono de 1785 e a Páscoa de 1786, depois de meses de angústia e oração registradas em seu diário, chegou à certeza do perdão e consagrou a vida a Deus; a visita secreta a Newton, em dezembro de 1785, foi decisiva para que entendesse a política como vocação.",
+    "tracos": [
+     "Charme e sociabilidade postos a serviço de causas",
+     "Perseverança de décadas na mesma luta"
+    ],
+    "padroes": [
+     "Unir oração, amizade e articulação parlamentar num grupo de leigos evangélicos (Clapham)"
+    ],
+    "habilidades": [
+     "Oratória parlamentar",
+     "Mobilização da opinião pública por petições e boicotes"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Diário e autoexame",
+      "detalhe": "Manteve diário espiritual com exame regular da consciência e do uso do tempo, citado longamente pelos filhos na biografia de 1838."
+     },
+     {
+      "nome": "Domingo reservado",
+      "detalhe": "Guardava o domingo para culto, leitura e oração, recusando tratar de política nesse dia."
+     }
+    ],
+    "sombras": "Apoiou medidas repressivas do governo Pitt contra radicais e associações operárias (como as Combination Acts de 1799), foi acusado de paternalismo e de se preocupar mais com os escravos distantes do que com os pobres ingleses, e por muito tempo defendeu uma emancipação apenas gradual.",
+    "legado": "A conversão de Thomas Chalmers pela leitura de A Practical View; as sociedades bíblicas e missionárias de Clapham; o modelo do leigo evangélico na vida pública."
+   },
+   "tags": [
+    "diario",
+    "arrependimento",
+    "servico-pobres",
+    "comunidade"
+   ],
+   "fontes": [
+    {
+     "titulo": "R. I. Wilberforce e S. Wilberforce, The Life of William Wilberforce (1838)",
+     "url": ""
+    },
+    {
+     "titulo": "William Wilberforce, A Practical View of the Prevailing Religious System of Professed Christians (1797)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "john-newton",
+   "nome": "John Newton",
+   "anos": "1725–1807",
+   "ano_ref": 1764,
+   "local": "Inglaterra (Liverpool, Olney, Londres)",
+   "tradicao": "Anglicano evangélico",
+   "papel": "ponte",
+   "avivamento": "Avivamento Evangélico (Olney e Londres)",
+   "resumo": "Marinheiro e traficante de escravos convertido em 1748, tornou-se pastor anglicano em Olney e em Londres, autor de “Amazing Grace” e conselheiro espiritual de William Wilberforce.",
+   "principal": {
+    "id": "whitefield",
+    "nome": "George Whitefield",
+    "como": "A partir de 1755, em Londres e em Liverpool, ouvia Whitefield com tanta assiduidade que ganhou o apelido de “jovem Whitefield”; a pregação e a amizade de Whitefield moldaram seu calvinismo moderado e seu zelo evangelístico. A ligação está documentada; a escolha dela como a principal é interpretação.",
+    "ligacao": "pessoal",
+    "confianca": "provavel",
+    "fonte": "Bruce Hindmarsh, John Newton and the English Evangelical Tradition (1996); Jonathan Aitken, John Newton: From Disgrace to Amazing Grace (2007)"
+   },
+   "outras": [
+    {
+     "id": "kempis",
+     "nome": "Tomás de Kempis",
+     "como": "Na viagem do Greyhound, em março de 1748, lia a Imitação de Cristo (na versão de Stanhope) pouco antes da tempestade que o fez clamar a Deus; o próprio Newton conta isso.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "John Newton, An Authentic Narrative (1764)"
+    },
+    {
+     "id": null,
+     "nome": "Alexander Clunie",
+     "como": "Capitão evangélico com quem conviveu em St Kitts em 1754; ensinou-lhe a doutrina evangélica e a importância da comunhão cristã e do testemunho público.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "John Newton, An Authentic Narrative (1764)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Londres em 24 de julho de 1725; a mãe, dissidente piedosa, ensinou-lhe a Bíblia e os hinos de Isaac Watts, mas morreu quando ele tinha 6 anos. Marinheiro desde menino, desertor, maltratado na costa da África e depois traficante de escravos, voltou-se a Deus durante a tempestade de março de 1748. Continuou no tráfico como capitão até 1754, quando um mal súbito o fez deixar o mar. Inspetor de marés em Liverpool, aproximou-se de Whitefield e dos Wesley, estudou sozinho grego e hebraico e foi ordenado em 1764 para Olney, onde publicou com William Cowper os Olney Hymns (1779), que incluem “Amazing Grace”. De 1780 a 1807 foi reitor de St Mary Woolnoth, em Londres; suas cartas de direção espiritual (Cardiphonia, 1781) foram muito lidas. Em 1788 publicou Thoughts upon the African Slave Trade, confessando sua participação no tráfico. Morreu em 21 de dezembro de 1807."
+    ],
+    "encontro": "A tempestade de março de 1748, a bordo do Greyhound: diante da morte, depois de ler Tomás de Kempis, clamou por misericórdia. Newton tratou esse dia como o da sua libertação, mas reconheceu que só anos depois entendeu com clareza o evangelho.",
+    "tracos": [
+     "Humildade alimentada pela memória da própria miséria",
+     "Ternura pastoral"
+    ],
+    "padroes": [
+     "Direção espiritual por meio de cartas"
+    ],
+    "habilidades": [
+     "Composição de hinos",
+     "Aconselhamento espiritual"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Diário espiritual",
+      "detalhe": "Manteve diário por décadas e voltava a cada ano à lembrança da libertação de 1748 com ação de graças e humilhação."
+     },
+     {
+      "nome": "Estudo autodidata das Escrituras",
+      "detalhe": "Em Liverpool estudou sozinho grego e hebraico para ler a Bíblia nas línguas originais."
+     }
+    ],
+    "sombras": "Continuou no tráfico de escravos por cerca de seis anos depois da conversão, sem escrúpulos na época; só décadas depois denunciou publicamente o tráfico (1788).",
+    "legado": "Conselheiro de Wilberforce, de Hannah More e de muitos clérigos evangélicos; os Olney Hymns e “Amazing Grace”; a tradição evangélica dentro da Igreja da Inglaterra."
+   },
+   "tags": [
+    "arrependimento",
+    "adoracao",
+    "mentoria",
+    "diario"
+   ],
+   "fontes": [
+    {
+     "titulo": "John Newton, An Authentic Narrative (1764)",
+     "url": ""
+    },
+    {
+     "titulo": "Bruce Hindmarsh, John Newton and the English Evangelical Tradition (Oxford, 1996)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "irving",
+   "nome": "Edward Irving",
+   "anos": "1792–1834",
+   "ano_ref": 1830,
+   "local": "Escócia (Annan, Glasgow) e Londres",
+   "tradicao": "Presbiteriano (Igreja da Escócia); depois Igreja Católica Apostólica",
+   "papel": "destaque",
+   "avivamento": "Manifestações carismáticas de Port Glasgow e Regent Square (1830–1832)",
+   "resumo": "Pregador escocês de eloquência sensacional em Londres que abraçou o pré-milenismo e acolheu as línguas e profecias de 1830–1831, sendo deposto pela Igreja da Escócia. É lembrado como precursor do pentecostalismo e do movimento carismático.",
+   "principal": {
+    "id": "chalmers",
+    "nome": "Thomas Chalmers",
+    "como": "Depois de anos sem conseguir paróquia, Irving foi escolhido por Chalmers como assistente em St John, Glasgow (1819–1822); ali aprendeu a visitação sistemática dos pobres e ganhou a plataforma que o levou a Londres. Chalmers pregou na inauguração de Regent Square (1827), mas depois se afastou das ideias do antigo assistente.",
+    "ligacao": "pessoal",
+    "confianca": "documentada",
+    "fonte": "Margaret Oliphant, The Life of Edward Irving (1862); Tim Grass, Edward Irving: The Lord’s Watchman (2011)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Samuel Taylor Coleridge",
+     "como": "Amigo a partir de 1823; Irving dedicou-lhe For Missionaries after the Apostolical School (1825), reconhecendo nele um mestre em verdades espirituais, e a teologia romântica de Coleridge marcou sua visão da encarnação e da Igreja.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Tese de Stirling “In Search of the Romantic Christ”: https://www.storre.stir.ac.uk/bitstream/1893/27283/3/In%20Search%20of%20the%20Romantic%20Christ.pdf; Peter Elliott, Edward Irving: Romantic Theology in Crisis (2013)"
+    },
+    {
+     "id": null,
+     "nome": "James Hatley Frere (e, por meio dele, Manuel Lacunza)",
+     "como": "O intérprete de profecias Hatley Frere o introduziu, em 1825, ao pré-milenismo historicista; daí vieram a tradução do jesuíta Manuel Lacunza (1827) e as conferências proféticas de Albury (1826–1830).",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Arnold Dallimore, The Life of Edward Irving: Fore-runner of the Charismatic Movement (1983)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Annan, Dumfriesshire, em 4 de agosto de 1792. Formou-se em Edimburgo e foi professor em Haddington e Kirkcaldy, onde se tornou amigo de Thomas Carlyle. Licenciado em 1815, passou anos sem convite de paróquia, até que Thomas Chalmers o fez seu assistente em Glasgow (1819–1822).",
+     "Em 1822 assumiu a pequena Caledonian Chapel, em Londres, e em poucos meses políticos e aristocratas lotavam a capela para ouvir seus sermões longos e grandiosos. Em 1827 inaugurou a National Scotch Church de Regent Square. Sob a influência de Coleridge, de Hatley Frere e das conferências de Albury, tornou-se pré-milenista, traduziu Lacunza e passou a esperar a volta iminente de Cristo e a restauração dos dons apostólicos. Nesses anos perdeu vários filhos pequenos.",
+     "Em 1830 chegaram notícias de línguas, profecias e curas em Fernicarry (Mary Campbell) e Port Glasgow (família MacDonald). Irving, que já promovia reuniões de oração pelo derramamento do Espírito, acolheu as manifestações, e em outubro de 1831 elas irromperam nos cultos públicos de Regent Square. Ao mesmo tempo era acusado de heresia por ensinar que Cristo assumiu a natureza humana caída, embora sem pecar.",
+     "Em 1832 foi afastado de Regent Square e, em março de 1833, deposto do ministério pelo presbitério de Annan. Seguido por centenas de fiéis, ficou subordinado aos “apóstolos” da nova Igreja Católica Apostólica. Doente de tuberculose, morreu em Glasgow em 7 de dezembro de 1834, aos 42 anos."
+    ],
+    "encontro": "Irving nunca falou em línguas. Seu momento decisivo foi a convicção, formada entre 1828 e 1830, de que os dons do Espírito nunca foram retirados da Igreja e só faltavam por incredulidade. Quando as manifestações apareceram na Escócia e depois em sua congregação, recebeu-as como resposta às orações pelo derramamento do Espírito e defendeu-as até perder o púlpito.",
+    "tracos": [
+     "Presença física imponente e eloquência dramática",
+     "Coragem de seguir as próprias convicções até a ruína",
+     "Afeto pastoral e generosidade com os pobres",
+     "Credulidade diante de pretensas revelações"
+    ],
+    "padroes": [
+     "Visitar os pobres casa a casa em Glasgow, entrando com a saudação “Paz a esta casa”, como conta Mrs. Oliphant",
+     "Pregar e orar por muito tempo, às vezes mais de duas horas",
+     "Ler os antigos teólogos ingleses (Hooker, os puritanos) e os poetas como alimento do estilo e da fé"
+    ],
+    "habilidades": [
+     "Oratória para grandes públicos",
+     "Escrita teológica e profética",
+     "Pastoreio de bairros pobres"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Oração pelo derramamento do Espírito",
+      "detalhe": "A partir de 1830–1831 manteve em Regent Square reuniões de oração diárias, de manhã cedo, pedindo a restauração dos dons espirituais."
+     },
+     {
+      "nome": "Estudo das profecias",
+      "detalhe": "Dedicou anos ao estudo de Daniel e do Apocalipse, participou das conferências de Albury e traduziu a obra de Lacunza, com um longo prefácio próprio."
+     },
+     {
+      "nome": "Visitação pastoral",
+      "detalhe": "Como assistente de Chalmers, visitava sistematicamente as famílias pobres do distrito que lhe coube."
+     }
+    ],
+    "sombras": "Aceitou com pouco discernimento profecias que depois se mostraram falsas (o profeta Robert Baxter renegou as suas em 1832). Sua cristologia da “natureza caída” foi condenada como heterodoxa. A busca dos dons acabou numa estrutura de “apóstolos” que o subordinou e o isolou, e sua fama precoce o expôs a críticas de vaidade e de teatralidade.",
+    "legado": "A Igreja Católica Apostólica; o pré-milenismo britânico (Albury e, indiretamente, as conferências de Powerscourt); a defesa da permanência dos dons espirituais, que pentecostais e carismáticos do século XX reconheceram como precursora. Amigo e interlocutor de Thomas Carlyle e de John McLeod Campbell."
+   },
+   "tags": [
+    "busca-espirito",
+    "intercessao",
+    "estudo",
+    "servico-pobres",
+    "sofrimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "Margaret Oliphant, The Life of Edward Irving (1862)",
+     "url": ""
+    },
+    {
+     "titulo": "Tim Grass, Edward Irving: The Lord’s Watchman (2011)",
+     "url": ""
+    },
+    {
+     "titulo": "Tese “In Search of the Romantic Christ” (Universidade de Stirling)",
+     "url": "https://www.storre.stir.ac.uk/bitstream/1893/27283/3/In%20Search%20of%20the%20Romantic%20Christ.pdf"
+    }
+   ]
+  }
+ ],
+ "avivamentos": [
+  {
+   "id": "port-glasgow-1830",
+   "nome": "Manifestações carismáticas de Port Glasgow e Regent Square",
+   "ano_inicio": 1830,
+   "ano_fim": 1832,
+   "local": "Fernicarry e Port Glasgow (Escócia); Londres",
+   "descricao": "Na primavera de 1830, Mary Campbell, de Fernicarry, e os irmãos James e George MacDonald, de Port Glasgow, falaram em línguas e profetizaram, e Margaret MacDonald foi tida como curada. Em 1831 as manifestações chegaram à igreja de Edward Irving em Londres. O episódio terminou na deposição de Irving e na formação da Igreja Católica Apostólica e é lembrado como antecedente do pentecostalismo.",
+   "pessoas": [
+    "irving"
+   ],
+   "fonte": "Margaret Oliphant, The Life of Edward Irving (1862); Tim Grass, Edward Irving: The Lord’s Watchman (2011)"
+  },
+  {
+   "id": "kilsyth-dundee-1839",
+   "nome": "Avivamentos de Kilsyth e Dundee",
+   "ano_inicio": 1839,
+   "ano_fim": 1840,
+   "local": "Kilsyth e Dundee (Escócia), com ramificações em Perth, Aberdeen e outras cidades",
+   "descricao": "Em 23 de julho de 1839, no último culto da temporada de comunhão em Kilsyth, paróquia de seu pai, William C. Burns pregou sobre o Salmo 110.3 e a congregação foi tomada por choro e clamor (uma fonte dá 7 de julho). Em agosto o avivamento se repetiu em St Peter, Dundee, onde Burns substituía M’Cheyne, então em viagem à Palestina; M’Cheyne voltou em novembro e o movimento continuou, com dezenas de reuniões de oração semanais, algumas dirigidas por crianças. O presbitério de Aberdeen investigou esses avivamentos em 1840.",
+   "pessoas": [
+    "wc-burns",
+    "mcheyne"
+   ],
+   "fonte": "Islay Burns, Memoir of the Rev. Wm. C. Burns (1870); Christian Heritage Edinburgh: https://www.christianheritageedinburgh.org.uk/2024/03/28/scottish-revival-series-1839/; respostas de M’Cheyne ao presbitério de Aberdeen: https://revival-library.org/revival-resources/for-revival-seekers/study-papers/questions-on-revival-at-dundee-1840/"
+  },
+  {
+   "id": "mottlingen-1844",
+   "nome": "Movimento de arrependimento de Möttlingen",
+   "ano_inicio": 1843,
+   "ano_fim": 1846,
+   "local": "Möttlingen, Württemberg (Alemanha)",
+   "descricao": "Depois de quase dois anos de luta em oração pela jovem Gottliebin Dittus, encerrada no fim de dezembro de 1843 com o grito “Jesus é vencedor!”, a aldeia foi tomada, a partir de janeiro de 1844, por confissões de pecados, reconciliações e restituições; Blumhardt ouvia as confissões e dava a absolvição com imposição de mãos, e seguiram-se curas. Gente de todo o sul da Alemanha acorreu até que as autoridades eclesiásticas restringiram sua atuação (1846); o ministério continuou em Bad Boll a partir de 1852.",
+   "pessoas": [
+    "blumhardt"
+   ],
+   "fonte": "Friedrich Zündel, Pfarrer Johann Christoph Blumhardt (1880); Plough, “The Case of Gottliebin Dittus”: https://www.plough.com/articles/the-case-of-gottliebin-dittus"
+  },
+  {
+   "id": "ulster-1859",
+   "nome": "Avivamento do Ulster",
+   "ano_inicio": 1859,
+   "ano_fim": 1860,
+   "local": "Condados de Antrim, Down e todo o Ulster (Irlanda do Norte)",
+   "descricao": "Teve origem na reunião de oração que James McQuilkin e três jovens começaram em setembro de 1857 numa escola de Kells, perto de Connor, estimulados pelas notícias do avivamento de oração americano. Em 1859 espalhou-se por Ahoghill, Ballymena, Belfast e boa parte do Ulster, com reuniões ao ar livre, forte convicção de pecado e “prostrações” físicas. Estimativas da época, imprecisas, falam em cerca de 100 mil convertidos, e o movimento repercutiu na Escócia, em Gales e na Inglaterra.",
+   "pessoas": [],
+   "fonte": "William Gibson, The Year of Grace: A History of the Ulster Revival of 1859 (1860)"
+  },
+  {
+   "id": "gales-1859",
+   "nome": "Avivamento galês de 1859",
+   "ano_inicio": 1858,
+   "ano_fim": 1860,
+   "local": "Cardiganshire e todo o País de Gales",
+   "descricao": "Começou em 1858 com Humphrey Jones, wesleyano que voltava dos Estados Unidos, e com o metodista calvinista David Morgan, de Ysbyty Ystwyth, e em 1859 alcançou todo o país. Estimativas falam em cerca de 100 mil novos membros nas igrejas. A memória desse avivamento, mantida por veteranos como o pastor Evan Phillips de Newcastle Emlyn, alimentou a oração por um novo derramamento em 1904.",
+   "pessoas": [],
+   "fonte": "Eifion Evans, Revival Comes to Wales: The Story of the 1859 Revival in Wales (1959)"
+  },
+  {
+   "id": "africa-do-sul-1860",
+   "nome": "Avivamento de 1860 na Colônia do Cabo",
+   "ano_inicio": 1860,
+   "ano_fim": 1861,
+   "local": "Worcester, Montagu, Wellington e outras congregações da Igreja Reformada Holandesa (África do Sul)",
+   "descricao": "Depois de uma conferência sobre avivamento em Worcester, em abril de 1860, surgiram reuniões de oração em Montagu e Worcester. Numa reunião de jovens em Worcester, depois que uma jovem empregada africana orou, todos passaram a orar em voz alta ao mesmo tempo; Andrew Murray, recém-chegado como pastor, tentou conter o barulho, mas acabou reconhecendo ali a obra de Deus. O movimento gerou muitas vocações para o ministério e as missões da Igreja Reformada Holandesa.",
+   "pessoas": [
+    "andrew-murray"
+   ],
+   "fonte": "J. du Plessis, The Life of Andrew Murray of South Africa (1919); Revival Library: https://revival-library.org/histories/1860-andrew-murray-revivals/"
+  },
+  {
+   "id": "keswick-1875",
+   "nome": "Convenção de Keswick e movimento da vida superior",
+   "ano_inicio": 1875,
+   "ano_fim": 1905,
+   "local": "Keswick (Inglaterra) e convenções derivadas em todo o mundo",
+   "descricao": "Nascida das reuniões de santidade de Robert e Hannah Whitall Smith em Oxford (1874) e Brighton (1875), a convenção foi organizada em Keswick em 1875 pelo cônego T. D. Harford-Battersby e por Robert Wilson e acontece todos os anos até hoje (o intervalo de datas cobre só o período deste grupo). Pregava a rendição total, a vida vitoriosa pela fé e a plenitude do Espírito e tornou-se o maior centro de espiritualidade e de recrutamento missionário do evangelicalismo britânico; Hudson Taylor e Andrew Murray falaram ali, e Pandita Ramabai esteve lá em 1898.",
+   "pessoas": [
+    "hudson-taylor",
+    "andrew-murray",
+    "ramabai"
+   ],
+   "fonte": "Charles Price e Ian Randall, Transforming Keswick (2000)"
+  },
+  {
+   "id": "exercito-salvacao-1865",
+   "nome": "Missão Cristã e Exército de Salvação",
+   "ano_inicio": 1865,
+   "ano_fim": 1890,
+   "local": "East End de Londres; depois Grã-Bretanha, Estados Unidos, Índia e dezenas de países",
+   "descricao": "Em julho de 1865 William Booth começou reuniões numa tenda em Whitechapel, origem da Missão Cristã do Leste de Londres; em 1878 ela passou a se chamar Exército de Salvação, com estrutura militar, bandas, pregação ao ar livre e mulheres pregadoras em pé de igualdade. Enfrentou violência de rua nos anos 1880, chegou aos Estados Unidos (1880) e à Índia (1882) e uniu evangelismo, santidade e ação social (In Darkest England, 1890).",
+   "pessoas": [
+    "william-booth",
+    "catherine-booth"
+   ],
+   "fonte": "Robert Sandall, The History of The Salvation Army, vols. 1–3 (1947–1955); Christian History Institute: https://christianhistoryinstitute.org/magazine/article/booths-american-mentors"
+  },
+  {
+   "id": "mukti-1905",
+   "nome": "Avivamento de Mukti",
+   "ano_inicio": 1905,
+   "ano_fim": 1907,
+   "local": "Missão Mukti, Kedgaon, perto de Pune (Índia)",
+   "descricao": "Em janeiro de 1905, ao contar às alunas as notícias do avivamento galês, Pandita Ramabai pediu voluntárias para orar diariamente por avivamento na Índia; logo cerca de 550 mulheres oravam duas vezes por dia. Em 30 de junho de 1905 irromperam confissões em massa, choro, visões e relatos de “fogo” do Espírito; grupos de oração foram enviados às aldeias. Em 1906–1907 houve também línguas, e o relato de Minnie Abrams (The Baptism of the Holy Ghost and Fire, 1906) ligou Mukti ao pentecostalismo nascente.",
+   "pessoas": [
+    "ramabai"
+   ],
+   "fonte": "Revival Library: https://revival-library.org/histories/1905-the-mukti-revival/; Christian History Institute: https://christianhistoryinstitute.org/dailystory/permalink/holy-spirit-fire-changed-ramabais-community-of-women"
+  },
+  {
+   "id": "gales-1904",
+   "nome": "Avivamento Galês",
+   "ano_inicio": 1904,
+   "ano_fim": 1905,
+   "local": "País de Gales (Cardiganshire, vales do sul, depois o norte e Liverpool)",
+   "descricao": "Teve antecedentes nas reuniões de jovens de Joseph Jenkins em New Quay (fevereiro de 1904) e nas convenções de Cardiganshire; em 29 de setembro de 1904, em Blaenannerch, Evan Roberts foi quebrantado na reunião de Seth Joshua. A partir de 31 de outubro, em Loughor, as reuniões se espalharam pelos vales mineiros: cultos de horas, sem programa, com cânticos, confissões e orações simultâneas. Estimativas da imprensa falam em cerca de 100 mil convertidos até meados de 1905, e as notícias inspiraram avivamentos na Índia, na Coreia e em Los Angeles.",
+   "pessoas": [
+    "evan-roberts",
+    "seth-joshua"
+   ],
+   "fonte": "Dictionary of Welsh Biography, Roberts, Evan John: https://biography.wales/article/s2-ROBE-JOH-1878; Christian History Institute, “Lord, bend us”: https://christianhistoryinstitute.org/magazine/article/ch153-welsh-revival"
+  }
+ ],
+ "ajustes": "Parte 1 de 4 (Chalmers, Wilberforce, Newton, Irving e todos os avivamentos do grupo). LIMITES: a leitura direta de páginas estava bloqueada pela rede; usei 15 buscas para todo o grupo, os resumos delas e as biografias clássicas. MUDANÇAS: (1) chalmers: a referência principal deixou de ser Edwards (V) e passou a ser William Wilberforce, cujo A Practical View foi o instrumento documentado da conversão (c. 1810–1811); Edwards ficou como a outra referência (leitura da Liberdade da Vontade na juventude, documentada por Hanna). Só uma “outra” é sustentada pelas fontes. (2) wilberforce: PESSOA ACRESCENTADA como ponte (primeiro dos 2 acréscimos permitidos), porque é a referência principal real de Chalmers e não está no roteiro; principal john-newton (pessoal, documentada); outras Isaac Milner e Philip Doddridge. (3) john-newton: PESSOA ACRESCENTADA como ponte (segundo acréscimo), para ligar Wilberforce ao roteiro; principal whitefield (pessoal; ligação documentada, escolha como principal provável); outras kempis (leitura da Imitação antes da tempestade de 1748) e Alexander Clunie. (4) irving: mantido chalmers como principal (assistente em Glasgow, 1819–1822, documentado); outras Coleridge (dedicatória de 1825) e Hatley Frere/Lacunza (pré-milenismo). AVIVAMENTOS: os 10 do período estão nesta parte (port-glasgow-1830, kilsyth-dundee-1839, mottlingen-1844, ulster-1859, gales-1859, africa-do-sul-1860, keswick-1875, exercito-salvacao-1865, mukti-1905, gales-1904); ulster-1859 e gales-1859 não têm pessoa do roteiro como protagonista (James McQuilkin, Humphrey Jones e David Morgan não estão no roteiro) e ficaram com lista de pessoas vazia. A data de Kilsyth tem divergência (23 de julho de 1839 nas fontes escocesas; 7 de julho em outra fonte)."
+}

@@ -1,0 +1,441 @@
+{
+  "grupo": "g7",
+  "pessoas": [
+    {
+      "id": "sandford",
+      "nome": "Frank W. Sandford",
+      "anos": "1862–1948",
+      "ano_ref": 1896,
+      "local": "Maine, Estados Unidos (Shiloh, Durham)",
+      "tradicao": "Santidade restauracionista (ex-batista do Livre-Arbítrio); movimento The Kingdom",
+      "papel": "ponte",
+      "avivamento": "Comunidade de Shiloh e escola bíblica “The Holy Ghost and Us” (1895–1911)",
+      "resumo": "Pastor batista do Maine que fundou a comunidade de Shiloh, com escola bíblica, torre de oração em vigília e expectativa de que o Espírito desse línguas estrangeiras aos missionários. É o elo entre o movimento de santidade e cura divina e o modelo que Charles Parham levou a Topeka em 1900.",
+      "principal": {
+        "id": "simpson",
+        "nome": "A. B. Simpson",
+        "como": "Já pastor, Sandford abraçou o premilenarismo, a espiritualidade Higher Life e a cura divina, ensinos centrais das convenções da Aliança de Simpson em Old Orchard Beach, no próprio Maine; uma história do movimento de Sandford registra sua presença numa dessas convenções em 1887. A dependência direta de Simpson só é afirmada por fontes parciais.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Verbete Frank Sandford: https://en.wikipedia.org/wiki/Frank_Sandford; história devocional do movimento The Kingdom (wasfwselijah.com); Shirley Nelson, Fair, Clear, and Terrible (1989)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Movimento Higher Life e premilenarismo",
+          "como": "Junto com a cura divina, foram as ideias que, por volta dos trinta anos, o levaram a deixar a carreira denominacional e a fundar uma obra de fé voltada à evangelização mundial antes da volta de Cristo.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/Frank_Sandford"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Bowdoinham, Maine, em 1862, estudou no Bates College e pastoreou igrejas batistas do Livre-Arbítrio no Maine e em New Hampshire. Por volta de 1893 deixou a denominação para viver pela fé; em 1895 abriu a escola bíblica “The Holy Ghost and Us”, lançou a revista Tongues of Fire e, a partir de 1896, ergueu em Durham, Maine, o complexo de Shiloh, com uma torre onde se orava em turnos. Esperava que o Espírito desse línguas estrangeiras aos missionários do fim dos tempos. Em 1900 Charles Parham passou semanas em Shiloh e levou dali o modelo de escola e de oração contínua. Sandford proclamou-se o Elias da restauração e governou o movimento de forma autoritária; depois das mortes por escorbuto a bordo do veleiro Coronet, foi condenado em 1911 por homicídio culposo e ficou preso na penitenciária federal de Atlanta até 1918. Morreu em 1948."
+        ],
+        "encontro": "As fontes consultadas não registram um momento único: a guinada dos anos 1890 somou a aceitação da cura divina, da santificação no estilo Higher Life e de um chamado urgente à evangelização mundial.",
+        "tracos": [
+          "Visão missionária apocalíptica e urgente",
+          "Autoritarismo carismático, que concentrou o governo do movimento em si mesmo"
+        ],
+        "padroes": [
+          "Fundava obras de fé sem salários nem cobranças fixas",
+          "Tomava decisões arriscadas, inclusive viagens marítimas, como ordens diretas de Deus"
+        ],
+        "habilidades": [
+          "Organização de comunidade e escola bíblica residenciais"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Vigília de oração",
+            "detalhe": "A torre de oração de Shiloh era ocupada em turnos para que a oração não cessasse; Parham copiou o sistema na Bethel de Topeka."
+          },
+          {
+            "nome": "Vida de fé",
+            "detalhe": "Escola, revista e comunidade mantidas sem salários e sem cobrança fixa, à espera de provisão em resposta à oração."
+          }
+        ],
+        "sombras": "Autoproclamação como Elias, governo autoritário e recusa de tratamento médico: a morte de um adolescente com difteria, em 1903, levou-o aos tribunais, e as mortes no Coronet resultaram em condenação a dez anos de prisão federal em 1911.",
+        "legado": "Influenciou diretamente Charles Parham (escola de Topeka, torre de oração, expectativa de línguas como idiomas para a missão). O movimento The Kingdom sobrevive em pequenas congregações."
+      },
+      "tags": ["fe-provisao", "intercessao", "missoes", "comunidade"],
+      "fontes": [
+        { "titulo": "Shirley Nelson, Fair, Clear, and Terrible: The Story of Shiloh, Maine (1989)", "url": null },
+        { "titulo": "Wikipedia (en): Frank Sandford", "url": "https://en.wikipedia.org/wiki/Frank_Sandford" },
+        { "titulo": "Bowdoin College: Guide to the Shiloh Collection, 1895–1989", "url": "https://library.bowdoin.edu/arch/mss/m126.shtml" }
+      ]
+    },
+    {
+      "id": "parham",
+      "nome": "Charles F. Parham",
+      "anos": "1873–1929",
+      "ano_ref": 1901,
+      "local": "Kansas e Texas, Estados Unidos (Topeka, Galena, Houston, Baxter Springs)",
+      "tradicao": "Santidade (ex-metodista); Movimento da Fé Apostólica",
+      "papel": "destaque",
+      "avivamento": "Derramamento de Topeka (1901) e Movimento da Fé Apostólica (1903–1906)",
+      "resumo": "Pregador de santidade e cura divina do Kansas que formulou a doutrina pentecostal clássica: o batismo no Espírito Santo como experiência distinta, tendo o falar em línguas como evidência inicial. De sua escola em Topeka (1901) e de seu curso em Houston (1905), onde ensinou William Seymour, sai o fio que leva a Azusa.",
+      "principal": {
+        "id": "sandford",
+        "nome": "Frank W. Sandford",
+        "como": "No verão de 1900 Parham fez uma viagem de observação aos centros de santidade e passou cerca de seis semanas em Shiloh, Maine. Em outubro abriu a Bethel Bible College no modelo de Sandford: escola sem mensalidade, estudo da Bíblia por temas, torre de oração em turnos e a expectativa de que o Espírito desse línguas estrangeiras para a evangelização do fim dos tempos. A visita é documentada; que tenha sido a influência decisiva é juízo dos historiadores.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "James R. Goff Jr., Fields White unto Harvest (1988); Sarah E. Parham, The Life of Charles F. Parham (1930); cronologia da Bethel Bible College em https://wrldrels.org/?p=3154"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Benjamin H. Irwin",
+          "como": "O “batismo do Espírito Santo e com fogo” de Irwin, uma terceira experiência depois da conversão e da santificação, deu a Parham o esquema sobre o qual ele encaixou as línguas como sinal; uma cronologia que cita Goff (1988, p. 54) aponta Irwin como a influência mais forte sobre sua doutrina do batismo.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Goff, Fields White unto Harvest (1988), p. 54, citado em https://wrldrels.org/?p=11161"
+        },
+        {
+          "id": "dowie",
+          "nome": "John Alexander Dowie",
+          "como": "Parham visitou a obra de Dowie em Chicago na viagem de 1900 e já seguia seu modelo de lares de cura (Bethel Healing Home, 1898); dele herdou a cura divina sem remédios e a ambição de uma grande obra de fé. Em 1906 tentou ganhar os seguidores de Zion City depois da queda de Dowie.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Goff (1988); Boston University, History of Missiology: https://bu.edu/missiology/?p=4933"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Muscatine, Iowa, em 4 de junho de 1873, e cresceu no sul do Kansas. Criança doente, perdeu a mãe aos 12 anos; converteu-se na adolescência e estudou no Southwest Kansas College, metodista. Uma febre reumática, da qual se considerou curado pela oração, selou seu chamado. Foi pastor suplente metodista em Eudora, mas rompeu com a denominação por volta de 1895 e passou a pregar santidade como independente. Casou-se com Sarah Thistlethwaite em 1896.",
+          "Depois de novas doenças na família, adotou a cura divina sem remédios e abriu em Topeka o Bethel Healing Home (1898) e o jornal The Apostolic Faith. Em 1900 visitou Dowie, a Aliança de Simpson e Sandford em Shiloh; em outubro abriu a Bethel Bible College. No fim de dezembro pediu aos alunos que descobrissem em Atos a evidência do batismo no Espírito; em 1º de janeiro de 1901 Agnes Ozman falou em línguas, e Parham e outros alunos dias depois.",
+          "A escola fechou no mesmo ano e vieram anos de descrédito, até o avivamento de Galena, Kansas (1903–1904), que lançou o Movimento da Fé Apostólica no Kansas, Missouri e Texas. Em Houston, no fim de 1905, abriu um curso bíblico onde o pregador negro William Seymour assistiu às aulas, segundo os relatos mais citados, do corredor, por causa da segregação.",
+          "Em outubro de 1906 visitou Azusa e condenou as manifestações e a mistura racial; a missão rejeitou sua liderança. Em julho de 1907 foi preso em San Antonio, Texas, sob acusação de sodomia, arquivada sem julgamento; o escândalo pôs fim à sua liderança nacional. Viveu depois em Baxter Springs, Kansas, como pregador itinerante, e morreu em 29 de janeiro de 1929."
+        ],
+        "encontro": "Parham já se considerava santificado e curado antes de 1901. O ponto decisivo foi a virada de 1900 para 1901 na Bethel de Topeka: depois de dias de estudo e oração, Agnes Ozman pediu imposição de mãos e falou em línguas em 1º de janeiro; segundo o relato de Parham, poucos dias depois, orando com os alunos, ele mesmo recebeu o batismo falando em outras línguas. Tomou isso como prova de que as línguas eram a evidência bíblica do batismo e um dom de idiomas para os missionários.",
+        "tracos": [
+          "Sintetizador de ideias alheias (cura de Dowie, escola e línguas de Sandford, terceira bênção de Irwin) num sistema simples",
+          "Independente e avesso a qualquer controle denominacional",
+          "Autoconfiança que o levou a reivindicar a liderança de todo o movimento",
+          "Preconceito racial explícito, que nunca abandonou"
+        ],
+        "padroes": [
+          "Abria escolas bíblicas curtas como centros de avivamento (Topeka, Houston)",
+          "Fazia campanhas de cura com testemunhos públicos e equipes de obreiros",
+          "Rompia com quem tentava limitá-lo, do metodismo a Azusa"
+        ],
+        "habilidades": [
+          "Formulação doutrinária clara (evidência inicial)",
+          "Pregação itinerante e mobilização de equipes de obreiros",
+          "Edição do jornal The Apostolic Faith"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Torre de oração",
+            "detalhe": "Na Bethel de Topeka os alunos se revezavam em turnos numa sala no alto da casa, para que houvesse oração dia e noite, à maneira de Shiloh."
+          },
+          {
+            "nome": "Estudo bíblico por temas",
+            "detalhe": "Estudava a Bíblia assunto por assunto até esgotá-lo; assim deu aos alunos, em dezembro de 1900, a tarefa de achar em Atos a evidência do batismo."
+          },
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Dias de oração em grupo à espera do batismo no Espírito, como na passagem de 1900 para 1901."
+          },
+          {
+            "nome": "Cura divina pela fé",
+            "detalhe": "Recusava remédios e médicos; ungia e impunha as mãos sobre os doentes em lares de cura."
+          },
+          {
+            "nome": "Vida de fé",
+            "detalhe": "A Bethel não cobrava mensalidade: professor e alunos dependiam de ofertas e oração."
+          }
+        ],
+        "sombras": "Defendeu ideias racistas e o anglo-israelismo, condenou a mistura de negros e brancos em Azusa e, em 1927, falou com simpatia da Ku Klux Klan. A prisão em San Antonio em 1907, por acusação de sodomia arquivada sem julgamento, arruinou sua reputação; ele negou a acusação e falou em perseguição. Sua expectativa de línguas como idiomas reais para missionários fracassou na prática. Em 1906 tentou assumir Zion City, em disputa com Wilbur Voliva.",
+        "legado": "Deu ao pentecostalismo sua doutrina central (línguas como evidência inicial do batismo). Formou William Seymour e Lucy Farrow; de Galena saiu Howard Goss, futuro líder das Assembleias de Deus; sua campanha em Zion City (1906) alcançou F. F. Bosworth e o círculo de John G. Lake. A Fé Apostólica de Baxter Springs continua sua linha."
+      },
+      "tags": ["busca-espirito", "cura-milagres", "fe-provisao", "intercessao", "pregacao-itinerante", "estudo"],
+      "fontes": [
+        { "titulo": "James R. Goff Jr., Fields White unto Harvest: Charles F. Parham and the Missionary Origins of Pentecostalism (1988)", "url": null },
+        { "titulo": "Sarah E. Parham, The Life of Charles F. Parham (1930)", "url": null },
+        { "titulo": "Boston University, History of Missiology: Parham, Charles Fox", "url": "https://bu.edu/missiology/?p=4933" },
+        { "titulo": "Christian History Institute: Parham's students at Bethel Bible School spoke in tongues", "url": "https://christianhistoryinstitute.org/dailystory/permalink/parhams-students-at-bethel-bible-school-spoke-in-tongues" }
+      ]
+    },
+    {
+      "id": "seymour",
+      "nome": "William J. Seymour",
+      "anos": "1870–1922",
+      "ano_ref": 1906,
+      "local": "Louisiana, Indiana, Ohio, Texas e Los Angeles, Estados Unidos",
+      "tradicao": "Santidade wesleyana; Missão da Fé Apostólica (pentecostal)",
+      "papel": "destaque",
+      "avivamento": "Avivamento da Rua Azusa (1906–1909)",
+      "resumo": "Filho de ex-escravizados da Louisiana, pregador de santidade cego de um olho, liderou a Missão da Fé Apostólica da Rua Azusa, em Los Angeles, de onde o pentecostalismo se espalhou pelo mundo. Seu ideal de uma igreja onde negros e brancos adorassem juntos marcou o avivamento.",
+      "principal": {
+        "id": "parham",
+        "nome": "Charles F. Parham",
+        "como": "Em Houston, no fim de 1905 e começo de 1906, Seymour frequentou por algumas semanas o curso bíblico de Parham e aceitou sua doutrina do batismo no Espírito com línguas como evidência, antes mesmo de ter a experiência; Parham deu sua bênção à ida dele para Los Angeles. A relação se rompeu em outubro de 1906, quando Parham condenou Azusa.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Cecil M. Robeck Jr., The Azusa Street Mission and Revival (2006); Christian History Institute: https://christianhistoryinstitute.org/magazine/article/pentecostalism-seymour"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Lucy Farrow",
+          "como": "Pastora da pequena missão de santidade de Houston que Seymour assumiu interinamente em 1905 enquanto ela servia à família Parham no Kansas; ao voltar falando em línguas, apresentou-o a Parham e à experiência. Em 1906 foi a Los Angeles ajudá-lo, e muitos buscadores receberam o batismo com sua imposição de mãos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Robeck (2006); https://www.encyclopedia.com/people/history/us-history-biographies/william-joseph-seymour"
+        },
+        {
+          "id": null,
+          "nome": "Santos da Luz da Tarde (Igreja de Deus de Anderson, de Daniel S. Warner)",
+          "como": "Em Cincinnati, por volta de 1900, Seymour uniu-se a esse movimento de santidade que pregava santificação completa, unidade de todos os crentes e igreja sem barreira racial; ali, segundo seus biógrafos, foi santificado e aceitou o chamado ao ministério. No mesmo período provavelmente estudou na God's Bible School de Martin Wells Knapp, que ensinava santidade, cura divina e pré-milenarismo.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Douglas J. Nelson, For Such a Time as This (tese, Universidade de Birmingham, 1981); https://en.wikipedia.org/wiki/William_J._Seymour"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Centerville, Louisiana, em 2 de maio de 1870, filho de Simon e Phillis Seymour, ex-escravizados; cresceu pobre, num Sul de segregação e violência racial, batizado como católico na infância e frequentando depois igrejas batistas. Por volta de 1895 mudou-se para Indianápolis, trabalhou como garçom e entrou numa igreja metodista episcopal negra.",
+          "Em Cincinnati, por volta de 1900, uniu-se aos Santos da Luz da Tarde e provavelmente estudou na escola de Martin Wells Knapp. Ali contraiu varíola e perdeu a visão do olho esquerdo, o que entendeu como consequência de ter resistido ao chamado para pregar; aceitou-o e tornou-se evangelista de santidade. Em Houston assumiu interinamente a missão de Lucy Farrow e, no fim de 1905, ouviu Parham.",
+          "Convidado por Neely Terry, chegou a Los Angeles em fevereiro de 1906 para pastorear a missão de Julia Hutchins, que o trancou do lado de fora depois de sua pregação sobre as línguas. As reuniões passaram à casa de Richard e Ruth Asberry, na Bonnie Brae Street, onde em 9 de abril os primeiros falaram em línguas; dias depois a missão se instalou num antigo templo metodista na Rua Azusa, 312. Por três anos houve reuniões quase diárias de negros, brancos, latinos e imigrantes, e o jornal The Apostolic Faith levou a notícia ao mundo.",
+          "A partir de 1908 a obra encolheu: depois do casamento de Seymour com Jennie Evans Moore, Clara Lum e Florence Crawford levaram para Portland as listas de assinantes do jornal; em 1911 William Durham tentou tomar a missão. Seymour publicou em 1915 uma constituição para a missão e morreu em Los Angeles em 28 de setembro de 1922, com a congregação reduzida."
+        ],
+        "encontro": "Seymour pregou o batismo com línguas antes de recebê-lo. Depois de semanas de oração e jejum com o grupo da Bonnie Brae, viu os primeiros falarem em línguas em 9 de abril de 1906 e recebeu ele mesmo a experiência em 12 de abril, orando até tarde da noite. Para ele o batismo era sobretudo poder de amor e de unidade; com os anos passou a insistir que línguas sem amor não provavam o batismo.",
+        "tracos": [
+          "Humildade e mansidão, lembradas por quase todas as testemunhas",
+          "Visão de igreja interracial, rara nos Estados Unidos de Jim Crow",
+          "Perseverança diante de sucessivas rejeições (Hutchins, Parham, Durham)",
+          "Discernimento pastoral, que corrigia excessos sem apagar o fervor"
+        ],
+        "padroes": [
+          "Deixava as reuniões correrem sem programa e intervinha pouco",
+          "Orava longamente durante os cultos, segundo testemunhas com a cabeça dentro da caixa de madeira que servia de púlpito",
+          "Enviava obreiros e missionários a partir da missão"
+        ],
+        "habilidades": [
+          "Liderança pastoral discreta de uma congregação multiétnica",
+          "Pregação simples e bíblica sobre santificação e batismo no Espírito",
+          "Formação de uma rede missionária por meio do jornal The Apostolic Faith"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração prolongada",
+            "detalhe": "Antes de Azusa passava longos períodos em oração; relatos populares de “cinco horas diárias” não têm fonte primária conhecida."
+          },
+          {
+            "nome": "Jejum coletivo",
+            "detalhe": "O grupo da Bonnie Brae jejuou e orou nas semanas que precederam abril de 1906."
+          },
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Em Azusa havia uma sala no andar de cima reservada a quem buscava o batismo, com oração contínua."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Sermões e estudos bíblicos publicados no The Apostolic Faith, centrados em santificação, batismo e cura."
+          }
+        ],
+        "sombras": "Sua autoridade foi frágil: não conseguiu manter unidos os líderes brancos e perdeu o jornal e a maior parte da congregação. A constituição de 1915 reservou os cargos de bispo e vice-bispo a “pessoas de cor”, reação às rupturas raciais que sofrera. Críticos da época viram excesso e desordem nas reuniões. A ideia, herdada de Parham, de línguas como idiomas para a missão frustrou os primeiros missionários enviados.",
+        "legado": "Azusa foi o principal ponto de difusão do pentecostalismo: ali receberam o batismo Charles H. Mason, William Durham, G. B. Cashwell e Florence Crawford, entre muitos missionários, e Frank Bartleman registrou a história. A COGIC, as Assembleias de Deus e a Igreja de Deus (Cleveland) têm raízes na missão."
+      },
+      "tags": ["busca-espirito", "oracao-prolongada", "jejum", "santidade", "comunidade", "sofrimento", "missoes"],
+      "fontes": [
+        { "titulo": "Cecil M. Robeck Jr., The Azusa Street Mission and Revival (2006)", "url": null },
+        { "titulo": "Christian History Institute: Pentecostalism, William Seymour", "url": "https://christianhistoryinstitute.org/magazine/article/pentecostalism-seymour" },
+        { "titulo": "Assemblies of God News: William J. Seymour and the Azusa Street Revival", "url": "https://news.ag.org/features/william-j-seymour-and-the-azusa-street-revival" },
+        { "titulo": "Frank Bartleman, How Pentecost Came to Los Angeles (1925)", "url": null }
+      ]
+    },
+    {
+      "id": "bartleman",
+      "nome": "Frank Bartleman",
+      "anos": "1871–1936",
+      "ano_ref": 1906,
+      "local": "Pensilvânia; Los Angeles, Califórnia; viagens pelo mundo",
+      "tradicao": "Santidade itinerante; pentecostal independente",
+      "papel": "destaque",
+      "avivamento": "Avivamento da Rua Azusa (1906–1909)",
+      "resumo": "Evangelista de santidade e jornalista que intercedeu por um avivamento em Los Angeles depois de se corresponder com Evan Roberts, participou de Azusa desde o início e deixou o principal relato de testemunha ocular, How Pentecost Came to Los Angeles (1925).",
+      "principal": {
+        "id": "evan-roberts",
+        "nome": "Evan Roberts (Avivamento Galês de 1904–1905)",
+        "como": "Movido pelas notícias do Avivamento Galês, Bartleman escreveu a Evan Roberts pedindo oração pela Califórnia e recebeu respostas em 1905, que reproduziu no livro; uma delas dizia que os galeses oravam pela obra de Los Angeles. Gales tornou-se o seu modelo: oração, quebrantamento e liberdade do Espírito nas reuniões.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Bartleman, How Pentecost Came to Los Angeles (1925); Revival Library: https://revival-library.org/histories/1905-6-welsh-revival-and-azusa/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Joseph Smale",
+          "como": "Pastor da First Baptist Church de Los Angeles, voltou do País de Gales em 1905 e fez semanas de reuniões diárias de oração; quando a igreja as encerrou, fundou a New Testament Church, onde Bartleman orou por avivamento antes de Azusa.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Bartleman (1925); Apostolic Archives: https://apostolicarchives.com/articles/article/8795590/180428.htm"
+        },
+        {
+          "id": "seymour",
+          "nome": "William J. Seymour",
+          "como": "Bartleman frequentou Azusa desde as primeiras semanas de 1906, recebeu ali a experiência pentecostal e descreveu Seymour como líder humilde que deixava o Espírito conduzir as reuniões.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Bartleman, How Pentecost Came to Los Angeles (1925)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 14 de dezembro de 1871, numa fazenda de Bucks County, Pensilvânia, e teve saúde frágil a vida toda. Converteu-se em 1893 na Grace Baptist Temple de Russell Conwell, em Filadélfia, e passou por várias obras de santidade, entre elas o Instituto Bíblico Moody, o Exército de Salvação e os metodistas wesleyanos, como evangelista de rua que vivia pela fé.",
+          "Casou-se com Anna Ladd em 1900 e chegou a Los Angeles em dezembro de 1904. A morte de uma filha pequena, em 1905, e as notícias de Gales o lançaram numa vida de intercessão: escreveu a Evan Roberts, orou com Joseph Smale e com pequenos grupos e espalhou folhetos e artigos pela cidade anunciando o avivamento.",
+          "Esteve em Azusa desde o começo e escreveu para jornais de santidade, como Way of Faith e God's Revivalist, os relatos que tornaram o avivamento conhecido. Em 1906 abriu por algum tempo uma missão na esquina da Oitava com Maple. Depois viajou pelos Estados Unidos e, em 1910–1911, deu a volta ao mundo pregando.",
+          "Crítico de toda organização denominacional, opôs-se à formação das Assembleias de Deus (1914) e simpatizou com a corrente unicista do batismo em nome de Jesus. Em 1925 publicou How Pentecost Came to Los Angeles. Morreu em Los Angeles em 23 de agosto de 1936."
+        ],
+        "encontro": "Bartleman já era cristão de santidade; o processo decisivo foi a intercessão de 1905–1906, em que, segundo o livro, sentia cargas de oração quase insuportáveis pelo avivamento de Los Angeles. Recebeu o falar em línguas em 1906, no ambiente de Azusa, e interpretou Azusa como continuação direta do Avivamento Galês.",
+        "tracos": [
+          "Intercessor de temperamento intenso, sensível a “cargas” de oração",
+          "Independente e desconfiado de toda organização religiosa",
+          "Pobre por escolha, vivendo de ofertas",
+          "Cronista atento do que via"
+        ],
+        "padroes": [
+          "Registrava em diário o que via e depois publicava em artigos",
+          "Distribuía folhetos em massa para despertar a cidade",
+          "Afastava-se dos grupos assim que se organizavam formalmente"
+        ],
+        "habilidades": [
+          "Jornalismo religioso e escrita de testemunho",
+          "Pregação itinerante internacional"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Intercessão",
+            "detalhe": "Oração diária e noturna por avivamento em 1905–1906, sozinho e em pequenos grupos de casas e igrejas."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Jejuava com frequência no período de preparação, a ponto de debilitar a saúde já frágil."
+          },
+          {
+            "nome": "Diário",
+            "detalhe": "Manteve um diário que serviu de base ao livro de 1925."
+          },
+          {
+            "nome": "Vida de fé",
+            "detalhe": "Viveu sem salário, com a família, dependendo de ofertas."
+          }
+        ],
+        "sombras": "O temperamento polêmico e a oposição a qualquer organização o isolaram dos líderes pentecostais. Seu livro, indispensável, é testemunho pessoal escrito quase vinte anos depois, que realça o próprio papel de intercessor e lamenta a institucionalização da própria Azusa. A família passou longos períodos de privação.",
+        "legado": "How Pentecost Came to Los Angeles é a principal fonte narrativa de Azusa e fixou na memória pentecostal a ligação entre o Avivamento Galês e o pentecostalismo. Seus escritos sobre oração e avivamento continuam sendo reeditados."
+      },
+      "tags": ["intercessao", "jejum", "diario", "fe-provisao", "pregacao-itinerante", "busca-espirito"],
+      "fontes": [
+        { "titulo": "Frank Bartleman, How Pentecost Came to Los Angeles (1925), em CCEL", "url": "https://ccel.org/ccel/bartleman" },
+        { "titulo": "Revival Library: Welsh Revival and Azusa Beginnings", "url": "https://revival-library.org/histories/1905-6-welsh-revival-and-azusa/" },
+        { "titulo": "Apostolic Archives: Pastor Joseph Smale", "url": "https://apostolicarchives.com/articles/article/8795590/180428.htm" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "topeka-1901",
+      "nome": "Derramamento de Topeka (Bethel Bible College)",
+      "ano_inicio": 1901,
+      "ano_fim": 1901,
+      "local": "Topeka, Kansas, Estados Unidos",
+      "descricao": "Na escola bíblica de Charles Parham, depois de dias de estudo de Atos e oração, Agnes Ozman falou em línguas em 1º de janeiro de 1901, seguida por Parham e vários alunos. Daí saiu a doutrina das línguas como evidência inicial do batismo no Espírito. A repercussão imediata foi pequena, mas o avivamento de Galena (1903–1904) e o curso de Houston (1905) espalharam o Movimento da Fé Apostólica pelo Meio-Oeste e pelo Texas.",
+      "pessoas": ["parham"],
+      "fonte": "Goff, Fields White unto Harvest (1988); https://christianhistoryinstitute.org/dailystory/permalink/parhams-students-at-bethel-bible-school-spoke-in-tongues"
+    },
+    {
+      "id": "azusa-1906",
+      "nome": "Avivamento da Rua Azusa",
+      "ano_inicio": 1906,
+      "ano_fim": 1909,
+      "local": "Los Angeles, Califórnia, Estados Unidos",
+      "descricao": "Começou em abril de 1906 na casa da Bonnie Brae Street e passou à Missão da Fé Apostólica, na Rua Azusa, 312, sob William Seymour. Por três anos houve reuniões diárias de negros, brancos, latinos e imigrantes, com línguas, curas e espontaneidade. O jornal The Apostolic Faith e os visitantes levaram o movimento à América do Norte, à Europa, à Ásia, à África e à América Latina.",
+      "pessoas": ["seymour", "bartleman", "mason", "durham"],
+      "fonte": "Robeck, The Azusa Street Mission and Revival (2006); Bartleman, How Pentecost Came to Los Angeles (1925)"
+    },
+    {
+      "id": "oslo-1906",
+      "nome": "Avivamento pentecostal de Kristiania (Oslo)",
+      "ano_inicio": 1906,
+      "ano_fim": 1907,
+      "local": "Kristiania (Oslo), Noruega",
+      "descricao": "De volta de Nova York com o batismo no Espírito, o metodista Thomas Ball Barratt começou em dezembro de 1906 reuniões que lotaram salões no centro de Kristiania, com línguas e oração até tarde da noite. Visitantes da Escandinávia, da Alemanha e da Grã-Bretanha, entre eles Alexander Boddy e Lewi Pethrus, vieram ver; Kristiania foi a porta de entrada do pentecostalismo na Europa.",
+      "pessoas": ["barratt", "boddy", "pethrus"],
+      "fonte": "David Bundy, Visions of Apostolic Mission: Scandinavian Pentecostal Mission to 1935 (2009); Allan Anderson, An Introduction to Pentecostalism (2004)"
+    },
+    {
+      "id": "sunderland-1907",
+      "nome": "Avivamento de Sunderland e Convenções de Pentecostes",
+      "ano_inicio": 1907,
+      "ano_fim": 1914,
+      "local": "Sunderland, Inglaterra (paróquia anglicana de All Saints, Monkwearmouth)",
+      "descricao": "Barratt pregou na paróquia de Alexander Boddy em setembro e outubro de 1907; houve línguas e reuniões de oração até a madrugada, e o vigário passou a promover as convenções anuais de Pentecostes (1908–1914) e a revista Confidence. Ali Smith Wigglesworth recebeu o batismo, e as convenções formaram a primeira geração de líderes pentecostais britânicos.",
+      "pessoas": ["boddy", "barratt", "wigglesworth"],
+      "fonte": "Gavin Wakefield, Alexander Boddy: Pentecostal Anglican Pioneer (2007); revista Confidence (1908–1926)"
+    },
+    {
+      "id": "north-avenue-1907",
+      "nome": "Missão da North Avenue",
+      "ano_inicio": 1907,
+      "ano_fim": 1911,
+      "local": "Chicago, Illinois, Estados Unidos",
+      "descricao": "Depois de receber o batismo em Azusa (março de 1907), William Durham fez de sua missão em Chicago o principal centro pentecostal do Meio-Oeste, com reuniões diárias e visitantes de várias nacionalidades. Por ali passaram Luigi Francescon, fundador da Congregação Cristã, e o casal Robert e Aimee Semple; dali saiu, em 1910, a teologia da “obra consumada”, adotada depois pelas Assembleias de Deus.",
+      "pessoas": ["durham", "robert-semple", "aimee", "francescon"],
+      "fonte": "Edith Blumhofer, verbete Durham no New International Dictionary of Pentecostal and Charismatic Movements (2002); Blumhofer, Aimee Semple McPherson: Everybody's Sister (1993)"
+    },
+    {
+      "id": "africa-sul-1908",
+      "nome": "Avivamento da Missão da Fé Apostólica na África do Sul",
+      "ano_inicio": 1908,
+      "ano_fim": 1913,
+      "local": "Johannesburgo e Witwatersrand, África do Sul",
+      "descricao": "John G. Lake e Thomas Hezmalhalch chegaram em 1908 e começaram reuniões em Johannesburgo, em igrejas ligadas ao movimento sionista de Dowie, entre negros e brancos, com relatos de curas e conversões. Daí nasceu a Apostolic Faith Mission of South Africa e, entre os africanos, a corrente das igrejas sionistas. As reuniões mistas logo foram separadas por raça.",
+      "pessoas": ["lake"],
+      "fonte": "Allan Anderson, Spreading Fires (2007); verbete Lake no New International Dictionary of Pentecostal and Charismatic Movements (2002)"
+    },
+    {
+      "id": "dallas-1912",
+      "nome": "Campanha de Dallas (Woodworth-Etter e Bosworth)",
+      "ano_inicio": 1912,
+      "ano_fim": 1912,
+      "local": "Dallas, Texas, Estados Unidos",
+      "descricao": "Maria Woodworth-Etter pregou por meses na igreja pastoreada por F. F. Bosworth em Dallas, com relatos de curas e de pessoas caídas em transe. A campanha atraiu pentecostais de todo o país e projetou Bosworth, que nos anos 1920 seria um dos maiores evangelistas de cura dos Estados Unidos.",
+      "pessoas": ["woodworth-etter", "bosworth"],
+      "fonte": "Wayne Warner, The Woman Evangelist (1986); Roscoe Barnes III, F. F. Bosworth: The Man Behind Christ the Healer (2009)"
+    },
+    {
+      "id": "spokane-1915",
+      "nome": "Salas de cura de Spokane",
+      "ano_inicio": 1915,
+      "ano_fim": 1920,
+      "local": "Spokane, Washington, Estados Unidos",
+      "descricao": "De volta da África, John G. Lake abriu em Spokane salas de cura onde equipes treinadas oravam pelos doentes todos os dias. Lake afirmou números enormes de curas, que nunca foram verificados de forma independente. O modelo foi retomado no fim do século XX por ministérios de oração por cura.",
+      "pessoas": ["lake"],
+      "fonte": "Verbete Lake no New International Dictionary of Pentecostal and Charismatic Movements (2002); Gordon Lindsay (org.), John G. Lake: Apostle to Africa (1972)"
+    },
+    {
+      "id": "angelus-temple-1923",
+      "nome": "Campanhas de Aimee Semple McPherson e Angelus Temple",
+      "ano_inicio": 1919,
+      "ano_fim": 1926,
+      "local": "Estados Unidos (campanhas itinerantes) e Los Angeles, Califórnia",
+      "descricao": "A partir de 1919 Aimee Semple McPherson fez campanhas de cura em teatros e tendas de costa a costa; numa delas, em San Jose (1921), o pastor Charles S. Price recebeu o batismo no Espírito. Em 1º de janeiro de 1923 inaugurou o Angelus Temple, com milhares de lugares, escola bíblica, rádio própria e assistência social, base da Igreja do Evangelho Quadrangular.",
+      "pessoas": ["aimee", "price"],
+      "fonte": "Edith Blumhofer, Aimee Semple McPherson: Everybody's Sister (1993); Matthew Avery Sutton, Aimee Semple McPherson and the Resurrection of Christian America (2007)"
+    },
+    {
+      "id": "campanhas-elim-1925",
+      "nome": "Campanhas de George Jeffreys e da Elim na Grã-Bretanha",
+      "ano_inicio": 1925,
+      "ano_fim": 1935,
+      "local": "Grã-Bretanha e Irlanda (Londres, Birmingham e outras cidades)",
+      "descricao": "Nas décadas de 1920 e 1930 George Jeffreys e a Elim Evangelistic Band fizeram campanhas que fundaram dezenas de igrejas em cidades britânicas, com relatos de curas e batismos em massa, e encheram o Royal Albert Hall de Londres em reuniões de Páscoa. Foi o maior movimento evangelístico pentecostal britânico do período.",
+      "pessoas": ["george-jeffreys"],
+      "fonte": "Desmond Cartwright, The Great Evangelists: The Lives of George and Stephen Jeffreys (1986); verbete Jeffreys no New International Dictionary of Pentecostal and Charismatic Movements (2002)"
+    }
+  ],
+  "ajustes": "Parte 1 de 5 do g7 (Sandford, Parham, Seymour, Bartleman e todos os avivamentos do grupo). Acesso direto a páginas bloqueado pela rede (revival-library.org, encyclopediaofarkansas.net, ksreligion.omeka.net); trabalhei com resumos de buscas e com as obras clássicas (Goff, Robeck, Bartleman), rebaixando a confiança do que não pude reconferir e sem nenhuma “frase”. MUDANÇAS: (1) parham: principal trocado de dowie (V) para Frank Sandford, ACRESCENTADO como ponte (id sandford, ano_ref 1896). Motivo: a visita de seis semanas a Shiloh em 1900 é a fonte direta do modelo de Topeka (escola sem mensalidade, torre de oração, línguas como idiomas para a missão); Irwin (terceira bênção, Goff p. 54) e Dowie (cura divina, visita de 1900) ficaram em outras. O principal de sandford é simpson (tradição, inferida), por isso só uma outra referência para ele, um movimento (Higher Life), por falta de nomes verificáveis. (2) seymour: parham confirmado (documentada); outras: Lucy Farrow (documentada) e os Santos da Luz da Tarde, com Martin Wells Knapp mencionado dentro do mesmo item (provável). (3) bartleman: evan-roberts confirmado, mas como ligação de leitura (cartas de 1905), documentada; outras Joseph Smale e seymour. Avivamentos: incluí os dez do período nesta parte; north-avenue-1907 cita robert-semple, segunda pessoa acrescentada, que virá na parte 4. A presença de George Jeffreys nas convenções de Sunderland não foi conferida, por isso ele não aparece em sunderland-1907."
+}

@@ -1,0 +1,404 @@
+{
+  "grupo": "g4",
+  "pessoas": [
+    {
+      "id": "whitefield",
+      "nome": "George Whitefield",
+      "anos": "1714–1770",
+      "ano_ref": 1740,
+      "local": "Inglaterra (Gloucester, Oxford, Bristol, Londres); colônias americanas; Escócia; País de Gales",
+      "tradicao": "Metodismo calvinista (clérigo anglicano)",
+      "papel": "destaque",
+      "avivamento": "Avivamento Evangélico Britânico e Primeiro Grande Despertamento (1739–1770)",
+      "resumo": "O grande pregador ao ar livre do século XVIII: abriu a pregação de campo em Bristol (1739), foi a faísca do Grande Despertamento nas colônias americanas e uniu, num mesmo movimento, Wesley, os galeses, Edwards e os Tennent.",
+      "principal": {
+        "id": "charles-wesley",
+        "nome": "Charles Wesley",
+        "como": "Em Oxford, por volta de 1733, Charles Wesley o atraiu ao grupo do “Clube Santo” e lhe emprestou livros, entre eles A Vida de Deus na Alma do Homem, de Henry Scougal, que o convenceu da necessidade do novo nascimento. Whitefield deu testemunho público disso ainda em 1769.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Whitefield, A Short Account of God’s Dealings with the Reverend Mr. George Whitefield (1740); sermão de 1769 citado em The Gospel Coalition: https://www.thegospelcoalition.org/article/george-whitefields-gospel-wakefulness-2/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Henry Scougal",
+          "como": "O livro A Vida de Deus na Alma do Homem (1677), que define a verdadeira religião como “a união da alma com Deus”, mostrou-lhe que a piedade exterior não bastava e que ele precisava nascer de novo; Whitefield o recomendou a vida inteira.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Whitefield, A Short Account (1740); sermão de 1769."
+        },
+        {
+          "id": "francke",
+          "nome": "August Hermann Francke",
+          "como": "Entre os livros que recebeu de Charles Wesley em Oxford estava o tratado de Francke contra o temor dos homens; e o orfanato de Halle foi o modelo declarado do orfanato Bethesda, que ele fundou em Savannah em 1740 e sustentou por ofertas pelo resto da vida.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Whitefield, A Short Account (1740); The Gospel Coalition, “George Whitefield founds an orphanage”: https://www.thegospelcoalition.org/article/history-today-george-whitefield-founds-an-orphanage/; New Georgia Encyclopedia, “Bethesda”: https://www.georgiaencyclopedia.org/articles/arts-culture/bethesda/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 16 de dezembro de 1714 (27 de dezembro pelo calendário gregoriano) na estalagem Bell, em Gloucester; o pai morreu quando ele tinha dois anos. Gostava de teatro na escola e trabalhou servindo na estalagem da mãe. Em 1732 entrou no Pembroke College, Oxford, como servitor, estudante pobre que pagava os estudos servindo os colegas. Ali Charles Wesley o levou ao Clube Santo; depois de meses de ascetismo extremo e doença, experimentou o novo nascimento na primavera de 1735.",
+          "Ordenado diácono em 1736, pregou em Gloucester, Bristol e Londres com efeito imediato sobre multidões. Em fevereiro de 1739, com muitos púlpitos fechados a ele, pregou ao ar livre aos mineiros de Kingswood, perto de Bristol, e convidou John Wesley a continuar a obra. Fez sete viagens às colônias americanas; a de 1739–1740, por Filadélfia, Nova York, o Sul e a Nova Inglaterra, incluindo Northampton, onde se hospedou com Jonathan Edwards (outubro de 1740), foi a faísca do Grande Despertamento. Em 1740 fundou em Savannah o orfanato Bethesda.",
+          "Calvinista, separou-se de Wesley por causa da predestinação (1741), mas manteve a amizade. Pregou na Escócia (Cambuslang, 1742), em Gales, onde moderou as associações metodistas, e na Irlanda, e tornou-se capelão da Condessa de Huntingdon (1748). Casou-se em 1741 com a viúva Elizabeth James; o único filho morreu bebê. Desgastado pela asma e pelo excesso de trabalho, morreu em Newburyport, Massachusetts, em 30 de setembro de 1770, um dia depois de pregar ao ar livre, e foi sepultado sob o púlpito da igreja presbiteriana local."
+        ],
+        "encontro": "Oxford, primavera de 1735. A leitura de Scougal o convenceu de que precisava nascer de novo; ele tentou alcançar isso por jejuns, mortificações e orações ao relento, até adoecer gravemente na Quaresma. Segundo seu relato autobiográfico, depois de cerca de sete semanas de enfermidade, ao lançar-se na cama clamando “Tenho sede”, sentiu o fardo removido e pôde apoiar-se no Filho de Deus por uma fé viva, com alegria transbordante. A experiência do poder do Espírito voltou em momentos coletivos, como a vigília da sociedade de Fetter Lane em 1º de janeiro de 1739, da qual participou com os Wesley.",
+        "tracos": [
+          "Voz e dramaticidade extraordinárias (Benjamin Franklin calculou que ele podia ser ouvido por mais de 30 mil pessoas ao ar livre)",
+          "Zelo incansável, quase sem descanso",
+          "Espírito católico: cooperava com qualquer denominação evangélica",
+          "Impulsividade nos juízos, da qual depois se retratou em parte"
+        ],
+        "padroes": [
+          "Pregava várias vezes por dia, muitas vezes ao ar livre, em campos, praças e mercados",
+          "Publicava diários e cartas que anunciavam as viagens e espalhavam notícias do avivamento",
+          "Pedia ofertas para o orfanato Bethesda por onde passava",
+          "Atravessava o Atlântico repetidamente (sete viagens às colônias)"
+        ],
+        "habilidades": [
+          "Oratória extemporânea e dramática",
+          "Uso pioneiro da imprensa e da publicidade (diários, jornais, cartas)",
+          "Mobilização de recursos para obras de caridade",
+          "Trabalho interdenominacional"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Leitura bíblica de joelhos",
+            "detalhe": "Depois da conversão, segundo seu relato autobiográfico, passou a ler as Escrituras de joelhos, deixando de lado outros livros e orando sobre cada linha e palavra."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "No grupo de Oxford jejuava às quartas e sextas; na Quaresma de 1735 chegou a jejuns tão rigorosos que comprometeram sua saúde, excesso que depois reconheceu."
+          },
+          {
+            "nome": "Levantar cedo",
+            "detalhe": "Segundo seus biógrafos, levantava-se em regra às 4 da manhã para orar e ler, e organizava o dia em torno de pregações a horas fixas."
+          },
+          {
+            "nome": "Diário",
+            "detalhe": "Manteve diários de viagem e de alma, publicados em sete partes entre 1738 e 1741, que também serviram para divulgar o avivamento."
+          }
+        ],
+        "frase": {
+          "texto": "Deus me mostrou que eu precisava nascer de novo, ou seria condenado.",
+          "fonte": "Sermão de George Whitefield de 1769, sobre o livro de Scougal que Charles Wesley lhe emprestou (tradução)"
+        },
+        "sombras": "Defendeu a legalização da escravidão na Geórgia (aprovada em 1751) e manteve escravizados na fazenda que sustentava Bethesda, deixando-os em testamento à Condessa de Huntingdon, embora em 1740 tivesse censurado publicamente a crueldade dos senhores e evangelizado escravizados. Seus juízos precipitados contra clérigos “não convertidos” e contra o arcebispo Tillotson provocaram divisões, e ele mesmo depois reconheceu excessos. Bethesda viveu endividada. Às vezes tomou impressões interiores por profecia, como quando anunciou que o filho recém-nascido seria pregador; o menino morreu com poucos meses.",
+        "legado": "Aproximou e influenciou John Wesley, Howell Harris, Daniel Rowland, Jonathan Edwards e Gilbert Tennent; foi o primeiro grande pregador de massas do mundo de língua inglesa e o modelo dos evangelistas itinerantes posteriores (Spurgeon o tinha como modelo). Seus seguidores formaram a Conexão da Condessa de Huntingdon e alimentaram o metodismo calvinista galês."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "escritura",
+        "jejum",
+        "diario",
+        "madrugada",
+        "servico-pobres",
+        "comunidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “George Whitefield”",
+          "url": "https://www.britannica.com/biography/George-Whitefield"
+        },
+        {
+          "titulo": "George Whitefield, A Short Account of God’s Dealings (1740) e Journals (1738–1741)"
+        },
+        {
+          "titulo": "Arnold Dallimore, George Whitefield (2 v., 1970–1980); Thomas S. Kidd, George Whitefield: America’s Spiritual Founding Father (2014)"
+        },
+        {
+          "titulo": "The Gospel Coalition, “George Whitefield’s gospel wakefulness”",
+          "url": "https://www.thegospelcoalition.org/article/george-whitefields-gospel-wakefulness-2/"
+        }
+      ]
+    },
+    {
+      "id": "griffith-jones",
+      "nome": "Griffith Jones de Llanddowror",
+      "anos": "1683/1684–1761",
+      "ano_ref": 1731,
+      "local": "Carmarthenshire, País de Gales (Llanddowror)",
+      "tradicao": "Igreja da Inglaterra (evangélico, ligado à SPCK)",
+      "papel": "destaque",
+      "avivamento": "Precursor do Avivamento Metodista Galês; escolas circulantes (1731–1761)",
+      "resumo": "Pároco de Llanddowror, pregador popular e criador das escolas circulantes que ensinaram multidões de galeses a ler a Bíblia. Chamado de “estrela da manhã” do avivamento galês, foi o instrumento da conversão de Daniel Rowland e conselheiro do jovem Howell Harris.",
+      "principal": {
+        "id": "francke",
+        "nome": "August Hermann Francke (por meio da SPCK)",
+        "como": "Ligação de tradição: Jones trabalhou dentro da Sociedade para a Promoção do Conhecimento Cristão (SPCK), cujo movimento de escolas de caridade e cujo apoio à missão dinamarquesa-halense de Tranquebar seguiam o exemplo de Halle; em 1713 ele chegou a ser candidato a mestre-escola e missionário em Tranquebar, mas recusou. Não encontrei declaração dele sobre Francke, por isso a ligação é apenas inferida.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Dictionary of Welsh Biography, “Jones, Griffith”: https://biography.wales/article/s-JONE-GRI-1683; https://en.wikipedia.org/wiki/Griffith_Jones_(priest)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Sir John Philipps de Picton Castle",
+          "como": "Membro destacado da SPCK, apresentou-o à paróquia de Llanddowror (1716) e foi seu protetor e parceiro nas iniciativas educativas; Jones casou-se com a irmã dele, Margaret.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Dictionary of Welsh Biography: https://biography.wales/article/s-JONE-GRI-1683"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1683 ou 1684 em Pen-yr-hen-llys, na paróquia de Cilrhedyn, Carmarthenshire, e foi pastor de ovelhas na juventude. Estudou na escola de gramática de Carmarthen e foi ordenado diácono em 1708 e presbítero em 1709. Pregador incomum para a Igreja galesa da época, atraía gente que vinha de longe, e foi denunciado ao bispo por pregar fora da própria paróquia. Em 1713 foi candidato a mestre-escola e missionário em Tranquebar, na Índia, mas desistiu e ficou em Gales.",
+          "Em 1716 tornou-se reitor de Llanddowror, onde viveu até o fim. Convencido de que o povo não seria salvo sem ler as Escrituras, criou em 1731 as escolas circulantes: um mestre treinado por ele ficava cerca de três meses num lugar, de preferência no inverno, ensinando crianças e adultos a ler a Bíblia e o catecismo em galês, também à noite, e depois seguia adiante. Os relatórios anuais, publicados como Welch Piety a partir de 1737, mostram a rede se espalhando pelo país; segundo uma estimativa, mais de 200 mil pessoas aprenderam a ler nelas até 1761.",
+          "Sua pregação levou à conversão de Daniel Rowland, por volta de 1735, e Howell Harris o procurou como conselheiro. Mas Jones manteve distância dos metodistas, temendo que o rótulo comprometesse as escolas, e criticou a ousadia de Harris. Morreu em 8 de abril de 1761, em Laugharne, na casa de sua benfeitora Bridget Bevan, que manteve as escolas até 1779."
+        ],
+        "encontro": "Não encontrei relato datado de conversão. Os biógrafos descrevem uma piedade séria desde a juventude e uma vocação vivida como responsabilidade pela salvação das almas de um povo que não sabia ler. O encontro com Deus que as fontes registram aparece sobretudo na pregação: sermões longos de apelo à consciência que produziam choro e conversões, como a de Daniel Rowland em Llanddewibrefi.",
+        "tracos": [
+          "Senso de urgência pela salvação dos pobres e iletrados",
+          "Prudência institucional: evitou ser confundido com os metodistas",
+          "Persistência administrativa ao longo de trinta anos"
+        ],
+        "padroes": [
+          "Pregava em igrejas lotadas, inclusive fora da paróquia, atraindo ouvintes de longe",
+          "Treinava pessoalmente em Llanddowror os mestres das escolas",
+          "Escrevia relatórios e cartas a benfeitores para sustentar as escolas"
+        ],
+        "habilidades": [
+          "Pregação popular em galês",
+          "Método de alfabetização rápida de adultos",
+          "Captação de recursos e organização de rede"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escritura",
+            "detalhe": "Fez da leitura direta da Bíblia galesa o centro de seu programa: aprender a ler era o caminho para conhecer a Palavra e ser salvo."
+          },
+          {
+            "nome": "Catequese",
+            "detalhe": "Escreveu e usou catecismos em galês; nas escolas, a leitura vinha acompanhada de oração e do exame dos alunos sobre o catecismo."
+          },
+          {
+            "nome": "Direção espiritual por cartas",
+            "detalhe": "Suas cartas a Bridget Bevan, publicadas no século XIX, mostram direção espiritual constante e reflexão sobre a vida interior."
+          }
+        ],
+        "sombras": "Prudente ao extremo, afastou-se dos metodistas que ajudara a despertar e criticou Harris, o que deixou ressentimentos. Foi denunciado ao bispo por pregar em paróquias alheias e, mais tarde, adversários acusaram as escolas de fomentar o metodismo. Os números de alunos vêm de seus próprios relatórios e podem ser otimistas.",
+        "legado": "Daniel Rowland, Howell Harris (como conselheiro) e Bridget Bevan, que continuou as escolas. As escolas criaram o público leitor que sustentou o metodismo galês e prepararam as escolas dominicais de Thomas Charles."
+      },
+      "tags": [
+        "escritura",
+        "servico-pobres",
+        "mentoria",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Dictionary of Welsh Biography, “Jones, Griffith (1683–1761)”",
+          "url": "https://biography.wales/article/s-JONE-GRI-1683"
+        },
+        {
+          "titulo": "E. Wyn James, “Griffith Jones (1684–1761) of Llanddowror”, The Carmarthenshire Antiquary 56 (2020)",
+          "url": "https://orca.cardiff.ac.uk/137515/"
+        },
+        {
+          "titulo": "Griffith Jones (priest) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Griffith_Jones_(priest)"
+        }
+      ]
+    },
+    {
+      "id": "howell-harris",
+      "nome": "Howell Harris",
+      "anos": "1714–1773",
+      "ano_ref": 1737,
+      "local": "Breconshire (Talgarth, Trefeca), País de Gales; Londres",
+      "tradicao": "Metodismo calvinista galês (leigo anglicano)",
+      "papel": "destaque",
+      "avivamento": "Avivamento Metodista Galês (1735–1773)",
+      "resumo": "Leigo galês, convertido em 1735, que passou a exortar de casa em casa sem ordenação e organizou as sociedades metodistas de Gales. Foi o grande organizador do avivamento galês, parceiro de Whitefield e de Rowland, e fundou a comunidade de Trefeca.",
+      "principal": {
+        "id": "griffith-jones",
+        "nome": "Griffith Jones",
+        "como": "Recém-convertido, Harris procurou Griffith Jones em busca de orientação espiritual; o velho pregador e sua rede de escolas foram o primeiro modelo do trabalho de Harris, que também era mestre-escola. A relação esfriou quando Jones passou a criticar a ousadia dele.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Banner of Truth, sobre Rowland e Harris: https://banneroftruth.org/us/?p=3121; Dictionary of Welsh Biography: https://biography.wales/article/s-HARR-HOW-1714"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Pryce Davies, vigário de Talgarth",
+          "como": "Seu sermão do Domingo de Ramos de 1735 sobre o dever de comungar, com a advertência, segundo Harris, de que quem não estava apto para a Ceia não estava apto para viver nem para morrer, desencadeou a conversão. Depois Davies se opôs à pregação leiga dele.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Howell Harris, A Brief Account of the Life of Howell Harris (1791); https://en.wikipedia.org/wiki/Howell_Harris"
+        },
+        {
+          "id": "whitefield",
+          "nome": "George Whitefield",
+          "como": "Desde o encontro em Cardiff, em março de 1739, amizade e parceria: Whitefield o firmou na doutrina calvinista, presidiu as primeiras associações conjuntas (1743) e confiou-lhe o Tabernáculo de Londres em suas ausências.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Cambridge, Church History, “Relations of George Whitefield and Howell Harris, fathers of Calvinistic Methodism”: https://www.cambridge.org/core/journals/church-history/article/relations-of-george-whitefield-and-howell-harris-fathers-of-calvinistic-methodism/04D3E75549C9E7F03AD20F47E386A856"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 23 de janeiro de 1714 em Trefeca, perto de Talgarth, Breconshire, filho de pequenos proprietários. Destinado ao ministério anglicano, era mestre-escola em Llangors e Llangasty quando, em 1735, passou por uma conversão em etapas: o sermão do vigário Pryce Davies no Domingo de Ramos, a certeza do perdão na Ceia de Pentecostes e, em 18 de junho, uma experiência do amor de Deus em oração. Em novembro foi para Oxford (St Mary Hall), mas ficou só um período, chocado com o ambiente.",
+          "De volta, começou a ler livros piedosos aos vizinhos e a exortá-los nas casas e, logo, em reuniões ao ar livre por todo o sul de Gales, apesar de turbas, processos e da recusa reiterada dos bispos em ordená-lo. Organizou os convertidos em sociedades (seiadau) e, depois de conhecer Daniel Rowland (1737) e Whitefield (1739), numa rede governada por associações a partir de 1742–43; também pregou na Inglaterra e dirigiu o Tabernáculo de Whitefield em Londres.",
+          "Em 1750 rompeu com Rowland por causa de sua linguagem sobre o sofrimento de Deus em Cristo, de seu temperamento autoritário e da devoção a Sidney Griffith, senhora casada que ele tinha por profetisa. Retirou-se para Trefeca, onde fundou em 1752 a “Família”, comunidade de cerca de cem pessoas que viviam e trabalhavam juntas sob disciplina religiosa. Entre 1759 e 1762 serviu como oficial na milícia de Breconshire. Reconciliado com os metodistas a partir de 1762, morreu em Trefeca em 21 de julho de 1773."
+        ],
+        "encontro": "Em 1735, em três momentos. No Domingo de Ramos, em Talgarth, o vigário anunciou a Ceia de Páscoa e advertiu os faltosos; Harris começou um exame de consciência rigoroso. Na Ceia de Pentecostes recebeu a certeza do perdão. Em 18 de junho, em oração secreta na igreja de Llangasty, sentiu a presença de Deus e o coração derretendo de amor por Ele; a experiência, que seus biógrafos chamam de batismo do Espírito, deu-lhe amor ardente a Deus e às pessoas e o lançou à exortação pública.",
+        "tracos": [
+          "Ardor emocional e energia física quase sem limites",
+          "Coragem diante de turbas violentas",
+          "Temperamento autoritário e desconfiado",
+          "Talento organizador"
+        ],
+        "padroes": [
+          "Exortava de improviso, sem texto fixo, em casas, cemitérios e campos",
+          "Registrava diariamente seu estado espiritual em diários minuciosos",
+          "Visitava e disciplinava as sociedades e nomeava exortadores leigos"
+        ],
+        "habilidades": [
+          "Organização de sociedades e associações",
+          "Exortação popular em galês e inglês",
+          "Administração de uma comunidade de trabalho (Trefeca)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Diário",
+            "detalhe": "Deixou diários e cartas em enorme quantidade, base das edições de Tom Beynon, nos quais registrava orações, tentações e decisões."
+          },
+          {
+            "nome": "Oração secreta",
+            "detalhe": "Buscava lugares retirados, como igrejas vazias, para orar longamente; foi assim que viveu a experiência de 18 de junho de 1735."
+          },
+          {
+            "nome": "Ceia na igreja paroquial",
+            "detalhe": "Valorizava a comunhão anglicana, levava os metodistas a comungar na paróquia e recusou a separação da Igreja da Inglaterra."
+          },
+          {
+            "nome": "Vida comum",
+            "detalhe": "Em Trefeca estabeleceu horários fixos de culto diário, trabalho e instrução para os membros da “Família”."
+          }
+        ],
+        "sombras": "Seu autoritarismo, a linguagem teológica imprecisa sobre a morte de Deus em Cristo e o apego a Sidney Griffith, que ele tratava como profetisa e guia, dividiram o metodismo galês em 1750. Em Trefeca exigia obediência estrita. Sua alternância entre o entusiasmo e a suspeita o indispôs com Griffith Jones, com Rowland e, por períodos, com os Wesley.",
+        "legado": "William Williams Pantycelyn, convertido ao ouvi-lo pregar no cemitério de Talgarth por volta de 1737; as sociedades e associações que deram origem à Igreja Metodista Calvinista (hoje Presbiteriana) de Gales; o colégio de Trevecca da Condessa de Huntingdon (1768), aberto ao lado da “Família”."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "diario",
+        "comunidade",
+        "sofrimento",
+        "busca-espirito",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Dictionary of Welsh Biography, “Harris, Howell (1714–1773)”",
+          "url": "https://biography.wales/article/s-HARR-HOW-1714"
+        },
+        {
+          "titulo": "Howell Harris (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Howell_Harris"
+        },
+        {
+          "titulo": "Geraint Tudur, Howell Harris: From Conversion to Separation, 1735–1750 (2000)"
+        }
+      ]
+    },
+    {
+      "id": "daniel-rowland",
+      "nome": "Daniel Rowland",
+      "anos": "1713–1790",
+      "ano_ref": 1737,
+      "local": "Llangeitho, Cardiganshire, País de Gales",
+      "tradicao": "Metodismo calvinista galês (clérigo anglicano)",
+      "papel": "destaque",
+      "avivamento": "Avivamento Metodista Galês; avivamento de Llangeitho (1762)",
+      "resumo": "Cura de Llangeitho e o maior pregador do avivamento galês. Convertido sob a pregação de Griffith Jones, fez de sua paróquia rural um centro de peregrinação para milhares de galeses nas comunhões mensais, durante mais de cinquenta anos.",
+      "principal": {
+        "id": "griffith-jones",
+        "nome": "Griffith Jones",
+        "como": "Por volta de 1735, ouvindo Griffith Jones pregar em Llanddewibrefi, Rowland foi atingido na consciência e converteu-se; Jones foi para ele o modelo do pregador que desperta. As fontes divergem quanto ao lugar (algumas dizem Llanddowror), mas não quanto ao instrumento.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Dictionary of Welsh Biography (citado em https://en.wikipedia.org/wiki/Daniel_Rowland_(preacher)); https://en.wikipedia.org/wiki/Welsh_Methodist_revival"
+      },
+      "outras": [
+        {
+          "id": "howell-harris",
+          "nome": "Howell Harris",
+          "como": "Encontraram-se na igreja de Defynnog em agosto de 1737, depois de cerca de dezoito meses de trabalho paralelo; dali nasceu a parceria que organizou o metodismo galês, rompida em 1750 e refeita em 1762.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Welsh_Methodist_revival; Eifion Evans, Daniel Rowland and the Great Evangelical Awakening in Wales (1985)."
+        },
+        {
+          "id": null,
+          "nome": "Philip Pugh",
+          "como": "Ministro independente de Llwynpiod, vizinho de Llangeitho. Segundo a tradição galesa, aconselhou o jovem Rowland, que só trovejava a lei, a pregar também a graça e o perdão em Cristo aos ouvintes feridos.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Eifion Evans, Daniel Rowland (1985); tradição registrada pelos biógrafos galeses do século XIX."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1713 (algumas fontes dão 1711) em Nantcwnlle, Cardiganshire, filho do pároco local. Ordenado diácono em 1734 e presbítero em 1735, tornou-se cura do irmão John em Llangeitho e Nantcwnlle. Por volta de 1735, numa pregação de Griffith Jones em Llanddewibrefi, foi despertado e começou a pregar com tamanha força sobre a lei e o juízo que ficou conhecido como pregador de trovão.",
+          "Em agosto de 1737 conheceu Howell Harris na igreja de Defynnog, e os dois passaram a liderar juntos o movimento, com sociedades, associações e, a partir de 1743, a cooperação com Whitefield. Rowland fazia longas viagens de pregação pelo país, mas seu centro era Llangeitho, onde as comunhões mensais reuniam milhares de pessoas vindas de todo o País de Gales, algumas depois de dias de caminhada.",
+          "A ruptura com Harris, em 1750, dividiu o metodismo galês entre a “gente de Harris” e a “gente de Rowland”, e a maioria ficou com Rowland. Em 1762 Llangeitho viveu um novo avivamento, ligado aos hinos de William Williams Pantycelyn. Em 1763 o bispo cassou sua licença de cura; os seguidores construíram-lhe uma capela em Llangeitho, onde pregou até a morte, em 16 de outubro de 1790."
+        ],
+        "encontro": "Por volta de 1735, em Llanddewibrefi, a pregação de Griffith Jones atingiu sua consciência e o levou à conversão; data e lugar variam nas fontes, e não há relato autobiográfico detalhado. A tradição galesa conta que no começo ele pregava sobretudo condenação, até passar a pregar o Cristo crucificado e o perdão. A experiência do Espírito ficou associada às comunhões de Llangeitho: relatos da época descrevem congregações tomadas por choro, júbilo e cânticos prolongados, sobretudo na onda de 1762.",
+        "tracos": [
+          "Eloquência ardente, capaz de prender multidões",
+          "Firmeza doutrinária calvinista",
+          "Constância local: mais de cinquenta anos no mesmo lugar"
+        ],
+        "padroes": [
+          "Celebrava a Ceia mensalmente com multidões vindas de longe",
+          "Viajava pregando pelo país e voltava sempre a Llangeitho",
+          "Permaneceu na Igreja da Inglaterra mesmo depois de perder a licença"
+        ],
+        "habilidades": [
+          "Pregação bíblica e emotiva em galês",
+          "Liderança de associações",
+          "Formação de pregadores (Thomas Charles o teve por mestre)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Ceia mensal",
+            "detalhe": "As comunhões mensais de Llangeitho funcionavam como festas de avivamento, com pregação, confissão e canto."
+          },
+          {
+            "nome": "Sociedades (seiadau)",
+            "detalhe": "Reuniões de experiência em que os convertidos relatavam seu estado espiritual e eram examinados e aconselhados."
+          },
+          {
+            "nome": "Canto congregacional",
+            "detalhe": "Adotou os hinos de William Williams Pantycelyn, cantados repetidamente, às vezes por horas, na onda de 1762."
+          }
+        ],
+        "sombras": "Os críticos da época condenaram como fanatismo os “saltadores” (jumpers) de suas reuniões, cujas manifestações Rowland defendia. A ruptura de 1750 misturou doutrina e choque de temperamentos e deixou ressentimentos por mais de uma década. Sua pregação inicial, quase só de terror, é apresentada pela própria tradição galesa como desequilibrada.",
+        "legado": "Thomas Charles de Bala, que ouviu Rowland em Llangeitho em 1773 e o teve por pai espiritual, levou adiante as escolas dominicais e ajudou a criar a Sociedade Bíblica Britânica e Estrangeira (1804). William Williams Pantycelyn foi seu companheiro de liderança. A Igreja Metodista Calvinista de Gales (1811) nasceu de sua obra."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "comunidade",
+        "adoracao",
+        "arrependimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Daniel Rowland (preacher) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Rowland_(preacher)"
+        },
+        {
+          "titulo": "Dictionary of National Biography (1885–1900), “Rowlands, Daniel”",
+          "url": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Rowlands,_Daniel"
+        },
+        {
+          "titulo": "Eifion Evans, Daniel Rowland and the Great Evangelical Awakening in Wales (1985)"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 2 (Whitefield, Griffith Jones, Howell Harris, Daniel Rowland). Os avivamentos do grupo estão todos na parte 1. MUDANÇAS: (1) whitefield: mantido charles-wesley como principal (documentado: o próprio Whitefield o disse em sermão de 1769); outras = Henry Scougal (livro, documentada) e [francke] (tratado contra o temor dos homens, recebido de Charles, e o orfanato de Halle como modelo de Bethesda; provável) em lugar de [howell-harris], que foi parceiro contemporâneo e não referência formadora. (2) griffith-jones: mantido francke como principal, mas rebaixado para tradição INFERIDA: as buscas confirmam a SPCK e a candidatura a Tranquebar (1713), não uma leitura ou declaração sobre Francke; registrei só UMA outra referência (Sir John Philipps, patrono, documentada), por falta de fonte para uma segunda. Datas: 1683 (DWB) ou 1684 (E. Wyn James). (3) howell-harris: mantido griffith-jones como principal, agora provável (Harris o buscou como conselheiro logo após a conversão); outras = Pryce Davies (instrumento da conversão, documentada) e [whitefield] em lugar de [daniel-rowland], que foi parceiro, não formador. (4) daniel-rowland: anos corrigidos para 1713–1790 (DNB e DWB; algumas fontes dão 1711); principal griffith-jones confirmado (documentada; divergência só quanto ao local); outras [howell-harris] e Philip Pugh (tradição galesa, provável)."
+}

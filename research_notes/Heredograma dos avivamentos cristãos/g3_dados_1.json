@@ -1,0 +1,487 @@
+{
+  "grupo": "g3",
+  "pessoas": [
+    {
+      "id": "staupitz",
+      "nome": "Johann von Staupitz",
+      "anos": "c. 1460–1524",
+      "ano_ref": 1510,
+      "local": "Saxônia (Wittenberg, Erfurt) e Salzburgo",
+      "tradicao": "Católica (Eremitas de Santo Agostinho; no fim da vida, beneditino)",
+      "papel": "ponte",
+      "avivamento": "Reforma de Wittenberg (como confessor e mentor de Lutero)",
+      "resumo": "Vigário-geral dos agostinianos observantes da Alemanha e primeiro decano da faculdade de teologia de Wittenberg. Confessor de Lutero, respondeu às angústias dele com a misericórdia de Deus em Cristo e o empurrou para o doutorado e para a cátedra de Bíblia.",
+      "principal": {
+        "id": "agostinho",
+        "nome": "Agostinho de Hipona",
+        "como": "Superior de uma ordem que vivia sob a Regra de Agostinho, Staupitz construiu sua teologia sobre a graça e a predestinação agostinianas (Libellus de exsecutione aeternae praedestinationis, 1517) e passou esse agostinismo a Lutero.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "David C. Steinmetz, Misericordia Dei: The Theology of Johannes von Staupitz in Its Late Medieval Setting (Leiden, 1968); Steinmetz, Luther and Staupitz (1980)."
+      },
+      "outras": [
+        {
+          "id": "bernardo",
+          "nome": "Bernardo de Claraval",
+          "como": "Os sermões alemães de Staupitz sobre o amor de Deus e a imitação da morte voluntária de Cristo seguem a piedade da paixão e do amor esponsal de linhagem bernardina, comum na devoção do fim da Idade Média.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "Inferência a partir dos tratados Von der Nachfolgung des willigen Sterbens Christi (1515) e Von der Liebe Gottes (1518); sem declaração direta."
+        },
+        {
+          "id": "tauler",
+          "nome": "João Tauler",
+          "como": "O roteiro propõe Tauler; a linguagem de entrega e de abandono em Deus dos sermões de Staupitz lembra a mística renana, mas não encontrei fonte que documente leitura direta.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "Sem fonte direta; mantido como hipótese do roteiro."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nobre saxão nascido em Motterwitz por volta de 1460, estudou em Colônia, Leipzig e Tübingen, onde se doutorou em 1500. Foi prior em Tübingen e Munique, ajudou Frederico, o Sábio, a fundar a Universidade de Wittenberg (1502) e, como vigário-geral (a partir de 1503), dirigiu a reforma dos conventos agostinianos observantes. Conheceu Lutero em Erfurt, fez-se seu confessor, mandou-o doutorar-se (1512) e entregou-lhe a cátedra de Bíblia. Em Augsburgo, em 1518, liberou-o do voto de obediência à ordem para protegê-lo. Deixou o vicariato em 1520, entrou para os beneditinos e morreu abade de São Pedro, em Salzburgo, em 28 de dezembro de 1524, sem aderir à Reforma."
+        ],
+        "encontro": "Não há relato de conversão de Staupitz. O que as fontes guardam é o modo como encaminhou Lutero: diante dos escrúpulos do jovem frade, disse-lhe que os pensamentos dele “não são Cristo” e o mandou buscar a predestinação nas chagas de Cristo, e não em especulações.",
+        "tracos": [
+          "Mansidão pastoral e humor com o discípulo atormentado",
+          "Prudência política e lealdade à ordem, sem romper com Roma",
+          "Generosidade, sobretudo com estudantes (lembrada por Lutero)"
+        ],
+        "padroes": [
+          "Ouvir confissões e direcionar a consciência para Cristo, não para as obras",
+          "Promover jovens frades capazes a postos de ensino"
+        ],
+        "habilidades": [
+          "Diretor espiritual e administrador de reforma conventual",
+          "Pregador em alemão de temas da graça e do amor de Deus"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Direção espiritual e confissão",
+            "detalhe": "Como superior, ouvia a confissão dos frades; as Conversas à Mesa de Lutero conservam várias dessas conversas."
+          },
+          {
+            "nome": "Meditação da paixão",
+            "detalhe": "Seus tratados de 1515 e 1518 propõem a contemplação da morte voluntária de Cristo como caminho de entrega a Deus."
+          }
+        ],
+        "sombras": "Hesitou entre a ordem e o discípulo: protegeu Lutero, mas recuou quando a ruptura com Roma ficou clara, submeteu-se ao papa e terminou a vida como abade beneditino; Lutero lamentou essa distância nas cartas finais.",
+        "legado": "Formou Lutero e lhe deu a chave da graça e da confiança em Cristo; por meio dele, a teologia agostiniana da graça chegou à Reforma de Wittenberg."
+      },
+      "tags": [
+        "mentoria",
+        "estudo",
+        "santidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "David C. Steinmetz, Luther and Staupitz (Duke University Press, 1980)",
+          "url": ""
+        },
+        {
+          "titulo": "Lutero, Tischreden (Conversas à Mesa), cap. sobre confissão",
+          "url": "https://projekt-gutenberg.org/authors/martin-luther/books/tischreden/chapter/13"
+        },
+        {
+          "titulo": "Johann von Staupitz (verbete)",
+          "url": "https://en.wikipedia.org/wiki/Johann_von_Staupitz"
+        }
+      ]
+    },
+    {
+      "id": "lutero",
+      "nome": "Martinho Lutero",
+      "anos": "1483–1546",
+      "ano_ref": 1517,
+      "local": "Saxônia (Erfurt e Wittenberg)",
+      "tradicao": "Luterana (ex-frade agostiniano)",
+      "papel": "destaque",
+      "avivamento": "Reforma de Wittenberg (1517–1546)",
+      "resumo": "Frade e professor de Bíblia cuja redescoberta da justificação pela fé deflagrou a Reforma protestante. Pôs a Bíblia, o catecismo e o hino na língua do povo e reabriu, para milhões, o acesso pessoal a Deus pela Palavra.",
+      "principal": {
+        "id": "staupitz",
+        "nome": "Johann von Staupitz",
+        "como": "Superior e confessor de Lutero, respondeu às crises de consciência do frade apontando-lhe Cristo e as chagas de Cristo em vez das próprias obras, e o fez doutor e sucessor na cátedra de Bíblia em Wittenberg. Em 1518 Lutero dedicou-lhe as Resolutiones e atribuiu a ele o ponto de partida de sua compreensão do arrependimento; nas Conversas à Mesa lembra o conselho de que seus pensamentos “não são Cristo”.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Carta-dedicatória a Staupitz nas Resolutiones disputationum de indulgentiarum virtute (1518); Tischreden (https://projekt-gutenberg.org/authors/martin-luther/books/tischreden/chapter/13); Steinmetz, Luther and Staupitz (1980)."
+      },
+      "outras": [
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona",
+          "como": "Frade de uma ordem agostiniana, Lutero leu Agostinho contra a teologia escolástica; no prefácio de 1545 conta que, depois de entender Romanos 1.17, leu O espírito e a letra e encontrou ali a justiça de Deus explicada da mesma forma.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Prefácio ao vol. 1 das Obras latinas (1545), WA 54; Luther's Works 34."
+        },
+        {
+          "id": "tauler",
+          "nome": "João Tauler (e a Theologia Germanica)",
+          "como": "Em 1515–16 anotou os sermões de Tauler e, em 1516 e 1518, publicou a Theologia Germanica, que atribuía ao mesmo meio, dizendo no prefácio que, depois da Bíblia e de Agostinho, nenhum livro lhe ensinara mais sobre Deus, Cristo, o homem e todas as coisas. A Theologia é anônima (o “Frankforter”), não de Tauler.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Prefácio de Lutero à edição de 1518 da Theologia Deutsch; notas marginais aos sermões de Tauler (WA 9)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Eisleben em 10 de novembro de 1483, filho de um mineiro que prosperou. Estudava direito em Erfurt quando, em julho de 1505, apanhado por uma tempestade perto de Stotternheim, prometeu tornar-se monge; entrou no convento agostiniano de Erfurt e foi ordenado em 1507. Os anos de convento foram de escrúpulos e terror do juízo, aliviados pela direção de Staupitz.",
+          "Doutor em 1512, ensinou Bíblia em Wittenberg: Salmos, Romanos, Gálatas e Hebreus (1513–1518). Nesse trabalho chegou à convicção de que a justiça de Deus é dada ao pecador pela fé. Em 31 de outubro de 1517 divulgou as 95 teses contra as indulgências; seguiram-se Heidelberg (1518), Leipzig (1519), os grandes tratados de 1520, a excomunhão e a recusa de retratar-se diante do imperador em Worms (abril de 1521).",
+          "Escondido no castelo de Wartburg, traduziu o Novo Testamento em onze semanas (publicado em setembro de 1522). Voltou a Wittenberg para conter a reforma violenta, casou-se em 1525 com a ex-freira Catarina von Bora, escreveu os Catecismos (1529), hinos como “Castelo forte” e completou a Bíblia alemã em 1534.",
+          "Os últimos anos foram de doença, cansaço e polêmicas cada vez mais ásperas. Morreu em Eisleben, sua cidade natal, em 18 de fevereiro de 1546, depois de mediar uma disputa entre os condes de Mansfeld."
+        ],
+        "encontro": "A “descoberta reformadora”, que ele narra no prefácio de 1545: meditando dia e noite em Romanos 1.17, entendeu que a justiça de Deus não é a que castiga, mas a que Deus dá, pela qual o justo vive da fé. A data é discutida (Lutero a põe em 1519; muitos historiadores, entre 1514 e 1518) e o local tradicional é a torre do convento. Sobre o Espírito, ensinou no Catecismo Menor que ninguém pode crer por sua razão ou força, mas o Espírito Santo chama pelo Evangelho, ilumina com seus dons, santifica e conserva na fé; e, contra os “entusiastas”, insistiu que o Espírito vem pela Palavra pregada, não sem ela.",
+        "tracos": [
+          "Coragem diante de papa e imperador",
+          "Intensidade emocional, com tentações e depressões (Anfechtungen) recorrentes",
+          "Franqueza e humor rude, sem filtro",
+          "Hospitalidade: casa cheia de estudantes, órfãos e hóspedes"
+        ],
+        "padroes": [
+          "Levar toda questão de volta ao texto bíblico como juiz final",
+          "Escrever sem parar, em alemão popular, para leigos",
+          "Combater a angústia com salmos, música, conversa e trabalho",
+          "Pregar regularmente na igreja da cidade de Wittenberg"
+        ],
+        "habilidades": [
+          "Tradutor que fixou o alemão literário moderno",
+          "Hinista e músico (tocava alaúde)",
+          "Exegeta e professor universitário",
+          "Catequista e escritor popular"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração diária prolongada",
+            "detalhe": "Em 1530, em Coburgo, seu secretário Veit Dietrich escreveu a Melanchthon que Lutero dedicava à oração todos os dias três horas, e das mais propícias ao estudo."
+          },
+          {
+            "nome": "Oração com o catecismo",
+            "detalhe": "Em “Uma maneira simples de orar” (1535), escrita para o barbeiro Peter Beskendorf, ensina a orar os Dez Mandamentos, o Credo e o Pai-Nosso como uma guirlanda de quatro fios: instrução, ação de graças, confissão e pedido."
+          },
+          {
+            "nome": "Oração, meditação e provação",
+            "detalhe": "No prefácio de 1539 às obras alemãs define o estudo da teologia como oratio, meditatio, tentatio: orar pedindo o Espírito, repetir e ruminar o texto em voz alta, e ser provado pela tribulação."
+          },
+          {
+            "nome": "Leitura contínua da Bíblia",
+            "detalhe": "Segundo as Conversas à Mesa, durante alguns anos leu a Bíblia inteira duas vezes por ano."
+          },
+          {
+            "nome": "Orações da manhã e da noite",
+            "detalhe": "O Catecismo Menor (1529) prescreve benzer-se ao levantar e ao deitar, dizer o Credo, o Pai-Nosso e uma oração breve, e então ir ao trabalho “com alegria”."
+          },
+          {
+            "nome": "Canto",
+            "detalhe": "Compôs dezenas de hinos para a congregação e mantinha música em casa depois das refeições."
+          }
+        ],
+        "frase": {
+          "texto": "Aqui senti que eu havia nascido de novo por inteiro e entrado no próprio paraíso por portas abertas.",
+          "fonte": "Prefácio ao vol. 1 das Obras latinas (1545), WA 54, 186; Luther's Works 34, 337."
+        },
+        "sombras": "Na Guerra dos Camponeses (1525) incitou os príncipes a esmagar os revoltosos. Nos últimos anos escreveu tratados violentos contra os judeus (Dos judeus e suas mentiras, 1543), mais tarde explorados pelo antissemitismo alemão. Aconselhou em segredo a bigamia de Filipe de Hesse (1539–40). Sua linguagem polêmica era grosseira, e a intransigência com Zuínglio (Marburgo, 1529) e com os anabatistas aprofundou a divisão protestante.",
+        "legado": "Formou Melanchthon, Bugenhagen e a primeira geração luterana; por tradição alimentou Johann Arndt, Spener e Francke; seu comentário a Gálatas sustentou John Bunyan; o prefácio de Romanos aqueceu o coração de John Wesley (1738). Deixou a Bíblia e o hinário em língua do povo, o sacerdócio de todos os crentes e as igrejas luteranas."
+      },
+      "tags": [
+        "escritura",
+        "oracao-prolongada",
+        "estudo",
+        "adoracao",
+        "arrependimento",
+        "sofrimento",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Lutero, Prefácio ao vol. 1 das Obras latinas (1545), em Luther's Works, vol. 34",
+          "url": ""
+        },
+        {
+          "titulo": "Roland H. Bainton, Here I Stand: A Life of Martin Luther (1950)",
+          "url": ""
+        },
+        {
+          "titulo": "Heiko A. Oberman, Luther: Man Between God and the Devil (1989)",
+          "url": ""
+        },
+        {
+          "titulo": "Martin Luther, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Martin-Luther"
+        }
+      ]
+    },
+    {
+      "id": "calvino",
+      "nome": "João Calvino",
+      "anos": "1509–1564",
+      "ano_ref": 1541,
+      "local": "França, Estrasburgo e Genebra",
+      "tradicao": "Reformada",
+      "papel": "destaque",
+      "avivamento": "Reforma de Genebra (1536–1564)",
+      "resumo": "Humanista francês convertido à fé reformada que fez de Genebra uma cidade-escola de pastores e refugiados. Suas Institutas e comentários deram forma à tradição reformada, mãe dos puritanos, dos presbiterianos e de boa parte do evangelicalismo.",
+      "principal": {
+        "id": "lutero",
+        "nome": "Martinho Lutero",
+        "como": "Calvino se converteu numa França em que os livros de Lutero circulavam clandestinamente; a primeira edição das Institutas (1536) segue a ordem do Catecismo de Lutero (Lei, Credo, Pai-Nosso, sacramentos). Em plena controvérsia sobre a Ceia, escreveu a Bullinger (1544) que, ainda que Lutero o chamasse de diabo, continuaria a reconhecê-lo como insigne servo de Deus.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Carta de Calvino a Heinrich Bullinger, 25 nov. 1544; Bruce Gordon, Calvin (Yale, 2009); François Wendel, Calvin (1950). Calvino nunca diz quem o converteu: por isso, provável."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Martin Bucer",
+          "como": "Em Estrasburgo (1538–1541) Calvino foi pastor dos refugiados franceses sob a tutela de Bucer; ali aprendeu a ordem eclesiástica, a disciplina, a liturgia e o canto dos salmos que levaria de volta a Genebra, e casou-se com Idelette de Bure com o incentivo do círculo de Bucer.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Bruce Gordon, Calvin (2009), cap. sobre Estrasburgo; correspondência de Calvino."
+        },
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona",
+          "como": "É o autor pós-bíblico mais citado nas Institutas; Calvino o invoca sobre graça, predestinação e sacramentos e o reivindicava como inteiramente do lado da Reforma.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Institutas da Religião Cristã (1559); Luchesius Smits, Saint Augustin dans l'oeuvre de Jean Calvin (1957–58)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Noyon, na Picardia, em 10 de julho de 1509. Estudou artes em Paris e direito em Orléans e Bourges, onde aprendeu grego com Melchior Wolmar, e publicou em 1532 um comentário humanista ao De clementia de Sêneca.",
+          "Converteu-se entre 1529 e 1534. Depois do sermão reformista de Nicolas Cop (1º de novembro de 1533) teve de fugir de Paris; em 1534 renunciou aos benefícios eclesiásticos e, em Basileia, publicou as Institutas (1536). De passagem por Genebra, em julho de 1536, foi retido por Guilherme Farel, que o ameaçou com a maldição de Deus se recusasse a ficar. Expulso com Farel em 1538, passou três anos em Estrasburgo junto a Bucer, pastoreando a congregação francesa, publicando o comentário de Romanos (1540) e casando-se com a viúva anabatista convertida Idelette de Bure.",
+          "Chamado de volta em setembro de 1541, redigiu as Ordenanças eclesiásticas, instituiu o Consistório e pregou e ensinou quase diariamente. Venceu a oposição dos “libertinos” em 1555, acolheu milhares de refugiados, fundou a Academia (1559) enviou pastores às igrejas clandestinas da França e deu à obra sua forma final na edição latina das Institutas de 1559.",
+          "Doente crônico, trabalhou até o fim. Morreu em 27 de maio de 1564 e foi sepultado, a seu pedido, numa cova sem lápide."
+        ],
+        "encontro": "No prefácio ao Comentário dos Salmos (1557), o único relato que deixou, diz que estava obstinadamente preso às superstições do papado até que Deus, por uma conversão súbita, domou seu espírito e o tornou dócil. Sobre o Espírito, é chamado “teólogo do Espírito Santo”: ensinou que só o testemunho interno do Espírito certifica a Escritura ao coração (Inst. I.7) e que o Espírito é o vínculo que nos une a Cristo (Inst. III.1).",
+        "tracos": [
+          "Timidez e reserva que ele mesmo confessa no prefácio dos Salmos",
+          "Senso de dever: cedeu a Farel e a Bucer contra a própria vontade",
+          "Rigor intelectual e clareza",
+          "Amizades longas e fiéis (Farel, Viret, Beza)"
+        ],
+        "padroes": [
+          "Pregar livros inteiros da Bíblia, versículo por versículo",
+          "Reescrever e ampliar as Institutas a vida toda (1536 a 1559)",
+          "Manter correspondência pastoral com perseguidos e mártires na França",
+          "Trabalhar doente, ditando do leito"
+        ],
+        "habilidades": [
+          "Exegeta: comentou quase toda a Bíblia",
+          "Organizador eclesiástico (quatro ofícios, consistório)",
+          "Escritor de latim e francês claros e influentes",
+          "Formador de pastores (Academia de Genebra)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Pregação contínua",
+            "detalhe": "Em Genebra pregava duas vezes aos domingos e, em semanas alternadas, todos os dias úteis, seguindo o texto bíblico em sequência; os sermões eram anotados por um taquígrafo."
+          },
+          {
+            "nome": "Oração em horas fixas",
+            "detalhe": "No capítulo sobre a oração, o mais longo das Institutas (III.20), recomenda horas certas: ao levantar, antes do trabalho, às refeições e ao deitar."
+          },
+          {
+            "nome": "Autonegação",
+            "detalhe": "Ensinou a vida cristã como renúncia a si mesmo (“não somos nossos”, Inst. III.7) e meditação da vida futura."
+          },
+          {
+            "nome": "Canto dos salmos",
+            "detalhe": "Promoveu o Saltério de Genebra (Marot e Beza), cantado em uníssono no culto e em casa."
+          },
+          {
+            "nome": "Estudo comunitário da Bíblia",
+            "detalhe": "Os pastores de Genebra reuniam-se semanalmente na “Congregação” para expor e discutir um texto bíblico, com censura fraterna mútua."
+          }
+        ],
+        "frase": {
+          "texto": "Deus, por uma conversão súbita, domou e tornou dócil o meu espírito.",
+          "fonte": "Prefácio ao Comentário dos Salmos (1557), tradução livre do latim subita conversione ad docilitatem subegit."
+        },
+        "sombras": "Teve papel decisivo na prisão e condenação de Miguel Serveto, queimado em Genebra em 27 de outubro de 1553 (pediu apenas que a execução fosse menos cruel). Apoiou o banimento de Jerônimo Bolsec e o regime de vigilância moral do Consistório, muitas vezes invasivo. Ele mesmo reconhecia o temperamento irritadiço; suas polêmicas eram duras.",
+        "legado": "Formou Teodoro de Beza, John Knox e gerações de pastores; deu origem às igrejas reformadas da França, Holanda, Hungria e Escócia e, por meio de Perkins, Sibbes e dos puritanos, à piedade experimental inglesa e americana (Edwards, Whitefield)."
+      },
+      "tags": [
+        "escritura",
+        "estudo",
+        "adoracao",
+        "comunidade",
+        "santidade",
+        "mentoria",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "João Calvino, Prefácio ao Comentário dos Salmos (1557)",
+          "url": ""
+        },
+        {
+          "titulo": "Bruce Gordon, Calvin (Yale University Press, 2009)",
+          "url": ""
+        },
+        {
+          "titulo": "T. H. L. Parker, John Calvin: A Biography (1975)",
+          "url": ""
+        },
+        {
+          "titulo": "John Calvin, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/John-Calvin"
+        }
+      ]
+    },
+    {
+      "id": "knox",
+      "nome": "John Knox",
+      "anos": "c. 1514–1572",
+      "ano_ref": 1559,
+      "local": "Escócia, Inglaterra e Genebra",
+      "tradicao": "Reformada (presbiteriana escocesa)",
+      "papel": "destaque",
+      "avivamento": "Reforma Escocesa (1559–1560)",
+      "resumo": "Padre escocês convertido sob a pregação de George Wishart, galeriano, capelão na Inglaterra e pastor em Genebra. Liderou a Reforma de 1559–1560 e lançou as bases da Igreja da Escócia, matriz dos avivamentos escoceses e do presbiterianismo.",
+      "principal": {
+        "id": "calvino",
+        "nome": "João Calvino",
+        "como": "Knox conheceu Calvino em 1554, consultou-o sobre a resistência a governantes idólatras e pastoreou a congregação inglesa de Genebra (1556–1559), que chamou de a mais perfeita escola de Cristo desde os apóstolos. Levou de lá para a Escócia a confissão, o culto, a disciplina e o plano de escolas.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Carta de Knox a Anne Locke, 9 dez. 1556; Jane Dawson, John Knox (Yale, 2015)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "George Wishart",
+          "como": "Em 1545–46 Knox acompanhou o pregador reformado por Lothian, carregando uma espada de duas mãos para protegê-lo. Na noite da prisão Wishart o mandou de volta, dizendo que um só bastava para o sacrifício; queimado em St Andrews em 1º de março de 1546, tornou-se para Knox o modelo do pregador fiel.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "John Knox, History of the Reformation in Scotland, livro I; Dawson, John Knox (2015)."
+        },
+        {
+          "id": null,
+          "nome": "Thomas Guillaume",
+          "como": "Frade dominicano que pregou a doutrina reformada em 1543, sob o regente Arran; o cronista David Calderwood diz que foi dele que Knox recebeu o primeiro gosto da verdade.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "David Calderwood, History of the Kirk of Scotland (séc. XVII); Thomas M'Crie, Life of John Knox (1811)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Haddington por volta de 1514, foi ordenado padre e trabalhou como notário e tutor dos filhos de pequenos nobres de Lothian. Entre 1543 e 1546 abraçou a fé reformada, ouvindo Thomas Guillaume e acompanhando George Wishart.",
+          "Depois do assassinato do cardeal Beaton, refugiou-se no castelo de St Andrews, onde em 1547 a congregação o chamou publicamente a pregar. Capturado pelos franceses, passou 19 meses remando nas galés. Libertado em 1549, pregou em Berwick e Newcastle, foi capelão de Eduardo VI e recusou um bispado.",
+          "Com a subida de Maria Tudor fugiu para o continente: Frankfurt (1554–55), onde se opôs ao Livro de Oração inglês, e Genebra (1556–59), onde pastoreou os refugiados ingleses e casou com Marjory Bowes. Ali publicou o Primeiro Toque da Trombeta contra o governo de mulheres (1558).",
+          "Voltou em maio de 1559; seu sermão em Perth (11 de maio) desencadeou a revolta dos Lordes da Congregação. Em 1560 o Parlamento aprovou a Confissão Escocesa e rompeu com Roma, e Knox redigiu com outros o Primeiro Livro de Disciplina. Ministro de St Giles, enfrentou Maria Stuart em entrevistas célebres. Morreu em Edimburgo em 24 de novembro de 1572."
+        ],
+        "encontro": "Knox não deixou relato de conversão. Moribundo, pediu à esposa que lesse João 17, “onde lancei minha primeira âncora”, segundo o secretário Richard Bannatyne. O momento que ele mesmo narra como decisivo é o chamado ao ministério no castelo de St Andrews (1547): intimado publicamente pelo pregador John Rough, desfez-se em lágrimas e trancou-se no quarto por dias antes de aceitar.",
+        "tracos": [
+          "Ousadia profética diante de rainhas e nobres",
+          "Veemência e intransigência com o que via como idolatria",
+          "Ternura pastoral nas cartas a mulheres que dirigia (Elizabeth Bowes, Anne Locke)",
+          "Senso de vocação de sentinela, como os profetas do Antigo Testamento"
+        ],
+        "padroes": [
+          "Confrontar autoridades em pessoa e do púlpito",
+          "Pregar com aplicação direta aos acontecimentos políticos",
+          "Aconselhar e consolar por cartas durante os exílios"
+        ],
+        "habilidades": [
+          "Pregador popular de grande poder de mobilização",
+          "Organizador de igrejas (Livro de Disciplina, Livro de Ordem Comum)",
+          "Historiador e polemista (História da Reforma na Escócia)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração",
+            "detalhe": "Escreveu um tratado sobre o que é a verdadeira oração (1554), insistindo na oração sincera, com fé e em língua compreensível."
+          },
+          {
+            "nome": "Jejum público",
+            "detalhe": "Com John Craig redigiu a Ordem e Doutrina do Jejum Geral (1565–66), convocando a nação a jejuar e se humilhar em tempo de perigo."
+          },
+          {
+            "nome": "Escritura no leito de morte",
+            "detalhe": "Em seus últimos dias pedia que lessem João 17, Isaías 53 e os sermões de Calvino sobre Efésios (relato de Bannatyne)."
+          },
+          {
+            "nome": "Pregação regular",
+            "detalhe": "Em St Giles pregava várias vezes por semana, além das viagens de pregação de 1555–56 e 1559–60."
+          }
+        ],
+        "frase": {
+          "texto": "A mais perfeita escola de Cristo que jamais houve na terra desde os dias dos apóstolos.",
+          "fonte": "Carta a Anne Locke, 9 de dezembro de 1556 (sobre Genebra)."
+        },
+        "sombras": "O Primeiro Toque da Trombeta (1558), contra mulheres governantes, indispôs Elizabeth I contra ele. Seus sermões alimentaram a iconoclastia violenta de 1559, e na História ele aprova o assassinato do cardeal Beaton. Foi áspero com Maria Stuart. A oração “Dá-me a Escócia ou eu morro” e a frase da rainha temendo as orações dele mais que um exército são tradições sem fonte contemporânea.",
+        "legado": "Fundou a Igreja da Escócia; formou a geração de Andrew Melville e Robert Bruce, de quem descendem John Livingstone, os Pactuantes e os avivamentos escoceses; o plano de uma escola em cada paróquia moldou a educação escocesa."
+      },
+      "tags": [
+        "escritura",
+        "jejum",
+        "sofrimento",
+        "pregacao-itinerante",
+        "comunidade",
+        "estudo"
+      ],
+      "fontes": [
+        {
+          "titulo": "John Knox, History of the Reformation in Scotland",
+          "url": ""
+        },
+        {
+          "titulo": "Jane E. A. Dawson, John Knox (Yale University Press, 2015)",
+          "url": ""
+        },
+        {
+          "titulo": "Thomas M'Crie, Life of John Knox (1811)",
+          "url": ""
+        },
+        {
+          "titulo": "John Knox, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/John-Knox"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "reforma-wittenberg",
+      "nome": "Reforma de Wittenberg",
+      "ano_inicio": 1517,
+      "ano_fim": 1546,
+      "local": "Wittenberg, Saxônia (e o mundo germânico)",
+      "descricao": "As 95 teses de Lutero (1517) e os tratados de 1520 detonaram um movimento de redescoberta da justificação pela fé que se espalhou pelos panfletos impressos, pela Bíblia alemã (1522–1534), pelos catecismos e pelos hinos cantados pelo povo. Em poucas décadas metade do Império, a Escandinávia e o Báltico adotaram a Reforma.",
+      "pessoas": [
+        "lutero",
+        "staupitz"
+      ],
+      "fonte": "Bainton, Here I Stand (1950); Reformation, Encyclopaedia Britannica: https://www.britannica.com/event/Reformation"
+    },
+    {
+      "id": "reforma-genebra",
+      "nome": "Reforma de Genebra",
+      "ano_inicio": 1536,
+      "ano_fim": 1564,
+      "local": "Genebra e as igrejas reformadas da França",
+      "descricao": "Sob Farel e, sobretudo, Calvino (1541–1564), Genebra tornou-se cidade-refúgio e escola: pregação diária, disciplina do Consistório, canto dos salmos e, a partir de 1559, a Academia. Pastores formados ali plantaram centenas de igrejas clandestinas na França e levaram o modelo para Escócia, Holanda e Inglaterra.",
+      "pessoas": [
+        "calvino",
+        "knox"
+      ],
+      "fonte": "Bruce Gordon, Calvin (2009); John Calvin, Encyclopaedia Britannica: https://www.britannica.com/biography/John-Calvin"
+    },
+    {
+      "id": "reforma-escocesa",
+      "nome": "Reforma Escocesa",
+      "ano_inicio": 1559,
+      "ano_fim": 1560,
+      "local": "Escócia (Perth, St Andrews, Edimburgo)",
+      "descricao": "Com a volta de Knox em maio de 1559, a pregação reformada e a revolta dos Lordes da Congregação derrubaram a regência católica; em agosto de 1560 o Parlamento adotou a Confissão Escocesa. O Primeiro Livro de Disciplina propôs igreja, escolas e assistência aos pobres em cada paróquia; desse chão nasceriam os avivamentos escoceses do século XVII.",
+      "pessoas": [
+        "knox"
+      ],
+      "fonte": "Jane Dawson, John Knox (2015); John Knox, Encyclopaedia Britannica: https://www.britannica.com/biography/John-Knox"
+    }
+  ],
+  "ajustes": "Parte 1 de 6 do g3 (Staupitz, Lutero, Calvino, Knox). LIMITES: o acesso direto a páginas estava bloqueado pela rede (gameo.org e outros); usei resumos de busca e as biografias clássicas, e rebaixei a confiança quando não pude conferir. MUDANÇAS: (1) staupitz: mantido agostinho como principal, mas como ligação de tradição (provável); as outras duas (Bernardo e Tauler) ficaram como inferidas, porque não achei fonte que documente leitura direta. (2) lutero: confirmado staupitz como principal (pessoal, documentada, pela dedicatória das Resolutiones de 1518 e pelas Conversas à Mesa); agostinho e tauler confirmados como documentados por leitura, com a ressalva de que a Theologia Germanica é anônima e não de Tauler. (3) calvino: mantido lutero como principal, mas rebaixado para provável e por leitura (Calvino não nomeia quem o converteu); Bucer (pessoal, documentado) e Agostinho (leitura, documentado) são as outras duas; Farel aparece na trajetória. (4) knox: confirmado calvino como principal (pessoal, documentada). George Wishart foi a influência pessoal decisiva da conversão e poderia disputar o primeiro lugar, mas a linhagem dele não alcança o roteiro sem acrescentar Zuínglio; ficou em primeiro nas outras. A segunda é Thomas Guillaume (provável, via Calderwood)."
+}

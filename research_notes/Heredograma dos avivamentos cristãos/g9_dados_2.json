@@ -1,0 +1,405 @@
+{
+  "grupo": "g9",
+  "pessoas": [
+    {
+      "id": "oral-roberts",
+      "nome": "Oral Roberts",
+      "anos": "1918–2009",
+      "ano_ref": 1950,
+      "local": "Estados Unidos (Ada, Enid e Tulsa, Oklahoma)",
+      "tradicao": "Pentecostal (Igreja Pentecostal da Santidade); metodista unido a partir de 1968",
+      "papel": "destaque",
+      "avivamento": "Avivamento de cura do pós-guerra (1947–1958) e renovação carismática",
+      "resumo": "Filho de pregador pentecostal, curado de tuberculose em 1935, tornou-se com Branham um dos dois gigantes do avivamento de cura: campanhas em tendas enormes, televisão a partir de 1955 e uma universidade em Tulsa. Sua doutrina da 'semente de fé' alimentou o ensino da prosperidade, e sua entrada na Igreja Metodista Unida (1968) levou a experiência pentecostal ao protestantismo histórico.",
+      "principal": {
+        "id": "branham",
+        "nome": "William Branham",
+        "como": "Roberts já tinha começado as campanhas de cura (Enid, 1947) quando foi, em abril de 1948, a uma cruzada de Branham em Kansas City; ali conheceu Gordon Lindsay e firmou-se uma aliança de divulgação mútua que o lançou na rede The Voice of Healing. Branham foi o modelo do movimento em que Roberts se inseriu, não o seu formador pessoal.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "David E. Harrell Jr., Oral Roberts: An American Life (Indiana University Press, 1985), citado em 'Oral Roberts and The Voice of Healing' (https://roscoereporting.blogspot.com/2020/03/oral-roberts-and-voice-of-healing.html); lista de campanhas de Branham em 1948 nos Arquivos do Billy Graham Center (https://archives.wheaton.edu/repositories/4/resources/583)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Ellis e Claudius Roberts (pais)",
+          "como": "O pai, Ellis Roberts, era pregador da Igreja Pentecostal da Santidade, e a mãe, Claudius, orava por ele e lhe repetia que Deus o chamaria a pregar; foi no ambiente da casa e das tendas do pai que ele aprendeu a fé pentecostal.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Oral Roberts, Expect a Miracle: My Life and Ministry (Thomas Nelson, 1995); Harrell, Oral Roberts: An American Life (1985)."
+        },
+        {
+          "id": null,
+          "nome": "George W. Moncey",
+          "como": "Evangelista de cura em cuja tenda, em Ada, Oklahoma, em julho de 1935, Roberts recebeu oração e se declarou curado da tuberculose e da gagueira.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Oral Roberts, Expect a Miracle (1995); Harrell, Oral Roberts: An American Life (1985)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Granville Oral Roberts nasceu em 24 de janeiro de 1918, no condado de Pontotoc, Oklahoma, filho do pregador pentecostal Ellis Roberts e de Claudius Roberts. Gago e pobre, saiu de casa na adolescência; aos 17 anos desmaiou numa partida de basquete com tuberculose avançada. Em julho de 1935 o irmão Elmer o levou a uma tenda do evangelista George W. Moncey, em Ada, onde recebeu oração e se declarou curado.",
+          "Por doze anos foi pregador e pastor da Igreja Pentecostal da Santidade em Oklahoma, nas Carolinas e na Geórgia; casou-se em 1938 com Evelyn Lutman. Em 1947, pastoreando em Enid e estudando na Phillips University, convenceu-se, lendo os Evangelhos e Atos, de que devia orar pelos doentes como Jesus; em maio fez sua primeira reunião de cura e logo se mudou para Tulsa.",
+          "Entre 1948 e 1960 percorreu os Estados Unidos e outros países com tendas cada vez maiores; em 1955 passou a filmar as campanhas para a televisão, levando a oração por cura às salas de estar do país. Em 1951 falou na reunião que fundou a associação de Demos Shakarian. Em 1963 começou a Oral Roberts University, inaugurada em 1967 com a presença de Billy Graham. Em 1968 entrou na Igreja Metodista Unida.",
+          "As décadas finais foram de projetos grandiosos e perdas: a filha Rebecca morreu num acidente aéreo em 1977, o filho Ronald suicidou-se em 1982, e o hospital City of Faith (1981) fechou em 1989. Morreu em 15 de dezembro de 2009, em Newport Beach, Califórnia."
+        ],
+        "encontro": "A caminho da tenda de Moncey, em julho de 1935, segundo sua autobiografia, Roberts ouviu Deus dizer-lhe que o curaria e que ele levaria a mensagem do poder de cura de Deus à sua geração; recebeu oração e se declarou curado da tuberculose e da gagueira. O segundo momento veio em 1947, em Enid: depois de semanas lendo os Evangelhos e Atos de joelhos, abriu a Bíblia em 3 João 2 ('desejo que te vá bem em todas as coisas e que tenhas saúde') e entendeu que Deus queria a saúde e o bem-estar integral das pessoas — base da sua teologia da cura e, depois, da 'semente de fé'. Sobre o batismo no Espírito Santo, o relato é o do ambiente pentecostal da família, sem data destacada.",
+        "tracos": [
+          "Ambição e senso de grandeza nos projetos",
+          "Autoconfiança forjada na superação da doença e da gagueira",
+          "Sensibilidade pastoral pelos doentes, a quem tocava um a um",
+          "Pragmatismo: adaptou a mensagem à televisão e às igrejas históricas"
+        ],
+        "padroes": [
+          "Orava pelos doentes em filas, impondo a mão direita sobre cada um",
+          "Ligava cada fase da obra a uma direção recebida de Deus, anunciada em público",
+          "Pedia ofertas como 'semente' com expectativa de retorno multiplicado",
+          "Usava a mídia de ponta de cada época: revista, rádio, televisão, universidade"
+        ],
+        "habilidades": [
+          "Pregação simples e direta para multidões",
+          "Comunicação televisiva pioneira",
+          "Captação de recursos em grande escala",
+          "Fundação e direção de instituições (associação evangelística, universidade, hospital)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Leitura dos Evangelhos e de Atos",
+            "detalhe": "Em 1947 leu repetidamente os Evangelhos e Atos, de joelhos, buscando entender como Jesus tratava os doentes; foi daí que saiu a decisão de começar as campanhas."
+          },
+          {
+            "nome": "Oração em línguas com interpretação",
+            "detalhe": "Ensinou e praticou orar em línguas e depois 'interpretar' de volta para o próprio idioma, como forma de receber direção; escreveu sobre isso em The Holy Spirit in the Now."
+          },
+          {
+            "nome": "Jejum e retiro antes de decisões",
+            "detalhe": "Relatou períodos de jejum e retiro antes de grandes decisões, como a fundação da universidade e do hospital; as fontes não dão duração regular."
+          },
+          {
+            "nome": "Doação como 'semente'",
+            "detalhe": "Praticava e ensinava a 'semente de fé': dar primeiro, como ato de fé, esperando a provisão de Deus."
+          }
+        ],
+        "sombras": "A 'semente de fé' e os apelos por dinheiro tornaram-no alvo de críticas e são apontados como raiz do evangelho da prosperidade televisivo. Em 1980 disse ter visto um Jesus de 900 pés de altura que aprovou o hospital City of Faith, e em 1987 anunciou que Deus o 'levaria para casa' se não arrecadasse 8 milhões de dólares — episódio amplamente ridicularizado. O hospital fechou deficitário em 1989. Em 2007 o filho Richard Roberts deixou a presidência da universidade em meio a um processo sobre uso indevido de recursos.",
+        "legado": "Com Branham, deu forma ao avivamento de cura do pós-guerra; com a televisão e a universidade, ajudou a levar a experiência pentecostal para o centro da vida religiosa americana. Kenneth Copeland foi seu aluno e piloto, Benny Hinn o chama de pai espiritual, e a 'semente de fé' marcou o movimento da Palavra da Fé e o neopentecostalismo, inclusive no Brasil. Pregou no funeral de Kathryn Kuhlman."
+      },
+      "tags": [
+        "cura-milagres",
+        "pregacao-itinerante",
+        "escritura",
+        "fe-provisao",
+        "obediencia",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "David E. Harrell Jr., Oral Roberts: An American Life (Indiana University Press, 1985)",
+          "url": ""
+        },
+        {
+          "titulo": "Oral Roberts, Expect a Miracle: My Life and Ministry (Thomas Nelson, 1995)",
+          "url": ""
+        },
+        {
+          "titulo": "Christian Century (2009), 'Pioneer televangelist Oral Roberts dies at 91'",
+          "url": "https://christiancentury.org/node/12897"
+        },
+        {
+          "titulo": "Arquivos do Billy Graham Center, coleção William Branham (campanhas de 1948)",
+          "url": "https://archives.wheaton.edu/repositories/4/resources/583"
+        }
+      ]
+    },
+    {
+      "id": "osborn",
+      "nome": "T. L. Osborn",
+      "anos": "1923–2013",
+      "ano_ref": 1950,
+      "local": "Estados Unidos (Oklahoma; Portland, Oregon; Tulsa); campanhas em dezenas de países",
+      "tradicao": "Pentecostal independente",
+      "papel": "destaque",
+      "avivamento": "Avivamento de cura do pós-guerra e evangelismo de massa no mundo não ocidental (1947–1990)",
+      "resumo": "Missionário frustrado na Índia que, depois de uma visão de Jesus e de ver William Branham orar por uma menina surda-muda em 1947, tornou-se o evangelista de cura que levou campanhas ao ar livre a dezenas de países da África, da Ásia e da América Latina. Com a esposa Daisy, apoiou milhares de evangelistas nativos e publicou literatura em massa.",
+      "principal": {
+        "id": "branham",
+        "nome": "William Branham",
+        "como": "Em 1947, em Portland, Osborn assistiu a uma reunião de Branham e o viu orar por uma menina surda-muda; contou que naquela noite entendeu que podia fazer o mesmo em nome de Jesus e deixou o pastorado para começar campanhas de cura.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "T. L. Osborn, Healing the Sick (1951 e edições posteriores), relato autobiográfico; Harrell, All Things Are Possible (1975)."
+      },
+      "outras": [
+        {
+          "id": "bosworth",
+          "nome": "F. F. Bosworth",
+          "como": "Osborn recomendava o livro Christ the Healer, de Bosworth, como base do ensino sobre cura, e conviveu com ele no circuito da The Voice of Healing.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Harrell, All Things Are Possible (1975); edições de Christ the Healer com depoimentos de evangelistas da época. Sem declaração que conferi diretamente; por isso 'provável'."
+        },
+        {
+          "id": "kenyon",
+          "nome": "E. W. Kenyon",
+          "como": "Osborn leu e recomendou os livros de Kenyon sobre a identidade do crente e a autoridade da Palavra, que marcam sua pregação; D. R. McConnell o cita entre os evangelistas de cura que absorveram Kenyon.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "D. R. McConnell, A Different Gospel (Hendrickson, 1988)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Tommy Lee Osborn nasceu em 23 de dezembro de 1923, numa família de agricultores pobres de Oklahoma. Converteu-se aos 12 anos e começou cedo a pregar como auxiliar de evangelistas. Em 1942 casou-se com Daisy Washburn, que seria sua parceira de ministério por mais de cinquenta anos.",
+          "Em 1945 o casal foi como missionário para a Índia, mas voltou em menos de um ano, sem conseguir convencer hindus e muçulmanos, e Osborn assumiu uma igreja no Oregon. Em 1947, ainda abalado, ouviu a pregadora Hattie Hammond em Portland, teve uma visão de Jesus no próprio quarto e, semanas depois, viu Branham orar pelos doentes; deixou o pastorado para orar pelos enfermos.",
+          "Sua primeira grande campanha internacional foi na Jamaica, no fim dos anos 1940; seguiram-se Porto Rico, Cuba, Guatemala, Chile, Japão, Indonésia, Quênia, Nigéria e dezenas de outros países, em campos abertos e estádios. A Osborn Foundation financiou evangelistas nativos, distribuiu filmes das campanhas e toneladas de literatura em muitas línguas. Daisy pregava ao lado dele e dirigia boa parte da organização; o casal publicou a revista Faith Digest e documentários das campanhas, exibidos por pregadores nativos em aldeias para reunir público.",
+          "Depois da morte de Daisy, em 1995, continuou pregando e escrevendo; a filha LaDonna Osborn assumiu a obra. Morreu em Tulsa, em 14 de fevereiro de 2013."
+        ],
+        "encontro": "Osborn conta que, em 1947, depois de ouvir Hattie Hammond pregar que quem vê Jesus nunca mais é o mesmo, acordou numa manhã e viu Jesus entrar em seu quarto; caiu no chão e passou horas em lágrimas, rendido. Pouco depois, ao ver Branham ordenar a saída de um espírito de surdez de uma menina, ouviu por dentro que ele também podia fazer aquilo; passou dias em jejum e oração e começou as campanhas. O relato é autobiográfico (Healing the Sick).",
+        "tracos": [
+          "Senso de missão global e impaciência com a evangelização lenta",
+          "Respeito pelos líderes nativos, a quem preferia apoiar a substituir",
+          "Simplicidade de mensagem e de método",
+          "Parceria igualitária com a esposa, que também pregava"
+        ],
+        "padroes": [
+          "Campanhas ao ar livre, com pregação curta e oração em massa pelos doentes, sem fila individual",
+          "Testemunhos de cura dados pelo próprio povo na plataforma",
+          "Treinamento e sustento de evangelistas nativos depois de cada campanha"
+        ],
+        "habilidades": [
+          "Pregação a multidões não cristãs, com tradução simultânea",
+          "Produção de filmes, folhetos e livros em escala",
+          "Organização de campanhas internacionais com igrejas locais"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Jejum e oração",
+            "detalhe": "Depois da visão de 1947 fez um período de jejum e oração antes de começar as campanhas; continuou ensinando o jejum como preparo para o ministério."
+          },
+          {
+            "nome": "Estudo da Palavra",
+            "detalhe": "Ensinava a confiar nas promessas bíblicas como base da cura e escreveu manuais doutrinários simples para novos convertidos."
+          },
+          {
+            "nome": "Evangelismo pessoal e em massa",
+            "detalhe": "Fazia da pregação aos não cristãos a sua prioridade permanente, em sucessivas viagens a países pobres."
+          }
+        ],
+        "sombras": "Os números de presença e de curas de suas campanhas são de autorrelato e não foram verificados de modo independente. Sua ênfase na prosperidade e na confissão positiva, em linha com o movimento da Palavra da Fé, foi criticada por teólogos evangélicos, e críticos apontam um modelo de evangelismo de massa com pouca integração às igrejas locais em alguns lugares.",
+        "legado": "Mostrou que o evangelismo de cura podia ser feito em massa fora do Ocidente e influenciou diretamente evangelistas africanos e latino-americanos, como Benson Idahosa (ver g10). Seu livro Healing the Sick foi traduzido para dezenas de línguas e lido também no Brasil."
+      },
+      "tags": [
+        "cura-milagres",
+        "missoes",
+        "pregacao-itinerante",
+        "jejum",
+        "obediencia"
+      ],
+      "fontes": [
+        {
+          "titulo": "T. L. Osborn, Healing the Sick (Harrison House, várias edições desde 1951)",
+          "url": ""
+        },
+        {
+          "titulo": "David E. Harrell Jr., All Things Are Possible (Indiana University Press, 1975)",
+          "url": ""
+        },
+        {
+          "titulo": "Osborn Ministries International, biografia",
+          "url": "https://osborn.org"
+        }
+      ]
+    },
+    {
+      "id": "allen",
+      "nome": "A. A. Allen",
+      "anos": "1911–1970",
+      "ano_ref": 1951,
+      "local": "Estados Unidos (Arkansas; Miracle Valley, Arizona)",
+      "tradicao": "Pentecostal (Assembleias de Deus até 1956; depois independente)",
+      "papel": "ponte",
+      "avivamento": "Avivamento de cura do pós-guerra (1947–1958)",
+      "resumo": "O mais sensacionalista dos evangelistas de tenda do avivamento de cura, com reuniões racialmente integradas no Sul e uma comunidade própria no Arizona; sua carreira terminou em escândalo e morte por alcoolismo.",
+      "principal": {
+        "id": "oral-roberts",
+        "nome": "Oral Roberts",
+        "como": "Pastor das Assembleias de Deus, Allen assistiu a uma campanha de Oral Roberts em Dallas, em 1949, e saiu decidido a deixar o pastorado e começar seu próprio ministério de tenda.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Harrell, All Things Are Possible (1975). Relato de biógrafos, sem declaração direta que eu tenha conferido."
+      },
+      "outras": [
+        {
+          "id": "lindsay",
+          "nome": "Gordon Lindsay",
+          "como": "A revista The Voice of Healing divulgou as campanhas de Allen no início dos anos 1950, até romper com ele depois da prisão de 1955.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Harrell, All Things Are Possible (1975)."
+        },
+        {
+          "id": "branham",
+          "nome": "William Branham",
+          "como": "Como os demais evangelistas de tenda, Allen entrou no movimento que as campanhas de Branham tinham aberto em 1946–1947.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Harrell, All Things Are Possible (1975)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Asa Alonso Allen nasceu em 27 de março de 1911, em Sulphur Rock, Arkansas, numa família marcada pelo álcool; converteu-se em 1934 numa igreja metodista do Missouri e logo passou ao pentecostalismo, tornando-se pastor das Assembleias de Deus. Depois de ver Oral Roberts em Dallas, em 1949, começou campanhas de tenda (1951), a revista Miracle Magazine e um programa de rádio. Preso por dirigir embriagado em Knoxville, em 1955, deixou as Assembleias de Deus, fundou uma rede própria e, em 1958, a comunidade de Miracle Valley, no Arizona. Morreu em 11 de junho de 1970, num hotel de San Francisco; o laudo apontou alcoolismo agudo e doença do fígado."
+        ],
+        "encontro": "Converteu-se em 1934, numa igreja metodista em Miller, Missouri, e pouco depois relatou o batismo no Espírito Santo entre pentecostais; seus livros descrevem jejuns e uma longa busca de poder espiritual antes de iniciar o ministério de cura.",
+        "tracos": [
+          "Teatralidade e apelo popular",
+          "Coragem para integrar brancos e negros nas reuniões no Sul segregado"
+        ],
+        "padroes": [
+          "Anúncios de milagres espetaculares e apelos financeiros agressivos",
+          "Reuniões de tenda prolongadas, com libertação de demônios"
+        ],
+        "habilidades": [
+          "Comunicação de massa por rádio e revista",
+          "Mobilização de público pobre e marginalizado"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Jejum",
+            "detalhe": "Seus escritos descrevem jejuns longos de busca de poder espiritual antes das campanhas; não há verificação independente da duração."
+          }
+        ],
+        "sombras": "A prisão por embriaguez ao volante em 1955, a ruptura com as Assembleias de Deus, alegações de milagres extravagantes e apelos financeiros, e a morte em 1970 por alcoolismo agudo, segundo o laudo do legista, marcaram sua reputação.",
+        "legado": "Influenciou evangelistas de cura independentes, como Don Stewart e R. W. Schambach, que trabalharam com ele, e manteve vivo o estilo de tenda até 1970."
+      },
+      "tags": [
+        "cura-milagres",
+        "pregacao-itinerante",
+        "jejum"
+      ],
+      "fontes": [
+        {
+          "titulo": "David E. Harrell Jr., All Things Are Possible (Indiana University Press, 1975)",
+          "url": ""
+        },
+        {
+          "titulo": "NIDPCM (2002), verbete 'Allen, Asa Alonso'",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "billy-graham",
+      "nome": "Billy Graham",
+      "anos": "1918–2018",
+      "ano_ref": 1949,
+      "local": "Estados Unidos (Carolina do Norte; Wheaton; Minneapolis; Montreat); cruzadas em mais de 180 países",
+      "tradicao": "Evangélica (batista do sul)",
+      "papel": "destaque",
+      "avivamento": "Cruzada de Los Angeles (1949) e evangelismo de massa (1949–2005)",
+      "resumo": "O evangelista que mais pessoas alcançou ao vivo no século XX. A partir da cruzada de Los Angeles de 1949, levou o modelo de campanhas urbanas de Moody para estádios, rádio e televisão do mundo inteiro, e deu forma ao evangelicalismo global por meio da Christianity Today e dos congressos de Lausanne.",
+      "principal": {
+        "id": "moody",
+        "nome": "Dwight L. Moody",
+        "como": "Graham não teve Moody como mestre, mas herdou e modernizou o modelo de Moody: campanhas urbanas com comitês de igrejas, cantor parceiro (George Beverly Shea, como Sankey para Moody), sala de aconselhamento e mensagem simples de decisão. Biógrafos e historiadores o descrevem como sucessor de Moody no evangelismo de massa.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "William Martin, A Prophet with Honor: The Billy Graham Story (William Morrow, 1991); Grant Wacker, America's Pastor: Billy Graham and the Shaping of a Nation (Harvard University Press, 2014). As referências pessoais documentadas (Mordecai Ham, Stephen Olford, Henrietta Mears) estão fora do roteiro."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Mordecai Ham",
+          "como": "Graham converteu-se aos 16 anos, no outono de 1934, numa campanha do evangelista batista Mordecai Ham em Charlotte, depois de várias noites ouvindo-o pregar sobre o pecado e o juízo.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Billy Graham, Just As I Am (HarperCollins, 1997)."
+        },
+        {
+          "id": null,
+          "nome": "Stephen Olford",
+          "como": "Em 1946, na Inglaterra e no País de Gales, o pregador Stephen Olford ensinou-lhe sobre a plenitude do Espírito Santo; depois de dois dias de estudo e oração em Pontypridd, Graham disse que aquele era o ponto de virada da sua vida, e seus cultos ganharam nova força.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "John Pollock, Billy Graham: The Authorized Biography (1966); 'Billy the Kid in Wales', Evangelicals Now (1996), https://www.e-n.org.uk/features/1996-11-billy-the-kid-in-wales/."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "William Franklin Graham Jr. nasceu em 7 de novembro de 1918, numa fazenda de leite perto de Charlotte, Carolina do Norte, numa família presbiteriana. Converteu-se em 1934, numa campanha de Mordecai Ham. Estudou um semestre no Bob Jones College e depois no Florida Bible Institute, perto de Tampa, onde em 1938 entregou a vida ao ministério e foi ordenado batista do sul (1939). Formou-se no Wheaton College em 1943 e casou-se com Ruth Bell, filha de missionários na China.",
+          "Foi o primeiro evangelista em tempo integral da Juventude para Cristo (1944–1945) e percorreu a Grã-Bretanha em 1946–1947, onde Stephen Olford o levou a buscar a plenitude do Espírito. Em 1948, em Modesto, ele e a equipe (Cliff Barrows, George Beverly Shea, Grady Wilson) fixaram regras de integridade sobre dinheiro, sexo, publicidade e relação com as igrejas locais. Em agosto de 1949, num retiro em Forest Home, na Califórnia, dirigido por Henrietta Mears, resolveu suas dúvidas sobre a autoridade da Bíblia.",
+          "Semanas depois, a cruzada de Los Angeles (setembro a novembro de 1949) o tornou conhecido no país inteiro. Fundou em 1950 a Associação Evangelística Billy Graham e o programa de rádio Hour of Decision; seguiram-se Londres (1954), Nova York (1957) e cruzadas em todos os continentes, inclusive no Maracanã, no Rio de Janeiro (1960 e 1974). Ajudou a fundar a revista Christianity Today (1956) e convocou o Congresso de Lausanne (1974).",
+          "Foi conselheiro espiritual de vários presidentes americanos. Retirou-se das cruzadas em 2005 e morreu em Montreat, Carolina do Norte, em 21 de fevereiro de 2018, aos 99 anos."
+        ],
+        "encontro": "A conversão veio no outono de 1934, numa das últimas noites da campanha de Mordecai Ham em Charlotte, quando foi à frente durante o hino de apelo. Em 1938, no Florida Bible Institute, depois de noites de luta caminhando pelo campo de golfe vizinho, rendeu-se ao chamado para pregar. Em 1946, com Stephen Olford, em Pontypridd, buscou a plenitude do Espírito Santo e disse que seu coração foi inundado pelo Espírito; e em agosto de 1949, em Forest Home, ajoelhou-se diante de um toco de árvore com a Bíblia aberta e decidiu aceitá-la pela fé como Palavra de Deus, mesmo sem resolver todas as dúvidas intelectuais.",
+        "tracos": [
+          "Integridade pessoal cuidadosamente guardada",
+          "Humildade e cordialidade com pessoas de todas as tradições",
+          "Clareza e simplicidade de mensagem",
+          "Senso de urgência evangelística",
+          "Capacidade de reconhecer erros e pedir perdão publicamente"
+        ],
+        "padroes": [
+          "Cruzadas preparadas por meses com comitês de igrejas locais e redes de oração",
+          "Apelo público ao fim de cada sermão, com encaminhamento dos convertidos às igrejas",
+          "Prestação de contas da equipe (as regras de Modesto) e recusa de ficar a sós com mulheres que não fossem a esposa",
+          "Uso pioneiro de rádio, televisão, cinema e transmissões via satélite"
+        ],
+        "habilidades": [
+          "Pregação clara e breve para multidões",
+          "Construção de alianças entre igrejas de tradições diferentes",
+          "Liderança de equipe estável por décadas",
+          "Criação de instituições (associação, revista, congressos)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Leitura diária dos Salmos e de Provérbios",
+            "detalhe": "Contou em entrevistas que lia diariamente cinco salmos e um capítulo de Provérbios, de modo a percorrer os dois livros todo mês."
+          },
+          {
+            "nome": "Oração",
+            "detalhe": "Dizia orar continuamente ao longo do dia e pedia que cada cruzada fosse precedida por meses de grupos de oração nas cidades."
+          },
+          {
+            "nome": "Prestação de contas",
+            "detalhe": "Desde 1948 seguia com a equipe as regras de Modesto: salários fixos em vez de ofertas pessoais, números honestos, nunca ficar a sós com outra mulher."
+          },
+          {
+            "nome": "Estudo bíblico",
+            "detalhe": "Preparava os sermões a partir de leitura bíblica constante, com a frase 'a Bíblia diz' como marca da pregação."
+          }
+        ],
+        "sombras": "Gravações da Casa Branca de 1972, divulgadas em 2002, registram Graham concordando com comentários antissemitas de Richard Nixon; ele pediu desculpas publicamente. Sua proximidade com presidentes, sobretudo Nixon, foi criticada como ingênua. Fundamentalistas romperam com ele a partir de 1957 por cooperar com protestantes liberais e católicos, e críticos do movimento pelos direitos civis acharam lenta sua atuação, embora ele tenha recusado plateias segregadas a partir de 1953. Em 1982, em Moscou, declarações minimizando a perseguição religiosa na União Soviética foram muito criticadas.",
+        "legado": "Formou o evangelicalismo global do pós-guerra: Christianity Today, o Movimento de Lausanne (com John Stott) e os congressos de Amsterdã para evangelistas itinerantes. Influenciou Luis Palau, Festo Kivengere (ver g8) e milhares de evangelistas; pregou no Maracanã em 1960 e 1974. A regra de Modesto tornou-se padrão de integridade ministerial."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "escritura",
+        "busca-espirito",
+        "comunidade",
+        "intercessao",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Billy Graham, Just As I Am: The Autobiography of Billy Graham (HarperCollins, 1997)",
+          "url": ""
+        },
+        {
+          "titulo": "William Martin, A Prophet with Honor: The Billy Graham Story (William Morrow, 1991)",
+          "url": ""
+        },
+        {
+          "titulo": "Grant Wacker, America's Pastor: Billy Graham and the Shaping of a Nation (Harvard University Press, 2014)",
+          "url": ""
+        },
+        {
+          "titulo": "Evangelicals Now (1996), 'Billy the Kid in Wales'",
+          "url": "https://www.e-n.org.uk/features/1996-11-billy-the-kid-in-wales/"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 2 de 5 do grupo g9. (1) Oral Roberts: mantive William Branham como principal, mas como 'provável' e no sentido de modelo do movimento: Harrell registra que Roberts foi a uma cruzada de Branham em Kansas City em abril de 1948 e ali se aliou a Gordon Lindsay; Roberts, porém, já tinha começado as campanhas em 1947, e as referências formadoras documentadas dele são os pais (Ellis e Claudius Roberts) e o evangelista George W. Moncey (cura de 1935), todos fora do roteiro e registrados em 'outras'. (2) T. L. Osborn: confirmado Branham (documentado pelo próprio Osborn: Portland, 1947); Bosworth e Kenyon ficam como 'outras', ambos 'provável' (leitura). Acrescentei Hattie Hammond no texto, pela pregação de 1947 que precedeu a visão de Jesus. (3) A. A. Allen: incluído como ponte (o roteiro o deixava opcional), com Oral Roberts como principal 'provável' (campanha de Dallas, 1949). (4) Billy Graham: mantive Moody como principal, mas rebaixado para ligação de 'tradição' e confiança 'inferida': não há mestre pessoal único; as referências pessoais documentadas são Mordecai Ham (conversão, 1934), Stephen Olford (plenitude do Espírito, 1946) e Henrietta Mears (Forest Home, 1949), todas fora do roteiro. Ham e Olford ficaram em 'outras'; Mears aparece na trajetória e no encontro. Os avivamentos do período estão na parte 1."
+}

@@ -1,0 +1,367 @@
+{
+  "grupo": "g5",
+  "pessoas": [
+    {
+      "id": "dwight",
+      "nome": "Timothy Dwight",
+      "anos": "1752–1817",
+      "ano_ref": 1802,
+      "local": "Nova Inglaterra (Northampton, Greenfield Hill, New Haven), EUA",
+      "tradicao": "Congregacional da Nova Inglaterra (calvinismo edwardsiano moderado)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Yale (1802) e Segundo Grande Despertamento na Nova Inglaterra",
+      "resumo": "Neto de Jonathan Edwards, pastor, poeta e presidente de Yale (1795–1817), enfrentou o ceticismo iluminista dos estudantes com debate aberto e pregação doutrinária e viu o avivamento de 1802, que fez de Yale um viveiro de pastores do Segundo Grande Despertamento.",
+      "principal": {
+        "id": "edwards",
+        "nome": "Jonathan Edwards (avô)",
+        "como": "Filho de Mary Edwards, filha de Jonathan Edwards, Dwight tinha cinco anos quando o avô morreu (1758); a herança chegou pela mãe e pelos livros. Sua teologia, exposta no ciclo de sermões de Yale, é um edwardsianismo moderado, que preserva a soberania de Deus e a experiência da conversão, mas dá mais peso aos meios humanos.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "W. B. Sprague, Life of Timothy Dwight (1845); John R. Fitzmier, New England's Moral Legislator (1998)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Mary Edwards Dwight (mãe)",
+          "como": "Educou o filho em casa desde muito cedo, com instrução bíblica e intelectual rigorosa; os biógrafos lhe atribuem a formação do caráter e da piedade de Dwight.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Sereno E. Dwight, memória prefixada a Theology Explained and Defended (1818); Sprague, Life of Timothy Dwight (1845)."
+        },
+        {
+          "id": null,
+          "nome": "Isaac Watts",
+          "como": "A pedido da Associação Geral de Connecticut, Dwight revisou e completou os Salmos de Watts (1801), base do canto congregacional da Nova Inglaterra; ali incluiu o hino “I love thy kingdom, Lord”. O peso espiritual de Watts sobre ele é inferido dessa longa convivência com sua hinologia.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Fitzmier, New England's Moral Legislator (1998); hinários congregacionais do séc. XIX."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 14 de maio de 1752 em Northampton, Massachusetts, a cidade do avivamento de seu avô. Precoce, entrou em Yale aos 13 anos, formou-se em 1769 e foi tutor do colégio de 1771 a 1777. O excesso de estudo e uma doença dos olhos deixaram-no com a visão debilitada para o resto da vida, e boa parte de sua obra foi ditada.",
+          "Licenciado para pregar, serviu como capelão do Exército Continental (1777–1778). Depois da morte do pai, sustentou a família em Northampton e, de 1783 a 1795, foi pastor em Greenfield Hill, Connecticut, onde também dirigiu uma academia mista. Fez parte dos poetas conhecidos como Connecticut Wits.",
+          "Em 1795 assumiu a presidência de Yale, num campus em que muitos alunos se diziam deístas e admiradores da Revolução Francesa. Dwight permitiu que debatessem a autoridade da Bíblia, respondeu em público e passou a pregar na capela um ciclo sistemático de teologia, depois publicado como Theology Explained and Defended (1818–1819). Na primavera de 1802 começou um avivamento em que, segundo os relatos da época, cerca de um terço dos estudantes professou a fé; outros vieram em 1808, 1813 e 1815.",
+          "Formou uma geração de líderes do Segundo Grande Despertamento, como Lyman Beecher, Nathaniel W. Taylor, Moses Stuart e Asahel Nettleton. Morreu em New Haven em 11 de janeiro de 1817, depois de longa doença."
+        ],
+        "encontro": "Dwight não deixou relato de uma conversão súbita e datada: sua fé amadureceu sob a instrução da mãe e no ambiente edwardsiano da família. O momento decisivo de seu ministério foi a escolha, como presidente de Yale, de enfrentar a incredulidade dos alunos com argumento e pregação, e não com censura, e a resposta que viu em 1802, quando a capela do colégio se encheu de estudantes em busca de Deus.",
+        "tracos": [
+          "Autoridade intelectual e moral, temida e respeitada pelos alunos",
+          "Combatividade apologética contra o deísmo",
+          "Perseverança apesar da visão debilitada",
+          "Senso de responsabilidade pública pela nação e pela igreja"
+        ],
+        "padroes": [
+          "Pregava a teologia em ciclos completos, ao longo dos quatro anos de cada turma",
+          "Abria espaço para os alunos debaterem objeções à fé e respondia publicamente",
+          "Viajava a cavalo nas férias, observando e registrando a vida das cidades da Nova Inglaterra"
+        ],
+        "habilidades": [
+          "Pregação doutrinária e apologética",
+          "Administração acadêmica e formação de líderes",
+          "Poesia e hinologia"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Pregação doutrinária sistemática",
+            "detalhe": "Ciclo de sermões na capela de Yale que percorria toda a teologia cristã a cada quatro anos, para que cada turma ouvisse o conjunto; publicado após sua morte."
+          },
+          {
+            "nome": "Estudo e escrita por ditado",
+            "detalhe": "Com a visão limitada, ouvia leituras e ditava sermões, poemas e livros a secretários e alunos (Nathaniel W. Taylor foi um deles)."
+          },
+          {
+            "nome": "Canto e hinologia",
+            "detalhe": "Revisão dos Salmos e Hinos de Watts (1801) para as igrejas de Connecticut, com hinos próprios."
+          },
+          {
+            "nome": "Viagens de observação",
+            "detalhe": "Jornadas de férias a cavalo, registradas nos quatro volumes de Travels in New England and New York (publicados em 1821–1822)."
+          }
+        ],
+        "sombras": "Federalista intransigente, defendeu a união entre a igreja congregacional e o Estado de Connecticut e tratou a oposição de Jefferson e dos republicanos como ameaça religiosa; adversários o chamavam de “Papa Dwight”. Seu estilo autoritário e o tom político de parte da pregação foram criticados já em vida. Sua poesia épica foi julgada pomposa pela crítica posterior.",
+        "legado": "Fez de Yale um centro do Segundo Grande Despertamento e formou Lyman Beecher, Nathaniel W. Taylor, Moses Stuart e Asahel Nettleton. Sua teologia moderada abriu caminho tanto para o revivalismo da Nova Inglaterra quanto para a Teologia de New Haven, de Taylor."
+      },
+      "tags": ["estudo", "mentoria", "adoracao", "escritura", "sofrimento"],
+      "fontes": [
+        { "titulo": "William B. Sprague, Life of Timothy Dwight (1845)", "url": null },
+        { "titulo": "John R. Fitzmier, New England's Moral Legislator: Timothy Dwight, 1752–1817 (Indiana University Press, 1998)", "url": null },
+        { "titulo": "Timothy Dwight, Theology Explained and Defended (1818–1819), com memória de Sereno E. Dwight", "url": null }
+      ]
+    },
+    {
+      "id": "nettleton",
+      "nome": "Asahel Nettleton",
+      "anos": "1783–1844",
+      "ano_ref": 1815,
+      "local": "Connecticut, Massachusetts e Nova York, EUA",
+      "tradicao": "Congregacional da Nova Inglaterra (calvinismo edwardsiano)",
+      "papel": "destaque",
+      "avivamento": "Avivamentos da Nova Inglaterra (1812–1822)",
+      "resumo": "Evangelista itinerante do Segundo Grande Despertamento na Nova Inglaterra, conduziu dezenas de avivamentos locais com método sóbrio, centrado em pregação doutrinária e conversa pessoal; depois se tornou o principal crítico das “novas medidas” de Finney.",
+      "principal": {
+        "id": "edwards",
+        "nome": "Jonathan Edwards",
+        "como": "Nettleton leu sermões de Edwards na juventude e sua teologia do avivamento (soberania de Deus, convicção de pecado, submissão, frutos provados antes da admissão à igreja) segue o modelo de Edwards. Não há declaração direta de que Edwards tenha sido sua maior influência; o vínculo é de leitura e de escola teológica.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Bennet Tyler, Memoir of the Life and Character of Rev. Asahel Nettleton (1844); resumo biográfico em https://www.reformedreader.org/rbb/nettleton/briefbio.htm"
+      },
+      "outras": [
+        {
+          "id": "dwight",
+          "nome": "Timothy Dwight",
+          "como": "Presidente de Yale durante os estudos de Nettleton (1805–1809) e no avivamento de 1807–1808, em que Nettleton atuou como conselheiro de colegas. Dwight teria dito que ele seria “um dos homens mais úteis que este país já viu”.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Tyler, Memoir (1844); https://www.reformedreader.org/rbb/nettleton/briefbio.htm"
+        },
+        {
+          "id": null,
+          "nome": "Josiah B. Andrews",
+          "como": "Pastor de Killingworth durante o avivamento de 1801 em que Nettleton se converteu.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Tyler, Memoir (1844); resumo biográfico em https://www.reformedreader.org/rbb/nettleton/conversion.htm"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 21 de abril de 1783 em North Killingworth, Connecticut, numa família de agricultores. Em 1801, durante um avivamento local, passou meses sob forte convicção de pecado até encontrar paz em Cristo. Desejava ser missionário no estrangeiro e, para isso, estudou em Yale de 1805 a 1809, onde viveu o avivamento de 1807–1808.",
+          "Licenciado em 1811, adiou o plano missionário para atender às igrejas da Nova Inglaterra e nunca assumiu um pastorado. De 1812 a 1822 percorreu Connecticut, Massachusetts e o leste de Nova York: chegava a convite do pastor, pregava, fazia reuniões de inquiridores e visitas de casa em casa, e saía quando sentia que o povo começava a depender dele. Foi ordenado evangelista em 1817.",
+          "Em 1822 uma febre tifoide quase o matou e reduziu para sempre sua capacidade de trabalho. Em 1824 publicou o hinário Village Hymns. Em 1827, com Lyman Beecher, enfrentou Finney na Convenção de New Lebanon, denunciando as “novas medidas” como meios de produzir conversões falsas. Também se opôs à Teologia de New Haven, de Nathaniel Taylor, e ajudou a fundar em 1834 o Instituto Teológico de Connecticut, em East Windsor.",
+          "Solteiro e de saúde frágil, passou os últimos anos aconselhando estudantes e pastores. Morreu em East Windsor em 16 de maio de 1844; a biografia de Bennet Tyler saiu no mesmo ano."
+        ],
+        "encontro": "Em 1801, num avivamento em Killingworth, Nettleton passou meses de angústia diante da santidade de Deus e de sua própria incapacidade, ao estilo descrito por Edwards, até chegar à submissão e à paz em Cristo. A segunda experiência marcante foi o avivamento de Yale em 1807–1808, quando descobriu que tinha dom para conduzir pessoas aflitas à conversão.",
+        "tracos": [
+          "Reserva e discrição: evitava aparecer e desconfiava do entusiasmo",
+          "Discernimento pastoral fino com pessoas sob convicção",
+          "Firmeza doutrinária, às vezes rígida",
+          "Desprendimento: recusou pastorado, família e conforto"
+        ],
+        "padroes": [
+          "Trabalhava somente a convite e em cooperação com o pastor local",
+          "Separava os interessados em reuniões de inquiridores e conversava com cada um",
+          "Aconselhava esperar e provar os frutos antes de admitir convertidos na igreja"
+        ],
+        "habilidades": [
+          "Aconselhamento espiritual individual",
+          "Pregação doutrinária clara e direta",
+          "Compilação de hinos para cultos de avivamento"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões de inquiridores",
+            "detalhe": "Encontros separados do culto para quem estava sob convicção, com conversa pessoal, leitura bíblica e oração, em vez de apelos públicos."
+          },
+          {
+            "nome": "Visitação",
+            "detalhe": "Visitas de casa em casa nas cidades em avivamento, acompanhando cada pessoa até a conversão ou a desistência."
+          },
+          {
+            "nome": "Canto congregacional",
+            "detalhe": "Organizou o hinário Village Hymns for Social Worship (1824) para as reuniões de oração e de avivamento."
+          },
+          {
+            "nome": "Estudo teológico",
+            "detalhe": "Leitura de Edwards e dos teólogos da Nova Inglaterra; nos últimos anos, orientação de estudantes no seminário de East Windsor."
+          }
+        ],
+        "sombras": "Sua oposição a Finney, legítima no conteúdo, foi marcada por rigidez e contribuiu para dividir os evangélicos do norte; a Convenção de New Lebanon terminou sem acordo. A luta contra a Teologia de New Haven acentuou o cisma no congregacionalismo de Connecticut. Os números de convertidos que admiradores lhe atribuem não podem ser verificados.",
+        "legado": "Modelo de avivamento sóbrio, admirado por Bennet Tyler e lembrado por calvinistas posteriores como contraponto a Finney. Village Hymns e o seminário de East Windsor (depois Hartford Seminary) prolongaram sua influência."
+      },
+      "tags": ["pregacao-itinerante", "arrependimento", "adoracao", "estudo", "comunidade"],
+      "fontes": [
+        { "titulo": "Bennet Tyler, Memoir of the Life and Character of Rev. Asahel Nettleton (1844)", "url": null },
+        { "titulo": "Reformed Reader: A Brief Biographical Sketch of Asahel Nettleton", "url": "https://www.reformedreader.org/rbb/nettleton/briefbio.htm" },
+        { "titulo": "Journal of Biblical Theology and Worldview: Asahel Nettleton and Evangelism", "url": "https://seminary.bju.edu/files/2024/04/JBTW4.2_Article03_AsahelNettletonEvangelism.pdf" }
+      ]
+    },
+    {
+      "id": "mcmillan",
+      "nome": "John McMillan",
+      "anos": "1752–1833",
+      "ano_ref": 1776,
+      "local": "Oeste da Pensilvânia (Chartiers e Canonsburg), EUA",
+      "tradicao": "Presbiteriano “New Side” (ala avivalista)",
+      "papel": "ponte",
+      "avivamento": "Avivamentos sacramentais do oeste da Pensilvânia (década de 1780)",
+      "resumo": "Pastor pioneiro e mestre de uma “escola de cabana” no oeste da Pensilvânia, formou dezenas de ministros avivalistas da fronteira, entre eles James McGready. Elo entre o Grande Despertamento e o Grande Avivamento do Kentucky.",
+      "principal": {
+        "id": "whitefield",
+        "nome": "George Whitefield (via Robert Smith)",
+        "como": "McMillan estudou na academia de Robert Smith, em Pequea, e fez com ele a formação teológica; Smith fora despertado pela pregação de Whitefield em 1739–1740, segundo Sprague. A ligação com Whitefield é de tradição: McMillan herdou a ênfase do Grande Despertamento na conversão consciente.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "W. B. Sprague, Annals of the American Pulpit, vol. III (1858), verbetes Robert Smith e John McMillan."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Robert Smith",
+          "como": "Mestre de McMillan em Pequea e orientador de seus estudos teológicos; também pai de John Blair Smith e Samuel Stanhope Smith.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Sprague, Annals of the American Pulpit, vol. III (1858)."
+        },
+        {
+          "id": null,
+          "nome": "John Witherspoon",
+          "como": "Presidente do College of New Jersey (Princeton) quando McMillan se formou, em 1772.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Sprague, Annals of the American Pulpit, vol. III (1858)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 11 de novembro de 1752 em Fagg's Manor, Pensilvânia, filho de imigrantes escoceses-irlandeses. Estudou com Robert Smith em Pequea e formou-se em Princeton em 1772. Licenciado em 1774, cruzou os Apalaches em viagens missionárias e em 1776 fixou-se nas igrejas de Chartiers e Pigeon Creek, no condado de Washington. Por volta de 1780 abriu uma escola numa cabana de troncos, origem da Canonsburg Academy e do Jefferson College (1802), onde ensinou teologia. Seus “tempos sacramentais”, com dias de preparação, pregação e comunhão, viram avivamentos nos anos 1780; numa dessas reuniões, junto ao rio Monongahela, McGready viveu sua experiência de 1786. Morreu em 16 de novembro de 1833."
+        ],
+        "encontro": "Fontes biográficas situam seu despertamento nos avivamentos da escola de Pequea e do College of New Jersey, por volta de 1770–1772; não conferi o relato em primeira mão.",
+        "tracos": [
+          "Rigor e franqueza de pregador de fronteira",
+          "Persistência de pioneiro"
+        ],
+        "padroes": [
+          "Formava rapazes em sua casa e escola para o ministério",
+          "Organizava tempos sacramentais anuais nas igrejas"
+        ],
+        "habilidades": [
+          "Ensino teológico informal",
+          "Pregação de conversão"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Tempo sacramental",
+            "detalhe": "Ceia anual preparada por dias de jejum, pregação e exame, no modelo escocês."
+          }
+        ],
+        "sombras": "Austeridade e severidade de linguagem comuns ao presbiterianismo de fronteira; não encontrei controvérsias documentadas específicas.",
+        "legado": "Formou James McGready e muitos ministros presbiterianos do oeste; sua escola deu origem ao Washington & Jefferson College."
+      },
+      "tags": ["mentoria", "pregacao-itinerante", "jejum"],
+      "fontes": [
+        { "titulo": "William B. Sprague, Annals of the American Pulpit, vol. III (1858)", "url": null },
+        { "titulo": "John B. Boles, The Great Revival, 1787–1805 (1972)", "url": null }
+      ]
+    },
+    {
+      "id": "mcgready",
+      "nome": "James McGready",
+      "anos": "c. 1763–1817",
+      "ano_ref": 1800,
+      "local": "Carolina do Norte e Kentucky, EUA",
+      "tradicao": "Presbiteriano (ala avivalista)",
+      "papel": "destaque",
+      "avivamento": "Avivamento do condado de Logan (1800) e Grande Avivamento do Kentucky",
+      "resumo": "Pastor presbiteriano de fronteira cujas reuniões sacramentais em Red River e Gasper River, em 1800, deram início ao Grande Avivamento do Oeste e às reuniões campais; sua pregação também despertou Barton W. Stone.",
+      "principal": {
+        "id": "mcmillan",
+        "nome": "John McMillan",
+        "como": "McGready morou com McMillan em Canonsburg e estudou em sua escola, onde recebeu a convicção “New Side” de que todo ministro precisa de uma conversão experimentada. Foi num tempo sacramental na região de McMillan, junto ao rio Monongahela, em 1786, que viveu o novo nascimento.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Wikipedia (en): James McGready, https://en.wikipedia.org/wiki/James_McGready; John Opie, “James McGready: Theologian of Frontier Revivalism”, Church History 34 (1965), https://cambridge.org/core/journals/church-history/article/james-mcgready-theologian-of-frontier-revivalism/DD751AA99DAA0FAAD662A162442CA038"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Joseph Smith (pastor presbiteriano)",
+          "como": "Segundo a NCpedia, McGready estudou primeiro na escola do pastor Joseph Smith; não ficou claro nas fontes consultadas se ela ficava na Pensilvânia ou na Carolina do Norte.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "NCpedia: McGready, James, https://www.ncpedia.org/biography/mcgready-james"
+        },
+        {
+          "id": "edwards",
+          "nome": "Jonathan Edwards",
+          "como": "Historiadores aproximam a pregação de McGready sobre a nova natureza e o “senso” da graça da psicologia religiosa de Edwards; não encontrei declaração direta de McGready sobre leituras de Edwards.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "Opie, Church History 34 (1965); Boles, The Great Revival (1972)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu por volta de 1763 numa família escocesa-irlandesa da Pensilvânia, que logo se mudou para o condado de Guilford, Carolina do Norte. Um tio percebeu sua seriedade e o levou de volta à Pensilvânia para estudar para o ministério com John McMillan. Embora se considerasse cristão, concluiu que não tinha nascido de novo; numa reunião sacramental junto ao Monongahela, em 1786, viveu a conversão que depois chamou de o primeiro dos grandes “dias” de avivamento que testemunhou.",
+          "Licenciado pelo Presbitério de Redstone em 1788, voltou à Carolina do Norte e pastoreou as igrejas de Stony Creek e Haw River. Sua pregação direta contra a religião formal e a vida desregrada despertou jovens como Barton W. Stone, mas também hostilidade: segundo relatos, seu púlpito foi queimado e ele recebeu uma carta ameaçadora escrita com sangue.",
+          "Em 1796–1797 mudou-se para o condado de Logan, no Kentucky, região de fronteira apelidada de “porto dos velhacos”, e assumiu três congregações: Gasper River, Muddy River e Red River. Ali firmou com os membros uma aliança escrita de oração por avivamento. Depois de sinais em 1797–1799, a reunião de Red River (junho de 1800) e a de Gasper River (julho de 1800), com famílias acampadas por dias, inauguraram as reuniões campais e o Grande Avivamento.",
+          "Na divisão que gerou a Igreja Presbiteriana de Cumberland (1810), simpatizou com os avivalistas, mas acabou permanecendo na Igreja Presbiteriana. Mudou-se para o condado de Henderson em 1811, fez missões em Indiana e morreu em fevereiro de 1817."
+        ],
+        "encontro": "Em 1786, num domingo de comunhão junto ao rio Monongahela, McGready, que até então confiava numa religião correta mas sem vida, experimentou o novo nascimento. Ele próprio contou esse sacramento como o primeiro de três grandes dias de avivamento que viu. A segunda experiência decisiva foi coletiva: a reunião de Red River, em junho de 1800, quando, depois de anos de oração combinada, muitos caíram sob convicção e encontraram paz.",
+        "tracos": [
+          "Severidade profética contra a religião formal",
+          "Perseverança na oração por anos sem resultado visível",
+          "Coragem diante de ameaças",
+          "Calor pastoral com os aflitos, apesar da aparência rude"
+        ],
+        "padroes": [
+          "Pregava o inferno e a necessidade do novo nascimento com imagens vívidas",
+          "Firmava alianças escritas de oração com a congregação",
+          "Concentrava a vida da igreja nos tempos sacramentais, com dias de preparação"
+        ],
+        "habilidades": [
+          "Pregação de despertamento",
+          "Organização de reuniões sacramentais de vários dias",
+          "Aconselhamento de pessoas sob convicção"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Aliança de oração",
+            "detalhe": "Em 1797 os membros das suas igrejas se comprometeram por escrito, por um ano, a orar pela conversão dos pecadores do condado de Logan nas noites de sábado, nas manhãs de domingo ao nascer do sol e num sábado por mês dedicado a jejum e oração."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Dias mensais de jejum na aliança de oração e dias de jejum antes da ceia, segundo o costume escocês."
+          },
+          {
+            "nome": "Tempo sacramental",
+            "detalhe": "Ceia precedida de dias de pregação e exame (com “cerca da mesa”), que no verão de 1800 se tornou reunião campal de vários dias."
+          }
+        ],
+        "sombras": "Sua pregação foi acusada de terrorista e excessiva, e os fenômenos físicos (quedas, gritos) que acompanharam as reuniões dividiram os presbiterianos. Na crise de Cumberland chegou a ser censurado e depois se submeteu ao sínodo; não se tornou líder da nova denominação, que nasceu em parte do movimento que ele iniciou.",
+        "legado": "Considerado pai da reunião campal americana. Despertou Barton W. Stone, e seus colegas (William Hodge, William McGee e o metodista John McGee) espalharam o avivamento pelo Kentucky e pelo Tennessee, preparando Cane Ridge (1801), a expansão metodista e batista no Oeste e a Igreja Presbiteriana de Cumberland."
+      },
+      "tags": ["intercessao", "jejum", "arrependimento", "comunidade", "sofrimento", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "James McGready, Posthumous Works of the Reverend and Pious James M'Gready (ed. James Smith, 1831–1833), com sua narrativa do avivamento de Logan", "url": null },
+        { "titulo": "John Opie, “James McGready: Theologian of Frontier Revivalism”, Church History 34 (1965)", "url": "https://cambridge.org/core/journals/church-history/article/james-mcgready-theologian-of-frontier-revivalism/DD751AA99DAA0FAAD662A162442CA038" },
+        { "titulo": "NCpedia: McGready, James (1763–February 1817)", "url": "https://www.ncpedia.org/biography/mcgready-james" },
+        { "titulo": "John B. Boles, The Great Revival, 1787–1805 (1972)", "url": null }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "logan-1800",
+      "nome": "Avivamento do condado de Logan (Red River e Gasper River)",
+      "ano_inicio": 1800,
+      "ano_fim": 1800,
+      "local": "Condado de Logan, Kentucky, EUA",
+      "descricao": "Depois de três anos de oração combinada nas igrejas de James McGready, a reunião sacramental de Red River (junho de 1800) foi marcada por quedas, choro e conversões; em julho, em Gasper River, famílias vieram de longe e acamparam por dias, no que é tido como a primeira reunião campal planejada. O movimento se espalhou pelo Kentucky e pelo Tennessee e preparou Cane Ridge.",
+      "pessoas": ["mcgready"],
+      "fonte": "Narrativa de McGready nos Posthumous Works (1831–1833); John B. Boles, The Great Revival (1972); https://en.wikipedia.org/wiki/Revival_of_1800"
+    },
+    {
+      "id": "cane-ridge-1801",
+      "nome": "Reunião campal de Cane Ridge",
+      "ano_inicio": 1801,
+      "ano_fim": 1801,
+      "local": "Cane Ridge, condado de Bourbon, Kentucky, EUA",
+      "descricao": "Comunhão presbiteriana convocada por Barton W. Stone em agosto de 1801 que reuniu, segundo estimativas, entre 10 mil e 25 mil pessoas durante cerca de uma semana, com pregadores presbiterianos, metodistas e batistas falando ao mesmo tempo em vários pontos. Ficou famosa pelos “exercícios” (quedas, tremores, os chamados “jerks”). Dela saíram o movimento “cristão” de Stone, a consolidação da reunião campal e o crescimento metodista e batista no Oeste.",
+      "pessoas": ["barton-stone", "mcgready"],
+      "fonte": "Barton W. Stone, autobiografia (1847); Paul K. Conkin, Cane Ridge: America's Pentecost (1990)."
+    },
+    {
+      "id": "yale-1802",
+      "nome": "Avivamento de Yale",
+      "ano_inicio": 1802,
+      "ano_fim": 1802,
+      "local": "Yale College, New Haven, Connecticut, EUA",
+      "descricao": "Sob a presidência de Timothy Dwight, depois de anos de debate com o deísmo estudantil e de pregação doutrinária na capela, um avivamento na primavera de 1802 levou, segundo os relatos da época, cerca de um terço dos estudantes a professar a fé. Repetiu-se em 1808, 1813 e 1815 e fez de Yale um centro formador de pastores e missionários do Segundo Grande Despertamento.",
+      "pessoas": ["dwight"],
+      "fonte": "W. B. Sprague, Life of Timothy Dwight (1845); John R. Fitzmier, New England's Moral Legislator (1998)."
+    }
+  ],
+  "ajustes": "Parte 1 de 5 do g5 (Dwight, Nettleton, McMillan, McGready). LIMITES: páginas da web bloqueadas pela rede nesta sessão; usei resumos de 15 buscas e biografias clássicas, rebaixando a confiança do que não pude conferir. MUDANÇAS: (1) dwight: mantido edwards como principal, agora como ligação de tradição (Dwight tinha 5 anos quando o avô morreu; a herança veio pela mãe e pelos livros); outras: Mary Edwards Dwight (mãe) e Isaac Watts (hinologia, provável). (2) nettleton: mantido edwards (leitura, provável); [dwight] confirmado como influência pessoal documentada; acrescentado Josiah B. Andrews, pastor do avivamento de Killingworth (1801) em que se converteu. (3) PESSOA NOVA mcmillan (ponte, 1 das 2 permitidas): John McMillan é o mestre documentado de McGready; ligado a whitefield por tradição (inferida), via Robert Smith, despertado por Whitefield. (4) mcgready: principal trocado de whitefield para mcmillan (pessoal, documentada); outras: Joseph Smith (provável) e [edwards] (inferida). Não confirmei a visita de McGready ao avivamento de John Blair Smith em Hampden-Sydney (1787–88), por isso ficou fora."
+}

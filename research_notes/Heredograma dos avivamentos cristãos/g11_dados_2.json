@@ -1,0 +1,356 @@
+{
+  "grupo": "g11",
+  "pessoas": [
+    {
+      "id": "appleby",
+      "nome": "Rosalee Mills Appleby",
+      "anos": "1895–1991",
+      "ano_ref": 1950,
+      "local": "Estados Unidos (Sul); Brasil (Belo Horizonte, Minas Gerais)",
+      "tradicao": "Batista (missionária da Convenção Batista do Sul dos EUA)",
+      "papel": "destaque",
+      "avivamento": "Renovação Espiritual entre os batistas brasileiros (1958–1967)",
+      "resumo": "Missionária batista norte-americana, viúva logo após chegar ao Brasil, que por décadas pregou, escreveu e orou por um derramamento do Espírito; a Convenção Batista Nacional a considera a 'mãe' da Renovação Espiritual batista.",
+      "principal": {
+        "id": "torrey",
+        "nome": "R. A. Torrey",
+        "como": "A ênfase de Appleby num revestimento de poder do Espírito para o serviço, distinto da conversão e buscado em oração, corresponde à doutrina que Torrey difundiu entre batistas e evangélicos não pentecostais no início do século XX. Não encontrei declaração dela nem estudo que nomeie suas leituras ou mestres.",
+        "ligacao": "leitura",
+        "confianca": "inferida",
+        "fonte": "Inferência por afinidade doutrinária; a CBN descreve o conteúdo da pregação dela (Convenção Batista Nacional, Síntese histórica (https://cbn.org.br/download/sintese_historica.pdf), lida por resumo de busca), mas não suas fontes."
+      },
+      "outras": [
+        {
+          "id": "andrew-murray",
+          "nome": "Andrew Murray",
+          "como": "A espiritualidade de 'vida mais profunda' que ela pregava (oração perseverante, consagração, plenitude do Espírito) é a da literatura de Keswick, da qual Murray era o autor mais lido; ligação por afinidade, sem fonte direta.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "Inferência de contexto; nenhuma fonte consultada nomeia as leituras de Appleby."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Rosalee Mills Appleby, do Sul dos Estados Unidos, foi nomeada missionária da Junta de Missões Estrangeiras da Convenção Batista do Sul e chegou ao Brasil em 1924 com o marido, David Appleby. Ficou viúva pouco depois da chegada e decidiu permanecer no país como missionária sozinha, o que marcou toda a sua vida.",
+          "Fixou-se em Belo Horizonte (a partir de 1937, segundo resumos de palestras sobre ela) e trabalhou com mulheres, jovens e literatura. Escreveu livros e artigos devocionais em português sobre oração, consagração e plenitude do Espírito Santo e manteve, por anos, oração por um avivamento entre os batistas brasileiros. O histórico da Convenção Batista Nacional resume que ela, 'incansável, pregava, escrevia e orava ardentemente pelo derramamento' e que sua presença acendia nos que conviviam com ela 'o fogo do avivamento'.",
+          "A mesma fonte atribui a essa presença o fato de a Renovação Espiritual ter começado na capital mineira, em torno de pastores como José Rego do Nascimento, e apresenta Enéas Tognini como quem recebeu dela o bastão, como Josué de Moisés. O movimento levou à exclusão de igrejas da Convenção Batista Brasileira em 1965 e à formação da Convenção Batista Nacional em 1967.",
+          "Ela voltou aos Estados Unidos no fim da carreira; o roteiro situa sua morte em 1991, data que não consegui conferir."
+        ],
+        "encontro": "Não encontrei relato verificado de uma experiência datada. As fontes descrevem um processo: a viuvez precoce no campo, seguida de uma vida de oração perseverante e de busca de plenitude do Espírito, que ela passou a pregar e escrever como 'vida mais profunda'. Se ela própria falou em línguas ou só pregava o enchimento do Espírito, as fontes consultadas não dizem.",
+        "tracos": [
+          "Perseverança solitária depois da viuvez",
+          "Fervor de oração por avivamento durante décadas",
+          "Influência discreta, exercida por convivência e literatura",
+          "Ousadia de mulher que formava pastores numa denominação dirigida por homens"
+        ],
+        "padroes": [
+          "Escrevia e distribuía literatura devocional em português",
+          "Reunia pequenos grupos para orar por derramamento do Espírito",
+          "Investia em pastores e líderes jovens por convivência pessoal"
+        ],
+        "habilidades": [
+          "Escrita devocional",
+          "Discipulado pessoal de líderes",
+          "Ensino a mulheres e jovens"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Intercessão por avivamento",
+            "detalhe": "Oração 'ardente' e persistente pelo derramamento do Espírito sobre os batistas do Brasil, segundo o histórico da CBN; não há dados de horários."
+          },
+          {
+            "nome": "Escrita devocional",
+            "detalhe": "Livros e artigos sobre oração, consagração e plenitude do Espírito, usados como leitura por pastores e igrejas."
+          },
+          {
+            "nome": "Consagração",
+            "detalhe": "Ensino de entrega total a Deus como condição para o enchimento do Espírito, na linha da 'vida mais profunda'."
+          }
+        ],
+        "sombras": "Para a liderança da Convenção Batista Brasileira e para parte dos missionários norte-americanos, a ênfase que ela semeou levou a divisões: a Renovação terminou com exclusões de igrejas e a criação de uma convenção rival. As fontes sobre ela são quase só denominacionais e celebratórias; faltam estudos acadêmicos e documentos da própria Junta de Missões.",
+        "legado": "Considerada pela CBN a 'mãe' da Renovação Espiritual batista; influenciou diretamente José Rego do Nascimento, Enéas Tognini e o núcleo de Belo Horizonte de onde saiu a Igreja Batista da Lagoinha."
+      },
+      "tags": [
+        "intercessao",
+        "busca-espirito",
+        "santidade",
+        "mentoria",
+        "missoes",
+        "sofrimento",
+        "leitura-devocional"
+      ],
+      "fontes": [
+        {
+          "titulo": "Convenção Batista Nacional, Síntese histórica",
+          "url": "https://cbn.org.br/download/sintese_historica.pdf"
+        },
+        {
+          "titulo": "Hebert Borges, 'Rosalee Appleby e sua influência na Renovação Espiritual no Brasil' (podcast, ep. 72)",
+          "url": "https://videohighlight.com/v/HCwP9yD0PV4"
+        }
+      ]
+    },
+    {
+      "id": "rego-nascimento",
+      "nome": "José Rego do Nascimento",
+      "anos": "séc. XX",
+      "ano_ref": 1958,
+      "local": "Belo Horizonte, Minas Gerais",
+      "tradicao": "Batista renovado (Convenção Batista Nacional)",
+      "papel": "destaque",
+      "avivamento": "Renovação Espiritual entre os batistas brasileiros (1958–1967)",
+      "resumo": "Pastor batista que, a partir de 1958, conduziu a Igreja Batista da Lagoinha, em Belo Horizonte, para a renovação carismática; a igreja foi excluída da cooperação batista e tornou-se o principal polo da Renovação, mais tarde uma das maiores igrejas do país.",
+      "principal": {
+        "id": "appleby",
+        "nome": "Rosalee Mills Appleby",
+        "como": "A missionária vivia em Belo Horizonte e, segundo o histórico da CBN, foi por causa da presença e da oração dela que a Renovação começou na capital mineira, onde Rego do Nascimento pastoreava.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Convenção Batista Nacional, Síntese histórica (https://cbn.org.br/download/sintese_historica.pdf), lida por resumo de busca. Não encontrei declaração do próprio Rego do Nascimento."
+      },
+      "outras": [
+        {
+          "id": "tognini",
+          "nome": "Enéas Tognini",
+          "como": "Companheiro de liderança na Renovação Espiritual, com quem partilhou a defesa dos dons espirituais diante das convenções batistas e a formação da Convenção Batista Nacional.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Convenção Batista Nacional, Síntese histórica (https://cbn.org.br/download/sintese_historica.pdf), lida por resumo de busca."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Pouco se sabe, nas fontes acessíveis, sobre a origem e a formação de José Rego do Nascimento; não encontrei datas de nascimento e morte. Ele está ligado à Igreja Batista da Lagoinha, em Belo Horizonte, fundada em 20 de dezembro de 1957: algumas fontes o chamam de fundador, outras registram que chegou à igreja em 15 de maio de 1958, trazendo a orientação pentecostal.",
+          "Sob sua liderança a Lagoinha viveu um despertamento, com ênfase no batismo no Espírito Santo e nos dons espirituais, e foi descrita por estudos acadêmicos como precursora da ala renovada do protestantismo histórico. Fontes denominacionais o chamam de 'profeta' cuja voz ecoou pelo país com a bandeira da Renovação Espiritual. A ênfase incluía cultos de oração prolongados e a busca do batismo no Espírito com línguas, em continuidade com o clima de oração que Rosalee Appleby cultivava havia anos na cidade.",
+          "A igreja foi excluída da cooperação batista: uma tese menciona a exclusão da lista de igrejas da Convenção Batista Mineira; uma reportagem fala em exclusão da Convenção Batista Brasileira em 1964. A ruptura nacional veio em 1965 e levou à Convenção Batista Nacional (1967). Em 31 de julho de 1972 o jovem Márcio Valadão assumiu o pastorado da Lagoinha, então com cerca de 300 membros."
+        ],
+        "encontro": "Não encontrei relato verificado de sua experiência pessoal. As fontes só registram que ele trouxe à Lagoinha, a partir de 1958, a ênfase no batismo no Espírito Santo, no clima de oração por avivamento criado por Rosalee Appleby em Belo Horizonte.",
+        "tracos": [
+          "Ousadia profética diante da própria denominação",
+          "Disposição de perder a filiação institucional por convicção",
+          "Fervor de pregador de avivamento"
+        ],
+        "padroes": [
+          "Levava a igreja a buscar o batismo e os dons do Espírito em cultos de oração",
+          "Pregava a Renovação fora da própria igreja, pelo país"
+        ],
+        "habilidades": [
+          "Pregação de avivamento",
+          "Liderança de igreja em transição doutrinária"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração por avivamento",
+            "detalhe": "Cultos de oração e busca do Espírito na Lagoinha a partir de 1958; as fontes não dão detalhes de horários ou métodos."
+          },
+          {
+            "nome": "Busca do Espírito",
+            "detalhe": "Ensino e prática do batismo no Espírito Santo e dos dons espirituais numa igreja batista."
+          }
+        ],
+        "sombras": "A Renovação que ele liderou dividiu igrejas e convenções batistas, com acusações mútuas de heresia e de intolerância. Sua biografia é mal documentada: datas, formação e as circunstâncias da saída da Lagoinha em 1972 não aparecem nas fontes consultadas, e as fontes divergem sobre quem fundou a igreja e sobre qual convenção a excluiu e quando.",
+        "legado": "Fez da Igreja Batista da Lagoinha o polo da Renovação batista em Minas e a entregou, em 1972, a Márcio Valadão, sob quem ela se tornou uma das maiores igrejas evangélicas do Brasil; participou da gênese da Convenção Batista Nacional."
+      },
+      "tags": [
+        "busca-espirito",
+        "intercessao",
+        "pregacao-itinerante",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Lagoinha Church (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Lagoinha_Church"
+        },
+        {
+          "titulo": "Convenção Batista Nacional, Síntese histórica",
+          "url": "https://cbn.org.br/download/sintese_historica.pdf"
+        },
+        {
+          "titulo": "Vitor Hugo Quima Corrêa, tese de doutorado sobre a Igreja Batista da Lagoinha (UERJ, 2023)",
+          "url": "https://www.bdtd.uerj.br:8443/bitstream/1/21049/2/Tese%20-%20Vitor%20Hugo%20Quima%20Corr%c3%aaa%20-%202023%20-%20Completa.pdf"
+        }
+      ]
+    },
+    {
+      "id": "tognini",
+      "nome": "Enéas Tognini",
+      "anos": "1914–2015",
+      "ano_ref": 1958,
+      "local": "São Paulo e outras cidades do Brasil",
+      "tradicao": "Batista renovado (Convenção Batista Nacional)",
+      "papel": "destaque",
+      "avivamento": "Renovação Espiritual entre os batistas brasileiros (1958–1967)",
+      "resumo": "Pastor, professor e escritor batista que se tornou o principal porta-voz da Renovação Espiritual: pregou o batismo no Espírito Santo, a oração e o jejum entre batistas e liderou as igrejas excluídas até a formação da Convenção Batista Nacional.",
+      "principal": {
+        "id": "appleby",
+        "nome": "Rosalee Mills Appleby",
+        "como": "O histórico da Convenção Batista Nacional apresenta Tognini como o sucessor espiritual de Appleby, comparando a passagem do bastão à de Moisés para Josué, e diz que o Senhor o chamou, quebrantou e batizou com o Espírito.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Convenção Batista Nacional, Síntese histórica (https://cbn.org.br/download/sintese_historica.pdf), lida por resumo de busca. As memórias de Tognini, que não consultei, devem detalhar a relação."
+      },
+      "outras": [
+        {
+          "id": "rego-nascimento",
+          "nome": "José Rego do Nascimento",
+          "como": "Parceiro de primeira hora na Renovação, à frente da Lagoinha em Belo Horizonte, o polo onde o movimento começou.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Convenção Batista Nacional, Síntese histórica (https://cbn.org.br/download/sintese_historica.pdf), lida por resumo de busca."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Enéas Tognini nasceu em 1914, no interior paulista segundo as fontes denominacionais, e fez carreira no ministério batista como pastor, professor e autor; escreveu, entre outros, obras de introdução bíblica como O Período Interbíblico e Geografia da Terra Santa. Era, portanto, um quadro respeitado da Convenção Batista Brasileira quando a Renovação começou.",
+          "No fim dos anos 1950, sob a influência de Rosalee Appleby e no clima de oração por avivamento que partia de Belo Horizonte, viveu uma crise e uma experiência do batismo no Espírito Santo. O histórico da CBN diz que Deus o 'chama, quebranta-o e o batiza com o Seu Espírito, tirando-o do pastorado' de uma igreja batista, e que ele passou a percorrer o país pregando renovação, oração e jejum.",
+          "A pregação provocou reação: em 1965 a Convenção Batista Brasileira afastou as igrejas renovadas, e Tognini tornou-se o líder natural desse grupo, que em 1967 formou a Convenção Batista Nacional. Continuou como pregador, professor e escritor por décadas, e chegou a centenário; o roteiro registra sua morte em 2015, data que não consegui conferir. Sua trajetória mostra um traço próprio da Renovação batista: não foram pentecostais de origem que a lideraram, mas pastores e professores formados nos seminários batistas, que defenderam os dons espirituais dentro de uma denominação histórica."
+        ],
+        "encontro": "O histórico da CBN descreve um processo em três tempos: chamado, quebrantamento e batismo no Espírito Santo, seguido do abandono do pastorado para se dedicar à Renovação. A data e as circunstâncias precisas não aparecem nas fontes consultadas; o roteiro e a tradição situam o marco em 1958.",
+        "tracos": [
+          "Autoridade de professor e erudito bíblico a serviço de um movimento de avivamento",
+          "Firmeza para enfrentar a própria convenção",
+          "Longevidade ministerial extraordinária"
+        ],
+        "padroes": [
+          "Viajava pelo país pregando renovação em igrejas batistas",
+          "Associava a busca do Espírito à oração e ao jejum",
+          "Escrevia para formar pastores e leigos"
+        ],
+        "habilidades": [
+          "Ensino bíblico e teológico",
+          "Escrita de obras de introdução bíblica",
+          "Liderança de movimento e organização de convenção"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Jejum",
+            "detalhe": "Pregou e praticou o jejum como meio de busca de avivamento, marca da Renovação batista; não há dados verificados de frequência."
+          },
+          {
+            "nome": "Oração",
+            "detalhe": "Promoveu reuniões e campanhas de oração por renovação nas igrejas batistas."
+          },
+          {
+            "nome": "Estudo bíblico",
+            "detalhe": "Produção de livros de geografia bíblica e do período interbíblico, fruto de estudo sistemático."
+          }
+        ],
+        "sombras": "A Convenção Batista Brasileira o viu como agente de divisão, e a Renovação deixou feridas em igrejas e famílias batistas. As fontes acessíveis sobre ele são quase todas denominacionais; detalhes biográficos (datas, igrejas pastoreadas, o conteúdo de suas memórias) não puderam ser conferidos nesta pesquisa.",
+        "legado": "Liderança fundadora da Convenção Batista Nacional, à qual se filiou a Igreja Batista da Lagoinha; popularizou entre batistas a prática do jejum e da oração por avivamento; deixou obra escrita usada em seminários."
+      },
+      "tags": [
+        "jejum",
+        "busca-espirito",
+        "pregacao-itinerante",
+        "estudo",
+        "intercessao",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Convenção Batista Nacional, Síntese histórica",
+          "url": "https://cbn.org.br/download/sintese_historica.pdf"
+        },
+        {
+          "titulo": "Enéas Tognini, O Período Interbíblico (Hagnos)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "marcio-valadao",
+      "nome": "Márcio Valadão",
+      "anos": "c. 1949–",
+      "ano_ref": 1972,
+      "local": "Belo Horizonte, Minas Gerais",
+      "tradicao": "Batista renovado (Convenção Batista Nacional); carismático",
+      "papel": "destaque",
+      "avivamento": "Crescimento da Igreja Batista da Lagoinha e movimento de louvor e adoração (1972–2022)",
+      "resumo": "Pastor que assumiu a Igreja Batista da Lagoinha em 1972, com cerca de 300 membros, e a liderou por 50 anos até ela se tornar uma rede global de igrejas e um polo do movimento brasileiro de louvor e adoração.",
+      "principal": {
+        "id": "rego-nascimento",
+        "nome": "José Rego do Nascimento",
+        "como": "Valadão herdou de Rego do Nascimento uma igreja já renovada e excluída da cooperação batista, e deu continuidade à ênfase no Espírito e nos dons. Não encontrei relato da relação pessoal entre os dois.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Lagoinha Church (Wikipedia, https://en.wikipedia.org/wiki/Lagoinha_Church); Didaquê, 'Lagoinha, o mais recente púlpito de Bolsonaro' (https://didaque.substack.com/p/lagoinha-o-mais-recente-pulpito-de)."
+      },
+      "outras": [
+        {
+          "id": "tognini",
+          "nome": "Enéas Tognini",
+          "como": "A Lagoinha de Valadão cresceu dentro da Convenção Batista Nacional fundada sob a liderança de Tognini, cuja teologia da Renovação ela herdou.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Lagoinha Church (Wikipedia), sobre a filiação à Convenção Batista Nacional; ligação com Tognini por contexto."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Márcio Roberto Vieira Valadão converteu-se em 1966, segundo uma análise publicada, e começou a pastorear em 1970, aos 21 anos (o roteiro dava 1947 como ano de nascimento; a idade relatada sugere c. 1949). Em 31 de julho de 1972, solteiro e com 23 anos, assumiu a Igreja Batista da Lagoinha, em Belo Horizonte, sucedendo José Rego do Nascimento; a igreja tinha cerca de 300 membros.",
+          "Nas décadas seguintes a Lagoinha cresceu até dezenas de milhares de membros, multiplicou congregações no Brasil e no exterior, criou a Rede Super de televisão e tornou-se berço do ministério Diante do Trono, liderado por sua filha Ana Paula Valadão, e de outros ministérios de louvor, como o de seu filho André Valadão. Sob ele a igreja manteve a ênfase da Renovação nos dons espirituais, mas adotou a linguagem e a música do movimento carismático internacional, com longos cultos de louvor, conferências e escolas de ministério.",
+          "Em dezembro de 2022, depois de 50 anos, deixou a liderança da igreja-sede de Belo Horizonte, entregue ao pastor Flavinho Marques; André Valadão passou a liderar a Lagoinha Global. Continuava vivo em 2026, segundo as fontes consultadas. A transição ocorreu sob críticas da imprensa ao modelo familiar de liderança da igreja."
+        ],
+        "encontro": "Não encontrei relato verificado de sua conversão (1966) nem de uma experiência com o Espírito Santo descrita por ele mesmo. O marco público é a aceitação, aos 23 anos, do pastorado de uma igreja já renovada, que ele conduziu na linha carismática da Renovação batista.",
+        "tracos": [
+          "Capacidade de liderança institucional de longo prazo",
+          "Abertura a novas expressões de culto e a ministérios jovens",
+          "Visão expansionista, nacional e internacional"
+        ],
+        "padroes": [
+          "Lançava filhos e jovens líderes à frente de ministérios",
+          "Multiplicava congregações e meios de comunicação",
+          "Integrava música e louvor ao centro da vida da igreja"
+        ],
+        "habilidades": [
+          "Gestão de megaigreja e rede de igrejas",
+          "Comunicação por televisão e mídia",
+          "Formação de sucessores"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Culto de louvor e adoração",
+            "detalhe": "Fez do louvor congregacional prolongado um eixo da vida da Lagoinha, de onde saiu o Diante do Trono."
+          },
+          {
+            "nome": "Pregação bíblica",
+            "detalhe": "Pregação regular na igreja-sede por cinco décadas; não há fonte verificada sobre seus hábitos devocionais privados."
+          },
+          {
+            "nome": "Formação de líderes",
+            "detalhe": "Escolas e ministérios internos para lançar pastores e músicos."
+          }
+        ],
+        "sombras": "A imprensa registra críticas ao caráter familiar e dinástico da liderança da Lagoinha (The Intercept Brasil, 2023) e ao alinhamento político da igreja, que recebeu o então presidente Jair Bolsonaro em cultos na campanha de 2022. A sucessão de 2022 foi noticiada com versões diferentes sobre quem herdou cada parte da obra.",
+        "legado": "Transformou a Lagoinha numa rede global de igrejas e num polo do louvor congregacional brasileiro; lançou os ministérios de Ana Paula, André e Mariana Valadão e, por meio do Diante do Trono, influenciou a música evangélica de língua portuguesa."
+      },
+      "tags": [
+        "adoracao",
+        "mentoria",
+        "comunidade",
+        "busca-espirito"
+      ],
+      "fontes": [
+        {
+          "titulo": "Lagoinha Church (Wikipedia, inglês)",
+          "url": "https://en.wikipedia.org/wiki/Lagoinha_Church"
+        },
+        {
+          "titulo": "Correio Braziliense, 'Pastor Márcio, pai de André Valadão, deixa liderança de igreja após 50 anos' (dez. 2022)",
+          "url": "https://www.correiobraziliense.com.br/brasil/2022/12/5058438-pastor-marcio-pai-de-andre-valadao-deixa-lideranca-de-igreja-apos-50-anos.html"
+        },
+        {
+          "titulo": "The Intercept Brasil, 'Lagoinha: conheça a família Valadão, clã por trás da igreja' (jul. 2023)",
+          "url": "https://intercept.com.br/2023/07/19/lagoinha-conheca-familia-valadao-cla-por-tras-da-igreja/"
+        },
+        {
+          "titulo": "Didaquê, 'Lagoinha, o mais recente púlpito de Bolsonaro'",
+          "url": "https://didaque.substack.com/p/lagoinha-o-mais-recente-pulpito-de"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 2 de 4 (Renovação batista e Lagoinha: Appleby, Rego do Nascimento, Tognini, Márcio Valadão). (1) Appleby: não encontrei nenhuma fonte sobre quem a formou. Mantive R. A. Torrey como principal só como 'leitura' e 'inferida', por afinidade doutrinária (revestimento de poder para o serviço); registrei apenas uma outra referência (Andrew Murray, também inferida) porque nenhuma fonte sustenta uma segunda. Chegada ao Brasil em 1924 e viuvez precoce confirmadas por resumos; a data de morte (1991) é do roteiro, não conferida. (2) Rego do Nascimento: principal Appleby mantido, agora 'provável' (o histórico da CBN liga o início da Renovação em BH à presença dela). Só uma outra referência (Tognini), por falta de fonte. Datas de vida não encontradas; fontes divergem sobre se ele fundou a Lagoinha (20/12/1957) ou chegou em 15/5/1958, e sobre qual convenção a excluiu. (3) Tognini: principal Appleby mantido, mas rebaixado de 'documentada' para 'provável' (é a narrativa da CBN, não declaração dele que eu tenha visto). Só uma outra referência (Rego do Nascimento). (4) Márcio Valadão: principal Rego do Nascimento mantido como 'tradição', 'provável' (sucessão em 31/7/1972); outra referência Tognini (inferida, via CBN). O ano de nascimento do roteiro (1947) parece errado: a idade relatada (23 anos em 1972, 21 em 1970) indica c. 1949."
+}

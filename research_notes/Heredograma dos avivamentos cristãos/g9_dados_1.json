@@ -1,0 +1,552 @@
+{
+  "grupo": "g9",
+  "pessoas": [
+    {
+      "id": "kuhlman",
+      "nome": "Kathryn Kuhlman",
+      "anos": "1907–1976",
+      "ano_ref": 1947,
+      "local": "Estados Unidos (Concordia, Missouri; Denver; Franklin e Pittsburgh, Pensilvânia; Los Angeles)",
+      "tradicao": "Evangélica independente (de raiz metodista e batista), com ministério pentecostal-carismático sem filiação denominacional",
+      "papel": "destaque",
+      "avivamento": "Avivamento de cura do pós-guerra e renovação carismática (1947–1976)",
+      "resumo": "Evangelista independente cujos 'cultos de milagres' em Pittsburgh e Los Angeles, a partir de 1947, levaram a oração por cura para fora das tendas pentecostais e para dentro das igrejas históricas. Dizia não curar ninguém e atribuía tudo ao Espírito Santo; foi a principal ponte entre o avivamento de cura e a renovação carismática, e o modelo declarado de Benny Hinn.",
+      "principal": {
+        "id": "price",
+        "nome": "Charles S. Price",
+        "como": "Os resumos biográficos situam no Oregon, por volta de 1924, o contato dela com o ministério de cura de Price e com o ensino sobre o batismo no Espírito Santo; o cunhado Everett Parrott, em cujas campanhas ela trabalhou, tinha sido instruído por Price nesse batismo. Price é, assim, a raiz pentecostal mais próxima da formação dela que está no roteiro.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Descrição da coleção Kathryn Kuhlman nos Arquivos do Billy Graham Center, Wheaton College (https://archives.wheaton.edu/repositories/4/resources/163), e Missouri Encyclopedia, verbete 'Kuhlman, Kathryn J.' (https://www.missouriencyclopedia.org/people/kuhlman-kathryn-j), que fala em 'alguma evidência' de influência de Price, Phil Kerr e Aimee Semple McPherson; ambos lidos por meio de busca. Não há declaração direta dela; por isso 'provável'."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Everett e Myrtle Parrott",
+          "como": "A irmã mais velha, Myrtle, e o marido, o evangelista itinerante Everett Parrott, levaram-na consigo em 1924; por cerca de cinco anos ela trabalhou nas campanhas do casal no Noroeste dos Estados Unidos, aprendendo na prática a vida de evangelista, até começar a pregar por conta própria em Idaho.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wayne E. Warner, Kathryn Kuhlman: The Woman Behind the Miracles (Servant, 1993); Arquivos do Billy Graham Center (https://archives.wheaton.edu/repositories/4/resources/163)."
+        },
+        {
+          "id": "aimee",
+          "nome": "Aimee Semple McPherson",
+          "como": "Kuhlman começou no circuito pentecostal da Costa Oeste nos anos 1920, quando Aimee era a evangelista mais famosa do país; historiadores apontam paralelos de estilo (mulher no púlpito, dramaticidade, uso do rádio), mas não há declaração dela reconhecendo essa dívida.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Missouri Encyclopedia, verbete 'Kuhlman, Kathryn J.' (https://www.missouriencyclopedia.org/people/kuhlman-kathryn-j), lido por meio de busca; Amy Collier Artman, The Miracle Lady (Eerdmans, 2019)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Kathryn Johanna Kuhlman nasceu em 9 de maio de 1907, perto de Concordia, Missouri, filha de Joseph Kuhlman, comerciante que chegou a prefeito da cidade, e de Emma Walkenhorst. Converteu-se aos 14 anos num culto metodista em Concordia. Em 1924 foi viver com a irmã Myrtle e o cunhado Everett Parrott, evangelistas itinerantes; segundo Warner, estudou por um período no Simpson Bible Institute, em Seattle, e por volta de 1928 começou a pregar por conta própria em Idaho, com a pianista Helen Gulliford.",
+          "Nos anos 1930 fixou-se em Denver, onde ergueu o Denver Revival Tabernacle e ganhou público com rádio e reuniões diárias. Em 1938 casou-se com o evangelista Burroughs A. Waltrip, que deixara a primeira esposa; o escândalo esvaziou a obra de Denver e a lançou em anos de ostracismo. Ela deixou Waltrip em meados dos anos 1940 e mais tarde descreveu essa ruptura como o momento em que 'morreu' para si mesma.",
+          "Em 1946 passou a pregar em Franklin, Pensilvânia. Em abril de 1947, segundo seu relato, uma mulher testemunhou ter sido curada de um tumor durante a pregação, sem que ninguém tivesse orado por ela; outras curas se seguiram, e o ensino sobre o Espírito Santo passou ao centro de tudo. A partir de 1948 transferiu-se para Pittsburgh, onde manteve por quase três décadas cultos semanais, primeiro no Carnegie Hall do North Side e depois na Primeira Igreja Presbiteriana; em 1957 criou a Kathryn Kuhlman Foundation.",
+          "Nos anos 1960 e 1970 alcançou projeção nacional: o livro I Believe in Miracles (1962), o programa de televisão de mesmo nome, com centenas de episódios, e os cultos mensais no Shrine Auditorium de Los Angeles, a partir de 1965, que reuniam católicos, protestantes históricos e pentecostais. Em 1972 foi recebida pelo papa Paulo VI. Morreu em 20 de fevereiro de 1976, em Tulsa, depois de uma cirurgia cardíaca; Oral Roberts pregou em seu funeral."
+        ],
+        "encontro": "Ela situava o momento decisivo não na conversão de 1921, mas na rendição que se seguiu ao fracasso do casamento com Waltrip: segundo o relato que deu ao biógrafo Jamie Buckingham (Daughter of Destiny, 1976), numa tarde de sábado, numa rua sem saída em Los Angeles, entregou tudo a Deus e 'morreu' — dali em diante repetia que o poder não era dela, e sim do Espírito Santo, a quem tratava como Pessoa e amigo. O segundo marco foi abril de 1947, em Franklin: as curas começaram enquanto ela pregava sobre o Espírito Santo, sem imposição de mãos, o que a convenceu de que a obra pertencia ao Espírito e não à fé do doente nem à do pregador.",
+        "tracos": [
+          "Dependência declarada e emotiva do Espírito Santo, a quem atribuía cada cura",
+          "Senso dramático de palco: vestidos longos, gestos amplos, pausas e voz teatrais",
+          "Recusa do título de 'curandeira': insistia que não tinha poder algum",
+          "Perfeccionismo e controle rigoroso sobre a equipe e a imagem pública",
+          "Ecumenismo prático: acolhia católicos e protestantes históricos sem exigir que mudassem de igreja"
+        ],
+        "padroes": [
+          "Nos cultos de milagres, anunciava do púlpito curas que estariam acontecendo na plateia e chamava as pessoas à frente para testemunhar",
+          "Pessoas 'caíam sob o poder' quando ela orava ou apontava, fenômeno que ela tratava como secundário",
+          "Pedia confirmação médica das curas antes de divulgá-las em livros e programas",
+          "Concentrava a pregação na Pessoa e na obra do Espírito Santo, mais do que na fé do enfermo"
+        ],
+        "habilidades": [
+          "Comunicação de massa em rádio e televisão",
+          "Condução de grandes cultos sem roteiro rígido, atenta ao clima da reunião",
+          "Formação de equipe e de uma fundação com obras de caridade e missões",
+          "Linguagem acessível a públicos não pentecostais, inclusive católicos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração antes dos cultos",
+            "detalhe": "Colaboradores e biógrafos relatam que passava tempo a sós antes de subir ao palco, em oração e às vezes em lágrimas, pedindo a presença do Espírito; não há registro de horários fixos."
+          },
+          {
+            "nome": "Rendição contínua (morte do eu)",
+            "detalhe": "Tratava a entrega de Los Angeles como algo a renovar sempre: ensinava que o ministério dependia de não tomar para si a glória que pertencia a Deus."
+          },
+          {
+            "nome": "Estudo bíblico sobre o Espírito Santo",
+            "detalhe": "Seus estudos de rádio e os sermões publicados voltam continuamente aos textos sobre a Pessoa e a obra do Espírito Santo."
+          }
+        ],
+        "sombras": "O casamento de 1938 com Burroughs Waltrip, homem recém-divorciado, custou-lhe o ministério em Denver e foi por muito tempo omitido nas versões oficiais de sua vida. O cirurgião William A. Nolen examinou casos apresentados num culto dela em Minneapolis e, em Healing: A Doctor in Search of a Miracle (1974), afirmou não ter encontrado nenhuma cura comprovada. Nos últimos anos, um ex-colaborador a processou (1975), a imprensa criticou seu padrão de vida e o testamento deixou a maior parte dos bens pessoais a amigos e parentes, e não à fundação, o que causou mal-estar entre os colaboradores.",
+        "legado": "Foi o modelo declarado de Benny Hinn, que assistiu a um culto dela em Pittsburgh em dezembro de 1973 e depois escreveu sobre ela. Levou a oração por cura para dentro da renovação carismática católica e protestante, tornou comum nos cultos carismáticos o fenômeno de 'cair no Espírito' e mostrou que uma mulher sem filiação denominacional podia liderar um ministério nacional. Oral Roberts pregou em seu funeral."
+      },
+      "tags": [
+        "busca-espirito",
+        "cura-milagres",
+        "obediencia",
+        "adoracao",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Wayne E. Warner, Kathryn Kuhlman: The Woman Behind the Miracles (Servant, 1993)",
+          "url": ""
+        },
+        {
+          "titulo": "Amy Collier Artman, The Miracle Lady: Kathryn Kuhlman and the Transformation of Charismatic Christianity (Eerdmans, 2019)",
+          "url": ""
+        },
+        {
+          "titulo": "Arquivos do Billy Graham Center (Wheaton College), coleção Kathryn Kuhlman",
+          "url": "https://archives.wheaton.edu/repositories/4/resources/163"
+        },
+        {
+          "titulo": "Christianity Today (2019), 'Female Evangelical Leaders Have a Hidden Predecessor to Thank'",
+          "url": "https://christianitytoday.com/ct/2019/october/kathryn-kuhlman-female-evangelicals-hidden-predecessor.html"
+        }
+      ]
+    },
+    {
+      "id": "hinn",
+      "nome": "Benny Hinn",
+      "anos": "1952–",
+      "ano_ref": 1983,
+      "local": "Israel (Jafa); Canadá (Toronto); Estados Unidos (Orlando; região de Dallas)",
+      "tradicao": "Pentecostal-carismático independente (de origem ortodoxa grega)",
+      "papel": "destaque",
+      "avivamento": "Renovação carismática e cruzadas de cura (1974– )",
+      "resumo": "Evangelista de cura nascido em Jafa e convertido em Toronto, que fez da intimidade com o Espírito Santo o centro da sua mensagem e se apresenta como herdeiro de Kathryn Kuhlman. Suas cruzadas internacionais e o programa This Is Your Day o tornaram um dos televangelistas mais vistos e mais criticados das décadas de 1990 e 2000.",
+      "principal": {
+        "id": "kuhlman",
+        "nome": "Kathryn Kuhlman",
+        "como": "Hinn foi a um culto de milagres dela em Pittsburgh em dezembro de 1973, numa excursão de ônibus saída de Toronto, e conta que ali conheceu o Espírito Santo como Pessoa; frequentou outros cultos dela até 1976. Nunca conversou com ela pessoalmente, mas adotou seu modelo de culto e escreveu um livro sobre o legado dela.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Benny Hinn, Good Morning, Holy Spirit (Thomas Nelson, 1990) e Kathryn Kuhlman: Her Spiritual Legacy and Its Impact on My Life (Thomas Nelson, 1998). Que nunca a conheceu pessoalmente é ponto aceito por biógrafos e críticos (verbete 'Kathryn Kuhlman', Wikipédia em inglês, lido por meio de busca)."
+      },
+      "outras": [
+        {
+          "id": "oral-roberts",
+          "nome": "Oral Roberts",
+          "como": "Hinn chama Oral Roberts de pai espiritual, a quem amava e respeitava, numa relação que diz remontar à adolescência; o sobrinho Costi Hinn afirma que Roberts foi um dos heróis com quem o tio aprendeu o sistema de 'semear e colher' das ofertas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Charisma, 'A Legacy of Faith' (https://mycharisma.com/spiritled-living/a-legacy-of-faith/3/), lido por meio de busca; Costi W. Hinn, God, Greed, and the (Prosperity) Gospel (Zondervan, 2019)."
+        },
+        {
+          "id": null,
+          "nome": "Jim Poynter",
+          "como": "Pastor metodista livre de Ontário que, segundo o relato de Hinn, organizou a viagem a Pittsburgh em 1973 e, em dezembro de 1974, abriu-lhe o primeiro púlpito, em Oshawa, onde Hinn pregou pela primeira vez.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Benny Hinn, Good Morning, Holy Spirit (1990). Relato autobiográfico que não consegui conferir nesta rodada; por isso 'provável'."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Toufik Benedictus (Benny) Hinn nasceu em 3 de dezembro de 1952, em Jafa, numa família cristã árabe de raízes gregas e armênias e de tradição ortodoxa; estudou em escola católica. Em 1968 a família emigrou para Toronto. Ali, em 1972, aos 19 anos, ele se converteu por meio de colegas de escola que mantinham um grupo de oração e passou a frequentar reuniões carismáticas da cidade.",
+          "Em dezembro de 1973 viajou de ônibus a Pittsburgh para um culto de Kathryn Kuhlman. Conta que, de volta a Toronto, passou a falar com o Espírito Santo como com uma Pessoa — experiência que daria título ao seu livro mais lido. Em dezembro de 1974 pregou pela primeira vez, em Oshawa, Ontário, e, segundo seu relato, a gagueira que o acompanhava desde a infância desapareceu no púlpito. Seguiram-se anos de reuniões no Canadá e nos Estados Unidos.",
+          "Em 1979 casou-se com Suzanne Harthern, filha do pastor Roy Harthern, de Orlando, e em 1983 fundou ali o Orlando Christian Center. O programa de televisão This Is Your Day e o livro Good Morning, Holy Spirit (1990) o projetaram no mundo inteiro; nos anos 1990 e 2000 realizou 'cruzadas de milagres' em estádios da África, da Ásia e da América Latina, e transferiu a sede do ministério para a região de Dallas.",
+          "A partir dos anos 2000 enfrentou reportagens investigativas e uma apuração do Senado dos Estados Unidos sobre as finanças de ministérios televisivos (2007–2011). A esposa pediu o divórcio em 2010; o casal se reconciliou e voltou a se casar em 2013. Em 2019 Hinn disse publicamente que parte do ensino da prosperidade tinha ido longe demais e que lamentava ênfases do passado."
+        ],
+        "encontro": "Hinn descreve dois momentos, ambos em relatos autobiográficos (Good Morning, Holy Spirit; He Touched Me). Em fevereiro de 1972, em Toronto, depois de contato com um grupo de oração de estudantes, diz ter tido uma visão de Jesus em seu quarto e entregou a vida a Cristo. Em dezembro de 1973, no culto de Kathryn Kuhlman em Pittsburgh, relata ter sentido uma presença que o envolveu; de volta a casa, ajoelhou-se e começou a dirigir-se ao Espírito Santo pela manhã como a um amigo — o 'Bom dia, Espírito Santo' do título do livro. A partir daí datou seu ministério.",
+        "tracos": [
+          "Intensidade emocional e linguagem de intimidade com o Espírito Santo",
+          "Carisma de palco e domínio do ritmo musical do culto",
+          "Capacidade de admitir erros em público (retratações de 1990 e 2019), alternada com novos exageros",
+          "Gosto por grandes eventos e por um padrão de vida luxuoso"
+        ],
+        "padroes": [
+          "Cruzadas de milagres em estádios, com cânticos prolongados, anúncio de curas e pessoas caindo quando ele sopra ou estende a mão",
+          "Uso intensivo da televisão e apelos por ofertas com promessa de retorno",
+          "Testemunhos de cura apresentados no palco, cuja verificação médica foi contestada por reportagens",
+          "Declarações proféticas e doutrinárias depois corrigidas"
+        ],
+        "habilidades": [
+          "Condução musical e emocional de grandes cultos",
+          "Comunicação televisiva",
+          "Organização de cruzadas internacionais",
+          "Escrita devocional popular sobre o Espírito Santo"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Conversa diária com o Espírito Santo",
+            "detalhe": "Desde dezembro de 1973, segundo Good Morning, Holy Spirit, começa o dia dirigindo-se ao Espírito Santo como a uma Pessoa, em oração pessoal no quarto."
+          },
+          {
+            "nome": "Recolhimento antes das cruzadas",
+            "detalhe": "Relata ficar a sós em oração antes das reuniões, para esperar a unção; não há registro independente de horários."
+          },
+          {
+            "nome": "Leitura bíblica",
+            "detalhe": "Nos primeiros anos em Toronto, conta que lia a Bíblia por longos períodos no quarto, sobretudo os Evangelhos e Atos."
+          }
+        ],
+        "sombras": "Em 1990 ensinou na televisão que cada Pessoa da Trindade seria ela mesma tripla e fez profecias datadas que não se cumpriram; depois de críticas, inclusive na Christianity Today, retratou-se de parte do ensino. Reportagens da NBC (Dateline, 2002) e da CBC (The Fifth Estate, 2004) questionaram as curas anunciadas e o uso das ofertas. Em 2007 seu ministério foi um dos seis investigados pelo senador Charles Grassley na Comissão de Finanças do Senado; o relatório de 2011 não impôs sanções, mas recomendou mais transparência. O sobrinho Costi Hinn, que trabalhou com ele, tornou-se crítico público do evangelho da prosperidade praticado pelo tio.",
+        "legado": "Popularizou para uma geração o modelo de culto de Kathryn Kuhlman e a linguagem de intimidade com o Espírito Santo. Claudio Freidzon, na Argentina, e John Arnott, em Toronto, citam seus livros e reuniões entre as influências que precederam seus avivamentos (ver g10). Seus livros foram traduzidos para muitos idiomas, inclusive o português (Bom dia, Espírito Santo)."
+      },
+      "tags": [
+        "busca-espirito",
+        "cura-milagres",
+        "pregacao-itinerante",
+        "adoracao"
+      ],
+      "fontes": [
+        {
+          "titulo": "Benny Hinn, Good Morning, Holy Spirit (Thomas Nelson, 1990)",
+          "url": ""
+        },
+        {
+          "titulo": "Benny Hinn, He Touched Me: An Autobiography (Thomas Nelson, 1999)",
+          "url": ""
+        },
+        {
+          "titulo": "D Magazine (2003), 'The Heretic'",
+          "url": "https://www.dmagazine.com/publications/d-magazine/2003/august/the-heretic/"
+        },
+        {
+          "titulo": "Costi W. Hinn, God, Greed, and the (Prosperity) Gospel (Zondervan, 2019)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "branham",
+      "nome": "William Branham",
+      "anos": "1909–1965",
+      "ano_ref": 1947,
+      "local": "Estados Unidos (Kentucky; Jeffersonville, Indiana)",
+      "tradicao": "Batista independente, depois pentecostal independente (unicista na doutrina tardia)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de cura do pós-guerra (1946–1958)",
+      "resumo": "Pregador de Jeffersonville cujas campanhas de 1946–1947, marcadas por curas e pelo 'discernimento' público da vida dos doentes, abriram o avivamento de cura do pós-guerra e inspiraram quase todos os evangelistas de cura da geração seguinte. Nos últimos anos, doutrinas próprias e a pretensão de ser o profeta do tempo do fim o isolaram do pentecostalismo majoritário.",
+      "principal": {
+        "id": "bosworth",
+        "nome": "F. F. Bosworth",
+        "como": "Veterano da cura divina e autor de Christ the Healer, Bosworth deixou a aposentadoria em 1948 para acompanhar as campanhas de Branham por cerca de uma década: ensinava sobre fé para a cura antes de Branham orar pelos doentes e o defendeu em público, como em Houston (1950) e na África do Sul (1951).",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "David E. Harrell Jr., All Things Are Possible (Indiana University Press, 1975); C. Douglas Weaver, The Healer-Prophet: William Marrion Branham (Mercer University Press, 1987). Branham atribuía o chamado a um anjo, não a mestres humanos; Bosworth foi o mentor mais velho do ministério de cura, por isso 'provável'."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Roy E. Davis",
+          "como": "Pastor batista independente de Jeffersonville que, segundo o próprio Branham, o acolheu depois da conversão e o ordenou ao ministério no início dos anos 1930.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Sermões autobiográficos de Branham, analisados em Weaver, The Healer-Prophet (1987)."
+        },
+        {
+          "id": "lindsay",
+          "nome": "Gordon Lindsay",
+          "como": "Lindsay organizou e administrou as campanhas de Branham a partir de 1947, fundou em 1948 a revista The Voice of Healing para divulgá-las e escreveu William Branham: A Man Sent from God (1950).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Harrell, All Things Are Possible (1975); Gordon Lindsay, William Branham: A Man Sent from God (1950)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "William Marrion Branham nasceu em 6 de abril de 1909, numa cabana no condado de Cumberland, Kentucky, e cresceu pobre nos arredores de Jeffersonville, Indiana. Dizia ter tido visões e ouvido uma voz já na infância. No início dos anos 1930 converteu-se, ligou-se à igreja batista independente de Roy E. Davis, foi ordenado e, em 1933, começou em Jeffersonville a congregação que viria a ser o Branham Tabernacle.",
+          "Em 1936 entrou em contato com pentecostais unicistas e quis unir-se a eles, mas recuou diante da oposição da família da esposa. Em 1937, durante a grande enchente do rio Ohio, perdeu a esposa, Hope, e a filha recém-nascida; interpretou a perda como juízo por ter desobedecido à direção de Deus. Casou-se de novo em 1941, com Meda Broy.",
+          "Em maio de 1946 relatou a visita de um anjo que o comissionou a orar pelos doentes e lhe prometeu dois sinais: a vibração da mão ao tocar o enfermo e o conhecimento dos segredos do coração. As campanhas de 1946–1947 em St. Louis, Jonesboro, Shreveport e no Noroeste atraíram multidões; Gordon Lindsay tornou-se seu gerente, Jack Moore e F. F. Bosworth seus colaboradores, e a revista The Voice of Healing (1948) fez dele o centro de uma rede de evangelistas de cura. Pregou na Escandinávia (1950) e na África do Sul (1951).",
+          "Depois de 1955, com o declínio das campanhas, dívidas e problemas com o fisco, voltou-se para ensinos próprios: a 'semente da serpente', a visão unicista de Deus, a condenação das denominações e a ideia de que ele era o mensageiro da era de Laodiceia, o Elias de Malaquias 4. Morreu em 24 de dezembro de 1965, dias depois de um acidente de carro no Texas causado por um motorista embriagado. Seus seguidores, que chamam o ensino de 'a Mensagem', existem ainda em muitos países."
+        ],
+        "encontro": "Branham dizia que, ainda menino, ouviu de um redemoinho numa árvore uma voz que o mandava não beber nem fumar, porque teria uma obra a fazer. Converteu-se jovem, depois de uma doença grave; em junho de 1933, ao batizar convertidos no rio Ohio, ele e outros relataram ter visto uma luz descer sobre ele. O marco decisivo, na sua narrativa, é a noite de 7 de maio de 1946, num lugar retirado perto de Jeffersonville, onde um anjo lhe teria anunciado que nascera para levar o dom de cura divina aos povos. Esses relatos vêm dos seus próprios sermões; historiadores como Weaver os tratam como autobiografia não verificável.",
+        "tracos": [
+          "Humildade e timidez pessoais, com pouca instrução formal",
+          "Sensibilidade a visões e impressões, que guiavam as suas decisões",
+          "Desconfiança das denominações e da teologia acadêmica",
+          "Compaixão pelos doentes e lealdade aos amigos",
+          "Dependência de gerentes para finanças e organização"
+        ],
+        "padroes": [
+          "Orava pelos doentes um a um, em filas longas, dizendo-lhes antes nomes, doenças ou pecados ocultos",
+          "Só subia ao palco depois que um auxiliar (Bosworth, Moore, Ern Baxter) tinha pregado e preparado a fé do público",
+          "Lia tragédias e vitórias como confirmações sobrenaturais do chamado",
+          "Gastava-se até a exaustão nas campanhas; em 1948 parou por esgotamento"
+        ],
+        "habilidades": [
+          "'Discernimento' público da vida dos doentes, o traço mais lembrado pelas testemunhas",
+          "Pregação narrativa simples, cheia de histórias de caça e da vida rural",
+          "Capacidade de reunir pentecostais de denominações rivais na mesma campanha"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Recolhimento antes das reuniões",
+            "detalhe": "Isolava-se no quarto de hotel antes dos cultos, sem receber visitas, à espera da 'unção'; também se retirava às matas para caçar e orar."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Falava de jejuns antes de campanhas e decisões importantes; as fontes não dão duração regular."
+          },
+          {
+            "nome": "Abstinência e padrões rígidos de conduta",
+            "detalhe": "Desde a infância evitava álcool e fumo, conforme a voz que dizia ter ouvido, e pregava normas estritas de vestuário e comportamento."
+          }
+        ],
+        "sombras": "A doutrina tardia o afastou dos pentecostais: a 'semente da serpente' (Caim seria filho de Eva com a serpente), a rejeição da Trindade em favor de uma visão unicista, a afirmação de ser o profeta do tempo do fim e previsões apocalípticas para 1977. Lindsay e outros se distanciaram ainda nos anos 1950. Houve problemas com o fisco por causa do dinheiro das campanhas. Depois de sua morte, parte dos seguidores esperou que ressuscitasse, e o enterro foi adiado por meses. Historiadores questionam também a exatidão de muitos relatos autobiográficos dele.",
+        "legado": "Abriu o avivamento de cura de 1947–1958: Oral Roberts, T. L. Osborn, A. A. Allen, Jack Coe e muitos outros começaram ou se firmaram depois de ver suas reuniões ou seu sucesso. As campanhas em Vancouver (1947) ajudaram a precipitar o movimento da Chuva Serôdia (1948). Gordon Lindsay construiu em torno dele The Voice of Healing, depois Christ for the Nations. Seus sermões gravados sustentam até hoje igrejas da 'Mensagem' na América, na África e na Ásia."
+      },
+      "tags": [
+        "cura-milagres",
+        "pregacao-itinerante",
+        "solitude",
+        "jejum",
+        "obediencia",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "David E. Harrell Jr., All Things Are Possible: The Healing and Charismatic Revivals in Modern America (Indiana University Press, 1975)",
+          "url": ""
+        },
+        {
+          "titulo": "C. Douglas Weaver, The Healer-Prophet: William Marrion Branham (Mercer University Press, 1987)",
+          "url": ""
+        },
+        {
+          "titulo": "Gordon Lindsay, William Branham: A Man Sent from God (1950)",
+          "url": ""
+        },
+        {
+          "titulo": "Stanley M. Burgess (org.), The New International Dictionary of Pentecostal and Charismatic Movements (Zondervan, 2002), verbete 'Branham, William Marrion'",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "lindsay",
+      "nome": "Gordon Lindsay",
+      "anos": "1906–1973",
+      "ano_ref": 1948,
+      "local": "Estados Unidos (Zion, Illinois; Oregon; Dallas, Texas)",
+      "tradicao": "Pentecostal (Assembleias de Deus; depois independente)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de cura do pós-guerra (1947–1958)",
+      "resumo": "Organizador, editor e escritor que transformou o avivamento de cura num movimento: gerente de William Branham, fundador da revista The Voice of Healing (1948) e da rede de evangelistas de mesmo nome, e depois do Christ for the Nations Institute, em Dallas, que formou obreiros de muitos países.",
+      "principal": {
+        "id": "lake",
+        "nome": "John G. Lake",
+        "como": "Depois de se converter, Lindsay trabalhou na equipe de John G. Lake nos anos 1920 e o tomou como modelo de apóstolo da cura; mais tarde reuniu e editou os sermões de Lake e escreveu sua biografia (John G. Lake: Apostle to Africa), que o tornou conhecido de novas gerações.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Gordon Lindsay, The Gordon Lindsay Story (autobiografia, Voice of Healing) e John G. Lake: Apostle to Africa; Harrell, All Things Are Possible (1975)."
+      },
+      "outras": [
+        {
+          "id": "parham",
+          "nome": "Charles F. Parham",
+          "como": "Lindsay converteu-se em Portland, Oregon, ainda jovem (por volta de 1924), numa campanha de Charles F. Parham.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Gordon Lindsay, The Gordon Lindsay Story; NIDPCM (2002), verbete 'Lindsay, Gordon'."
+        },
+        {
+          "id": "branham",
+          "nome": "William Branham",
+          "como": "Gerenciou as campanhas de Branham a partir de 1947; a revista The Voice of Healing nasceu em 1948 para divulgá-las, e a experiência com Branham definiu sua vocação de organizador do avivamento.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Harrell, All Things Are Possible (1975); Lindsay, William Branham: A Man Sent from God (1950)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "James Gordon Lindsay nasceu em 18 de junho de 1906, em Zion, Illinois, a cidade fundada por John Alexander Dowie, de quem os pais eram seguidores. Depois da crise de Zion a família mudou-se para o Oeste. Converteu-se em Portland, Oregon, numa reunião de Charles F. Parham, e logo se juntou à equipe de John G. Lake, com quem aprendeu o ministério de cura.",
+          "Por cerca de duas décadas foi evangelista itinerante e pastor pentecostal na Costa Oeste; em 1937 casou-se com Freda Schimpf, sua parceira de toda a vida. Em 1947, quando pastoreava em Ashland, Oregon, viu William Branham em ação e deixou a igreja para organizar as campanhas dele.",
+          "Em abril de 1948 lançou a revista The Voice of Healing. Quando Branham se afastou por exaustão, a revista passou a divulgar outros evangelistas — Oral Roberts, Jack Coe, T. L. Osborn, A. A. Allen e dezenas de outros — e Lindsay reuniu esses pregadores em convenções anuais a partir de 1949. Foi árbitro, conselheiro e cronista do movimento, e escreveu biografias de Dowie, Lake e Branham.",
+          "Com o declínio das campanhas, redirecionou a obra para as missões: financiou igrejas nativas no exterior, rebatizou a organização como Christ for the Nations (1967) e fundou em Dallas o Christ for the Nations Institute (1970). Morreu em 1º de abril de 1973, sentado na plataforma durante um culto do instituto. Freda Lindsay dirigiu a obra por mais duas décadas."
+        ],
+        "encontro": "Converteu-se por volta de 1924, ainda adolescente, numa reunião de Charles Parham em Portland, e entrou logo no ministério pentecostal ao lado de John G. Lake. O segundo marco foi ver as reuniões de Branham em 1947, que interpretou como o derramamento de cura que Dowie e Lake haviam antecipado; dali entendeu que sua vocação era organizar, divulgar e proteger a obra de outros. Não localizei relato detalhado do seu batismo no Espírito Santo.",
+        "tracos": [
+          "Mente organizadora e senso de estratégia",
+          "Moderação: tentou impor padrões éticos aos evangelistas da rede",
+          "Discrição: preferia promover outros a ser a estrela",
+          "Fé prática voltada para as missões"
+        ],
+        "padroes": [
+          "Escrevia sem parar: centenas de livros e livretos sobre cura, profecia e biografias de avivalistas",
+          "Agia como mediador entre evangelistas rivais",
+          "Reaproveitava a estrutura de cada fase na seguinte: revista, depois missões, depois escola bíblica"
+        ],
+        "habilidades": [
+          "Edição e jornalismo religioso",
+          "Administração de campanhas e de redes de ministérios",
+          "Captação de recursos para igrejas nativas no exterior",
+          "Ensino bíblico sistemático para leigos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escrita e estudo",
+            "detalhe": "Produziu grande quantidade de livros e livretos, inclusive comentários bíblicos e biografias de avivalistas que ele mesmo pesquisou."
+          },
+          {
+            "nome": "Oração e jejum",
+            "detalhe": "Ensinou e publicou sobre oração e jejum como preparo para avivamento; não há dados sobre horários pessoais."
+          },
+          {
+            "nome": "Fé para a provisão",
+            "detalhe": "Sustentou a revista, as missões e o instituto com ofertas de leitores, sem apoio denominacional."
+          }
+        ],
+        "sombras": "Como editor da The Voice of Healing, deu plataforma a evangelistas que depois caíram em escândalos e só tardiamente se afastou de alguns deles (de A. A. Allen, a partir de 1956). Seu entusiasmo inicial por Branham foi depois moderado pela doutrina tardia deste, e críticos o acusam de ter divulgado sem filtro relatos de cura e profecias não verificados.",
+        "legado": "Formou a rede que deu nome ao avivamento de cura e fez circular, por décadas, a memória de Dowie, Lake e Parham. O Christ for the Nations Institute, em Dallas, formou muitos milhares de alunos de dezenas de países, inclusive do Brasil, e a obra financiou milhares de templos no exterior. Tommy Hicks e outros evangelistas tiveram nele um promotor (ver g10)."
+      },
+      "tags": [
+        "cura-milagres",
+        "estudo",
+        "missoes",
+        "fe-provisao",
+        "mentoria",
+        "pregacao-itinerante"
+      ],
+      "fontes": [
+        {
+          "titulo": "Gordon Lindsay, The Gordon Lindsay Story (Voice of Healing Publishing)",
+          "url": ""
+        },
+        {
+          "titulo": "David E. Harrell Jr., All Things Are Possible (Indiana University Press, 1975)",
+          "url": ""
+        },
+        {
+          "titulo": "Christ for the Nations Institute, história",
+          "url": "https://cfni.org"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "avivamento-cura-1947",
+      "nome": "Avivamento de cura do pós-guerra (The Voice of Healing)",
+      "ano_inicio": 1947,
+      "ano_fim": 1958,
+      "local": "Estados Unidos, com campanhas na Europa, África, Ásia e América Latina",
+      "descricao": "A partir das campanhas de William Branham (1946–1947), dezenas de evangelistas independentes passaram a percorrer o país com tendas e auditórios, orando em massa pelos doentes. A revista e a rede The Voice of Healing, de Gordon Lindsay, deram unidade ao movimento. Por volta de 1958, a concorrência, escândalos, dívidas e a passagem para a televisão e para a renovação carismática encerraram a fase das tendas, segundo o historiador David Harrell.",
+      "pessoas": [
+        "branham",
+        "lindsay",
+        "oral-roberts",
+        "osborn",
+        "allen",
+        "bosworth",
+        "kuhlman"
+      ],
+      "fonte": "David E. Harrell Jr., All Things Are Possible: The Healing and Charismatic Revivals in Modern America (Indiana University Press, 1975)."
+    },
+    {
+      "id": "chuva-serodia-1948",
+      "nome": "Movimento da Chuva Serôdia (Latter Rain)",
+      "ano_inicio": 1948,
+      "ano_fim": 1952,
+      "local": "North Battleford, Saskatchewan (Canadá), e depois América do Norte",
+      "descricao": "Em fevereiro de 1948, numa escola bíblica e orfanato (Sharon) dirigidos por George e Ern Hawtin e Percy Hunt, estudantes que vinham jejuando relataram profecias, dons transmitidos pela imposição de mãos e adoração espontânea. Os líderes tinham assistido à campanha de Branham em Vancouver no fim de 1947. As Assembleias de Deus condenaram o movimento em 1949, mas suas ideias (restauração de apóstolos e profetas, louvor profético) reapareceram na renovação carismática.",
+      "pessoas": [
+        "branham"
+      ],
+      "fonte": "Richard M. Riss, Latter Rain (Honeycomb, 1987); NIDPCM (2002), verbete 'Latter Rain Movement'."
+    },
+    {
+      "id": "los-angeles-1949",
+      "nome": "Cruzada de Billy Graham em Los Angeles",
+      "ano_inicio": 1949,
+      "ano_fim": 1949,
+      "local": "Los Angeles, Califórnia",
+      "descricao": "Planejada para três semanas, a campanha numa grande tenda no centro da cidade foi prorrogada até completar cerca de oito (setembro a novembro de 1949). Conversões de figuras conhecidas, como o cantor de rádio Stuart Hamblen e o ex-atleta olímpico Louis Zamperini, e a cobertura dos jornais de William Randolph Hearst tornaram Graham conhecido no país inteiro e inauguraram a era das cruzadas evangelísticas de massa.",
+      "pessoas": [
+        "billy-graham"
+      ],
+      "fonte": "Billy Graham, Just As I Am (HarperCollins, 1997); Arquivos do Billy Graham Center, Wheaton College."
+    },
+    {
+      "id": "renovacao-carismatica-1960",
+      "nome": "Renovação carismática nas igrejas históricas",
+      "ano_inicio": 1960,
+      "ano_fim": 1980,
+      "local": "Van Nuys, Califórnia, e depois Estados Unidos, Europa e mundo",
+      "descricao": "Em abril de 1960 o reitor episcopal Dennis Bennett contou à paróquia de São Marcos, em Van Nuys, que tinha recebido o batismo no Espírito Santo e falado em línguas; a cobertura de Time e Newsweek tornou o fato nacional. A experiência pentecostal passou a se espalhar entre episcopais, luteranos, presbiterianos e, a partir de 1967, católicos, sem que os fiéis deixassem suas igrejas. David du Plessis e a associação de Demos Shakarian prepararam e alimentaram esse movimento.",
+      "pessoas": [
+        "du-plessis",
+        "shakarian",
+        "kuhlman"
+      ],
+      "fonte": "Dennis Bennett, Nine O'Clock in the Morning (Logos, 1970); NIDPCM (2002), verbete 'Charismatic Movement' (Peter Hocken)."
+    },
+    {
+      "id": "timor-1965",
+      "nome": "Avivamento da Indonésia (Timor)",
+      "ano_inicio": 1965,
+      "ano_fim": 1970,
+      "local": "Soe e região, Timor Ocidental, Indonésia",
+      "descricao": "A partir de setembro de 1965, numa igreja reformada de Soe, grupos de leigos passaram a sair em equipes de evangelização, com confissão de pecados, queima de objetos de feitiçaria e numerosos relatos de milagres. O livro Like a Mighty Wind (1971), de Mel Tari, divulgou o avivamento no Ocidente; observadores como Kurt Koch registraram o movimento, e pesquisadores posteriores apontaram exageros em parte dos relatos de milagres.",
+      "pessoas": [],
+      "fonte": "Mel Tari, Like a Mighty Wind (Creation House, 1971); Kurt Koch, The Revival in Indonesia (Kregel, 1970). Nenhuma pessoa do roteiro está diretamente ligada."
+    },
+    {
+      "id": "duquesne-1967",
+      "nome": "Fim de semana de Duquesne (início da Renovação Carismática Católica)",
+      "ano_inicio": 1967,
+      "ano_fim": 1967,
+      "local": "Casa de retiros The Ark and the Dove, perto de Pittsburgh, Pensilvânia",
+      "descricao": "De 17 a 19 de fevereiro de 1967, estudantes e professores da Universidade Duquesne, que tinham lido A Cruz e o Punhal, de David Wilkerson, e They Speak with Other Tongues, de John Sherrill, fizeram um retiro sobre o Espírito Santo; vários relataram o batismo no Espírito, entre eles Patti Gallagher (Mansfield). A experiência passou logo a Notre Dame e Michigan e deu origem à Renovação Carismática Católica, que se espalhou pelo mundo, inclusive pelo Brasil.",
+      "pessoas": [
+        "wilkerson"
+      ],
+      "fonte": "Patti Gallagher Mansfield, As by a New Pentecost (Franciscan University Press, 1992); Kevin e Dorothy Ranaghan, Catholic Pentecostals (Paulist, 1969)."
+    },
+    {
+      "id": "asbury-1970",
+      "nome": "Avivamento de Asbury",
+      "ano_inicio": 1970,
+      "ano_fim": 1970,
+      "local": "Asbury College, Wilmore, Kentucky",
+      "descricao": "No culto de capela de 3 de fevereiro de 1970, testemunhos espontâneos levaram a confissões públicas de pecados e a uma reunião que se prolongou sem interrupção por cerca de uma semana. Equipes de estudantes levaram o relato a muitos outros campi e igrejas dos Estados Unidos, num dos episódios mais conhecidos de avivamento estudantil de tradição de santidade.",
+      "pessoas": [],
+      "fonte": "Robert E. Coleman (org.), One Divine Moment: The Asbury Revival (Revell, 1970). Nenhuma pessoa do roteiro está diretamente ligada."
+    },
+    {
+      "id": "movimento-de-jesus",
+      "nome": "Movimento de Jesus (Jesus Movement)",
+      "ano_inicio": 1967,
+      "ano_fim": 1975,
+      "local": "Califórnia, e depois Estados Unidos e Europa",
+      "descricao": "Conversões em massa de jovens da contracultura hippie, com batismos no mar, comunidades, música cristã nova e leitura bíblica simples. A Calvary Chapel de Costa Mesa, com Chuck Smith e o evangelista Lonnie Frisbee, tornou-se um dos centros; a capa da revista Time de 21 de junho de 1971 chamou o fenômeno de 'The Jesus Revolution'. O movimento gerou a música cristã contemporânea e redes como Calvary Chapel e Vineyard.",
+      "pessoas": [
+        "chuck-smith",
+        "frisbee",
+        "billy-graham"
+      ],
+      "fonte": "Larry Eskridge, God's Forever Family: The Jesus People Movement in America (Oxford University Press, 2013)."
+    },
+    {
+      "id": "yoido-1958",
+      "nome": "Crescimento da Igreja do Evangelho Pleno de Yoido",
+      "ano_inicio": 1958,
+      "ano_fim": 1990,
+      "local": "Seul, Coreia do Sul",
+      "descricao": "Começou em maio de 1958 como uma igreja numa tenda militar em Daejo-dong, aberta por David Yonggi Cho e Choi Ja-shil; mudou-se para Seodaemun em 1961–1962 e para a ilha de Yoido em 1973. Com grupos familiares (células) liderados sobretudo por mulheres, oração de madrugada, jejum e retiros no Monte de Oração de Osanri, chegou a centenas de milhares de membros nos anos 1980 e passou a ser citada como a maior congregação local do mundo.",
+      "pessoas": [
+        "cho",
+        "choi-ja-shil"
+      ],
+      "fonte": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981); Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)."
+    },
+    {
+      "id": "cruzadas-bonnke",
+      "nome": "Cruzadas de Reinhard Bonnke na África (Christ for all Nations)",
+      "ano_inicio": 1975,
+      "ano_fim": 2000,
+      "local": "África do Sul, Botsuana, e depois toda a África subsaariana",
+      "descricao": "Depois de anos como missionário pentecostal no Lesoto, Bonnke passou a realizar campanhas evangelísticas a partir de meados dos anos 1970 e fundou a Christ for all Nations. Usou tendas gigantes e, depois, campos abertos com multidões que, segundo a organização, chegaram a mais de um milhão de pessoas numa só reunião (Lagos, 2000). Os números são de autorrelato, mas o impacto sobre o pentecostalismo africano é amplamente reconhecido.",
+      "pessoas": [
+        "bonnke"
+      ],
+      "fonte": "Reinhard Bonnke, Living a Life of Fire (E-R Productions, 2009); Christianity Today, obituário de Bonnke (dezembro de 2019)."
+    }
+  ],
+  "ajustes": "Parte 1 de 5 do grupo g9 (Kuhlman, Hinn, Branham, Lindsay e os avivamentos do período). (1) Kathryn Kuhlman: troquei o principal de Aimee Semple McPherson para Charles S. Price (a alternativa do roteiro), como 'provável': as descrições de arquivo dizem que ela conheceu o ministério de cura e o ensino do batismo no Espírito por meio de Price no Oregon, e que o cunhado Everett Parrott foi instruído por Price. A formação documentada mais próxima é a do casal Everett e Myrtle Parrott (fora do roteiro), que ficou como primeira 'outra'. Aimee passou a segunda 'outra', como 'inferida' (só há 'alguma evidência', sem declaração dela). (2) Benny Hinn: confirmado o principal Kathryn Kuhlman (documentada pelo próprio Hinn; ele nunca falou com ela pessoalmente). Confirmado Oral Roberts como segunda referência: Hinn o chama de pai espiritual. Não encontrei fonte que faça de Rex Humbard uma referência de Hinn; no lugar dele entrou Jim Poynter, o pastor que, no relato de Hinn, o levou a Pittsburgh e lhe deu o primeiro púlpito ('provável', não conferido nesta rodada). (3) William Branham: mantive Bosworth como principal, rebaixado para 'provável' (Branham atribuía o chamado a um anjo; Bosworth foi o mentor mais velho do ministério de cura a partir de 1948); Roy E. Davis e Gordon Lindsay como outras. (4) Gordon Lindsay: confirmado John G. Lake (documentada), com Parham (conversão) e Branham (gerência de campanhas). Avivamentos: Indonésia 1965 e Asbury 1970 ficam sem pessoas do roteiro (lista vazia). O id 'choi-ja-shil' citado em yoido-1958 é pessoa nova, acrescentada numa parte posterior deste grupo."
+}

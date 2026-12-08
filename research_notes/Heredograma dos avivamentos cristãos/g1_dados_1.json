@@ -1,0 +1,352 @@
+{
+  "grupo": "g1",
+  "pessoas": [
+    {
+      "id": "pentecostes",
+      "nome": "Pentecostes: o Espírito derramado (Atos 2)",
+      "anos": "c. 30",
+      "ano_ref": 30,
+      "local": "Jerusalém",
+      "tradicao": "Igreja apostólica (judaico-cristã)",
+      "papel": "destaque",
+      "avivamento": "Pentecostes em Jerusalém (c. 30)",
+      "resumo": "Evento fundador da Igreja: na festa judaica de Pentecostes, cinquenta dias depois da Páscoa da crucificação de Jesus, o Espírito Santo desceu sobre os discípulos reunidos em oração e a pregação de Pedro levou cerca de três mil pessoas ao batismo. É a raiz desta árvore: quase todo avivamento posterior se apresentou como volta a Atos 2.",
+      "principal": {
+        "id": null,
+        "nome": "Jesus de Nazaré (a “promessa do Pai”)",
+        "como": "Raiz da árvore, sem referência anterior no heredograma. Jesus mandou os discípulos esperar em Jerusalém a “promessa do Pai” e prometeu que seriam batizados com o Espírito Santo dentro de poucos dias e receberiam poder para serem testemunhas até os confins da terra; Pedro apresenta o derramamento como obra do Cristo exaltado.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Lucas 24.49; Atos 1.4–8; Atos 2.33"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "João Batista",
+          "como": "Anunciou que aquele que viria depois dele batizaria “com o Espírito Santo e com fogo”; Jesus retoma essa palavra pouco antes da ascensão. Parte dos Doze veio do círculo de discípulos do Batista.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Mateus 3.11; Lucas 3.16; João 1.35–42; Atos 1.5; Atos 1.21–22"
+        },
+        {
+          "id": null,
+          "nome": "O profeta Joel",
+          "como": "Pedro interpreta o evento com Joel 2.28–32: o Espírito derramado sobre toda a carne, filhos e filhas profetizando, servos e servas recebendo o Espírito. Essa leitura deu aos avivamentos cristãos sua moldura bíblica permanente.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Joel 2.28–32; Atos 2.16–21"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Jesus de Nazaré pregou o Reino de Deus na Galileia e na Judeia, chamou os Doze, curou enfermos e expulsou demônios, e foi crucificado em Jerusalém sob Pôncio Pilatos numa Páscoa (c. 30, ou 33 segundo outra cronologia). Os discípulos testemunharam aparições do Ressuscitado durante quarenta dias e receberam a ordem de esperar o Espírito antes de testemunhar (At 1.3–8).",
+          "Cerca de 120 pessoas, entre elas os Onze, algumas mulheres, Maria, mãe de Jesus, e os irmãos dele, “perseveravam unânimes em oração” no cenáculo (At 1.14–15). No dia de Pentecostes (Shavuot, a festa das Semanas) veio do céu um som como de vento impetuoso, apareceram línguas como de fogo, todos ficaram cheios do Espírito Santo e começaram a falar em outras línguas, que judeus da diáspora reconheceram como as suas (At 2.1–13).",
+          "Pedro explicou o fenômeno com Joel, anunciou Jesus crucificado e ressuscitado e chamou ao arrependimento e ao batismo “para remissão dos pecados”, com a promessa do dom do Espírito; cerca de três mil foram batizados (At 2.38–41). Nasceu uma comunidade que perseverava no ensino dos apóstolos, na comunhão, no partir do pão e nas orações, reunia-se diariamente no templo e nas casas e repartia bens conforme a necessidade (At 2.42–47; 4.32–35).",
+          "O relato de Lucas foi escrito décadas depois, e os historiadores discutem detalhes como a natureza das línguas; mas as cartas de Paulo, anteriores a Atos, confirmam de modo independente a experiência do Espírito, os dons espirituais e a igreja-mãe de Jerusalém (1 Co 12–14; Gl 1–2)."
+        ],
+        "encontro": "Na manhã de Pentecostes, depois de dias de oração em comum, os discípulos “ficaram todos cheios do Espírito Santo” com sinais de vento, fogo e línguas (At 2.1–4). O enchimento se repetiu: depois da primeira perseguição a comunidade orou pedindo ousadia, “tremeu o lugar” e todos voltaram a ficar cheios do Espírito (At 4.31).",
+        "tracos": [
+          "Unanimidade em oração antes e depois do derramamento",
+          "Ousadia (parresia) para pregar diante de autoridades hostis",
+          "Alegria e “singeleza de coração” na vida comum",
+          "Temor reverente diante de sinais e de juízos"
+        ],
+        "padroes": [
+          "Reunir-se todos os dias no templo e nas casas",
+          "Repartir bens com quem passava necessidade",
+          "Voltar à oração em comum em cada crise e receber novo enchimento",
+          "Anunciar a ressurreição como fato testemunhado"
+        ],
+        "habilidades": [
+          "Pregação querigmática tecida com os Salmos e os Profetas",
+          "Organização de serviço aos pobres (escolha dos Sete, At 6)",
+          "Integração de judeus da diáspora de muitas línguas"
+        ],
+        "disciplinas": [
+          { "nome": "Oração comunitária perseverante", "detalhe": "Dias de oração unânime no cenáculo antes de Pentecostes e oração nas horas do templo, como a hora nona (por volta das 15h) em At 3.1." },
+          { "nome": "Ensino dos apóstolos", "detalhe": "Perseverança diária na instrução apostólica, centrada na leitura cristológica das Escrituras (At 2.42)." },
+          { "nome": "Partir do pão nas casas", "detalhe": "Refeição comum e ceia do Senhor celebradas de casa em casa com alegria (At 2.46)." },
+          { "nome": "Comunhão de bens", "detalhe": "Venda voluntária de propriedades e distribuição aos necessitados pelos apóstolos (At 4.34–35)." }
+        ],
+        "frase": { "texto": "Derramarei do meu Espírito sobre toda a carne.", "fonte": "Atos 2.17, citando Joel 2.28" },
+        "sombras": "A própria fonte registra falhas: a fraude de Ananias e Safira (At 5.1–11), a murmuração dos helenistas por descaso com suas viúvas (At 6.1) e a longa tensão sobre a admissão dos gentios e a Lei (At 15; Gl 2). A igreja de Jerusalém empobreceu e passou a depender de coletas (Rm 15.26). Detalhes do relato, como o caráter das línguas, são debatidos por historiadores.",
+        "legado": "Os Doze, Estêvão, Filipe, Barnabé e, depois, Paulo. Montanistas, monges, reformadores, metodistas e pentecostais apresentaram seus movimentos como restauração da Igreja de Atos; o jornal de Azusa Street chamava-se The Apostolic Faith."
+      },
+      "tags": ["busca-espirito", "oracao-prolongada", "comunidade", "simplicidade", "arrependimento", "cura-milagres", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Bíblia: Atos dos Apóstolos 1–5; Joel 2; 1 Coríntios 12–14", "url": "" },
+        { "titulo": "Encyclopaedia Britannica, “Pentecost”", "url": "https://www.britannica.com/topic/Pentecost" },
+        { "titulo": "F. L. Cross e E. A. Livingstone (orgs.), Oxford Dictionary of the Christian Church, verbete “Pentecost”", "url": "" }
+      ]
+    },
+    {
+      "id": "pedro",
+      "nome": "Apóstolo Pedro",
+      "anos": "†c. 64–67",
+      "ano_ref": 33,
+      "local": "Galileia, Jerusalém, Antioquia e Roma",
+      "tradicao": "Igreja apostólica",
+      "papel": "destaque",
+      "avivamento": "Pentecostes em Jerusalém (c. 30) e derramamentos em Samaria e Cesareia",
+      "resumo": "Pescador galileu, líder dos Doze, pregador de Pentecostes e o primeiro a abrir a porta aos gentios na casa de Cornélio. Seu percurso de queda e restauração tornou-se o modelo do líder quebrantado e cheio do Espírito.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (Jesus e o Espírito derramado)",
+        "como": "Chamado por Jesus junto ao lago, viveu com ele cerca de três anos, foi restaurado pelo Ressuscitado depois de negá-lo e, cheio do Espírito no Pentecostes, tornou-se o primeiro pregador da Igreja.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Marcos 1.16–18; Lucas 5.1–11; João 21.15–19; Atos 2"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "André (irmão)",
+          "como": "Discípulo de João Batista, encontrou Jesus primeiro e levou o irmão: “Achamos o Messias”. Foi nesse encontro que Jesus deu a Simão o nome Cefas, Pedro.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "João 1.40–42"
+        },
+        {
+          "id": null,
+          "nome": "João Batista",
+          "como": "O círculo do Batista foi a porta de entrada de André e, ao que tudo indica, de Pedro: o critério para substituir Judas exigia testemunhas que estiveram com Jesus “desde o batismo de João”. Não há texto que diga que Pedro foi discípulo do Batista.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "João 1.35–42; Atos 1.21–22"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Simão, filho de João, era pescador de Betsaida que morava em Cafarnaum, casado e sócio dos filhos de Zebedeu. Trazido a Jesus pelo irmão André, recebeu o nome Cefas, Pedro (“rocha”), e fez parte do círculo íntimo com Tiago e João. Confessou Jesus como o Cristo em Cesareia de Filipe, mas o negou três vezes na noite da prisão; foi uma das primeiras testemunhas do Ressuscitado (1 Co 15.5) e foi restaurado junto ao lago (Jo 21).",
+          "Em Jerusalém liderou os Doze: pregou em Pentecostes, curou o coxo da Porta Formosa, enfrentou o Sinédrio com João e viu multidões trazerem doentes para que sua sombra os alcançasse (At 3–5). Com João impôs as mãos sobre os samaritanos, que receberam o Espírito (At 8.14–17); em Lida e Jope ligam-se a ele a cura de Eneias e a volta de Tabita à vida (At 9.32–42).",
+          "Em Jope, numa visão no terraço, aprendeu a não chamar de impuro o que Deus purificou; na casa do centurião Cornélio, em Cesareia, o Espírito caiu sobre gentios enquanto ele ainda falava (At 10–11). Preso por Herodes Agripa I, foi libertado de modo milagroso enquanto a igreja orava (At 12). Depois atuou entre os judeus, participou do concílio de Jerusalém (c. 49) e foi repreendido por Paulo em Antioquia (Gl 2.11–14).",
+          "A tradição antiga (1 Clemente 5; Eusébio, História Eclesiástica II.25) afirma que morreu mártir em Roma sob Nero, c. 64–67. A crucificação de cabeça para baixo vem dos apócrifos Atos de Pedro e de Orígenes citado por Eusébio (HE III.1): é tradição, não fato verificável."
+        ],
+        "encontro": "Três momentos se somam. Na pesca milagrosa caiu aos pés de Jesus: “Senhor, retira-te de mim, porque sou pecador” (Lc 5.8). Depois da negação, foi restaurado pela tríplice pergunta “Tu me amas?” (Jo 21.15–17). Em Pentecostes ficou cheio do Espírito e voltou a ser enchido diante do Sinédrio e na oração comunitária (At 2.4; 4.8; 4.31).",
+        "tracos": [
+          "Impulsivo e corajoso, o primeiro a falar e a agir",
+          "Quebrantado depois da queda, sem perder a liderança",
+          "Disposto a rever convicções diante de uma direção de Deus (Cornélio)",
+          "Firmeza diante de autoridades: “importa obedecer a Deus”"
+        ],
+        "padroes": [
+          "Tomar a palavra em nome do grupo",
+          "Subir para orar nas horas fixas do dia",
+          "Percorrer as comunidades para visitá-las e confirmá-las",
+          "Curar com uma palavra breve em nome de Jesus"
+        ],
+        "habilidades": [
+          "Pregação a multidões a partir das Escrituras",
+          "Governo da comunidade nascente",
+          "Discernimento espiritual em situações de crise"
+        ],
+        "disciplinas": [
+          { "nome": "Oração nas horas fixas", "detalhe": "Subia ao templo na hora nona (At 3.1) e orava no terraço na hora sexta, ao meio-dia (At 10.9), quando recebeu a visão de Jope." },
+          { "nome": "Oração comunitária", "detalhe": "Participava da oração em comum que pedia ousadia e sinais (At 4.24–31)." },
+          { "nome": "Escrituras", "detalhe": "Seus discursos em Atos se apoiam em Joel, Salmos 16, 110 e 118 e nos profetas." },
+          { "nome": "Imposição de mãos", "detalhe": "Orava e impunha as mãos para que os batizados recebessem o Espírito (At 8.15–17)." }
+        ],
+        "frase": { "texto": "Não possuo nem prata nem ouro, mas o que tenho, isso te dou: em nome de Jesus Cristo, o Nazareno, anda!", "fonte": "Atos 3.6" },
+        "sombras": "Negou Jesus três vezes; foi chamado de “Satanás” quando quis afastá-lo da cruz (Mt 16.23); em Antioquia afastou-se da mesa dos gentios por medo do grupo da circuncisão, e Paulo o acusou de hipocrisia (Gl 2.11–14). A autoria de 1 e 2 Pedro é debatida, e o uso de Mt 16.18 para o primado papal divide as tradições cristãs.",
+        "legado": "Marcos, que segundo Pápias (em Eusébio, HE III.39) registrou a pregação de Pedro no segundo Evangelho; Silvano; a igreja de Roma, que o venera como primeiro bispo. Sua abertura aos gentios preparou a missão de Paulo."
+      },
+      "tags": ["busca-espirito", "pregacao-itinerante", "cura-milagres", "arrependimento", "obediencia", "sofrimento"],
+      "fontes": [
+        { "titulo": "Bíblia: Evangelhos; Atos 1–12 e 15; Gálatas 1–2", "url": "" },
+        { "titulo": "Encyclopaedia Britannica, “Saint Peter the Apostle”", "url": "https://www.britannica.com/biography/Saint-Peter-the-Apostle" },
+        { "titulo": "Eusébio de Cesareia, História Eclesiástica II.25, III.1 e III.39; 1 Clemente 5", "url": "" }
+      ]
+    },
+    {
+      "id": "joao-apostolo",
+      "nome": "Apóstolo João",
+      "anos": "†c. 100",
+      "ano_ref": 34,
+      "local": "Galileia, Jerusalém e Éfeso (segundo a tradição)",
+      "tradicao": "Igreja apostólica",
+      "papel": "destaque",
+      "avivamento": "Pentecostes (c. 30) e derramamento em Samaria",
+      "resumo": "Filho de Zebedeu, um dos três do círculo íntimo de Jesus e “coluna” da igreja de Jerusalém. A tradição de Éfeso o faz mestre de Policarpo e ancião que viveu até o tempo de Trajano, ponte entre os apóstolos e os Pais da Ásia.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (Jesus e o Espírito derramado)",
+        "como": "Deixou as redes e o pai para seguir Jesus, esteve com ele na transfiguração e no Getsêmani e, depois do Pentecostes, foi enviado com Pedro a Samaria para orar pelo Espírito sobre os novos convertidos.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Marcos 1.19–20; 9.2; 14.33; Atos 3–4; 8.14–17"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "João Batista",
+          "como": "A tradição identifica João com o discípulo sem nome que, com André, deixou o Batista para seguir Jesus. É identificação tradicional, não declarada pelo texto.",
+          "ligacao": "pessoal",
+          "confianca": "inferida",
+          "fonte": "João 1.35–40"
+        },
+        {
+          "id": "pedro",
+          "nome": "Apóstolo Pedro",
+          "como": "Sócio de pesca e companheiro de missão: prepararam juntos a Páscoa, curaram juntos o coxo, enfrentaram juntos o Sinédrio e oraram juntos pelos samaritanos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Lucas 5.10; 22.8; Atos 3–4; 8.14"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Filho de Zebedeu e irmão de Tiago, pescava no mar da Galileia numa família que tinha empregados. Jesus apelidou os dois irmãos de Boanerges, “filhos do trovão” (Mc 3.17), e o temperamento aparece nos Evangelhos: João proibiu um exorcista que não era do grupo, quis pedir fogo do céu sobre uma aldeia samaritana e pediu com o irmão os lugares de honra no Reino.",
+          "Em Atos aparece ao lado de Pedro: na cura do coxo, diante do Sinédrio como “homem iletrado” mas ousado, e em Samaria, onde o mesmo João que quisera fogo sobre samaritanos orou para que recebessem o Espírito (At 8.14–17). Paulo o conta entre as “colunas” da igreja de Jerusalém com Tiago e Cefas (Gl 2.9). Seu irmão Tiago foi executado por Herodes Agripa I (At 12.2).",
+          "Ireneu de Lião, que ouviu Policarpo, afirma que João, “o discípulo do Senhor”, publicou o Evangelho em Éfeso e viveu ali até o tempo de Trajano (Contra as Heresias III.1.1; III.3.4). Polícrates de Éfeso (c. 190) diz que ele está sepultado na cidade (Eusébio, HE V.24). O Apocalipse foi escrito por um João exilado em Patmos (Ap 1.9).",
+          "A atribuição do quarto Evangelho, das cartas e do Apocalipse ao mesmo apóstolo é a posição da tradição; a pesquisa moderna discute o “discípulo amado” e um “João, o Presbítero” mencionado por Pápias (Eusébio, HE III.39). Episódios como o do jovem salteador reconquistado (Clemente de Alexandria) e o refrão “Filhinhos, amai-vos uns aos outros” (Jerônimo) são tradições piedosas tardias."
+        ],
+        "encontro": "Chamado junto ao lago, deixou imediatamente o barco e o pai (Mc 1.19–20). Se é o discípulo amado, como quer a tradição, reclinou-se junto ao peito de Jesus na ceia e recebeu Maria aos pés da cruz (Jo 13.23; 19.26–27). Depois do Pentecostes, sua transformação aparece na missão a Samaria: de quem pedia fogo sobre os samaritanos a quem orava para que recebessem o Espírito.",
+        "tracos": [
+          "Zelo intenso, de “filho do trovão”, convertido em amor",
+          "Fidelidade e intimidade com Jesus",
+          "Ousadia de testemunha: “não podemos deixar de falar”",
+          "Firmeza doutrinária contra quem negava a encarnação"
+        ],
+        "padroes": [
+          "Ministrar em dupla com Pedro",
+          "Orar e impor as mãos para que os novos convertidos recebessem o Espírito",
+          "Cuidar das igrejas como pai de “filhinhos” (segundo a tradição joanina)"
+        ],
+        "habilidades": [
+          "Testemunho ocular transformado em ensino",
+          "Linguagem contemplativa sobre amor, luz e vida (tradição joanina)",
+          "Liderança colegiada em Jerusalém"
+        ],
+        "disciplinas": [
+          { "nome": "Oração nas horas do templo", "detalhe": "Subia com Pedro ao templo na hora nona (At 3.1)." },
+          { "nome": "Oração pelo Espírito", "detalhe": "Orava com imposição de mãos pelos batizados de Samaria (At 8.15–17)." },
+          { "nome": "Amor fraterno prático", "detalhe": "A tradição joanina mede o amor a Deus pelo socorro concreto ao irmão necessitado (1 Jo 3.17–18)." }
+        ],
+        "frase": { "texto": "Deus é amor.", "fonte": "1 João 4.8 e 4.16 (atribuída a João pela tradição)" },
+        "sombras": "Os Evangelhos registram ambição (o pedido dos primeiros lugares) e intolerância (o fogo sobre os samaritanos). A autoria das obras joaninas e a própria tradição de Éfeso são discutidas; parte do que se conta sobre sua velhice é lenda edificante.",
+        "legado": "Segundo Ireneu, Policarpo de Esmirna e Pápias de Hierápolis o ouviram. As igrejas da Ásia Menor herdaram sua tradição, e a doutrina joanina do Paráclito (Jo 14–16) alimentou o pensamento cristão sobre o Espírito, inclusive movimentos proféticos posteriores."
+      },
+      "tags": ["busca-espirito", "comunidade", "mentoria", "sofrimento", "adoracao"],
+      "fontes": [
+        { "titulo": "Bíblia: Evangelhos; Atos 3–4 e 8; Gálatas 2.9; Apocalipse 1.9", "url": "" },
+        { "titulo": "Ireneu de Lião, Contra as Heresias III.1.1 e III.3.4; Eusébio, História Eclesiástica III.23, III.39 e V.24", "url": "" },
+        { "titulo": "Encyclopaedia Britannica, “Saint John the Apostle”", "url": "https://www.britannica.com/biography/Saint-John-the-Apostle" }
+      ]
+    },
+    {
+      "id": "paulo",
+      "nome": "Apóstolo Paulo",
+      "anos": "c. 5–c. 64/67",
+      "ano_ref": 47,
+      "local": "Tarso, Jerusalém, Damasco, Antioquia, Ásia Menor, Grécia e Roma",
+      "tradicao": "Igreja apostólica (missão aos gentios)",
+      "papel": "destaque",
+      "avivamento": "Missão aos gentios a partir de Antioquia (c. 46–62) e derramamento em Éfeso",
+      "resumo": "Fariseu perseguidor transformado pelo encontro com o Ressuscitado no caminho de Damasco, fundou igrejas em cidades da Ásia Menor e da Grécia e escreveu as cartas mais antigas do Novo Testamento. Suas cartas reacenderam vários avivamentos, de Agostinho a Lutero e Wesley.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (o Cristo ressuscitado e o Espírito)",
+        "como": "Não conheceu Jesus antes da cruz, mas afirma ter recebido o evangelho “por revelação de Jesus Cristo” e se conta como a última testemunha da ressurreição; o encontro de Damasco e o enchimento do Espírito o ligam diretamente à fonte, não a um mestre humano.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Gálatas 1.11–17; 1 Coríntios 15.8; Atos 9.1–19"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Ananias de Damasco",
+          "como": "Discípulo de Damasco enviado em visão: impôs as mãos sobre Saulo cego para que voltasse a ver e ficasse cheio do Espírito Santo, e o batizou.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Atos 9.10–19; 22.12–16"
+        },
+        {
+          "id": null,
+          "nome": "Barnabé",
+          "como": "Apresentou o ex-perseguidor aos apóstolos quando todos o temiam, foi buscá-lo em Tarso para ensinar em Antioquia e foi seu parceiro na primeira viagem missionária.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Atos 9.27; 11.25–26; 13.1–3"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Saulo nasceu em Tarso, na Cilícia, judeu da tribo de Benjamim, cidadão romano e fariseu, formado em Jerusalém “aos pés de Gamaliel” e fabricante de tendas (Fp 3.5; At 18.3; 22.3). Perseguiu a Igreja e aprovou a morte de Estêvão.",
+          "No caminho de Damasco (c. 33–36) uma luz o derrubou e uma voz disse: “Saulo, Saulo, por que me persegues?”. Cego, passou três dias sem comer nem beber, até Ananias impor-lhe as mãos (At 9). Retirou-se para a Arábia, voltou a Damasco e só três anos depois visitou Pedro (Gl 1.17–18). Barnabé o levou a Antioquia, onde os discípulos foram chamados cristãos pela primeira vez.",
+          "Enquanto a igreja de Antioquia ministrava ao Senhor e jejuava, o Espírito separou Barnabé e Saulo para a missão (At 13.2). Em três grandes viagens (c. 46–57) fundou igrejas na Galácia, na Macedônia, na Acaia e na Ásia; em Éfeso, doze discípulos receberam o Espírito, falaram em línguas e profetizaram, e livros de magia foram queimados em público (At 19). Escreveu cartas às igrejas, sete delas reconhecidas por quase todos os estudiosos como autênticas.",
+          "Preso em Jerusalém (c. 57), ficou dois anos em Cesareia, apelou a César, naufragou em Malta e pregou dois anos em Roma em prisão domiciliar (At 28.30–31). Segundo 1 Clemente 5 e Eusébio (HE II.25), morreu decapitado em Roma sob Nero."
+        ],
+        "encontro": "O encontro de Damasco foi revelação pessoal do Ressuscitado; três dias depois, pela imposição de mãos de Ananias, ficou cheio do Espírito e foi batizado (At 9.17–18). Anos depois relata ter sido arrebatado ao “terceiro céu” e ter recebido um “espinho na carne”, com a resposta: “A minha graça te basta” (2 Co 12.1–9). Dizia falar em línguas mais que todos os coríntios (1 Co 14.18).",
+        "tracos": [
+          "Zelo total, antes contra Cristo e depois por ele",
+          "Flexibilidade cultural: “fiz-me tudo para com todos”",
+          "Ternura pastoral, “como a ama que acaricia os próprios filhos”",
+          "Combatividade em defesa do evangelho da graça",
+          "Perseverança sob açoites, naufrágios e prisões"
+        ],
+        "padroes": [
+          "Começar pela sinagoga e depois voltar-se aos gentios",
+          "Sustentar-se com o trabalho das mãos para não ser pesado às igrejas",
+          "Constituir presbíteros com oração e jejum e voltar para visitar",
+          "Escrever cartas às igrejas e trabalhar em equipe"
+        ],
+        "habilidades": [
+          "Argumentação teológica a partir das Escrituras",
+          "Plantação de igrejas em cidades estratégicas",
+          "Formação de colaboradores (Timóteo, Tito, Silas, Priscila e Áquila)",
+          "Escrita epistolar que se tornou cânon"
+        ],
+        "disciplinas": [
+          { "nome": "Intercessão nominal e incessante", "detalhe": "Afirma lembrar as igrejas “sem cessar” nas orações e ensina a “orar sem cessar” (Rm 1.9–10; Fp 1.3–4; 1 Ts 5.17)." },
+          { "nome": "Jejum", "detalhe": "“Em jejuns, muitas vezes” (2 Co 11.27); jejuou ao ser enviado e ao nomear presbíteros (At 13.2–3; 14.23)." },
+          { "nome": "Oração em línguas e com o entendimento", "detalhe": "Orava e cantava “com o espírito” e “com a mente” (1 Co 14.14–18)." },
+          { "nome": "Retiro", "detalhe": "Depois da conversão foi para a Arábia antes de qualquer ministério público (Gl 1.17)." },
+          { "nome": "Louvor na adversidade", "detalhe": "À meia-noite, presos em Filipos, Paulo e Silas oravam e cantavam hinos (At 16.25)." },
+          { "nome": "Domínio do corpo", "detalhe": "Comparava-se ao atleta que esmurra o próprio corpo para não ser desqualificado (1 Co 9.27)." }
+        ],
+        "frase": { "texto": "Já não sou eu quem vive, mas Cristo vive em mim.", "fonte": "Gálatas 2.20" },
+        "sombras": "Foi perseguidor violento da Igreja (1 Tm 1.13; At 8.3). Rompeu com Barnabé por causa de João Marcos (At 15.36–40), embora depois se refira a Marcos com estima (Cl 4.10). Usou linguagem áspera contra adversários (Gl 5.12), e textos seus sobre mulheres, escravos e judeus foram usados de formas que hoje são duramente criticadas. Várias cartas atribuídas a ele têm autoria discutida.",
+        "legado": "Timóteo, Tito, Silas, Lucas, Priscila e Áquila; as igrejas da Galácia, da Macedônia, da Acaia e da Ásia. Suas cartas marcaram Crisóstomo, a conversão de Agostinho (Rm 13.13–14), a de Lutero (Rm 1.17) e a de John Wesley, que ouviu ler o prefácio de Lutero a Romanos em 1738."
+      },
+      "tags": ["pregacao-itinerante", "missoes", "jejum", "sofrimento", "busca-espirito", "mentoria", "intercessao", "cura-milagres"],
+      "fontes": [
+        { "titulo": "Bíblia: Gálatas 1–2; 2 Coríntios 11–12; Atos 9–28", "url": "" },
+        { "titulo": "Encyclopaedia Britannica, “Saint Paul, the Apostle”", "url": "https://www.britannica.com/biography/Saint-Paul-the-Apostle" },
+        { "titulo": "1 Clemente 5; Eusébio de Cesareia, História Eclesiástica II.25", "url": "" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "pentecostes-jerusalem",
+      "nome": "Pentecostes em Jerusalém",
+      "ano_inicio": 30,
+      "ano_fim": 30,
+      "local": "Jerusalém",
+      "descricao": "Depois de dias de oração em comum, o Espírito Santo desceu sobre cerca de 120 discípulos com sinais de vento, fogo e línguas; a pregação de Pedro levou cerca de três mil ao batismo. Nasceu uma comunidade de ensino, oração, partir do pão e partilha de bens que se tornou o padrão de referência dos avivamentos posteriores.",
+      "pessoas": ["pentecostes", "pedro", "joao-apostolo"],
+      "fonte": "Atos 1–2 e 4.32–35; Britannica, “Pentecost”: https://www.britannica.com/topic/Pentecost"
+    },
+    {
+      "id": "derramamentos-atos",
+      "nome": "Derramamentos do Espírito em Samaria, Cesareia e Éfeso",
+      "ano_inicio": 33,
+      "ano_fim": 55,
+      "local": "Samaria, Cesareia Marítima e Éfeso",
+      "descricao": "Atos narra novos derramamentos a cada fronteira cruzada: samaritanos recebem o Espírito pela oração e imposição de mãos de Pedro e João; a casa do centurião Cornélio recebe o Espírito enquanto Pedro prega; doze discípulos em Éfeso recebem o Espírito pela imposição de mãos de Paulo, falam em línguas e profetizam, e a cidade queima livros de magia. As datas são aproximadas.",
+      "pessoas": ["pedro", "joao-apostolo", "paulo"],
+      "fonte": "Atos 8.4–25; 10.44–48; 11.15–18; 19.1–20"
+    },
+    {
+      "id": "antioquia-gentios",
+      "nome": "Igreja de Antioquia e missão aos gentios",
+      "ano_inicio": 40,
+      "ano_fim": 62,
+      "local": "Antioquia da Síria, Ásia Menor, Macedônia, Acaia e Roma",
+      "descricao": "Crentes de Chipre e Cirene anunciaram Jesus aos gregos de Antioquia, onde os discípulos foram chamados cristãos pela primeira vez. Durante um tempo de culto e jejum, o Espírito separou Barnabé e Saulo, e dali partiram as viagens que plantaram igrejas urbanas pelo Mediterrâneo oriental e abriram a fé aos não judeus.",
+      "pessoas": ["paulo"],
+      "fonte": "Atos 11.19–26; 13–28; cartas paulinas"
+    }
+  ],
+  "ajustes": "Parte 1 de 5 do g1 (raiz e apóstolos: pentecostes, pedro, joao-apostolo, paulo). (1) pentecostes: é a raiz, então o campo principal traz um objeto com id null (Jesus de Nazaré e a “promessa do Pai”) só para registrar a fonte do evento; o heredograma deve tratar id null aqui como raiz, não como erro. As duas outras referências são João Batista e o profeta Joel (lido por Pedro em At 2). (2) pedro: mantido; a ligação com João Batista foi rebaixada para provável, porque o texto só diz que André era discípulo do Batista. (3) joao-apostolo: mantido; a ligação com João Batista ficou como inferida, pois depende da identificação tradicional do discípulo sem nome de Jo 1.35–40; a tradição de Éfeso e a autoria das obras joaninas são apresentadas como tradição antiga discutida pela pesquisa moderna. (4) paulo: mantido, com ligação pessoal à raiz (encontro com o Ressuscitado, Gl 1.12), Ananias e Barnabé como outras, ambos documentados em Atos. Avivamentos desta parte: Pentecostes, derramamentos em Atos e a missão de Antioquia; os demais avivamentos do período estão nas partes seguintes."
+}

@@ -1,0 +1,238 @@
+{
+  "grupo": "g7",
+  "pessoas": [
+    {
+      "id": "bosworth",
+      "nome": "F. F. Bosworth",
+      "anos": "1877–1958",
+      "ano_ref": 1920,
+      "local": "Nebraska; Zion City (Illinois); Dallas (Texas); campanhas nos Estados Unidos, no Canadá e na África",
+      "tradicao": "Metodista; Zion de Dowie; Assembleias de Deus (até 1918); Aliança Cristã e Missionária",
+      "papel": "destaque",
+      "avivamento": "Campanha de Dallas (1912) e campanhas de cura dos anos 1920",
+      "resumo": "Músico e pastor que passou pela Zion de Dowie, recebeu o batismo no Espírito nas reuniões de Parham em 1906 e se tornou um dos maiores evangelistas de cura da década de 1920. Seu livro Christ the Healer (1924) sistematizou a cura divina pela fé e alimentou o avivamento de cura do pós-guerra, no qual trabalhou com William Branham.",
+      "principal": {
+        "id": "dowie",
+        "nome": "John Alexander Dowie",
+        "como": "Curado de uma doença pulmonar grave por volta de 1900, Bosworth mudou-se para Zion City e foi diretor da banda de Dowie; ali absorveu a doutrina da cura divina pela fé, fundamentada na expiação, que mais tarde sistematizaria em Christ the Healer.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "https://en.wikipedia.org/wiki/F._F._Bosworth; Roscoe Barnes III, F. F. Bosworth: The Man Behind Christ the Healer (2009)"
+      },
+      "outras": [
+        {
+          "id": "parham",
+          "nome": "Charles F. Parham",
+          "como": "Em 1906, ainda em Zion, Bosworth aderiu ao pentecostalismo nas reuniões de Parham e recebeu o batismo no Espírito; ficou do lado de Parham na disputa com Wilbur Voliva e deixou Zion depois do fracasso dela.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/F._F._Bosworth; Roscoe Barnes III: https://roscoereporting.blogspot.com/2020/01/ff-bosworth-overview-of-his-life-and.html"
+        },
+        {
+          "id": "woodworth-etter",
+          "nome": "Maria Woodworth-Etter",
+          "como": "Em 1912 hospedou por meses na sua igreja de Dallas as reuniões de cura de Woodworth-Etter, que projetaram a congregação no país e serviram de escola prática para o futuro ministério de cura de Bosworth.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wayne Warner, The Woman Evangelist (1986); Barnes (2009)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Utica, Nebraska, em 17 de janeiro de 1877, filho de fazendeiros; trabalhou em vários ofícios e tocava corneta. Convertido numa reunião metodista, adoeceu gravemente dos pulmões e, desenganado, foi curado quando a evangelista metodista Mattie Perry orou por ele em Fitzgerald, Geórgia. Casou-se com Estella Hyde em 1900 e mudou-se para Zion City, onde dirigiu a banda de Dowie.",
+          "Em 1906 aderiu ao pentecostalismo nas reuniões de Parham em Zion; em 1909 fundou uma igreja pentecostal em Dallas, onde em 1912 hospedou por meses as reuniões de Maria Woodworth-Etter. Por pregar também a negros, foi espancado por uma multidão branca no Texas. Participou da formação das Assembleias de Deus (1914), mas saiu em 1918 por discordar de que as línguas fossem a única evidência inicial do batismo, e ligou-se à Aliança Cristã e Missionária.",
+          "A partir de 1920, com o irmão B. B. Bosworth, fez campanhas de cura em grandes cidades dos Estados Unidos e do Canadá, publicou Christ the Healer (1924) e manteve nos anos 1930 um programa de rádio de alcance nacional. Depois da morte de Estella, casou-se com Florence Valentine.",
+          "Em 1948 juntou-se às campanhas de William Branham como mestre e conselheiro e o acompanhou à África do Sul em 1951; continuou viajando pela África até pouco antes de morrer, em Miami, em 23 de janeiro de 1958."
+        ],
+        "encontro": "Duas experiências se somaram: a cura da doença pulmonar pela oração de Mattie Perry, que o convenceu de que a cura faz parte da obra de Cristo, e o batismo no Espírito em Zion, em 1906, nas reuniões de Parham. Mais tarde sustentou que o batismo pode vir acompanhado de outras manifestações além das línguas.",
+        "tracos": [
+          "Mestre paciente e didático da fé",
+          "Mansidão e integridade reconhecidas até por críticos",
+          "Coragem para contrariar a própria denominação (1918) e o racismo do Texas"
+        ],
+        "padroes": [
+          "Ensinava longamente antes de orar pelos doentes, para edificar a fé do público",
+          "Recolhia e publicava testemunhos de cura",
+          "Usava rádio e impressos para alcançar quem não ia às campanhas"
+        ],
+        "habilidades": [
+          "Ensino sistemático sobre cura divina",
+          "Música (corneta, direção de banda)",
+          "Organização de grandes campanhas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escritura",
+            "detalhe": "Pedia que o doente meditasse nas promessas bíblicas de cura antes de receber oração; Christ the Healer reúne esse ensino."
+          },
+          {
+            "nome": "Oração pelos doentes",
+            "detalhe": "Oração com imposição de mãos depois de dias de ensino nas campanhas."
+          },
+          {
+            "nome": "Confissão da Palavra",
+            "detalhe": "Ensinava a afirmar em voz alta as promessas de Deus; edições posteriores de Christ the Healer recorrem a ideias de E. W. Kenyon."
+          }
+        ],
+        "sombras": "Os números de curas de suas campanhas vêm de testemunhos não verificados de forma independente, e a doutrina de que a cura está sempre disponível a quem crê levou doentes não curados a culpar a própria fé. Nos anos 1950 deu respaldo teológico a William Branham, cujas doutrinas e profecias foram depois amplamente rejeitadas.",
+        "legado": "Christ the Healer tornou-se clássico do movimento de cura; Bosworth respaldou William Branham e influenciou T. L. Osborn e outros evangelistas de cura dos anos 1950. Sua posição de que as línguas não são a única evidência permaneceu como voz minoritária no pentecostalismo."
+      },
+      "tags": ["cura-milagres", "escritura", "pregacao-itinerante", "busca-espirito", "sofrimento", "adoracao"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): F. F. Bosworth", "url": "https://en.wikipedia.org/wiki/F._F._Bosworth" },
+        { "titulo": "Roscoe Barnes III, F. F. Bosworth: The Man Behind Christ the Healer (2009)", "url": null },
+        { "titulo": "Roscoe Barnes III: F. F. Bosworth, overview of his life", "url": "https://roscoereporting.blogspot.com/2020/01/ff-bosworth-overview-of-his-life-and.html" },
+        { "titulo": "Christian History Institute: Bosworth, a Coronet, Christ, and Faith Healing", "url": "https://christianhistoryinstitute.org/dailystory/permalink/bosworth-a-coronet-christ-and-faith-healing" }
+      ]
+    },
+    {
+      "id": "robert-semple",
+      "nome": "Robert Semple",
+      "anos": "1881–1910",
+      "ano_ref": 1910,
+      "local": "Irlanda; Ontário (Canadá); Chicago; Hong Kong",
+      "tradicao": "Pentecostal (círculo de William Durham)",
+      "papel": "ponte",
+      "avivamento": "Missão da North Avenue (1907–1911)",
+      "resumo": "Evangelista pentecostal irlandês que levou à conversão Aimee Kennedy em Ingersoll, Ontário, em 1907, casou-se com ela em 1908 e a introduziu no círculo de Durham em Chicago e na missão na China, onde morreu em 1910.",
+      "principal": {
+        "id": "durham",
+        "nome": "William H. Durham",
+        "como": "Semple pertencia ao círculo de Durham: o casal Semple se ligou à assembleia dele em Chicago e, segundo as fontes, foi ordenado por ele no início de 1909, antes da partida para a China.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mcpherson-aimee-semple; Blumhofer, Aimee Semple McPherson: Everybody's Sister (1993)"
+      },
+      "outras": [
+        {
+          "id": "seymour",
+          "nome": "William J. Seymour (difusão de Azusa)",
+          "como": "A fé pentecostal que Semple pregava em Ontário em 1907 era fruto direto da difusão de Azusa; não há registro de que ele tenha estado em Los Angeles.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Contexto geral em Robeck, The Azusa Street Mission and Revival (2006)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1881 em Magherafelt, no condado de Londonderry, Irlanda, e emigrou jovem para a América do Norte. Pentecostal desde os primeiros anos do movimento, pregava em Ontário quando, em dezembro de 1907, numa missão de Ingersoll, levou à conversão a jovem Aimee Kennedy, de 17 anos. Casaram-se em agosto de 1908, trabalharam em Ontário e em Chicago, junto a William Durham, e em 1910 partiram como missionários para a China. Em Hong Kong ambos contraíram malária; Robert morreu em 19 de agosto de 1910, um mês antes do nascimento da filha Roberta."
+        ],
+        "encontro": "As fontes consultadas não descrevem a experiência pentecostal do próprio Semple; sua importância na árvore está no ministério que exerceu sobre Aimee.",
+        "tracos": [
+          "Pregador fervoroso e simples",
+          "Disposição missionária até o sacrifício"
+        ],
+        "padroes": [
+          "Pregava em pequenas missões e casas, chamando ao arrependimento e ao batismo no Espírito"
+        ],
+        "habilidades": [
+          "Evangelismo e ensino bíblico básico"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Orientou Aimee, logo depois da conversão, a buscar o batismo no Espírito em oração prolongada, segundo o relato dela em This Is That."
+          }
+        ],
+        "sombras": "Partiu para a China sem preparo nem sustento organizado, e a morte precoce deixou Aimee viúva e grávida em Hong Kong.",
+        "legado": "Foi o pai espiritual de Aimee Semple McPherson, que manteve seu sobrenome por toda a vida."
+      },
+      "tags": ["pregacao-itinerante", "missoes", "busca-espirito", "sofrimento"],
+      "fontes": [
+        { "titulo": "Edith L. Blumhofer, Aimee Semple McPherson: Everybody's Sister (1993)", "url": null },
+        { "titulo": "Encyclopedia.com: McPherson, Aimee Semple", "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mcpherson-aimee-semple" }
+      ]
+    },
+    {
+      "id": "aimee",
+      "nome": "Aimee Semple McPherson",
+      "anos": "1890–1944",
+      "ano_ref": 1923,
+      "local": "Ontário (Canadá); China; Estados Unidos (Los Angeles)",
+      "tradicao": "Exército de Salvação e metodismo; pentecostal; fundadora da Igreja do Evangelho Quadrangular",
+      "papel": "destaque",
+      "avivamento": "Campanhas de cura (1919–1923) e Angelus Temple (de 1923)",
+      "resumo": "Evangelista canadense que, viúva aos 19 anos, se tornou a pregadora mais famosa dos Estados Unidos nos anos 1920: encheu teatros e estádios com campanhas de cura, construiu o Angelus Temple em Los Angeles, usou o rádio em escala inédita e fundou a Igreja do Evangelho Quadrangular. Escândalos públicos marcaram sua vida e a imagem do pentecostalismo.",
+      "principal": {
+        "id": "robert-semple",
+        "nome": "Robert Semple",
+        "como": "Em dezembro de 1907, aos 17 anos, Aimee Kennedy ouviu o pregador pentecostal Robert Semple numa missão de Ingersoll, converteu-se e, orientada por ele, buscou o batismo no Espírito; casaram-se em 1908, e ele a introduziu na pregação, no círculo de Durham e na missão na China.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Aimee Semple McPherson, This Is That (1919); https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mcpherson-aimee-semple; https://en.wikipedia.org/wiki/Aimee_Semple_McPherson"
+      },
+      "outras": [
+        {
+          "id": "durham",
+          "nome": "William H. Durham",
+          "como": "Em Chicago, em 1909, o casal se ligou à assembleia de Durham, que segundo as fontes ensinou Aimee a interpretar línguas e os ordenou; ela relatou ter sido curada de um tornozelo quebrado quando Durham orou por ela.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/Aimee_Semple_McPherson; McPherson, This Is That (1919)"
+        },
+        {
+          "id": null,
+          "nome": "Minnie Kennedy (mãe) e o Exército de Salvação",
+          "como": "A mãe, oficial do Exército de Salvação, consagrou-a a Deus desde o nascimento, criou-a nas reuniões do Exército e foi sua administradora até os conflitos do fim dos anos 1920; do Exército vieram o gosto pelo espetáculo evangelístico, pelos uniformes e pela assistência aos pobres.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Blumhofer (1993); Matthew Avery Sutton, Aimee Semple McPherson and the Resurrection of Christian America (2007)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 9 de outubro de 1890 numa fazenda perto de Ingersoll (Salford), Ontário, filha de James Kennedy, metodista, e de Minnie, do Exército de Salvação. Adolescente, abalada pela teoria da evolução, questionou a fé, até ouvir Robert Semple em dezembro de 1907; converteu-se, recebeu o batismo no Espírito e casou-se com ele em 1908.",
+          "O casal pregou em Ontário e em Chicago, junto a Durham, e em 1910 partiu para a China; em agosto Robert morreu de malária em Hong Kong e, um mês depois, nasceu Roberta. Nos Estados Unidos, Aimee casou-se em 1912 com Harold McPherson e teve o filho Rolf, mas adoeceu e, convencida de que fugia do chamado, voltou a pregar em 1915, no Canadá. Rodou a costa leste num automóvel evangelístico, lançou em 1917 a revista Bridal Call e, a partir de 1919, encheu teatros, tendas e estádios com campanhas de cura.",
+          "Em 1º de janeiro de 1923 inaugurou em Los Angeles o Angelus Temple, com milhares de lugares; criou a escola bíblica LIFE, a emissora KFSG (1924) e um serviço de assistência que alimentou multidões na Grande Depressão, e organizou a Igreja Internacional do Evangelho Quadrangular (1927).",
+          "Em maio de 1926 desapareceu numa praia de Los Angeles e reapareceu um mês depois na fronteira do México, dizendo ter sido sequestrada; abriu-se um processo, depois arquivado. Seguiram-se brigas com a mãe e com a filha, um terceiro casamento breve (1931–1934) e problemas de saúde. Morreu em Oakland em 27 de setembro de 1944, de overdose de sedativos considerada acidental."
+        ],
+        "encontro": "Convertida em dezembro de 1907, Aimee passou semanas buscando o batismo no Espírito em reuniões de espera, chegando, segundo This Is That, a faltar à escola para orar; no início de 1908 recebeu o batismo e falou em línguas. A segunda virada veio em 1915: gravemente doente depois de deixar o ministério, sentiu que morreria se não obedecesse ao chamado, prometeu pregar e se recuperou, segundo seu relato.",
+        "tracos": [
+          "Carisma de comunicadora e senso de espetáculo",
+          "Coragem e independência numa época em que mulheres raramente pregavam",
+          "Compaixão prática pelos pobres",
+          "Instabilidade emocional e conflitos familiares"
+        ],
+        "padroes": [
+          "Encenava sermões ilustrados, com figurinos e cenários",
+          "Fazia campanhas de cura nas cidades, com longas filas de doentes para oração",
+          "Usava toda mídia nova disponível: revista, rádio, publicidade"
+        ],
+        "habilidades": [
+          "Pregação dramática e acessível",
+          "Uso pioneiro do rádio na evangelização",
+          "Organização de denominação, escola bíblica e serviço social"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões de espera",
+            "detalhe": "Semanas de oração à espera do batismo no Espírito no início de 1908."
+          },
+          {
+            "nome": "Torre de oração",
+            "detalhe": "No Angelus Temple manteve desde 1923 uma sala de oração com turnos de voluntários dia e noite, que recebiam pedidos por telefone e carta."
+          },
+          {
+            "nome": "Oração pelos doentes",
+            "detalhe": "Nas campanhas, orava com unção e imposição de mãos por longas filas de doentes depois da pregação."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Pregação centrada no evangelho quadrangular (Jesus salvador, batizador no Espírito, curador e rei que vem), que ela disse ter concebido numa pregação em Oakland, em 1922, a partir da visão de Ezequiel 1."
+          }
+        ],
+        "sombras": "O desaparecimento de 1926 e o alegado sequestro foram investigados por um grande júri; ela e a mãe chegaram a ser acusadas de conspiração e obstrução da justiça, acusações retiradas em janeiro de 1927 sem que o caso fosse esclarecido, em meio a rumores de um romance com o técnico de rádio Kenneth Ormiston. Teve disputas públicas e processos envolvendo a mãe, a filha e colaboradores, divorciou-se duas vezes e foi acusada de autoritarismo na gestão do templo.",
+        "legado": "A Igreja do Evangelho Quadrangular, hoje presente em muitos países, inclusive no Brasil, onde chegou pela Cruzada Nacional de Evangelização de Harold Williams. Influenciou diretamente Charles S. Price e, pelo exemplo, Kathryn Kuhlman e o evangelismo midiático do século XX."
+      },
+      "tags": ["busca-espirito", "cura-milagres", "pregacao-itinerante", "servico-pobres", "adoracao", "intercessao", "obediencia"],
+      "fontes": [
+        { "titulo": "Edith L. Blumhofer, Aimee Semple McPherson: Everybody's Sister (1993)", "url": null },
+        { "titulo": "Matthew Avery Sutton, Aimee Semple McPherson and the Resurrection of Christian America (2007)", "url": null },
+        { "titulo": "Wikipedia (en): Aimee Semple McPherson", "url": "https://en.wikipedia.org/wiki/Aimee_Semple_McPherson" },
+        { "titulo": "PBS American Experience: Sister McPherson's life and women's roles", "url": "https://www.pbs.org/wgbh/americanexperience/features/sister-mcphersons-life-and-womens-roles" }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 4 de 5 do g7 (Bosworth, Robert Semple, Aimee). (1) bosworth: dowie mantido como principal, rebaixado a provável (Zion e a doutrina de cura; a cura física veio pela oração da metodista Mattie Perry, registrada na trajetória); outras parham (documentada, batismo em Zion em 1906) e woodworth-etter (documentada, Dallas 1912). (2) robert-semple: SEGUNDA pessoa acrescentada, como ponte, porque é a referência principal real de Aimee (conversão e batismo). ano_ref 1910 para respeitar a regra em relação a durham (1910); principal durham (provável); só uma outra, seymour como tradição inferida, por falta de dados sobre a própria formação de Semple. (3) aimee: principal trocado de durham para robert-semple (documentada). Outras: durham (provável; ordenação em 1909, cura do tornozelo segundo o relato dela) e Minnie Kennedy com o Exército de Salvação (documentada). Woodworth-Etter saiu das outras: as buscas não mostraram ligação pessoal documentada com Aimee, só semelhança de estilo; fica apenas como precursora do modelo de mulher evangelista de cura."
+}

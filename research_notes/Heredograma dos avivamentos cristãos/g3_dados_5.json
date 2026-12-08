@@ -1,0 +1,456 @@
+{
+  "grupo": "g3",
+  "pessoas": [
+    {
+      "id": "sibbes",
+      "nome": "Richard Sibbes",
+      "anos": "1577–1635",
+      "ano_ref": 1620,
+      "local": "Cambridge e Londres",
+      "tradicao": "Puritana (anglicana conformista moderada)",
+      "papel": "ponte",
+      "avivamento": "Puritanismo de Cambridge e de Londres (anos 1610–1630)",
+      "resumo": "O “celestial doutor Sibbes”, pregador de Gray's Inn e mestre de St Catharine's Hall, conhecido pela ternura com consciências feridas. Seu livro A Cana Quebrada foi instrumento central na conversão de Richard Baxter.",
+      "principal": {
+        "id": "baynes",
+        "nome": "Paul Baynes",
+        "como": "Sibbes converteu-se por volta de 1602–03 sob a pregação de Baynes, sucessor de Perkins em Great St Andrew's, e o chamava de seu “pai no evangelho”.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Zachary Catlin, memória de Sibbes (1652), em A. B. Grosart (ed.), Works of Richard Sibbes, vol. 1; https://monergism.com/thethreshold/articles/onsite/meetthepuritans/richardsibbes.html; https://en.wikipedia.org/wiki/Paul_Baynes"
+      },
+      "outras": [
+        {
+          "id": "perkins",
+          "nome": "William Perkins",
+          "como": "Estudante em Cambridge de 1595 a 1602, Sibbes certamente ouviu Perkins antes de se converter com o sucessor dele, e herdou sua teologia prática.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Mark Dever, Richard Sibbes: Puritanism and Calvinism in Late Elizabethan and Early Stuart England (2000); https://monergism.com/taxonomy/term/31342"
+        },
+        {
+          "id": "bernardo",
+          "nome": "Bernardo de Claraval",
+          "como": "Nos sermões sobre o Cântico dos Cânticos (Bowels Opened) e na ênfase na união amorosa com Cristo, Sibbes cita Bernardo com frequência, na linha da piedade esponsal medieval.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Sibbes, Bowels Opened (1639); Dever (2000)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Tostock, Suffolk, em 1577, filho de um carpinteiro de rodas que queria vê-lo no ofício. Estudou em St John's College, Cambridge (a partir de 1595), tornou-se fellow em 1601 e converteu-se pouco depois sob Paul Baynes. Pregador em Holy Trinity, Cambridge (1610–15), foi afastado da função, mas em 1617 passou a pregar em Gray's Inn, em Londres, até morrer. Desde 1626 foi mestre de St Catharine's Hall. Sob sua pregação converteu-se John Cotton, futuro líder da Nova Inglaterra. Morreu em 5 de julho de 1635; seus sermões foram publicados por discípulos (A Cana Quebrada, 1630)."
+        ],
+        "encontro": "Sem relato próprio; os biógrafos situam sua conversão em 1602–03 sob a pregação de Baynes. Sua obra fala muito do Espírito como quem aplica as promessas e “sela” o crente com alegria e certeza.",
+        "tracos": [
+          "Ternura com os fracos na fé",
+          "Moderação e paz nas controvérsias"
+        ],
+        "padroes": [
+          "Pregar a misericórdia de Cristo a consciências desanimadas"
+        ],
+        "habilidades": [
+          "Pregador e consolador de consciências",
+          "Formador de pregadores em Cambridge"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Meditação nas promessas",
+            "detalhe": "Ensinava a fortalecer a fé fraca meditando nas promessas e na mansidão de Cristo (A Cana Quebrada, sobre Mateus 12.20)."
+          }
+        ],
+        "sombras": "Sua moderação diante das cerimônias foi vista por alguns puritanos como transigência, e mesmo assim perdeu a cátedra de Holy Trinity em 1615.",
+        "legado": "John Cotton, Thomas Goodwin e o puritanismo de Cambridge; por leitura, Richard Baxter."
+      },
+      "tags": [
+        "escritura",
+        "mentoria",
+        "santidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "A. B. Grosart (ed.), The Complete Works of Richard Sibbes (1862–64), vol. 1, com a memória de Catlin",
+          "url": "https://dn790006.ca.archive.org/0/items/completeworkso01sibb/completeworkso01sibb_hocr.html"
+        },
+        {
+          "titulo": "Mark Dever, Richard Sibbes (Mercer, 2000)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "baxter",
+      "nome": "Richard Baxter",
+      "anos": "1615–1691",
+      "ano_ref": 1650,
+      "local": "Kidderminster e Londres, Inglaterra",
+      "tradicao": "Puritana (presbiteriana moderada; não conformista depois de 1662)",
+      "papel": "destaque",
+      "avivamento": "Reforma de Kidderminster (1641–1661)",
+      "resumo": "Pastor puritano que transformou a cidade têxtil de Kidderminster por meio de pregação, catequese de família em família e disciplina pastoral, e registrou o método em O Pastor Aprovado. Autor de clássicos devocionais lidos por Wesley, Whitefield e Spurgeon.",
+      "principal": {
+        "id": "sibbes",
+        "nome": "Richard Sibbes",
+        "como": "Na adolescência, depois de despertado por outro livro, Baxter leu A Cana Quebrada, de Sibbes, comprada pelo pai a um mascate que vendia baladas e bons livros à porta; diz que o livro foi adaptado ao estado da sua alma e o levou ao amor e à misericórdia de Deus em Cristo.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Reliquiae Baxterianae (1696), livro I, parte I; Reading Experience Database: https://www.open.ac.uk/Arts/reading/UK/record_details.php?id=14184"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Robert Parsons e Edmund Bunny (Book of Resolution)",
+          "como": "Por volta dos 15 anos, um trabalhador emprestou ao pai um exemplar gasto da “Resolução de Bunny” (obra do jesuíta Robert Parsons, adaptada pelo protestante Edmund Bunny); foi o primeiro livro que despertou sua alma.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Reliquiae Baxterianae, livro I; https://can-red-lec.library.dal.ca/UK_RED/record_details.php?id=14186"
+        },
+        {
+          "id": "perkins",
+          "nome": "William Perkins",
+          "como": "Pouco depois, um criado trouxe para a casa um volume das obras de Perkins (sobre o arrependimento e a arte de bem viver e morrer), que o informou e confirmou ainda mais.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Reliquiae Baxterianae, livro I."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Rowton, Shropshire, em 12 de novembro de 1615, e cresceu em Eaton Constantine, onde os pastores locais eram ignorantes. Sem curso universitário, formou-se lendo sozinho. A conversão foi gradual, por livros, entre os 15 e os 20 anos, numa adolescência de saúde frágil e medo da morte. Foi ordenado diácono em 1638.",
+          "Em 1641 tornou-se pregador (lecturer) em Kidderminster, cidade de tecelões de tapetes com cerca de oitocentas famílias, então conhecida pela ignorância religiosa. A Guerra Civil o levou a servir como capelão no exército parlamentar (1645–47); quase morto de doença em 1647, escreveu O Descanso Eterno dos Santos (1650).",
+          "De volta a Kidderminster (1647–1661), com um auxiliar, visitava e catequizava todas as famílias da paróquia, reunia os fiéis em sua casa às quintas-feiras e organizou em 1653 a Associação de Worcestershire, de pastores de linhas diferentes. A igreja, sempre cheia, precisou ganhar galerias. Publicou O Pastor Aprovado (1656) e Chamado aos Não Convertidos (1658).",
+          "Com a Restauração, recusou um bispado, foi expulso da Igreja da Inglaterra em 1662 e casou-se com Margaret Charlton. Pregou onde pôde, escreveu o Christian Directory (1673) e, em 1685, foi preso pelo juiz Jeffreys. Morreu em Londres em 8 de dezembro de 1691."
+        ],
+        "encontro": "Baxter diz que não soube dizer o dia nem a hora da conversão: foi um processo pelo qual Deus o despertou pela Resolução de Bunny, o atraiu por Sibbes e o firmou por Perkins. A doença grave de 1647, longe de casa, foi o segundo marco: ali meditou sobre o céu até escrever O Descanso Eterno dos Santos. Ensinou que o Espírito habita em todo verdadeiro crente e se reconhece pelo amor santo a Deus, não por emoções extraordinárias.",
+        "tracos": [
+          "Senso agudo da brevidade da vida (sempre doente)",
+          "Zelo pastoral incansável",
+          "Espírito conciliador entre partidos, com franqueza polêmica",
+          "Autoexame e honestidade sobre os próprios erros"
+        ],
+        "padroes": [
+          "Visitar e catequizar família por família",
+          "Escrever sem parar (mais de cem obras)",
+          "Buscar acordos entre presbiterianos, independentes e episcopais"
+        ],
+        "habilidades": [
+          "Pastor e organizador de cuidado pastoral sistemático",
+          "Escritor devocional e casuísta (Christian Directory)",
+          "Pregador direto e persuasivo"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Catequese pessoal",
+            "detalhe": "Ele e o auxiliar dedicavam dois dias por semana a receber famílias, uma a uma, para catequese e conversa sobre o estado da alma, cobrindo a paróquia ao longo do ano (O Pastor Aprovado)."
+          },
+          {
+            "nome": "Meditação no céu",
+            "detalhe": "Em O Descanso Eterno dos Santos recomenda reservar um tempo fixo e diário para meditação séria sobre a glória futura."
+          },
+          {
+            "nome": "Culto doméstico",
+            "detalhe": "Promovia a oração e a leitura bíblica em família; ao sair de Kidderminster, havia ruas em que quase todas as casas praticavam o culto familiar."
+          },
+          {
+            "nome": "Reunião semanal",
+            "detalhe": "Às quintas-feiras recebia em casa os fiéis para repetir o sermão, tirar dúvidas e orar."
+          },
+          {
+            "nome": "Autoexame",
+            "detalhe": "Praticava e ensinava o exame do coração e escreveu, nas Reliquiae, uma avaliação franca das mudanças e erros da própria vida."
+          }
+        ],
+        "frase": {
+          "texto": "Preguei como quem não tem certeza de pregar de novo, e como um moribundo a moribundos.",
+          "fonte": "Poema “Love Breathing Thanks and Praise”, em Poetical Fragments (1681)."
+        },
+        "sombras": "Envolveu-se em controvérsias ásperas (com antinomianos, quacres, John Owen) e sua teologia da justificação (“baxterianismo”) foi acusada de legalismo. Apoiou o Parlamento na guerra e depois se opôs a Cromwell, e retratou seu livro político A Holy Commonwealth (1659). Era prolixo e às vezes difícil no trato.",
+        "legado": "Philip Doddridge, John Wesley (que publicou extratos de suas obras), Whitefield e Spurgeon; o modelo de cuidado pastoral por visitação e catequese."
+      },
+      "tags": [
+        "escritura",
+        "diario",
+        "comunidade",
+        "mentoria",
+        "estudo",
+        "sofrimento",
+        "leitura-devocional"
+      ],
+      "fontes": [
+        {
+          "titulo": "Richard Baxter, Reliquiae Baxterianae (ed. Matthew Sylvester, 1696)",
+          "url": ""
+        },
+        {
+          "titulo": "Richard Baxter, O Pastor Aprovado (The Reformed Pastor, 1656)",
+          "url": ""
+        },
+        {
+          "titulo": "Geoffrey F. Nuttall, Richard Baxter (1965)",
+          "url": ""
+        },
+        {
+          "titulo": "Reading Experience Database, registros 14184 e 14186",
+          "url": "https://www.open.ac.uk/Arts/reading/UK/record_details.php?id=14184"
+        }
+      ]
+    },
+    {
+      "id": "bunyan",
+      "nome": "John Bunyan",
+      "anos": "1628–1688",
+      "ano_ref": 1660,
+      "local": "Bedford, Inglaterra",
+      "tradicao": "Puritana não conformista (congregacional-batista)",
+      "papel": "destaque",
+      "avivamento": "Não conformismo de Bedford e pregação itinerante (1655–1688)",
+      "resumo": "Funileiro sem estudos que, depois de anos de tormento interior, se tornou pregador leigo, passou doze anos preso por pregar e escreveu O Peregrino, o livro cristão mais lido da língua inglesa depois da Bíblia.",
+      "principal": {
+        "id": "lutero",
+        "nome": "Martinho Lutero (Comentário a Gálatas)",
+        "como": "Em meio às tentações, encontrou um exemplar velho do comentário de Lutero a Gálatas e achou nele sua própria condição tratada como se o livro tivesse sido escrito a partir do seu coração; declarou preferi-lo, depois da Bíblia, a todos os livros que já vira, como o mais adequado a uma consciência ferida.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Bunyan, Grace Abounding to the Chief of Sinners (1666), §§ 129–130."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "John Gifford",
+          "como": "Ex-oficial realista convertido, pastor da congregação independente de Bedford; as mulheres pobres que Bunyan ouviu falar do novo nascimento o levaram a ele, e Gifford o recebeu em casa e o orientou. Bunyan o chama de “santo Sr. Gifford”.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Grace Abounding, § 77; livro de atas da igreja de Bedford; J. A. Froude, Bunyan (1880): https://sacred-texts.com/chr/froude/chap03.htm"
+        },
+        {
+          "id": null,
+          "nome": "Arthur Dent e Lewis Bayly (livros)",
+          "como": "A primeira esposa, pobre, trouxe como dote apenas dois livros, O Caminho do Homem Simples para o Céu (Dent) e A Prática da Piedade (Bayly); lendo-os com ela, nasceram nele os primeiros desejos de religião.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Grace Abounding, § 15."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Elstow, perto de Bedford, em novembro de 1628, filho de um funileiro, e aprendeu o ofício do pai. Serviu no exército parlamentar (1644–47) e casou-se por volta de 1648 com uma moça pobre que trouxe dois livros de devoção.",
+          "Nos anos seguintes viveu uma longa crise: uma voz interior durante um jogo no domingo, a conversa de mulheres pobres de Bedford sobre o novo nascimento, o acolhimento de John Gifford, e anos de terror de ter cometido o pecado imperdoável, até a paz encontrada em textos como “a tua justiça está no céu”. Uniu-se à igreja de Bedford por volta de 1653 e começou a pregar em 1655.",
+          "Preso em novembro de 1660 por pregar sem licença, ficou doze anos na cadeia do condado de Bedford, sustentando a família fazendo cordões; ali escreveu Grace Abounding (1666). Solto em 1672, foi eleito pastor da congregação de Bedford e pregou por toda a região; numa nova prisão breve (1676–77) terminou a primeira parte de O Peregrino (1678).",
+          "Escreveu ainda A Guerra Santa (1682) e a segunda parte do Peregrino (1684). Morreu em Londres em 31 de agosto de 1688, depois de cavalgar na chuva para reconciliar um pai e um filho."
+        ],
+        "encontro": "Grace Abounding descreve um processo de anos. O ponto de chegada foi num campo: ouviu no íntimo a frase “a tua justiça está no céu” e entendeu que sua justiça era o próprio Cristo, à direita de Deus, de modo que nem seu bom humor a melhorava nem o mau a piorava; diz que as correntes caíram das pernas. Para Bunyan, o Espírito agia aplicando textos bíblicos com força ao coração, às vezes como palavras quase audíveis.",
+        "tracos": [
+          "Imaginação poderosa e sensível",
+          "Consciência atormentada que se tornou compaixão pelos aflitos",
+          "Coragem de preferir a prisão a deixar de pregar",
+          "Simplicidade e humor de homem do povo"
+        ],
+        "padroes": [
+          "Pregar a multidões em celeiros, bosques e casas",
+          "Escrever a partir da própria experiência espiritual",
+          "Agarrar-se a versículos específicos em tempos de crise"
+        ],
+        "habilidades": [
+          "Pregador leigo de grande alcance popular",
+          "Escritor alegórico (O Peregrino, A Guerra Santa)",
+          "Pastor e conselheiro de consciências"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Leitura e meditação bíblica",
+            "detalhe": "Na prisão tinha praticamente só a Bíblia e o Livro dos Mártires de Foxe; sua obra é saturada de textos que memorizou e meditou."
+          },
+          {
+            "nome": "Oração",
+            "detalhe": "Escreveu na prisão o tratado Orarei com o Espírito (I Will Pray with the Spirit, 1662), defendendo a oração livre movida pelo Espírito contra o livro de orações obrigatório."
+          },
+          {
+            "nome": "Diário espiritual",
+            "detalhe": "Grace Abounding é um registro minucioso de tentações, textos e consolos, no estilo dos diários puritanos de autoexame."
+          },
+          {
+            "nome": "Comunhão da igreja reunida",
+            "detalhe": "Membro e depois pastor de uma congregação de crentes que se reunia em casas e celeiros, com disciplina mútua."
+          }
+        ],
+        "frase": {
+          "texto": "Prefiro este livro de Martinho Lutero sobre Gálatas, excetuada a Bíblia Sagrada, a todos os livros que já vi, como o mais adequado a uma consciência ferida.",
+          "fonte": "Grace Abounding to the Chief of Sinners (1666), § 130."
+        },
+        "sombras": "Seus anos de angústia mostram uma introspecção extrema que alguns leitores modernos leem como depressão religiosa. Escreveu polêmicas duras contra os quacres e contra o latitudinário Edward Fowler, e defendeu a comunhão aberta contra outros batistas. A prisão longa trouxe sofrimento à segunda esposa e aos filhos, entre eles uma filha cega.",
+        "legado": "O Peregrino foi traduzido para centenas de línguas e moldou a imaginação evangélica (Whitefield, Spurgeon, Carey, missões). Spurgeon dizia tê-lo relido incontáveis vezes; a igreja de Bedford continua até hoje."
+      },
+      "tags": [
+        "escritura",
+        "sofrimento",
+        "arrependimento",
+        "diario",
+        "pregacao-itinerante",
+        "comunidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "John Bunyan, Grace Abounding to the Chief of Sinners (1666)",
+          "url": ""
+        },
+        {
+          "titulo": "Richard L. Greaves, Glimpses of Glory: John Bunyan and English Dissent (2002)",
+          "url": ""
+        },
+        {
+          "titulo": "Christian History, Issue 11: John Bunyan & Pilgrim's Progress",
+          "url": "https://christianhistoryinstitute.org/uploaded/50cf75b8294432.08897842.pdf"
+        },
+        {
+          "titulo": "J. A. Froude, Bunyan (1880), cap. 3",
+          "url": "https://sacred-texts.com/chr/froude/chap03.htm"
+        }
+      ]
+    },
+    {
+      "id": "fox",
+      "nome": "George Fox",
+      "anos": "1624–1691",
+      "ano_ref": 1652,
+      "local": "Inglaterra (Leicestershire, Nottinghamshire, norte), Irlanda, Américas e Holanda",
+      "tradicao": "Sociedade Religiosa dos Amigos (quacres)",
+      "papel": "destaque",
+      "avivamento": "Despertamento quacre (1652–1660)",
+      "resumo": "Tecelão-sapateiro que, depois de anos de busca, anunciou que Cristo mesmo vinha ensinar seu povo pela Luz interior. Fundou os quacres, movimento que cresceu explosivamente nos anos 1650 sob perseguição.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (retorno ao cristianismo apostólico)",
+        "como": "Fox não teve mestre: diz que nenhum sacerdote ou pregador falou à sua condição, até ouvir que só Cristo Jesus podia falar à sua condição. Entendia seu movimento como restauração do cristianismo primitivo, “a verdade como era antes da apostasia”, guiada diretamente pelo Espírito.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "George Fox, Journal (ed. John L. Nickalls, 1952), relato de 1647; https://www.friendsjournal.org/2006102/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Elizabeth Hooton",
+          "como": "Mulher batista de Nottinghamshire, cerca de 25 anos mais velha, ligada aos “batistas despedaçados” de Mansfield com quem Fox conviveu em 1647; o Journal a chama de “mulher muito terna” e ela se tornou a primeira pregadora quacre. Foi mais companheira e seguidora que mestra.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Fox, Journal; Emily Manners, Elizabeth Hooton (1914); https://www.friendsjournal.org/2006102/"
+        },
+        {
+          "id": null,
+          "nome": "Os Buscadores (Seekers) do norte",
+          "como": "Grupos que esperavam em silêncio uma nova efusão apostólica do Espírito; em 1652 tornaram-se a base de massa do movimento (Firbank Fell) e sua prática de culto silencioso moldou a reunião quacre.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Rosemary Moore, The Light in Their Consciences: Early Quakers in Britain 1646–1666 (2000)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Drayton-in-the-Clay, Leicestershire, em julho de 1624, filho de um tecelão puritano. Aprendiz de sapateiro e pastor de ovelhas, aos 19 anos (1643) deixou a família, escandalizado com religiosos que bebiam, e vagou por anos consultando sacerdotes e pregadores sem achar resposta: um lhe receitou tabaco e salmos, outro uma sangria.",
+          "Por volta de 1647 recebeu as “aberturas” que fundaram sua mensagem: Cristo, a Luz verdadeira, ilumina todo homem e ensina diretamente seu povo, sem clero pago nem templos. Começou a pregar; foi preso em Nottingham (1649) e em Derby (1650–51), onde um juiz chamou o grupo de “quacres” (tremedores).",
+          "Em 1652, depois de uma visão no alto de Pendle Hill de um grande povo a ser reunido, pregou em Firbank Fell a cerca de mil Buscadores e encontrou em Swarthmoor Hall o apoio de Margaret Fell. Os “Sessenta Valentes” espalharam a mensagem pela Inglaterra e além; o movimento chegou a dezenas de milhares antes de 1660. Fox foi preso oito vezes ao todo.",
+          "Organizou as reuniões mensais e trimestrais (1667–68), casou-se com Margaret Fell (1669), viajou ao Caribe e à América do Norte (1671–73) e à Holanda. Morreu em Londres em 13 de janeiro de 1691; o Journal saiu em 1694."
+        ],
+        "encontro": "Depois de esgotar as esperanças em sacerdotes e pregadores, relata no Journal que ouviu uma voz dizendo que há um, Cristo Jesus, que pode falar à sua condição, e que “seu coração saltou de alegria”. Seguiram-se as “aberturas” de 1647–48: viu, diz ele, um oceano de trevas e morte, mas um oceano infinito de luz e amor que corria sobre o de trevas. Entendia essa Luz como o próprio Cristo pelo Espírito, presente em cada pessoa.",
+        "tracos": [
+          "Intrepidez e resistência física à perseguição",
+          "Convicção profética de falar “na autoridade do Senhor”",
+          "Austeridade e recusa de títulos e honrarias",
+          "Talento organizador surpreendente para um carismático"
+        ],
+        "padroes": [
+          "Interromper sermões em igrejas para contestar o pregador (nos primeiros anos)",
+          "Viajar a pé e a cavalo pregando em feiras, campos e casas",
+          "Recusar tirar o chapéu e prestar juramentos"
+        ],
+        "habilidades": [
+          "Pregador ao ar livre de grande poder",
+          "Organizador do sistema de reuniões dos quacres",
+          "Escritor de epístolas e diário"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Espera silenciosa",
+            "detalhe": "Culto sem liturgia nem pregador marcado, esperando em silêncio até que o Espírito movesse alguém a falar ou orar."
+          },
+          {
+            "nome": "Solitude",
+            "detalhe": "Nos anos de busca passava dias andando sozinho, lendo a Bíblia em lugares ermos e jejuando."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Relata períodos de jejum durante as crises espirituais e as viagens."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Conhecia a Bíblia de memória a ponto de surpreender os adversários, embora a subordinasse ao Espírito que a inspirou."
+          },
+          {
+            "nome": "Diário",
+            "detalhe": "Ditou o Journal registrando aberturas, viagens, prisões e curas."
+          }
+        ],
+        "frase": {
+          "texto": "Há um, Cristo Jesus, que pode falar à tua condição.",
+          "fonte": "George Fox, Journal, relato de 1647."
+        },
+        "sombras": "Os primeiros quacres perturbavam cultos, e o episódio de James Nayler (entrada messiânica em Bristol, 1656) mostrou os riscos do entusiasmo; Fox rompeu com Nayler e depois centralizou a disciplina do movimento, o que gerou cismas. Seu “Livro de Milagres” (curas registradas, reconstituído por Henry Cadbury em 1948) foi omitido pelos editores quacres posteriores, desconfortáveis com ele.",
+        "legado": "Margaret Fell, William Penn (fundador da Pensilvânia), Robert Barclay e os quacres no mundo; o testemunho da paz, a igualdade de mulheres no ministério e o ativismo antiescravista de John Woolman e outros."
+      },
+      "tags": [
+        "solitude",
+        "pregacao-itinerante",
+        "sofrimento",
+        "cura-milagres",
+        "busca-espirito",
+        "simplicidade",
+        "obediencia",
+        "jejum"
+      ],
+      "fontes": [
+        {
+          "titulo": "George Fox, Journal (ed. John L. Nickalls, Cambridge, 1952)",
+          "url": ""
+        },
+        {
+          "titulo": "H. Larry Ingle, First Among Friends: George Fox and the Creation of Quakerism (1994)",
+          "url": ""
+        },
+        {
+          "titulo": "Quaker Faith & Practice, cap. 19 (Openings)",
+          "url": "https://qfp.quaker.org.uk/chapter/19/"
+        },
+        {
+          "titulo": "Elizabeth Hooton: A Mother of Quakerism (Friends Journal)",
+          "url": "https://www.friendsjournal.org/2006102/"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "kidderminster",
+      "nome": "Reforma de Kidderminster",
+      "ano_inicio": 1641,
+      "ano_fim": 1661,
+      "local": "Kidderminster, Worcestershire, Inglaterra",
+      "descricao": "Em uma cidade de tecelões, Richard Baxter, com pregação constante, catequese de cada família e reuniões semanais em sua casa, transformou a vida religiosa da paróquia: segundo seu relato, ao chegar havia uma família por rua que cultuava a Deus, e ao sair havia ruas inteiras com culto doméstico; a igreja teve de ganhar galerias. O método, publicado em O Pastor Aprovado (1656) e replicado pela Associação de Worcestershire, virou modelo de renovação paroquial.",
+      "pessoas": [
+        "baxter"
+      ],
+      "fonte": "Baxter, Reliquiae Baxterianae (1696) e The Reformed Pastor (1656); Nuttall, Richard Baxter (1965)."
+    },
+    {
+      "id": "quacres-1652",
+      "nome": "Despertamento quacre",
+      "ano_inicio": 1652,
+      "ano_fim": 1660,
+      "local": "Norte da Inglaterra (Westmorland, Lancashire), depois toda a Grã-Bretanha, Irlanda e colônias",
+      "descricao": "A partir da visão de Fox em Pendle Hill e da pregação em Firbank Fell (junho de 1652) a grupos de Buscadores, pregadores itinerantes (os “Sessenta Valentes”) espalharam a mensagem da Luz interior com tremores, conversões em massa e forte perseguição. Em oito anos o movimento reuniu dezenas de milhares de pessoas e se organizou em reuniões regulares.",
+      "pessoas": [
+        "fox"
+      ],
+      "fonte": "Fox, Journal; Rosemary Moore, The Light in Their Consciences (2000); https://lancaster.ac.uk/quakers/spence/sp_msp_cont.html"
+    }
+  ],
+  "ajustes": "Parte 5 de 6 do g3 (Sibbes, Baxter, Bunyan, Fox). MUDANÇAS: (1) sibbes: principal trocado de calvino para baynes (pessoal, documentada; Sibbes o chamava de pai no evangelho); Perkins (provável) e Bernardo (provável) são as outras; William Perkins saiu de fora para id próprio. (2) baxter: principal sibbes confirmado e subido de V para documentada pelo relato do próprio Baxter (Reliquiae). As outras são, na ordem dele, a Resolução de Bunny (obra jesuíta de Robert Parsons adaptada por Edmund Bunny, o primeiro livro que o despertou) e Perkins; o roteiro só tinha Perkins. (3) bunyan: lutero confirmado (Grace Abounding §§129–130), Gifford e os livros de Dent e Bayly confirmados. (4) fox: mantido pentecostes como principal (documentado no Journal: nenhum mestre humano). Como referências humanas, Elizabeth Hooton (provável; mais companheira que mestra) e os Buscadores (tradição, provável). O episódio de “falar à tua condição” não tem data exata segura (por volta de 1647). As frases desta e das partes anteriores vêm do texto das fontes primárias nas edições padrão; não pude reconferi-las online porque as páginas estavam bloqueadas."
+}

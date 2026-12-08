@@ -1,0 +1,377 @@
+{
+  "grupo": "g1",
+  "pessoas": [
+    {
+      "id": "crisostomo",
+      "nome": "João Crisóstomo",
+      "anos": "c. 347–407",
+      "ano_ref": 390,
+      "local": "Antioquia da Síria, Constantinopla e exílio na Armênia",
+      "tradicao": "Igreja grega (escola de Antioquia)",
+      "papel": "destaque",
+      "avivamento": "Crise das Estátuas em Antioquia (387) e reforma de Constantinopla (398–404)",
+      "resumo": "O maior pregador da Igreja grega, chamado “Boca de Ouro”. Monge que arruinou a saúde no deserto, pregou em Antioquia a multidões em tempos de crise e, como arcebispo de Constantinopla, enfrentou o luxo da corte até morrer no exílio.",
+      "principal": {
+        "id": "paulo",
+        "nome": "Apóstolo Paulo",
+        "como": "Comentou em homilias todas as cartas paulinas e dedicou sete sermões ao louvor de Paulo; na última homilia sobre Romanos diz que desejaria ver o pó do corpo de Paulo em Roma. Paulo foi o modelo de seu zelo pastoral e de sua leitura da Escritura.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Crisóstomo, Homilias em louvor de São Paulo; Homilias sobre Romanos, 32"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Diodoro de Tarso",
+          "como": "Com Teodoro (futuro bispo de Mopsuéstia), frequentou o asketerion, escola de vida ascética e estudo bíblico, dirigida por Diodoro e Cartério em Antioquia, onde aprendeu a exegese literal e histórica da escola antioquena.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Sócrates, História Eclesiástica VI.3; Sozomeno, História Eclesiástica VIII.2"
+        },
+        {
+          "id": null,
+          "nome": "Melécio de Antioquia",
+          "como": "O bispo que o batizou, o manteve a seu lado durante três anos e o ordenou leitor e depois diácono (381).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Paládio, Diálogo sobre a Vida de João Crisóstomo 5"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Antioquia por volta de 347, filho de um oficial do exército que morreu cedo; a mãe, Antusa, viúva aos 20 anos, recusou novo casamento para criá-lo. Estudou retórica com o célebre pagão Libânio e se preparava para a advocacia quando foi batizado pelo bispo Melécio e entrou no asketerion de Diodoro.",
+          "Por volta de 372 foi para as montanhas perto de Antioquia: segundo Paládio, viveu quatro anos sob a direção de um velho monge sírio e mais dois anos sozinho numa caverna, quase sem dormir, decorando as Escrituras, até que o frio lhe arruinou o estômago e os rins e ele teve de voltar à cidade.",
+          "Diácono em 381 e presbítero em 386, pregou em Antioquia durante doze anos séries inteiras sobre Gênesis, Mateus, João e as cartas de Paulo. Na Quaresma de 387, depois da derrubada das estátuas imperiais, sustentou a cidade aterrorizada com as Homilias sobre as Estátuas. Em 398 foi levado, quase à força, para ser arcebispo de Constantinopla.",
+          "Ali cortou os gastos do palácio episcopal para manter hospitais, disciplinou o clero, pregou contra o luxo, organizou uma igreja para os godos em sua língua e procissões noturnas de hinos. Inimizades com a imperatriz Eudóxia e com Teófilo de Alexandria levaram à sua deposição no Sínodo do Carvalho (403) e ao exílio definitivo (404). Morreu em 14 de setembro de 407, em Comana, no Ponto, durante uma marcha forçada."
+        ],
+        "encontro": "Não há relato de uma conversão súbita: o ponto de virada foi o batismo (c. 368–372) e a decisão de deixar a carreira retórica pela vida ascética, que ele mesmo relata no diálogo Sobre o Sacerdócio, no qual a mãe lhe suplica que não a deixe viúva pela segunda vez. Os anos na caverna, decorando a Escritura em vigília, formaram o pregador.",
+        "tracos": [
+          "Zelo moral intransigente, mesmo diante da corte",
+          "Compaixão apaixonada pelos pobres",
+          "Eloquência viva, popular e concreta",
+          "Inabilidade política e franqueza que gerava inimigos"
+        ],
+        "padroes": [
+          "Pregar séries contínuas sobre livros inteiros da Bíblia",
+          "Desviar recursos da igreja para hospitais e pobres",
+          "Recusar banquetes e comer sozinho e com simplicidade",
+          "Escrever cartas de consolo do exílio"
+        ],
+        "habilidades": [
+          "Pregação exegética e moral para multidões",
+          "Aplicação prática da Escritura à vida urbana",
+          "Organização de assistência social e de missão entre os godos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Memorização das Escrituras",
+            "detalhe": "Nos dois anos na caverna decorou o Antigo e o Novo Testamento, segundo Paládio (Diálogo 5)."
+          },
+          {
+            "nome": "Vigílias",
+            "detalhe": "Na caverna passou quase dois anos praticamente sem dormir; em Constantinopla organizou vigílias e procissões noturnas com hinos (Sócrates VI.8)."
+          },
+          {
+            "nome": "Jejum e alimentação simples",
+            "detalhe": "Como bispo, comia sozinho e frugalmente, em parte pelo estômago arruinado no deserto, e recusava os banquetes da elite (Paládio, Diálogo 12)."
+          },
+          {
+            "nome": "Esmola",
+            "detalhe": "Pregava a esmola diária como remédio do pecado e transferiu verbas do bispado para hospitais (Paládio, Diálogo 5)."
+          }
+        ],
+        "frase": {
+          "texto": "Glória a Deus por todas as coisas.",
+          "fonte": "Últimas palavras, segundo Paládio, Diálogo sobre a Vida de João Crisóstomo 11"
+        },
+        "sombras": "Suas oito homilias Contra os judeus (386–387) usam linguagem violenta que alimentou o antissemitismo cristão posterior. Em Constantinopla foi acusado de rudeza, de isolar-se e de depor bispos da Ásia fora de sua jurisdição; seus inimigos exploraram essa falta de tato. Algumas fontes de sua vida, como Paládio, são apologéticas.",
+        "legado": "João Cassiano, que ele ordenou diácono; Paládio, seu biógrafo; a diaconisa Olímpias; Proclo de Constantinopla. Suas homilias formaram a pregação bizantina e foram admiradas pelos reformadores; a liturgia mais usada no Oriente leva seu nome, embora a atribuição seja tradicional."
+      },
+      "tags": [
+        "escritura",
+        "solitude",
+        "jejum",
+        "madrugada",
+        "servico-pobres",
+        "sofrimento",
+        "estudo",
+        "simplicidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Paládio, Diálogo sobre a Vida de João Crisóstomo (trad. R. T. Meyer, Ancient Christian Writers 45, 1985)",
+          "url": "https://tertullian.org/fathers/palladius_dialogus_01_intro.htm"
+        },
+        {
+          "titulo": "Sócrates, História Eclesiástica VI.3–8; Sozomeno, História Eclesiástica VIII.2",
+          "url": ""
+        },
+        {
+          "titulo": "J. N. D. Kelly, Golden Mouth: The Story of John Chrysostom (1995)",
+          "url": ""
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint John Chrysostom”",
+          "url": "https://www.britannica.com/biography/Saint-John-Chrysostom"
+        }
+      ]
+    },
+    {
+      "id": "ambrosio",
+      "nome": "Ambrósio de Milão",
+      "anos": "c. 339–397",
+      "ano_ref": 380,
+      "local": "Tréveris, Roma e Milão",
+      "tradicao": "Igreja latina (Milão)",
+      "papel": "destaque",
+      "avivamento": "Vigílias da basílica de Milão e hinos ambrosianos (386)",
+      "resumo": "Governador romano aclamado bispo de Milão quando ainda era catecúmeno, tornou-se pregador, hinógrafo e pastor que enfrentou imperadores. Introduziu no Ocidente o canto popular de hinos e foi o instrumento humano da conversão de Agostinho.",
+      "principal": {
+        "id": "basilio",
+        "nome": "Basílio de Cesareia",
+        "como": "Ambrósio construiu seu Hexameron sobre o de Basílio e, em Sobre Nabot, retomou as homilias de Basílio contra a avareza; os dois trocaram correspondência (Basílio, Carta 197, felicita-o pela eleição). Basílio foi a ponte de Ambrósio com a espiritualidade e a ética social do Oriente. A ligação é por leitura e carta, não por convivência.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Ambrósio, Hexameron e Sobre Nabot; Basílio, Carta 197; Britannica, “Saint Ambrose”"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Simpliciano",
+          "como": "Presbítero que o instruiu na fé depois da eleição. Agostinho o chama de “pai de Ambrósio, então bispo, no receber a graça”, e diz que Ambrósio o amava como a um pai. Sucedeu Ambrósio como bispo de Milão (397).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Agostinho, Confissões VIII.2.3: https://ccel.org/ccel/schaff/npnf101.vi.VIII.II.html; Ambrósio, Cartas a Simpliciano"
+        },
+        {
+          "id": null,
+          "nome": "Orígenes",
+          "como": "A exegese alegórica de Ambrósio, que abriu a Bíblia para Agostinho, depende largamente de Orígenes (e de Fílon); Jerônimo o acusou de copiar autores gregos.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Agostinho, Confissões VI.4.6; Jerônimo, prefácio à tradução das Homilias de Orígenes sobre Lucas"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Tréveris por volta de 339, filho do prefeito do pretório das Gálias. Depois da morte do pai, a família foi para Roma, onde a irmã Marcelina recebeu o véu de virgem consagrada. Estudou direito e retórica, fez carreira pública e por volta de 370 era governador da Emília-Ligúria, com sede em Milão.",
+          "Em 374, ao intervir para acalmar a eleição tumultuada do sucessor do bispo ariano Auxêncio, foi aclamado bispo pelo povo, ainda catecúmeno; segundo seu biógrafo Paulino, uma criança gritou “Ambrósio bispo!”. Recebeu o batismo e foi consagrado em poucos dias, deu seus bens aos pobres e à Igreja e passou a estudar as Escrituras com o presbítero Simpliciano.",
+          "Pregava todos os domingos e escreveu sobre virgindade, sacramentos e ética pastoral (Sobre os Deveres). Em 386, quando a imperatriz Justina exigiu uma basílica para os arianos, ocupou-a com o povo dia e noite e, para sustentá-lo, introduziu o canto de hinos e salmos “segundo o costume do Oriente”. Batizou Agostinho na Páscoa de 387.",
+          "Enfrentou o poder imperial em vários momentos: em 384, com cartas ao jovem Valentiniano II, barrou o pedido do senador pagão Símaco para restaurar o Altar da Vitória no Senado; em 390 exigiu de Teodósio penitência pública pelo massacre de Tessalônica. Morreu em Milão em 4 de abril de 397, deixando Simpliciano como sucessor."
+        ],
+        "encontro": "Não há relato de conversão: Ambrósio era cristão de família, mas a eleição de 374 o arrancou da carreira política. Paulino conta que tentou fugir da aclamação; depois dela entregou os bens, assumiu uma vida ascética e passou a aprender o que deveria ensinar.",
+        "tracos": [
+          "Autoridade natural de magistrado posta a serviço da Igreja",
+          "Coragem diante de imperadores",
+          "Ternura pastoral com penitentes",
+          "Reserva e disciplina pessoal"
+        ],
+        "padroes": [
+          "Manter a porta aberta: qualquer um podia entrar sem ser anunciado",
+          "Ler em silêncio nos intervalos entre as audiências (Confissões VI.3.3)",
+          "Transformar crises públicas em ocasiões de oração e canto do povo",
+          "Pregar a Escritura com leitura espiritual (alegórica)"
+        ],
+        "habilidades": [
+          "Composição de hinos para o povo",
+          "Pregação que unia retórica clássica e alegoria bíblica",
+          "Governo da Igreja diante do poder imperial"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Jejum",
+            "detalhe": "Paulino diz que jejuava diariamente e só almoçava aos sábados, aos domingos e nas festas dos grandes mártires (Vida de Ambrósio 38)."
+          },
+          {
+            "nome": "Vigílias",
+            "detalhe": "Homem de muitas vigílias e oração dia e noite, segundo Paulino (Vida 38); na crise de 386 passou dias e noites na basílica com o povo."
+          },
+          {
+            "nome": "Leitura silenciosa da Escritura",
+            "detalhe": "Agostinho o via ler em silêncio, com os olhos correndo as páginas, nos poucos momentos livres (Confissões VI.3.3)."
+          },
+          {
+            "nome": "Hinos",
+            "detalhe": "Compôs hinos como “Deus creator omnium” e “Aeterne rerum conditor”, citados por Agostinho como seus."
+          },
+          {
+            "nome": "Discrição na confissão",
+            "detalhe": "Chorava com os penitentes e falava dos pecados que ouvia só a Deus (Paulino, Vida 39)."
+          }
+        ],
+        "sombras": "Em 388 pressionou Teodósio a desistir de mandar reconstruir, à custa dos cristãos, uma sinagoga queimada por eles em Calínico, posição hostil aos judeus. Usou a descoberta de relíquias (Gervásio e Protásio, 386) também como arma política contra a corte ariana. Jerônimo o criticou por plagiar autores gregos.",
+        "legado": "Agostinho, que ele batizou; Paulino de Milão, seu biógrafo; Simpliciano, seu sucessor. Os hinos ambrosianos se espalharam pelo Ocidente e formaram o hinário latino; o rito ambrosiano ainda é usado em Milão."
+      },
+      "tags": [
+        "adoracao",
+        "jejum",
+        "madrugada",
+        "escritura",
+        "servico-pobres",
+        "mentoria",
+        "estudo",
+        "simplicidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Paulino de Milão, Vida de Ambrósio; Agostinho, Confissões V.13–VI.4 e IX.7",
+          "url": "https://ccel.org/ccel/schaff/npnf101.vi.VIII.II.html"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Ambrose”",
+          "url": "https://www.britannica.com/biography/Saint-Ambrose"
+        },
+        {
+          "titulo": "Neil B. McLynn, Ambrose of Milan: Church and Court in a Christian Capital (1994)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "agostinho",
+      "nome": "Agostinho de Hipona",
+      "anos": "354–430",
+      "ano_ref": 396,
+      "local": "Tagaste, Cartago, Roma, Milão e Hipona (norte da África)",
+      "tradicao": "Igreja latina da África",
+      "papel": "destaque",
+      "avivamento": "Vigílias de Milão (386) e monaquismo africano (388–430)",
+      "resumo": "Professor de retórica que, depois de anos no maniqueísmo e na busca filosófica, converteu-se num jardim de Milão em 386 e se tornou bispo de Hipona e o teólogo mais influente do Ocidente. As Confissões fizeram de sua conversão o paradigma de tantas conversões posteriores.",
+      "principal": {
+        "id": "ambrosio",
+        "nome": "Ambrósio de Milão",
+        "como": "Agostinho foi a Milão em 384 e passou a ouvir Ambrósio, primeiro pela eloquência, depois pelo conteúdo; a interpretação espiritual do Antigo Testamento desfez suas objeções maniqueístas. Escreve que foi levado a ele por Deus sem saber, para ser por ele conduzido a Deus sabendo. Ambrósio o batizou na Páscoa de 387.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Agostinho, Confissões V.13.23–14.24; VI.3–4; IX.6.14"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Mônica (mãe)",
+          "como": "Cristã fervorosa que orou e chorou por ele durante anos, seguiu-o até Milão e partilhou com ele a visão de Óstia pouco antes de morrer (387). Um bispo lhe disse que “não pode perecer o filho de tantas lágrimas”.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Agostinho, Confissões III.12.21; IX.10–13"
+        },
+        {
+          "id": "antao",
+          "nome": "Antão do Egito (Vida de Antão)",
+          "como": "Ponticiano contou-lhe a vida de Antão e a conversão de dois funcionários imperiais que leram a Vida de Antão em Tréveris; o relato o envergonhou e precipitou a crise do jardim, e foi lembrando que Antão se convertera ao ouvir uma leitura do Evangelho que Agostinho abriu as cartas de Paulo.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Agostinho, Confissões VIII.6.14–15 e VIII.12.29"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Tagaste, na Numídia, em 354, filho de Patrício, pagão, e de Mônica, cristã. Estudou em Madaura e Cartago, viveu cerca de quinze anos com uma companheira, de quem teve o filho Adeodato, e aos 19 anos, lendo o Hortênsio de Cícero, apaixonou-se pela sabedoria. Foi ouvinte maniqueísta por nove anos e ensinou retórica em Tagaste, Cartago, Roma e, desde 384, em Milão.",
+          "Em Milão, a pregação de Ambrósio, os livros neoplatônicos e as cartas de Paulo o aproximaram da fé; Simpliciano contou-lhe a conversão do retórico Mário Vitorino, e Ponticiano, a história de Antão. Em agosto de 386, num jardim, converteu-se; foi batizado por Ambrósio na Páscoa de 387 com Adeodato e o amigo Alípio. A mãe morreu em Óstia pouco depois.",
+          "De volta à África (388), formou em Tagaste uma comunidade de “servos de Deus” com bens em comum. Em 391 foi ordenado presbítero em Hipona quase à força, fundou um mosteiro no jardim da igreja e, em 395–396, tornou-se bispo. Escreveu as Confissões (397–401), A Trindade e A Cidade de Deus e combateu donatistas e pelagianos.",
+          "Morreu em 28 de agosto de 430, durante o cerco de Hipona pelos vândalos. Segundo Possídio, nos últimos dias mandou escrever os salmos penitenciais na parede e os lia chorando."
+        ],
+        "encontro": "No jardim de Milão, em agosto de 386, depois de ouvir o relato de Ponticiano, chorava sob uma figueira quando ouviu uma voz de criança repetir “toma e lê”; lembrando que Antão se convertera ao ouvir o Evangelho, abriu as cartas de Paulo em Romanos 13.13–14 e, como escreve, “uma luz de segurança” inundou seu coração e todas as trevas da dúvida se dissiparam (Confissões VIII.12.29). Em Óstia, com Mônica, viveu uma experiência contemplativa de Deus (IX.10.23–25).",
+        "tracos": [
+          "Inquietação intelectual e afetiva, que ele mesmo examina sem piedade",
+          "Necessidade de amizade e de vida em comum",
+          "Profunda consciência do pecado e da graça",
+          "Capacidade polêmica incansável"
+        ],
+        "padroes": [
+          "Viver em comunidade com clérigos e amigos, com bens em comum",
+          "Pregar e escrever sem parar, respondendo às crises da Igreja",
+          "Examinar a própria vida diante de Deus em forma de oração"
+        ],
+        "habilidades": [
+          "Introspecção psicológica e escrita autobiográfica",
+          "Síntese teológica sobre graça, Trindade e Igreja",
+          "Formação de clérigos que se tornaram bispos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Exame de consciência em oração",
+            "detalhe": "As Confissões são uma longa oração dirigida a Deus em que ele examina a memória, os desejos e as tentações atuais (livro X)."
+          },
+          {
+            "nome": "Vida comum",
+            "detalhe": "Sua Regra começa por Atos 4.32: viver unânimes, com “uma só alma e um só coração orientados para Deus”, sem nada próprio."
+          },
+          {
+            "nome": "Disciplina da língua",
+            "detalhe": "Possídio conta que à sua mesa havia uma inscrição proibindo falar mal dos ausentes (Vida de Agostinho 22)."
+          },
+          {
+            "nome": "Leitura e pregação da Escritura",
+            "detalhe": "Pregava várias vezes por semana; deixou comentários sobre os Salmos, João e Gênesis."
+          },
+          {
+            "nome": "Penitência no fim da vida",
+            "detalhe": "Nos últimos dez dias pediu para ficar a sós, salvo nas visitas médicas e refeições, lendo os salmos penitenciais escritos na parede (Possídio, Vida 31)."
+          }
+        ],
+        "frase": {
+          "texto": "Fizeste-nos para ti, e inquieto está o nosso coração enquanto não repousa em ti.",
+          "fonte": "Agostinho, Confissões I.1.1"
+        },
+        "sombras": "Abandonou a mãe de seu filho, depois de quinze anos, para um casamento conveniente que não se realizou (Confissões VI.15.25). Como bispo, aprovou o uso da força imperial contra os donatistas (“obriga-os a entrar”, Lc 14.23), argumento depois usado para justificar a perseguição religiosa. Sua visão da concupiscência e da predestinação é criticada por pesar sobre a sexualidade e sobre a liberdade humana.",
+        "legado": "Alípio, Possídio e os bispos saídos de seu mosteiro; a Regra de Agostinho, adotada por cônegos regrantes, dominicanos e agostinianos; Gregório Magno, Bernardo, Lutero, Calvino e Teresa de Ávila, que se reconheceu nas Confissões. Quase toda a teologia ocidental da graça parte dele."
+      },
+      "tags": [
+        "arrependimento",
+        "diario",
+        "comunidade",
+        "escritura",
+        "leitura-devocional",
+        "estudo",
+        "mentoria",
+        "simplicidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Agostinho, Confissões (Nicene and Post-Nicene Fathers, série 1, vol. 1)",
+          "url": "https://ccel.org/ccel/schaff/npnf101.vi.VIII.II.html"
+        },
+        {
+          "titulo": "Possídio, Vida de Agostinho",
+          "url": ""
+        },
+        {
+          "titulo": "Peter Brown, Augustine of Hippo: A Biography (1967; ed. rev. 2000)",
+          "url": ""
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Augustine”",
+          "url": "https://www.britannica.com/biography/Saint-Augustine"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "milao-386",
+      "nome": "Vigílias da basílica de Milão e hinos ambrosianos",
+      "ano_inicio": 386,
+      "ano_fim": 387,
+      "local": "Milão",
+      "descricao": "Na Quaresma e na Páscoa de 386, quando a imperatriz ariana Justina exigiu uma basílica, o povo de Milão a ocupou dia e noite com o bispo Ambrósio; para que não desfalecesse, começou-se a cantar hinos e salmos “segundo o costume do Oriente”, prática que se espalhou pelo Ocidente. Seguiram-se a descoberta das relíquias de Gervásio e Protásio, com a cura de um cego relatada por Ambrósio e por Agostinho, a conversão de Agostinho (agosto de 386) e seu batismo na Páscoa de 387.",
+      "pessoas": [
+        "ambrosio",
+        "agostinho"
+      ],
+      "fonte": "Agostinho, Confissões IX.7.15–16; Ambrósio, Cartas 20 e 22 (numeração maurina); Paulino, Vida de Ambrósio"
+    },
+    {
+      "id": "antioquia-387",
+      "nome": "Crise das Estátuas em Antioquia",
+      "ano_inicio": 387,
+      "ano_fim": 387,
+      "local": "Antioquia da Síria",
+      "descricao": "Em fevereiro de 387, um tumulto contra um novo imposto derrubou as estátuas da família imperial, e a cidade passou semanas temendo o massacre ordenado por Teodósio. Durante toda a Quaresma, o presbítero João Crisóstomo pregou as 21 Homilias sobre as Estátuas a igrejas lotadas, chamando ao arrependimento; segundo Crisóstomo e Teodoreto, eremitas desceram das montanhas para interceder junto aos comissários imperiais. O bispo Flaviano obteve o perdão do imperador, anunciado na Páscoa.",
+      "pessoas": [
+        "crisostomo"
+      ],
+      "fonte": "Crisóstomo, Homilias sobre as Estátuas (NPNF, série 1, vol. 9): https://www.ccel.org/ccel/schaff/npnf109.iii.vi.html; Teodoreto, História Eclesiástica V.20; https://christianhistoryinstitute.org/magazine/article/preaching-to-dread-and-panic"
+    }
+  ],
+  "ajustes": "Parte 4 de 5 do g1 (crisostomo, ambrosio, agostinho). (1) crisostomo: mantido paulo como principal por leitura e elevado a documentado (homilias sobre todas as cartas paulinas e sete sermões em louvor de Paulo); Diodoro de Tarso e Melécio entram como outras documentadas (Sócrates VI.3; Paládio, Diálogo 5). O velho monge sírio anônimo das montanhas aparece na trajetória e nas disciplinas. (2) ambrosio: mantido basilio como principal, mas como ligação de leitura e correspondência com confiança provável (dependência textual do Hexameron e de Sobre Nabot; Carta 197 de Basílio). Ressalva honesta: a referência pessoal mais próxima foi o presbítero Simpliciano, “pai de Ambrósio no receber a graça” (Confissões VIII.2.3, conferido por busca), mas não o acrescentei como pessoa nova porque não há como ligá-lo a ninguém do roteiro sem inventar; ele fica em outras, ao lado de Orígenes (leitura). (3) agostinho: mantido ambrosio como principal (documentado); outras: Mônica e Antão (pelo relato de Ponticiano sobre a Vida de Antão, Confissões VIII.6). Simpliciano é citado na trajetória. Avivamentos desta parte: vigílias de Milão (386) e Crise das Estátuas em Antioquia (387); o detalhe dos eremitas que desceram das montanhas vem de Crisóstomo e Teodoreto e não pôde ser reconferido no texto."
+}

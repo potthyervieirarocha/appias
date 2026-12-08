@@ -55,16 +55,34 @@
           "Composição de hinos"
         ],
         "disciplinas": [
-          { "nome": "Meditação dos Salmos", "detalhe": "Seus Tratados sobre os Salmos são comentários pastorais pregados e escritos para a igreja." },
-          { "nome": "Hinos", "detalhe": "Compôs hinos para o culto, segundo Jerônimo, antes de Ambrósio." }
+          {
+            "nome": "Meditação dos Salmos",
+            "detalhe": "Seus Tratados sobre os Salmos são comentários pastorais pregados e escritos para a igreja."
+          },
+          {
+            "nome": "Hinos",
+            "detalhe": "Compôs hinos para o culto, segundo Jerônimo, antes de Ambrósio."
+          }
         ],
         "sombras": "Seus escritos polêmicos contra o imperador Constâncio são de grande violência verbal. Detalhes de sua biografia (o nome da filha, a data exata da eleição) vêm de tradições tardias.",
         "legado": "Martinho de Tours, a quem fez exorcista e cuja fundação monástica protegeu; a teologia nicena latina, que Agostinho cita com respeito. Declarado doutor da Igreja em 1851."
       },
-      "tags": ["estudo", "escritura", "sofrimento", "adoracao", "mentoria"],
+      "tags": [
+        "estudo",
+        "escritura",
+        "sofrimento",
+        "adoracao",
+        "mentoria"
+      ],
       "fontes": [
-        { "titulo": "Hilário de Poitiers, Sobre a Trindade, livro I", "url": "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2851" },
-        { "titulo": "Encyclopaedia Britannica, “Saint Hilary of Poitiers”", "url": "https://www.britannica.com/biography/Saint-Hilary-of-Poitiers" }
+        {
+          "titulo": "Hilário de Poitiers, Sobre a Trindade, livro I",
+          "url": "https://www.catholicculture.org/culture/library/fathers/view.cfm?recnum=2851"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Hilary of Poitiers”",
+          "url": "https://www.britannica.com/biography/Saint-Hilary-of-Poitiers"
+        }
       ]
     },
     {
@@ -121,21 +139,57 @@
           "Formação de monges que se tornaram bispos"
         ],
         "disciplinas": [
-          { "nome": "Oração incessante", "detalhe": "Segundo Sulpício, não havia hora em que não estivesse orando ou lendo, e mesmo lendo ou trabalhando não afastava a mente da oração (Vida 26)." },
-          { "nome": "Jejum comunitário", "detalhe": "Em Marmoutier ninguém comia antes da hora do jejum; a refeição era comum e ninguém bebia vinho, salvo por doença (Vida 10)." },
-          { "nome": "Solidão", "detalhe": "Vivia numa cela de madeira em Marmoutier; os monges raramente saíam de suas celas, exceto para a oração comum (Vida 10)." },
-          { "nome": "Pobreza", "detalhe": "Nada era próprio; vestiam-se com roupas grosseiras de pelo de camelo, e não havia comércio além da cópia de livros pelos mais jovens (Vida 10)." },
-          { "nome": "Oração prostrada", "detalhe": "Em Ligugé estendeu-se sobre o corpo de um catecúmeno morto e orou até que voltasse à vida, segundo a Vida 7." }
+          {
+            "nome": "Oração incessante",
+            "detalhe": "Segundo Sulpício, não havia hora em que não estivesse orando ou lendo, e mesmo lendo ou trabalhando não afastava a mente da oração (Vida 26)."
+          },
+          {
+            "nome": "Jejum comunitário",
+            "detalhe": "Em Marmoutier ninguém comia antes da hora do jejum; a refeição era comum e ninguém bebia vinho, salvo por doença (Vida 10)."
+          },
+          {
+            "nome": "Solidão",
+            "detalhe": "Vivia numa cela de madeira em Marmoutier; os monges raramente saíam de suas celas, exceto para a oração comum (Vida 10)."
+          },
+          {
+            "nome": "Pobreza",
+            "detalhe": "Nada era próprio; vestiam-se com roupas grosseiras de pelo de camelo, e não havia comércio além da cópia de livros pelos mais jovens (Vida 10)."
+          },
+          {
+            "nome": "Oração prostrada",
+            "detalhe": "Em Ligugé estendeu-se sobre o corpo de um catecúmeno morto e orou até que voltasse à vida, segundo a Vida 7."
+          }
         ],
-        "frase": { "texto": "Senhor, se ainda sou necessário ao teu povo, não recuso o trabalho; seja feita a tua vontade.", "fonte": "Sulpício Severo, Carta 3 (a Bássula)" },
+        "frase": {
+          "texto": "Senhor, se ainda sou necessário ao teu povo, não recuso o trabalho; seja feita a tua vontade.",
+          "fonte": "Sulpício Severo, Carta 3 (a Bássula)"
+        },
         "sombras": "A Vida foi escrita por um admirador ainda em vida de Martinho (c. 396), e o próprio Sulpício admite que muitos duvidavam dos milagres; a crítica moderna (Stancliffe) a lê como hagiografia com núcleo histórico. A destruição de templos e árvores sagradas impôs a fé pela força simbólica e às vezes física. O compromisso com os bispos que levaram Prisciliano à morte o perturbou até o fim.",
         "legado": "Sulpício Severo e Paulino de Nola; os monges de Marmoutier que se tornaram bispos; o monaquismo gaulês e a rede de igrejas rurais. Gregório de Tours fez de Tours o maior santuário da Gália. Seu manto (cappa) guardado pelos reis francos deu origem à palavra “capela”. A ligação com Patrício da Irlanda é lenda posterior."
       },
-      "tags": ["pregacao-itinerante", "cura-milagres", "simplicidade", "solitude", "oracao-prolongada", "servico-pobres", "missoes", "mentoria"],
+      "tags": [
+        "pregacao-itinerante",
+        "cura-milagres",
+        "simplicidade",
+        "solitude",
+        "oracao-prolongada",
+        "servico-pobres",
+        "missoes",
+        "mentoria"
+      ],
       "fontes": [
-        { "titulo": "Sulpício Severo, Vida de Martinho, Diálogos e Cartas (Nicene and Post-Nicene Fathers, série 2, vol. 11)", "url": "https://www.ccel.org/ccel/schaff/npnf211.ii.html" },
-        { "titulo": "Encyclopaedia Britannica, “Saint Martin of Tours”", "url": "https://www.britannica.com/biography/Saint-Martin-of-Tours" },
-        { "titulo": "Clare Stancliffe, St. Martin and His Hagiographer (Oxford, 1983)", "url": "" }
+        {
+          "titulo": "Sulpício Severo, Vida de Martinho, Diálogos e Cartas (Nicene and Post-Nicene Fathers, série 2, vol. 11)",
+          "url": "https://www.ccel.org/ccel/schaff/npnf211.html"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Martin of Tours”",
+          "url": "https://www.britannica.com/biography/Saint-Martin-of-Tours"
+        },
+        {
+          "titulo": "Clare Stancliffe, St. Martin and His Hagiographer (Oxford, 1983)",
+          "url": ""
+        }
       ]
     },
     {
@@ -192,16 +246,34 @@
           "Ensino espiritual em forma de diálogo"
         ],
         "disciplinas": [
-          { "nome": "Salmodia ao longo do dia", "detalhe": "Segundo Gregório, cantava salmos em cada momento do dia: ao levantar, no trabalho, no descanso, às refeições e ao deitar (Vida 3)." },
-          { "nome": "Trabalho manual e serviço", "detalhe": "Fazia com as próprias mãos o pão da mãe e partilhava o trabalho das servas (Vida 5 e 11)." }
+          {
+            "nome": "Salmodia ao longo do dia",
+            "detalhe": "Segundo Gregório, cantava salmos em cada momento do dia: ao levantar, no trabalho, no descanso, às refeições e ao deitar (Vida 3)."
+          },
+          {
+            "nome": "Trabalho manual e serviço",
+            "detalhe": "Fazia com as próprias mãos o pão da mãe e partilhava o trabalho das servas (Vida 5 e 11)."
+          }
         ],
         "sombras": "Tudo o que se sabe vem do irmão Gregório, que a idealiza; Basílio não a menciona em nenhum de seus escritos, silêncio notado pelos estudiosos.",
         "legado": "Basílio, Gregório de Nissa e Pedro de Sebaste; o modelo de comunidade feminina e familiar do monaquismo capadócio."
       },
-      "tags": ["comunidade", "simplicidade", "escritura", "adoracao", "mentoria"],
+      "tags": [
+        "comunidade",
+        "simplicidade",
+        "escritura",
+        "adoracao",
+        "mentoria"
+      ],
       "fontes": [
-        { "titulo": "Gregório de Nissa, Vida de Macrina", "url": "https://sourcebooks.web.fordham.edu/basis/macrina.asp" },
-        { "titulo": "Anna M. Silvas, Macrina the Younger, Philosopher of God (Brepols, 2008)", "url": "" }
+        {
+          "titulo": "Gregório de Nissa, Vida de Macrina",
+          "url": "https://sourcebooks.web.fordham.edu/basis/macrina.asp"
+        },
+        {
+          "titulo": "Anna M. Silvas, Macrina the Younger, Philosopher of God (Brepols, 2008)",
+          "url": ""
+        }
       ]
     },
     {
@@ -267,22 +339,61 @@
           "Pregação bíblica para o povo (Hexameron)"
         ],
         "disciplinas": [
-          { "nome": "Horas de oração comum", "detalhe": "As Regras Maiores (37) fixam a oração ao amanhecer, na terceira hora (lembrando o Espírito dado aos apóstolos nessa hora, em Pentecostes), na sexta e na nona, ao fim do dia, ao início da noite, à meia-noite (como Paulo e Silas, At 16.25) e antes da aurora." },
-          { "nome": "Trabalho manual com oração", "detalhe": "As Regras pedem que o monge trabalhe com as mãos e ore durante o trabalho, para sustentar-se e dar aos necessitados." },
-          { "nome": "Escritura como norma", "detalhe": "Nas Regras Morais cada preceito é apoiado em textos do Novo Testamento, não em costumes." },
-          { "nome": "Pobreza e austeridade", "detalhe": "Gregório de Nazianzo (Discurso 43) descreve sua vida com uma só túnica e um manto, cama no chão, vigílias e alimentação de pão, sal e água." },
-          { "nome": "Revelação do coração", "detalhe": "As Regras mandam abrir os pensamentos secretos a irmãos experientes, prática que fundou a direção espiritual oriental." }
+          {
+            "nome": "Horas de oração comum",
+            "detalhe": "As Regras Maiores (37) fixam a oração ao amanhecer, na terceira hora (lembrando o Espírito dado aos apóstolos nessa hora, em Pentecostes), na sexta e na nona, ao fim do dia, ao início da noite, à meia-noite (como Paulo e Silas, At 16.25) e antes da aurora."
+          },
+          {
+            "nome": "Trabalho manual com oração",
+            "detalhe": "As Regras pedem que o monge trabalhe com as mãos e ore durante o trabalho, para sustentar-se e dar aos necessitados."
+          },
+          {
+            "nome": "Escritura como norma",
+            "detalhe": "Nas Regras Morais cada preceito é apoiado em textos do Novo Testamento, não em costumes."
+          },
+          {
+            "nome": "Pobreza e austeridade",
+            "detalhe": "Gregório de Nazianzo (Discurso 43) descreve sua vida com uma só túnica e um manto, cama no chão, vigílias e alimentação de pão, sal e água."
+          },
+          {
+            "nome": "Revelação do coração",
+            "detalhe": "As Regras mandam abrir os pensamentos secretos a irmãos experientes, prática que fundou a direção espiritual oriental."
+          }
         ],
-        "frase": { "texto": "Como alguém que desperta de um sono profundo, voltei os olhos para a luz admirável da verdade do Evangelho.", "fonte": "Basílio, Carta 223.2 (a Eustácio de Sebaste)" },
+        "frase": {
+          "texto": "Como alguém que desperta de um sono profundo, voltei os olhos para a luz admirável da verdade do Evangelho.",
+          "fonte": "Basílio, Carta 223.2 (a Eustácio de Sebaste)"
+        },
         "sombras": "Rompeu de forma amarga com Eustácio, a quem devia sua formação ascética. Impôs ao amigo Gregório de Nazianzo o bispado da pobre Sasima (372), ferindo profundamente a amizade. Suas cartas mostram dureza com adversários e ressentimento com Roma; o silêncio sobre Macrina continua sem explicação.",
         "legado": "Gregório de Nissa, Gregório de Nazianzo, Pedro de Sebaste e Evágrio Pôntico, que ele ordenou leitor. Suas regras moldaram o monaquismo bizantino e eslavo; traduzidas por Rufino (397), foram recomendadas pela Regra de Bento (73). Ambrósio usou seu Hexameron, e a Basilíada tornou-se modelo de hospital cristão."
       },
-      "tags": ["comunidade", "servico-pobres", "simplicidade", "oracao-prolongada", "madrugada", "escritura", "estudo", "mentoria"],
+      "tags": [
+        "comunidade",
+        "servico-pobres",
+        "simplicidade",
+        "oracao-prolongada",
+        "madrugada",
+        "escritura",
+        "estudo",
+        "mentoria"
+      ],
       "fontes": [
-        { "titulo": "Basílio, Carta 223 (Nicene and Post-Nicene Fathers, série 2, vol. 8)", "url": "https://ccel.org/ccel/schaff/npnf208.ix.ccxxiv.html" },
-        { "titulo": "Gregório de Nissa, Vida de Macrina; Gregório de Nazianzo, Discurso 43", "url": "https://sourcebooks.web.fordham.edu/basis/macrina.asp" },
-        { "titulo": "Philip Rousseau, Basil of Caesarea (University of California Press, 1994); Anna M. Silvas, The Asketikon of St Basil the Great (Oxford, 2005)", "url": "" },
-        { "titulo": "Encyclopaedia Britannica, “Saint Basil the Great”", "url": "https://www.britannica.com/biography/Saint-Basil-the-Great" }
+        {
+          "titulo": "Basílio, Carta 223 (Nicene and Post-Nicene Fathers, série 2, vol. 8)",
+          "url": "https://ccel.org/ccel/schaff/npnf208.ix.ccxxiv.html"
+        },
+        {
+          "titulo": "Gregório de Nissa, Vida de Macrina; Gregório de Nazianzo, Discurso 43",
+          "url": "https://sourcebooks.web.fordham.edu/basis/macrina.asp"
+        },
+        {
+          "titulo": "Philip Rousseau, Basil of Caesarea (University of California Press, 1994); Anna M. Silvas, The Asketikon of St Basil the Great (Oxford, 2005)",
+          "url": ""
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Basil the Great”",
+          "url": "https://www.britannica.com/biography/Saint-Basil-the-Great"
+        }
       ]
     }
   ],
@@ -294,7 +405,10 @@
       "ano_fim": 379,
       "local": "Armênia Menor, Ponto e Capadócia (Sebaste, Annisa, Cesareia)",
       "descricao": "Um movimento ascético liderado por Eustácio de Sebaste espalhou-se pela Ásia Menor nos anos 340; seus excessos (rejeição do casamento, escravos abandonando senhores) foram condenados no sínodo de Gangra (c. 341). Macrina e Basílio canalizaram esse fervor para comunidades familiares e regradas em Annisa, com oração em horas fixas, trabalho manual e obediência, e Basílio o voltou para o serviço social com a Basilíada de Cesareia (c. 372). Desse movimento saíram as regras que estruturam até hoje o monaquismo ortodoxo.",
-      "pessoas": ["macrina", "basilio"],
+      "pessoas": [
+        "macrina",
+        "basilio"
+      ],
       "fonte": "Basílio, Carta 223; Sozomeno, História Eclesiástica III.14; cânones do sínodo de Gangra; Silvas, The Asketikon of St Basil the Great (2005)"
     },
     {
@@ -304,7 +418,10 @@
       "ano_fim": 397,
       "local": "Ligugé, Tours, Marmoutier e campos do centro e oeste da Gália",
       "descricao": "Com o apoio de Hilário, Martinho fundou Ligugé (c. 361), o primeiro mosteiro conhecido da Gália, e depois Marmoutier (c. 372), comunidade pobre e orante que forneceu bispos a várias cidades. Como bispo de Tours (371–397), percorreu o campo ainda pagão destruindo santuários, fundando igrejas e mosteiros rurais e ganhando fama de curas e exorcismos. A Vida escrita por Sulpício Severo fez desse modelo o padrão do bispo-monge no Ocidente.",
-      "pessoas": ["hilario", "martinho-tours"],
+      "pessoas": [
+        "hilario",
+        "martinho-tours"
+      ],
       "fonte": "Sulpício Severo, Vida de Martinho e Diálogos; Stancliffe, St. Martin and His Hagiographer (1983)"
     }
   ],

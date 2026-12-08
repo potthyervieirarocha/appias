@@ -1,0 +1,314 @@
+{
+  "grupo": "g8",
+  "pessoas": [
+    {
+      "id": "john-sung",
+      "nome": "John Sung (Song Shangjie)",
+      "anos": "1901–1944",
+      "ano_ref": 1931,
+      "local": "China (Hinghwa/Putian, Fujian; Xangai) e Sudeste Asiático",
+      "tradicao": "Metodista (missão metodista episcopal de Hinghwa); evangelista independente",
+      "papel": "destaque",
+      "avivamento": "Campanhas de John Sung e do Bethel Band (1931–1939)",
+      "resumo": "Filho de pastor metodista, doutor em química nos Estados Unidos, voltou à China em 1927 e tornou-se o evangelista mais marcante da China e da diáspora chinesa nos anos 1930, com pregação de arrependimento, oração pelos doentes e equipes evangelísticas leigas.",
+      "principal": {
+        "id": "aimee",
+        "nome": "Aimee Semple McPherson",
+        "como": "Ligação indireta. O gatilho humano da crise de 1927 foi a jovem evangelista Uldine Utley, que Sung ouviu no Natal de 1926 em Nova York; as biografias de Utley dizem que ela se converteu numa campanha de Aimee Semple McPherson (1921) e pregava no mesmo estilo. Utley não está no roteiro e o limite de pessoas novas foi usado em elos mais centrais, por isso Aimee fica como principal apenas por tradição.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Wikipedia (en), John Sung (Utley em 1926): https://en.wikipedia.org/wiki/John_Sung. A conversão de Utley sob McPherson não foi reconferida nesta rodada."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Uldine Utley",
+          "como": "Pregadora adolescente (14 ou 15 anos; as fontes divergem) que Sung ouviu nas férias de Natal de 1926 e voltou a ouvir outras quatro vezes; saiu convencido de que lhe faltava o poder espiritual que via nela, o que o lançou na busca que culminou em fevereiro de 1927.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en), John Sung; Leslie T. Lyall, A Biography of John Sung (1954)"
+        },
+        {
+          "id": null,
+          "nome": "Song Xuelian (pai)",
+          "como": "Pastor metodista em Hinghwa; ainda menino, Sung presenciou o avivamento de Hinghwa de 1909 na igreja do pai e começou cedo a ajudá-lo na pregação, a ponto de ser chamado de “pequeno pastor”.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Leslie T. Lyall, A Biography of John Sung (1954); United Methodist Church, Sung, John: https://www.umc.org/content/sung-john-sung-shangjie-1901-1944"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 27 de setembro de 1901, perto de Hinghwa (hoje Putian), em Fujian, filho do pastor metodista Song Xuelian. Viu ainda menino o avivamento de Hinghwa de 1909 na igreja do pai e passou a ajudá-lo na pregação. Em 1919 foi estudar nos Estados Unidos: Ohio Wesleyan University (bacharel, 1923) e Ohio State University, onde fez mestrado e, em 1926, doutorado em química.",
+          "Em vez da carreira científica, entrou no Union Theological Seminary de Nova York, onde a teologia liberal o levou a uma crise de fé. No Natal de 1926 ouviu Uldine Utley e, em fevereiro de 1927, viveu a experiência de perdão que tomou por seu novo nascimento. O fervor com que passou a pregar no seminário levou a direção a interná-lo no hospital psiquiátrico Bloomingdale por cerca de seis meses; ali, segundo ele, leu a Bíblia inteira quarenta vezes.",
+          "Voltou à China no fim de 1927 e, depois de anos de pregação local, integrou de 1931 a 1933 o Bethel Worldwide Evangelistic Band, fundado por Andrew Gih e outros formados da escola bíblica Bethel, de Xangai, percorrendo quase todas as províncias. Separado da equipe, seguiu sozinho e, de 1935 a 1939, pregou nas Filipinas, em Cingapura, na Malásia, nas Índias Holandesas, na Tailândia, no Vietnã e em Taiwan, deixando em cada cidade equipes evangelísticas leigas.",
+          "Doente desde 1939, passou os últimos anos acamado e morreu em Pequim em 18 de agosto de 1944, aos 42 anos."
+        ],
+        "encontro": "Em fevereiro de 1927, no seminário de Nova York, depois de semanas de angústia sobre o pecado e sobre a falta de poder espiritual que percebera ao ouvir Uldine Utley, Sung relatou em seu diário uma experiência de arrependimento e certeza de perdão que considerou seu novo nascimento e seu chamado para pregar na China. Os meses de internação, lendo a Bíblia sem parar, foram para ele a escola que completou essa experiência.",
+        "tracos": [
+          "Intensidade e senso de urgência quase explosivos",
+          "Franqueza ao nomear pecados de pastores e fiéis",
+          "Desapego da carreira acadêmica e do prestígio",
+          "Temperamento difícil para o trabalho em equipe"
+        ],
+        "padroes": [
+          "Chamava ao arrependimento público, com confissão específica de pecados",
+          "Usava ilustrações dramáticas e corinhos compostos por ele",
+          "Deixava em cada cidade equipes evangelísticas leigas para continuar a obra",
+          "Orava pelos enfermos com unção de óleo ao fim das campanhas"
+        ],
+        "habilidades": [
+          "Pregação vívida e teatral para públicos chineses de toda a diáspora",
+          "Composição de corinhos evangelísticos",
+          "Mobilização e organização de leigos"
+        ],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Leitura intensiva e repetida da Bíblia; disse ter lido a Bíblia inteira quarenta vezes durante a internação de 1927." },
+          { "nome": "Diário", "detalhe": "Registrava em diários suas lutas, orações e campanhas; os diários foram editados depois por sua filha Levi Sung." },
+          { "nome": "Oração pelos enfermos", "detalhe": "Ao fim das campanhas, orava pelos doentes com imposição de mãos e unção de óleo." },
+          { "nome": "Comunidade", "detalhe": "Organizava os convertidos em equipes de evangelismo leigo que se reuniam para orar e sair a pregar." }
+        ],
+        "sombras": "Biógrafos simpáticos e críticos registram temperamento áspero e autoritário, o rompimento com o Bethel Band, ataques duros a pastores e missionários liberais, gestos teatrais e longas ausências da esposa e dos filhos. A internação de 1927 tem leituras divergentes: perseguição a um convertido fervoroso ou crise psíquica real.",
+        "legado": "Andrew Gih e o Bethel Band; milhares de equipes evangelísticas leigas na China e no Sudeste Asiático; igrejas chinesas da diáspora em Cingapura, Malásia e Indonésia. Timothy Tow, de Cingapura, chamou-o de mestre (John Sung My Teacher)."
+      },
+      "tags": ["pregacao-itinerante", "arrependimento", "escritura", "cura-milagres", "diario", "comunidade", "sofrimento"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): John Sung", "url": "https://en.wikipedia.org/wiki/John_Sung" },
+        { "titulo": "United Methodist Church: Sung, John (Sung Shangjie), 1901–1944", "url": "https://www.umc.org/content/sung-john-sung-shangjie-1901-1944" },
+        { "titulo": "Leslie T. Lyall, A Biography of John Sung (China Inland Mission, 1954)", "url": "" },
+        { "titulo": "Timothy Tow, John Sung My Teacher (FEBC Press)", "url": "https://www.febc.edu.sg/assets/pdfs/febc_press/John%20Sung%20My%20Teacher.pdf" }
+      ]
+    },
+    {
+      "id": "sundar-singh",
+      "nome": "Sadhu Sundar Singh",
+      "anos": "1889–c. 1929",
+      "ano_ref": 1912,
+      "local": "Índia (Punjab, Himalaia), Tibete; viagens pela Ásia, Europa, América e Austrália",
+      "tradicao": "Cristão independente, batizado na Igreja Anglicana; sadhu (asceta itinerante)",
+      "papel": "destaque",
+      "avivamento": "Evangelização itinerante na Índia e no Himalaia (1905–1929)",
+      "resumo": "Jovem sikh convertido por uma visão de Cristo em 1904, apresentou o Evangelho na forma indiana do sadhu errante, percorreu o Himalaia e o Tibete e tornou-se, nos anos 1920, a voz cristã asiática mais ouvida no Ocidente.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes: retorno direto ao Evangelho",
+        "como": "Não teve mestre humano na conversão: depois de queimar um Novo Testamento, orou para que o verdadeiro Deus se revelasse e relatou ter visto Cristo vivo em seu quarto em dezembro de 1904. Moldou então sua vida diretamente nos Evangelhos, como pregador pobre e itinerante, sem missão nem ordem que o enquadrasse.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Relato do próprio Sundar Singh em B. H. Streeter e A. J. Appasamy, The Message of Sadhu Sundar Singh (1921): https://archive.org/download/themessageofsadh00streuoft/themessageofsadh00streuoft.pdf"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Mãe de Sundar Singh (sikh; nome não registrado nas fontes consultadas)",
+          "como": "Mulher sikh muito piedosa que o levava a ascetas e a leituras sagradas e o educou para buscar a paz interior e a vida de sadhu; sua morte, quando ele tinha 14 anos, abriu a crise que levou à conversão.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Mrs. Arthur Parker, Sadhu Sundar Singh: Called of God (1918): https://archive.org/download/sadhusundarsingh00parkuoft/sadhusundarsingh00parkuoft.pdf"
+        },
+        {
+          "id": null,
+          "nome": "Samuel Evans Stokes",
+          "como": "Americano que veio à Índia inspirado em Francisco de Assis e viajou com Sundar nos primeiros anos do ministério; juntos serviram num leprosário e no hospital da peste em Lahore. Foi por Stokes que o modelo franciscano chegou a Sundar, que até então não conhecia a história de Francisco (ligação indireta com [francisco]).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Christianity Today / Christian History 87, Wanderer for Christ: https://www.christianitytoday.com/history/issues/issue-87/wanderer-for-christ.html"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 3 de setembro de 1889 em Rampur, no Punjab, numa família sikh abastada. A mãe o criou numa piedade que misturava a tradição sikh e a hindu. Estudou numa escola da missão presbiteriana americana, onde conheceu o Novo Testamento e reagiu com hostilidade. A morte da mãe, quando ele tinha 14 anos, lançou-o em desespero: queimou um exemplar dos Evangelhos e decidiu se matar se Deus não se revelasse.",
+          "Depois da visão de dezembro de 1904, foi rejeitado pela família e batizado numa igreja anglicana de Simla em 3 de setembro de 1905, no dia em que fez 16 anos. Logo vestiu o manto açafrão do sadhu, decidido a apresentar Cristo numa forma que os indianos reconhecessem. Estudou um período no St. John's Divinity College, em Lahore, mas renunciou à licença de pregador anglicano para continuar livre.",
+          "Percorreu a pé o Punjab, a Caxemira, o Himalaia e o Tibete, onde relatou perseguições e livramentos. A partir de 1918 pregou no sul da Índia, no Ceilão, na Malásia, na China e no Japão; em 1920 e 1922 visitou a Grã-Bretanha, os Estados Unidos, a Austrália e a Europa continental, onde foi ouvido por multidões. Escreveu livros curtos de parábolas e meditação, como Aos pés do Mestre.",
+          "Em abril de 1929 partiu mais uma vez para o Tibete e nunca mais foi visto; a data e as circunstâncias de sua morte são desconhecidas."
+        ],
+        "encontro": "Segundo seu próprio relato, numa madrugada de dezembro de 1904, depois de dias de angústia e decidido a se lançar sob o trem da manhã se não tivesse resposta, orou para que o verdadeiro Deus se mostrasse. Viu uma luz no quarto e a figura de Cristo, que reconheceu pelas marcas da crucificação, e sentiu uma paz que nunca tinha encontrado. Insistia que não se convertera por argumentos, mas por esse encontro com Cristo vivo.",
+        "tracos": [
+          "Simplicidade e desapego radicais",
+          "Pensamento por parábolas e imagens da natureza",
+          "Coragem física diante da perseguição",
+          "Humildade diante da fama internacional"
+        ],
+        "padroes": [
+          "Viajava a pé, sem dinheiro, aceitando a hospitalidade que lhe davam",
+          "Voltava quase todo verão ao Himalaia e ao Tibete, apesar do perigo",
+          "Recolhia-se para longos períodos de oração silenciosa e meditação"
+        ],
+        "habilidades": [
+          "Contextualização do Evangelho na forma indiana do sadhu",
+          "Ensino por parábolas curtas",
+          "Comunicação com públicos do Oriente e do Ocidente"
+        ],
+        "disciplinas": [
+          { "nome": "Oração contemplativa", "detalhe": "Ensinava e praticava a oração mais como comunhão silenciosa com Deus do que como pedido, tema central de Aos pés do Mestre." },
+          { "nome": "Jejum", "detalhe": "Tentou um jejum de quarenta dias na floresta em 1913; muito enfraquecido, foi encontrado e socorrido antes do fim." },
+          { "nome": "Escritura", "detalhe": "Levava o Novo Testamento nas viagens e pregava citando-o constantemente." },
+          { "nome": "Simplicidade", "detalhe": "Sem posses além do manto e do Novo Testamento; recusava salário fixo." }
+        ],
+        "sombras": "Seus relatos de milagres no Tibete e do misterioso Maharishi de Kailas, um eremita cristão de idade fabulosa, foram contestados na década de 1920 por estudiosos europeus, como o jesuíta H. Hosten e o pastor e psicanalista Oskar Pfister, que falaram em fantasia ou exagero; Friedrich Heiler e B. H. Streeter defenderam sua sinceridade. Sua distância das estruturas eclesiásticas e o peso das visões também foram criticados por missionários.",
+        "legado": "Inspirou gerações de cristãos indianos na busca de um cristianismo de forma indiana, inclusive os ashrams cristãos; A. J. Appasamy, seu biógrafo e depois bispo, levou adiante essa visão. Seus livros foram traduzidos para muitas línguas e ainda circulam entre evangélicos e carismáticos."
+      },
+      "tags": ["solitude", "simplicidade", "jejum", "pregacao-itinerante", "sofrimento", "missoes", "oracao-prolongada"],
+      "fontes": [
+        { "titulo": "B. H. Streeter e A. J. Appasamy, The Message of Sadhu Sundar Singh (1921)", "url": "https://archive.org/download/themessageofsadh00streuoft/themessageofsadh00streuoft.pdf" },
+        { "titulo": "Mrs. Arthur Parker, Sadhu Sundar Singh: Called of God (1918)", "url": "https://archive.org/download/sadhusundarsingh00parkuoft/sadhusundarsingh00parkuoft.pdf" },
+        { "titulo": "Christian History 87: Wanderer for Christ", "url": "https://www.christianitytoday.com/history/issues/issue-87/wanderer-for-christ.html" },
+        { "titulo": "Wikipedia (en): Sadhu Sundar Singh", "url": "https://en.wikipedia.org/wiki/Sadhu_Sundar_Singh" }
+      ]
+    },
+    {
+      "id": "barber",
+      "nome": "Margaret E. Barber",
+      "anos": "1866–1930",
+      "ano_ref": 1920,
+      "local": "Inglaterra; China (Fuzhou e Pagoda Anchorage, Mawei)",
+      "tradicao": "Anglicana (Church Missionary Society); depois missionária independente ligada à Surrey Chapel de Norwich",
+      "papel": "ponte",
+      "avivamento": "Origens do movimento de Watchman Nee em Fuzhou (anos 1920)",
+      "resumo": "Missionária inglesa que, vivendo pela fé perto de Fuzhou, formou espiritualmente Watchman Nee e outros jovens chineses e lhes abriu a literatura inglesa de santidade.",
+      "principal": {
+        "id": "andrew-murray",
+        "nome": "Andrew Murray",
+        "como": "Ligação de ambiente: Barber pertencia ao mundo da “vida mais profunda” de Keswick, no qual Murray era autor central, e seus livros estavam entre os que circulavam no seu círculo. A referência pessoal documentada é D. M. Panton, que não está no roteiro; por isso Murray fica só como inferida.",
+        "ligacao": "leitura",
+        "confianca": "inferida",
+        "fonte": "Angus Kinnear, Against the Tide (1973); Wikipedia (en), Margaret E. Barber: https://en.wikipedia.org/wiki/Margaret_E._Barber"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "D. M. Panton",
+          "como": "Pastor da Surrey Chapel de Norwich e editor de The Dawn; Barber tornou-se membro de sua igreja e foi batizada por imersão ali em 1907, e voltou à China em 1909 com o apoio espiritual dele.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en), Margaret E. Barber: https://en.wikipedia.org/wiki/Margaret_E._Barber"
+        },
+        {
+          "id": null,
+          "nome": "Jessie Penn-Lewis",
+          "como": "Seus escritos sobre a cruz e a vida espiritual estavam entre os que Barber lia e passava a Nee.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Wikipedia (en), Watchman Nee e Margaret E. Barber"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Inglesa, foi para Fuzhou pela Church Missionary Society no fim da década de 1890 (as fontes dão 1896 ou 1899) e ensinou numa escola de moças. Em 1907, na Inglaterra, uniu-se à Surrey Chapel de Norwich, de D. M. Panton, e foi batizada por imersão; deixou a missão e voltou à China em 1909 com Miss Ballard, sem vínculo com nenhuma sociedade, para viver pela fé em Pagoda Anchorage, perto de Fuzhou. Ali recebia jovens chineses para oração e estudo: Watchman Nee a visitava toda semana desde 1920 e por meio dela conheceu os escritos de Panton, Robert Govett, G. H. Pember e Jessie Penn-Lewis. Morreu em 1930 (algumas fontes dizem 1929), deixando a Nee sua Bíblia e suas anotações."
+        ],
+        "encontro": "As fontes consultadas apontam como decisiva a ruptura de 1907–1909: o batismo na igreja de Panton e a volta à China sem sustento de missão.",
+        "tracos": ["Austeridade e entrega silenciosa", "Exigência espiritual com os discípulos"],
+        "padroes": ["Recebia jovens em casa para oração e leitura de clássicos espirituais"],
+        "habilidades": ["Mentoria pessoal"],
+        "disciplinas": [
+          { "nome": "Fé para o sustento", "detalhe": "Depois de 1909 viveu sem salário de missão, dependendo de ofertas." },
+          { "nome": "Leitura devocional", "detalhe": "Mantinha uma biblioteca de literatura de santidade que emprestava aos discípulos." }
+        ],
+        "sombras": "Leitores críticos de Nee veem no círculo de Barber a origem de sua espiritualidade da cruz, austera e por vezes passiva.",
+        "legado": "Watchman Nee e outros jovens cristãos de Fuzhou; por meio de Nee, uma das correntes mais influentes do cristianismo chinês."
+      },
+      "tags": ["fe-provisao", "mentoria", "leitura-devocional", "santidade"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Margaret E. Barber", "url": "https://en.wikipedia.org/wiki/Margaret_E._Barber" },
+        { "titulo": "Angus Kinnear, Against the Tide: The Story of Watchman Nee (1973)", "url": "" }
+      ]
+    },
+    {
+      "id": "nee",
+      "nome": "Watchman Nee (Ni Tuosheng)",
+      "anos": "1903–1972",
+      "ano_ref": 1928,
+      "local": "China (Fuzhou, Xangai)",
+      "tradicao": "Assembleias cristãs locais (o “Pequeno Rebanho”), independentes",
+      "papel": "destaque",
+      "avivamento": "Movimento das igrejas locais na China (1922–1952)",
+      "resumo": "Pregador, escritor e fundador das assembleias locais chinesas; seus livros sobre a cruz e a vida no Espírito, como A vida cristã normal, marcaram evangélicos do mundo inteiro, e ele morreu preso por sua fé.",
+      "principal": {
+        "id": "barber",
+        "nome": "Margaret E. Barber",
+        "como": "Desde 1920 Nee a visitava semanalmente em Pagoda Anchorage; ela corrigia seu orgulho, orientava sua oração e consagração e lhe abriu sua biblioteca. Por meio dela conheceu Panton, Govett, Pember e Penn-Lewis; ao morrer, ela lhe deixou sua Bíblia e suas anotações.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Angus Kinnear, Against the Tide (1973); Wikipedia (en), Watchman Nee: https://en.wikipedia.org/wiki/Watchman_Nee"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Dora Yu (Yu Cidu)",
+          "como": "Evangelista chinesa cujas reuniões em Fuzhou, em 1920, levaram à conversão da mãe de Nee e, logo depois, à dele; Nee estudou por pouco tempo em sua escola bíblica em Xangai.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Angus Kinnear, Against the Tide (1973); BDCC, Nee Watchman: https://bdcconline.net/en/stories/nee-watchman"
+        },
+        {
+          "id": null,
+          "nome": "Jessie Penn-Lewis",
+          "como": "Sua teologia da cruz e da guerra espiritual, lida em seus livros e na revista The Overcomer, molda O homem espiritual (1928); Guyon ([guyon]) e Andrew Murray ([andrew-murray]) completam o quadro de leituras.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Wikipedia (en), Watchman Nee; Angus Kinnear, Against the Tide"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 4 de novembro de 1903 em Shantou, numa família cristã de Fuzhou; o avô fora um dos primeiros pastores chineses da região. Estudou no colégio anglicano Trinity, em Fuzhou. Em 1920, aos 17 anos, converteu-se depois das reuniões de Dora Yu e passou a frequentar Margaret Barber. Adotou então o nome Tuosheng, “som da matraca do vigia”, de onde vem Watchman: queria ser um vigia que desperta os outros numa noite escura.",
+          "Começou cedo a pregar e escrever: lançou a revista The Present Testimony e reuniões que rejeitavam as denominações e se organizavam como igrejas locais, uma por cidade. Doente de tuberculose, escreveu O homem espiritual (1928). A partir de 1927 fixou em Xangai o centro do movimento, com conferências anuais de formação e uma editora própria; o movimento se espalhou pela China e pelo Sudeste Asiático, e em 1938 visitou a Europa e falou em Keswick; mensagens dessa viagem viraram A vida cristã normal.",
+          "Em 1942 passou a dirigir a empresa farmacêutica do irmão para sustentar os obreiros, e os colegas de Xangai o afastaram do ministério até 1948; restaurado, entregou o patrimônio à obra e treinou obreiros em Kuling. Preso pelo governo comunista em 1952 e condenado em 1956 a quinze anos, nunca foi libertado e morreu num campo de trabalho em Anhui em 30 de maio de 1972."
+        ],
+        "encontro": "Em 1920, sozinho em seu quarto depois de ouvir Dora Yu, lutou entre a carreira que planejava e a entrega a Cristo; em seu testemunho de 1936 contou que, naquela noite, a salvação e o chamado ao ministério vieram juntos. Anos depois, doente e desanimado, viveu a descoberta que narra em A vida cristã normal: a de que já estava crucificado com Cristo (Romanos 6), o que passou a chamar de base de toda a vida espiritual.",
+        "tracos": [
+          "Inteligência e capacidade de síntese bíblica",
+          "Radicalidade na consagração",
+          "Independência eclesiástica",
+          "Resistência no sofrimento prolongado"
+        ],
+        "padroes": [
+          "Comprava e lia grande quantidade de literatura evangélica inglesa",
+          "Pregava séries de mensagens depois publicadas a partir de anotações",
+          "Treinava obreiros em retiros e conferências"
+        ],
+        "habilidades": [
+          "Exposição bíblica sistemática",
+          "Organização de igrejas e treinamento de obreiros",
+          "Escrita e edição de revistas"
+        ],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Estudo metódico da Bíblia, base das exposições de Romanos, Cântico dos Cânticos e Apocalipse que viraram livros." },
+          { "nome": "Oração", "detalhe": "Fez da reunião de oração o centro da igreja local e ensinou o que chamou de ministério de oração da igreja." },
+          { "nome": "Leitura devocional", "detalhe": "Leu Guyon, Murray, Penn-Lewis, Govett e Panton por indicação de Barber e gastava boa parte da renda em livros." }
+        ],
+        "sombras": "O episódio da empresa farmacêutica (1942–1948) dividiu o movimento. Críticos apontam a tricotomia rígida e certo passivismo de O homem espiritual, que ele próprio depois não quis reeditar, o exclusivismo das igrejas locais e o centralismo herdado por Witness Lee. As acusações morais e políticas do julgamento de 1956 vieram do regime comunista e são contestadas por seus biógrafos.",
+        "legado": "Witness Lee e as igrejas locais; Stephen Kaung; as assembleias cristãs da China e da diáspora e parte das igrejas domésticas chinesas. No Ocidente, A vida cristã normal (edição de Angus Kinnear, 1957) e Sentar, andar, permanecer marcaram evangélicos e carismáticos."
+      },
+      "tags": ["escritura", "leitura-devocional", "santidade", "sofrimento", "comunidade", "mentoria", "estudo"],
+      "fontes": [
+        { "titulo": "Angus Kinnear, Against the Tide: The Story of Watchman Nee (1973)", "url": "" },
+        { "titulo": "Wikipedia (en): Watchman Nee", "url": "https://en.wikipedia.org/wiki/Watchman_Nee" },
+        { "titulo": "Biographical Dictionary of Chinese Christianity: Nee, Watchman", "url": "https://bdcconline.net/en/stories/nee-watchman" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "bethel-sung-1931",
+      "nome": "Campanhas de John Sung e do Bethel Band",
+      "ano_inicio": 1931,
+      "ano_fim": 1939,
+      "local": "China (quase todas as províncias) e Sudeste Asiático (Filipinas, Cingapura, Malásia, Índias Holandesas, Tailândia, Vietnã, Taiwan)",
+      "descricao": "O Bethel Worldwide Evangelistic Band, formado em 1931 por Andrew Gih e outros formados da escola bíblica Bethel de Xangai, com John Sung como pregador principal, percorreu a China com reuniões de arrependimento, confissão e oração pelos doentes. Depois de 1933 Sung seguiu sozinho e levou o mesmo estilo às comunidades chinesas do Sudeste Asiático, deixando equipes evangelísticas leigas que sustentaram igrejas até hoje.",
+      "pessoas": ["john-sung"],
+      "fonte": "Wikipedia (en), John Sung e Bethel Mission, Shanghai: https://en.wikipedia.org/wiki/John_Sung; Leslie T. Lyall, A Biography of John Sung (1954)"
+    },
+    {
+      "id": "shantung-1927",
+      "nome": "Avivamento de Shantung (Shandong)",
+      "ano_inicio": 1927,
+      "ano_fim": 1937,
+      "local": "Província de Shandong, norte da China",
+      "descricao": "Começou entre missionários batistas do Sul dos EUA e luteranos noruegueses, com a pregação da missionária Marie Monsen, que perguntava a cada um se tinha nascido de novo, e se espalhou para igrejas chinesas com confissão de pecados, reconciliações, longas reuniões de oração e conversões de membros antigos, pastores e missionários. É o principal avivamento chinês do período anterior à guerra com o Japão.",
+      "pessoas": [],
+      "fonte": "Mary K. Crawford, The Shantung Revival (1933); C. L. Culpepper, The Shantung Revival (1971); sem URL verificada nesta rodada"
+    }
+  ],
+  "ajustes": "Parte 2 (John Sung, Sundar Singh, Barber e Nee). Como a parte 1 anunciava 4 partes e o grupo ainda tinha 13 pessoas, o g8 terá 5 partes. Nesta rodada o acesso a páginas (WebFetch) estava bloqueado e as 15 buscas foram usadas no conjunto g8 e g10; o que não pôde ser reconferido ficou rebaixado. MUDANÇAS: (1) john-sung: mantido aimee como principal, mas só como tradição e inferida; a ligação real passa por Uldine Utley (ouvida no Natal de 1926, documentada) e pelo pai, Song Xuelian (avivamento de Hinghwa de 1909), que entram em outras. Não criei ponte para Utley porque o limite de 2 pessoas novas foi usado em Nsibambi (g8) e Akindayomi (g10), que são fundadores de avivamentos. Se o coordenador preferir, a solução honesta é uma ponte uldine-utley com principal aimee. O Bethel Band não foi seu formador: Sung entrou nele em 1931 como pregador, depois da experiência de 1927. (2) sundar-singh: troquei o principal de francisco para pentecostes (leitura, documentada), porque a conversão foi uma visão sem mestre humano e Stokes, inspirado em Francisco, só chegou depois; uma fonte diz que Sundar nem conhecia a história de Francisco. Outras: a mãe e Samuel Stokes. Não achei nenhuma fonte que ligue Sundar Singh a Tomás de Kempis, por isso [kempis] saiu. (3) barber: mantido andrew-murray, rebaixado para inferida; a influência pessoal documentada é D. M. Panton (batismo na Surrey Chapel em 1907), que ficou em outras por falta de vaga para nova ponte. (4) nee: principal barber confirmado; outras Dora Yu e Jessie Penn-Lewis; Guyon e Murray ficam citados no texto."
+}

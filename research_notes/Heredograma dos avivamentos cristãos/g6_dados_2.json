@@ -1,0 +1,425 @@
+{
+ "grupo": "g6",
+ "pessoas": [
+  {
+   "id": "mcheyne",
+   "nome": "Robert Murray M’Cheyne",
+   "anos": "1813–1843",
+   "ano_ref": 1839,
+   "local": "Escócia (Edimburgo, Larbert, Dundee)",
+   "tradicao": "Presbiteriano (Igreja da Escócia, ala evangélica)",
+   "papel": "destaque",
+   "avivamento": "Avivamento de Dundee (1839–1840)",
+   "resumo": "Jovem pastor de St Peter, em Dundee, cuja santidade, pregação e morte aos 29 anos, divulgadas pelo Memoir de Andrew Bonar, fizeram dele o modelo de pastor de avivamento do mundo evangélico de língua inglesa.",
+   "principal": {
+    "id": "chalmers",
+    "nome": "Thomas Chalmers",
+    "como": "Foi aluno de Chalmers na Divinity Hall de Edimburgo (1831–1835) e, seguindo o método do mestre, visitava famílias pobres dos bairros da cidade como parte da formação. Chalmers marcou sua teologia, seu senso de responsabilidade por toda a paróquia e seu interesse pelas missões.",
+    "ligacao": "pessoal",
+    "confianca": "documentada",
+    "fonte": "Andrew A. Bonar, Memoir and Remains of the Rev. Robert Murray M’Cheyne (1844)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "David M’Cheyne (irmão)",
+     "como": "O irmão mais velho, que orava pela conversão dele, morreu em 8 de julho de 1831; o golpe o despertou, e M’Cheyne passou a lembrar a data no diário como o início da sua busca de Cristo.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Bonar, Memoir and Remains (1844)"
+    },
+    {
+     "id": "brainerd",
+     "nome": "David Brainerd",
+     "como": "A vida e o diário de Brainerd, na edição de Jonathan Edwards, foram leitura recorrente; no diário de M’Cheyne essa leitura aparece ligada ao desejo de ser missionário e à busca de santidade. Edwards também era lido por ele, mas com menos destaque nas fontes.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "Bonar, Memoir and Remains (1844), extratos do diário de 1832"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Edimburgo em 21 de maio de 1813, caçula de um advogado. Aluno brilhante, entrou na universidade aos 14 anos, escrevia poesia, desenhava e praticava ginástica; frequentava a igreja, mas vivia, como diria depois, para o mundo. A morte do irmão David, em julho de 1831, o despertou, e a leitura de The Sum of Saving Knowledge, texto anexo à Confissão de Westminster, levou-o a entender a justificação pela fé.",
+     "De 1831 a 1835 estudou na Divinity Hall de Edimburgo com Thomas Chalmers e David Welsh, ao lado de Andrew Bonar e Alexander Somerville, com quem orava e estudava. Depois de um ano como assistente de John Bonar em Larbert e Dunipace, foi ordenado em novembro de 1836 para a nova igreja de St Peter, em Dundee, numa paróquia operária e pobre.",
+     "Em 1839, com a saúde abalada, foi enviado com Andrew Bonar, Alexander Black e Alexander Keith à Palestina na Missão de Investigação sobre os Judeus. William C. Burns o substituiu e, em agosto, o avivamento irrompeu em St Peter. M’Cheyne voltou em novembro de 1839, acompanhou o despertamento e pregou em outras cidades; escreveu com Bonar o Narrative da missão (1842) e preparou para a congregação um calendário anual de leitura bíblica.",
+     "Envolvido nas lutas que levariam à Disrupção, pregava muito fora de Dundee. Contraiu tifo visitando doentes e morreu em 25 de março de 1843, aos 29 anos, dois meses antes da formação da Igreja Livre. O Memoir and Remains (1844), de Bonar, foi reeditado muitas vezes."
+    ],
+    "encontro": "Não houve um momento datado. Entre a morte de David (8 de julho de 1831) e 1832, M’Cheyne passou da religiosidade formal a uma fé pessoal; The Sum of Saving Knowledge lhe mostrou Cristo como sua justiça. Anos depois, no aniversário da morte do irmão, escreveu no diário que naquele dia perdera um irmão e começara a buscar um Irmão que não morre. A ação do Espírito, para ele, apareceu no avivamento de 1839–1840 e numa busca contínua de santidade pessoal, que considerava a maior necessidade de um pastor.",
+    "tracos": [
+     "Sensibilidade aguda ao pecado e busca de santidade pessoal",
+     "Ternura com crianças, doentes e pobres",
+     "Saúde frágil e consciência de uma vida curta",
+     "Paixão missionária, sobretudo pela conversão dos judeus"
+    ],
+    "padroes": [
+     "Visitar os paroquianos casa a casa, inclusive doentes contagiosos",
+     "Escrever cartas pastorais à congregação quando estava ausente",
+     "Promover reuniões de oração e classes para crianças e jovens"
+    ],
+    "habilidades": [
+     "Pregação simples, afetuosa e cheia de imagens bíblicas",
+     "Poesia e hinos (como “Jehovah Tsidkenu”)",
+     "Cuidado pastoral organizado numa paróquia urbana"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Leitura bíblica sistemática",
+      "detalhe": "Em 1842 preparou para St Peter um calendário que percorre o Antigo Testamento uma vez e o Novo Testamento e os Salmos duas vezes por ano, até hoje usado."
+     },
+     {
+      "nome": "Comunhão com Deus nas primeiras horas",
+      "detalhe": "Nas notas sobre “reforma pessoal” publicadas por Bonar, propôs-se dar as melhores horas da manhã à comunhão com Deus antes de ver qualquer pessoa."
+     },
+     {
+      "nome": "Diário, autoexame e confissão",
+      "detalhe": "Manteve diário espiritual com confissão minuciosa de pecados e resoluções concretas, publicado em parte por Bonar."
+     },
+     {
+      "nome": "Reuniões de oração",
+      "detalhe": "Durante o avivamento, segundo suas respostas ao presbitério de Aberdeen (1840), a congregação mantinha dezenas de reuniões de oração por semana, algumas dirigidas por crianças."
+     }
+    ],
+    "sombras": "A exigência consigo mesmo beirava o escrúpulo e contribuiu para o esgotamento físico. A defesa rigorosa do domingo (contra os trens dominicais, 1841) e a firmeza nas controvérsias da Igreja fizeram que adversários o vissem como severo. Críticos do avivamento de Dundee falaram de excitação emocional, e ele próprio admitiu que houve recaídas entre os despertados.",
+    "legado": "Influenciou diretamente Andrew Bonar, William C. Burns e os irmãos Andrew e John Murray; o Memoir de Bonar formou gerações de pastores e missionários (Jonathan Goforth entre eles); o calendário de leitura bíblica continua em uso e seus hinos permanecem em hinários."
+   },
+   "tags": [
+    "santidade",
+    "escritura",
+    "diario",
+    "arrependimento",
+    "intercessao",
+    "missoes"
+   ],
+   "fontes": [
+    {
+     "titulo": "Andrew A. Bonar, Memoir and Remains of the Rev. Robert Murray M’Cheyne (1844)",
+     "url": ""
+    },
+    {
+     "titulo": "Respostas de M’Cheyne ao presbitério de Aberdeen sobre o avivamento de Dundee (1840)",
+     "url": "https://revival-library.org/revival-resources/for-revival-seekers/study-papers/questions-on-revival-at-dundee-1840/"
+    },
+    {
+     "titulo": "L. J. Van Valen, Constrained by His Love: A New Biography of Robert Murray McCheyne (2002)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "wc-burns",
+   "nome": "William Chalmers Burns",
+   "anos": "1815–1868",
+   "ano_ref": 1839,
+   "local": "Escócia, Canadá e China",
+   "tradicao": "Presbiteriano (Igreja da Escócia, Igreja Livre; Igreja Presbiteriana Inglesa na China)",
+   "papel": "destaque",
+   "avivamento": "Avivamentos de Kilsyth e Dundee (1839–1840)",
+   "resumo": "Pregador cuja palavra desencadeou o avivamento de Kilsyth em 1839 e que depois foi o primeiro missionário da Igreja Presbiteriana Inglesa na China, onde viveu como chinês e marcou profundamente o jovem Hudson Taylor.",
+   "principal": {
+    "id": "mcheyne",
+    "nome": "Robert Murray M’Cheyne",
+    "como": "M’Cheyne, dois anos mais velho, escolheu o recém-licenciado Burns para substituí-lo em Dundee durante a viagem à Palestina (1839); a amizade, as cartas e o exemplo de piedade de M’Cheyne enquadraram o início do ministério de Burns, e o avivamento de Dundee uniu os dois. Era uma amizade entre quase pares, mais que um discipulado: por isso a confiança é provável.",
+    "ligacao": "pessoal",
+    "confianca": "provavel",
+    "fonte": "Islay Burns, Memoir of the Rev. Wm. C. Burns (1870); Bonar, Memoir and Remains of R. M. M’Cheyne (1844); Banner of Truth: https://banneroftruth.org/us/resources/articles/2007/william-chalmers-burns/"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "William Hamilton Burns (pai)",
+     "como": "Ministro de Kilsyth, criou o filho num lar piedoso; foi na temporada de comunhão da paróquia dele que William pregou o sermão de 23 de julho de 1839.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Islay Burns, Memoir of the Rev. Wm. C. Burns (1870)"
+    },
+    {
+     "id": null,
+     "nome": "James Robe e o avivamento de Kilsyth de 1742",
+     "como": "Kilsyth guardava a memória do avivamento de 1742, sob o ministro James Robe, contemporâneo de Whitefield; os relatos de 1839 apresentam o novo avivamento como a repetição daquele, quase cem anos depois.",
+     "ligacao": "tradicao",
+     "confianca": "provavel",
+     "fonte": "Christian Heritage Edinburgh, “Scottish Revival Series: 1839”: https://www.christianheritageedinburgh.org.uk/2024/03/28/scottish-revival-series-1839/"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em 1º de abril de 1815 em Dun, Angus, filho do pastor William Hamilton Burns, que em 1821 se mudou para Kilsyth. Estudou em Aberdeen e começou a aprender direito em Edimburgo, mas, por volta de 1831–1832, depois de uma conversão que ele mesmo chamaria de notável, decidiu ser pastor e missionário. Estudou teologia em Glasgow e foi licenciado em março de 1839, com o desejo de ir para a Índia.",
+     "Robert Murray M’Cheyne o convidou para ocupar seu púlpito em Dundee durante a viagem à Palestina. Em 23 de julho de 1839, pregando em Kilsyth sobre o Salmo 110.3, viu a congregação ser tomada por choro e clamor; em agosto, o mesmo se deu em Dundee. Nos anos seguintes pregou em Perth, Aberdeen, nas Highlands, na Irlanda e, de 1844 a 1846, entre os escoceses do Canadá.",
+     "Em 1847 partiu para a China como primeiro missionário da Igreja Presbiteriana Inglesa. Trabalhou em Hong Kong, Cantão, Amoy, Xangai e Swatow, onde foi preso e enviado de volta a Cantão. Adotou a roupa chinesa em 1855, seguindo o exemplo de Hudson Taylor, com quem passou sete meses em 1855–1856. Traduziu O Peregrino e hinos para o chinês.",
+     "Nunca se casou e viveu com quase nada. Depois de anos em Pequim, foi em 1867 para Newchwang (Yingkou), na Manchúria, onde morreu em 4 de abril de 1868."
+    ],
+    "encontro": "A conversão em Edimburgo (c. 1831–1832) foi decisiva, mas o momento de poder foi a pregação de 23 de julho de 1839 em Kilsyth: ao insistir no apelo final, Burns viu a congregação inteira ser tomada por uma comoção que atribuiu ao Espírito Santo, com choro e clamor por toda a igreja. Segundo o Memoir escrito pelo irmão, Islay, ele não buscava fenômenos e entendia o avivamento como resposta à oração de muitos.",
+    "tracos": [
+     "Seriedade solene, avessa a elogios e à popularidade",
+     "Dedicação indivisa a um único propósito",
+     "Simplicidade radical de vida",
+     "Coragem diante de prisão e perigo"
+    ],
+    "padroes": [
+     "Pregar ao ar livre, de cidade em cidade e de aldeia em aldeia",
+     "Identificar-se com o povo na roupa, na comida e na língua",
+     "Preparar-se para pregar com longos períodos de oração particular"
+    ],
+    "habilidades": [
+     "Pregação de avivamento a grandes multidões",
+     "Aprendizado de dialetos chineses",
+     "Tradução (O Peregrino em chinês)"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Oração prolongada",
+      "detalhe": "Contemporâneos e o Memoir de Islay Burns destacam os longos períodos de oração particular que precediam sua pregação nas campanhas escocesas."
+     },
+     {
+      "nome": "Vida simples",
+      "detalhe": "Na China viveu sem família e com o mínimo, viajando de barco e a pé, vestido e alimentado como os chineses."
+     },
+     {
+      "nome": "Diário",
+      "detalhe": "Manteve diário e cartas detalhadas, base do Memoir publicado em 1870."
+     }
+    ],
+    "sombras": "As reuniões de 1839–1840, com choro, gritos e desmaios, foram criticadas como histeria pelos moderados e investigadas pelo presbitério de Aberdeen em 1840. Seu temperamento austero parecia frio a alguns. Na China colheu poucos convertidos pessoalmente, e a recusa a qualquer conforto pesou sobre sua saúde.",
+    "legado": "Hudson Taylor, que o viu como pai espiritual; os irmãos Andrew e John Murray, que o ouviram na Escócia; a missão presbiteriana inglesa no sul da China; a tradução chinesa de O Peregrino."
+   },
+   "tags": [
+    "pregacao-itinerante",
+    "oracao-prolongada",
+    "simplicidade",
+    "missoes",
+    "sofrimento",
+    "mentoria"
+   ],
+   "fontes": [
+    {
+     "titulo": "Islay Burns, Memoir of the Rev. Wm. C. Burns (1870), cap. 6",
+     "url": "https://electricscotland.com/History/china/burns/chapter06.htm"
+    },
+    {
+     "titulo": "Banner of Truth, “William Chalmers Burns”",
+     "url": "https://banneroftruth.org/us/resources/articles/2007/william-chalmers-burns/"
+    },
+    {
+     "titulo": "Christian Heritage Edinburgh, “Scottish Revival Series: 1839”",
+     "url": "https://www.christianheritageedinburgh.org.uk/2024/03/28/scottish-revival-series-1839/"
+    },
+    {
+     "titulo": "Hudson Taylor, A Retrospect, cap. XI, “With the Rev. William Burns”",
+     "url": "https://biblehub.com/library/taylor/a_retrospect/chapter_xi_with_the_rev.htm"
+    }
+   ]
+  },
+  {
+   "id": "muller",
+   "nome": "George Müller",
+   "anos": "1805–1898",
+   "ano_ref": 1836,
+   "local": "Prússia (Halle) e Inglaterra (Teignmouth, Bristol)",
+   "tradicao": "Irmãos (Irmãos abertos), de origem luterana",
+   "papel": "destaque",
+   "avivamento": "Orfanatos de Bristol e as missões de fé",
+   "resumo": "Ex-estudante boêmio de Halle que, em Bristol, cuidou de mais de dez mil órfãos sem jamais pedir dinheiro a ninguém, só pela oração; seu Narrative fez dele o modelo das missões de fé do século XIX.",
+   "principal": {
+    "id": "francke",
+    "nome": "August Hermann Francke",
+    "como": "Estudou em Halle, cidade das fundações de Francke, e conta no Narrative que, em novembro de 1835, encontrou a biografia de Francke na casa de uma irmã e decidiu trabalhar de modo semelhante, não para imitar Francke, mas confiando no Senhor; o orfanato de Halle, mantido pela fé, foi o modelo declarado das casas de Bristol.",
+    "ligacao": "leitura",
+    "confianca": "documentada",
+    "fonte": "George Müller, A Narrative of Some of the Lord’s Dealings with George Müller (1837 e edições posteriores), entrada de 20 nov. 1835"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Anthony Norris Groves",
+     "como": "Dentista de Exeter que defendeu em Christian Devotedness (1825) a renúncia a acumular bens e partiu em 1829 para Bagdá sem salário garantido; seu exemplo levou Müller a recusar salário fixo em 1830, ano em que se casou com Mary Groves, irmã dele.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Müller, Narrative; Roger Steer, George Müller: Delighted in God (1975)"
+    },
+    {
+     "id": null,
+     "nome": "Henry Craik",
+     "como": "Escocês que Müller conheceu em Teignmouth em 1829; tornou-se seu companheiro de oração e de pastorado, mudou-se com ele para Bristol em 1832 e copastoreou Bethesda até morrer, em 1866.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Müller, Narrative; Arthur T. Pierson, George Müller of Bristol (1899)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Kroppenstedt, na Prússia, em 27 de setembro de 1805, filho de um coletor de impostos. Na adolescência mentia, roubava e jogava, e aos 16 anos chegou a ser preso por dívidas de hotel. Estudava teologia em Halle quando, num sábado de novembro de 1825, um colega o levou a uma reunião de oração numa casa particular; ver um homem ajoelhado orando o comoveu e iniciou sua conversão.",
+     "Decidido a ser missionário, foi para Londres em 1829 trabalhar com a sociedade anglicana de missão entre os judeus. Doente, recuperou-se em Teignmouth, onde conheceu Henry Craik e o ambiente dos Irmãos. Em 1830 casou-se com Mary Groves, assumiu uma pequena capela, recusou salário fixo e decidiu não pedir nada a ninguém, apenas a Deus. Em 1832 foi com Craik para Bristol.",
+     "Em 1834 fundou a Scriptural Knowledge Institution (escolas, Bíblias, apoio a missionários) e em 11 de abril de 1836 abriu a primeira casa para órfãs na Wilson Street. Entre 1849 e 1870 construiu cinco grandes casas em Ashley Down, com lugar para mais de 2 mil crianças ao mesmo tempo, e publicava nos relatórios cada oferta e cada resposta de oração. Em 1848 recusou-se a excluir em bloco de Bethesda os que vinham da assembleia de B. W. Newton, acusada de heresia, o que provocou a ruptura com J. N. Darby e a divisão entre Irmãos abertos e exclusivos.",
+     "Viúvo em 1870, casou-se com Susannah Grace Sanger e, dos 70 aos 87 anos, fez viagens de pregação por dezenas de países. Morreu em Bristol em 10 de março de 1898."
+    ],
+    "encontro": "Novembro de 1825, em Halle: numa reunião de oração em casa de um comerciante, ao ver um irmão ajoelhado pedir a bênção de Deus, Müller sentiu algo que nunca sentira e voltou para casa mudado, embora a transformação tenha sido gradual. No verão de 1829, em Teignmouth, viveu uma segunda virada que considerou quase tão importante quanto a conversão: passou a ter só as Escrituras como regra e o Espírito Santo como mestre. Em 1841 descobriu que seu primeiro dever de cada dia era ter a alma feliz no Senhor, alimentando-se da Palavra antes de orar.",
+    "tracos": [
+     "Confiança literal nas promessas de Deus",
+     "Meticulosidade contábil e administrativa",
+     "Calma perseverante sob pressão",
+     "Generosidade pessoal: doava quase tudo o que recebia"
+    ],
+    "padroes": [
+     "Levar toda necessidade só a Deus, sem apelos públicos nem dívidas",
+     "Registrar e publicar as respostas de oração como prova de que Deus ouve",
+     "Orar durante anos, às vezes décadas, pela conversão de pessoas específicas"
+    ],
+    "habilidades": [
+     "Administração de grandes instituições de caridade",
+     "Pregação bíblica expositiva, também em longas viagens internacionais",
+     "Escrita de testemunho (o Narrative)"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Meditação bíblica antes da oração",
+      "detalhe": "A partir de maio de 1841 passou a começar o dia lendo e meditando as Escrituras, versículo por versículo, até que a leitura se transformasse em confissão, gratidão e intercessão, em vez de começar diretamente pela oração."
+     },
+     {
+      "nome": "Oração de fé com registro",
+      "detalhe": "Anotava pedidos e datas das respostas; os relatórios anuais da instituição publicavam as ofertas recebidas e as respostas."
+     },
+     {
+      "nome": "Intercessão perseverante",
+      "detalhe": "Contava em palestras que orou durante muitos anos pela conversão de alguns amigos, e que alguns só se converteram depois de décadas."
+     },
+     {
+      "nome": "Leitura contínua da Bíblia",
+      "detalhe": "Lia a Bíblia inteira repetidas vezes, de capa a capa, ao longo de toda a vida."
+     }
+    ],
+    "sombras": "Sua posição em 1848 acelerou a divisão dos Irmãos. O regime das casas, com uniformes, disciplina rígida e pouco contato com o mundo de fora, era típico do assistencialismo vitoriano e foi criticado mais tarde. Críticos observaram que os relatórios e o Narrative, ao divulgar necessidades atendidas, funcionavam também como publicidade, ainda que sem pedidos diretos.",
+    "legado": "Hudson Taylor, Charles Cullis, Pandita Ramabai, Rees Howells e inúmeras missões de fé adotaram seu método; o Narrative foi traduzido em muitas línguas; a obra continua como George Müller Charitable Trust."
+   },
+   "tags": [
+    "fe-provisao",
+    "intercessao",
+    "escritura",
+    "servico-pobres",
+    "simplicidade",
+    "diario"
+   ],
+   "fontes": [
+    {
+     "titulo": "George Müller, A Narrative of Some of the Lord’s Dealings with George Müller (1837 e edições posteriores)",
+     "url": ""
+    },
+    {
+     "titulo": "Arthur T. Pierson, George Müller of Bristol (1899)",
+     "url": ""
+    },
+    {
+     "titulo": "Roger Steer, George Müller: Delighted in God (1975)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "hudson-taylor",
+   "nome": "James Hudson Taylor",
+   "anos": "1832–1905",
+   "ano_ref": 1865,
+   "local": "Inglaterra (Barnsley, Hull, Londres) e China",
+   "tradicao": "Evangélico interdenominacional (origem metodista; ligado aos Irmãos e a Keswick)",
+   "papel": "destaque",
+   "avivamento": "Missão para o Interior da China e as missões de fé",
+   "resumo": "Fundador da China Inland Mission (1865), a primeira grande missão de fé, que levou centenas de missionários às províncias do interior vivendo e se vestindo como chineses; tornou-se o símbolo do missionário que confia só em Deus para o sustento.",
+   "principal": {
+    "id": "wc-burns",
+    "nome": "William Chalmers Burns",
+    "como": "Em 1855–1856 passaram sete meses juntos pregando nas cidades dos canais perto de Xangai e depois em Swatow. Taylor descreve em A Retrospect a impressão profunda que lhe deixaram a vida santa e a comunhão constante de Burns com Deus, e seus biógrafos registram que o considerava um pai espiritual; com Burns aprendeu a pregação itinerante entre os chineses e uma piedade austera.",
+    "ligacao": "pessoal",
+    "confianca": "documentada",
+    "fonte": "Hudson Taylor, A Retrospect, cap. XI: https://biblehub.com/library/taylor/a_retrospect/chapter_xi_with_the_rev.htm; Howard e Geraldine Taylor, Hudson Taylor in Early Years (1911), parte V, “Seven Months with William Burns”"
+   },
+   "outras": [
+    {
+     "id": "muller",
+     "nome": "George Müller",
+     "como": "Taylor conhecia os relatos de Müller e adotou o mesmo princípio de não pedir dinheiro nem contrair dívidas; a instituição de Müller enviou ofertas a Taylor e à CIM durante muitos anos, e os dois se conheceram pessoalmente.",
+     "ligacao": "pessoal",
+     "confianca": "provavel",
+     "fonte": "Howard e Geraldine Taylor, Hudson Taylor and the China Inland Mission (1918); Roger Steer, J. Hudson Taylor: A Man in Christ (1990)"
+    },
+    {
+     "id": null,
+     "nome": "Karl Gützlaff",
+     "como": "A Sociedade de Evangelização da China, pela qual Taylor partiu em 1853, nasceu da influência da carreira e dos escritos do missionário prussiano Gützlaff, defensor de evangelizar o interior com obreiros que vivessem como chineses.",
+     "ligacao": "tradicao",
+     "confianca": "documentada",
+     "fonte": "Biografias de Taylor; resumo em https://en.wikipedia.org/wiki/Hudson_Taylor"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Barnsley, Yorkshire, em 21 de maio de 1832, filho do farmacêutico e pregador leigo metodista James Taylor. Em junho de 1849, aos 17 anos, converteu-se lendo um folheto sobre a obra consumada de Cristo, enquanto a mãe, longe de casa, orava por ele. Meses depois consagrou-se a Deus e sentiu o chamado para a China.",
+     "Estudou medicina em Hull e em Londres e treinou-se para viver pela fé: vivia com o mínimo, doava boa parte do que ganhava e, quando o patrão esqueceu seu salário, decidiu obter o necessário só pela oração. Partiu em 1853 pela Sociedade de Evangelização da China e chegou a Xangai em 1º de março de 1854. Adotou a roupa chinesa em 1855, passou sete meses com William C. Burns, deixou a sociedade endividada em 1857 e trabalhou independente em Ningbo, onde se casou com Maria Dyer em 1858.",
+     "Doente, voltou à Inglaterra em 1860. Em 25 de junho de 1865, na praia de Brighton, depois de longa luta interior, pediu a Deus 24 obreiros para as províncias sem missionários e fundou a China Inland Mission; em 1866 partiu com o grupo do Lammermuir. Vieram o motim de Yangzhou (1868), a descoberta da “vida trocada” (1869), a morte de Maria (1870) e o casamento com Jennie Faulding (1871).",
+     "Pediu a Deus 18 obreiros (1875), 70 (1881) e 100 (1887), recebeu os “Sete de Cambridge” (1885) e falou em Keswick e nos Estados Unidos. Na rebelião dos Boxers (1900) morreram 58 missionários da CIM e 21 crianças, e ele recusou indenizações. Morreu em Changsha em 3 de junho de 1905, quando a missão tinha cerca de 800 missionários."
+    ],
+    "encontro": "Duas experiências marcam sua vida no Espírito: a conversão de junho de 1849 e a de setembro de 1869, em Zhenjiang. Exausto e abatido com a própria infidelidade, leu numa carta do colega John McCarthy que não se tratava de lutar para ter fé, mas de descansar no Fiel; entendeu que já estava unido a Cristo como o ramo à videira. Descreveu o resultado como uma vida trocada, de descanso e alegria, que atribuiu ao Espírito revelando Cristo a ele.",
+    "tracos": [
+     "Fé ousada em pedidos concretos e numerados",
+     "Empatia com os chineses e disposição de se tornar um deles",
+     "Persistência sob doença, luto e críticas",
+     "Senso de urgência pelos que nunca ouviram o evangelho"
+    ],
+    "padroes": [
+     "Pedir a Deus números exatos de obreiros e anunciar o pedido",
+     "Viver e vestir-se como os chineses e exigir o mesmo dos missionários",
+     "Enviar obreiros sem salário garantido, sem pedir dinheiro e sem dívidas",
+     "Viajar sem parar entre a China e o Ocidente para recrutar e visitar as estações"
+    ],
+    "habilidades": [
+     "Medicina e cirurgia básicas",
+     "Organização e liderança de uma missão internacional",
+     "Comunicação de visão missionária (China’s Spiritual Need and Claims, 1865)"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Bíblia e oração de madrugada",
+      "detalhe": "Os filhos contam em Hudson Taylor’s Spiritual Secret (1932) que, mesmo em viagem, ele lia a Bíblia e orava à luz de vela nas horas da madrugada."
+     },
+     {
+      "nome": "Oração de fé pelo sustento",
+      "detalhe": "Desde Hull treinou-se para depender só da oração para o próprio sustento; a CIM adotou o princípio de não pedir dinheiro nem contrair dívidas."
+     },
+     {
+      "nome": "Vida simples",
+      "detalhe": "Em Londres viveu durante meses com uma dieta de pão escuro e maçãs para poder doar e se preparar para a China, como conta em A Retrospect."
+     },
+     {
+      "nome": "Jejum e oração em conjunto",
+      "detalhe": "Convocava a missão a dias de jejum e oração em momentos decisivos, como na conferência de Anqing (1886), de onde saiu o pedido dos cem obreiros."
+     }
+    ],
+    "sombras": "Houve conflitos no grupo do Lammermuir (1866–1867), com a exclusão de um missionário. Foi criticado por expor mulheres solteiras e famílias aos perigos do interior, e o motim de Yangzhou (1868) gerou debate no Parlamento e acusações de imprudência. Sua liderança centralizada provocou uma crise com o conselho de Londres (1886–1893). A família pagou alto preço: vários filhos morreram na China e outros cresceram longe dos pais.",
+    "legado": "A China Inland Mission (hoje OMF International) e o modelo das missões de fé; os “Sete de Cambridge” e C. T. Studd; missionários como Amy Carmichael, que o ouviu em Keswick, e Jonathan Goforth; Pandita Ramabai leu sua biografia e adotou a vida de fé."
+   },
+   "tags": [
+    "fe-provisao",
+    "missoes",
+    "madrugada",
+    "escritura",
+    "simplicidade",
+    "jejum",
+    "sofrimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "J. Hudson Taylor, A Retrospect (1894)",
+     "url": "https://archive.org/download/aretrospect00tayluoft/aretrospect00tayluoft.pdf"
+    },
+    {
+     "titulo": "Howard e Geraldine Taylor, Hudson Taylor in Early Years (1911) e Hudson Taylor and the China Inland Mission (1918)",
+     "url": ""
+    },
+    {
+     "titulo": "Howard e Geraldine Taylor, Hudson Taylor’s Spiritual Secret (1932)",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "avivamentos": [],
+ "ajustes": "Parte 2 de 4 (M’Cheyne, W. C. Burns, Müller, Hudson Taylor). Os avivamentos do grupo estão na parte 1. MUDANÇAS: (1) mcheyne: mantido chalmers como principal (aluno na Divinity Hall, documentado por Bonar); as outras passaram a ser o irmão David M’Cheyne (cuja morte, em 1831, o despertou) e Brainerd (leitura documentada no diário); Edwards saiu das “outras” por ter menos peso nas fontes, mas é mencionado no texto. (2) wc-burns: mantido mcheyne como principal, rebaixado a provável (amizade de quase pares, não discipulado); outras: o pai, William Hamilton Burns, e a memória do avivamento de Kilsyth de 1742 (James Robe). (3) muller: confirmado francke (leitura documentada no Narrative, 20 nov. 1835); whitefield saiu das outras por falta de fonte nesta rodada; entraram A. N. Groves (renúncia ao salário em 1830; cunhado) e Henry Craik (copastor em Bristol). (4) hudson-taylor: a referência principal mudou de muller (V) para wc-burns, porque o convívio de sete meses em 1855–1856 e o papel de pai espiritual estão documentados em A Retrospect e na biografia de Howard Taylor; muller passou a outra (provável) e Gützlaff entrou como tradição (a Sociedade de Evangelização da China nasceu da influência dele). Não encontrei fonte para a frase de que Taylor chamou Gützlaff de “avô da CIM”, por isso não a usei."
+}

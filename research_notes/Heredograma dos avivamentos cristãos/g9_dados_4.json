@@ -1,0 +1,414 @@
+{
+  "grupo": "g9",
+  "pessoas": [
+    {
+      "id": "wilkerson",
+      "nome": "David Wilkerson",
+      "anos": "1931–2011",
+      "ano_ref": 1959,
+      "local": "Estados Unidos (Pensilvânia; Nova York; Lindale, Texas)",
+      "tradicao": "Pentecostal (Assembleias de Deus); depois independente",
+      "papel": "destaque",
+      "avivamento": "Desafio Jovem e Movimento de Jesus; influência sobre Duquesne (1967)",
+      "resumo": "Pastor pentecostal do interior da Pensilvânia que, em 1958, foi às ruas de Nova York pregar a membros de gangues e fundou o Desafio Jovem (Teen Challenge). O livro A Cruz e o Punhal (1963) levou o batismo no Espírito Santo a leitores de todas as igrejas e ajudou a desencadear a Renovação Carismática Católica; depois fundou a Times Square Church.",
+      "principal": {
+        "id": "ravenhill",
+        "nome": "Leonard Ravenhill",
+        "como": "Amigo e mentor mais velho, sobretudo depois que ambos se instalaram em Lindale, Texas, nos anos 1970 e 1980: segundo o filho Gary Wilkerson, a influência de Ravenhill sobre o pai foi primária, ajudou-o a sair de um legalismo rígido e a entender a graça, e alimentou sua ênfase em oração e santidade.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Gary Wilkerson e R. S. B. Sawyer, David Wilkerson: The Cross, the Switchblade, and the Man Who Believed (Zondervan, 2014), citado em resenha (https://billmuehlenberg.com/2024/11/29/wilkerson-the-love-of-god-and-the-puritans/); Kairos Ministries, 'Flawed yet yielded' (https://kairosmin.org/2015/02/26/flawed-yet-yielded). Fontes secundárias; por isso 'provável'."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Kenneth e Jay Wilkerson (pai e avô)",
+          "como": "O pai, Kenneth, pastor das Assembleias de Deus, e o avô, Jay, pregador pentecostal itinerante, deram-lhe a fé, o hábito da oração e o modelo de pregação; em A Cruz e o Punhal ele lembra o avô como pregador de fogo.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "David Wilkerson, John e Elizabeth Sherrill, The Cross and the Switchblade (Bernard Geis, 1963)."
+        },
+        {
+          "id": "kuhlman",
+          "nome": "Kathryn Kuhlman",
+          "como": "A Kathryn Kuhlman Foundation alugou o salão e forneceu recepcionistas e coral para as reuniões de Wilkerson em Pittsburgh; ele pregou por vezes em eventos dela e os dois escreveram, com outros autores, um livro sobre o fim dos tempos (1973).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Christianity Today (1965), 'Personalities: Challenging the Switchblade Set' (https://www.christianitytoday.com/1965/01/personalites-challenging-switchblade-set); Kairos Ministries (https://kairosmin.org/2015/02/26/flawed-yet-yielded)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "David Ray Wilkerson nasceu em 19 de maio de 1931, em Hammond, Indiana, filho e neto de pregadores pentecostais. Recebeu o batismo no Espírito Santo ainda menino, estudou por um tempo no Central Bible Institute, das Assembleias de Deus, e em 1953 casou-se com Gwendolyn Carosso. Pastoreava uma pequena igreja em Philipsburg, Pensilvânia, quando, em fevereiro de 1958, viu na revista Life a foto de sete adolescentes julgados por um assassinato em Nova York.",
+          "Foi ao tribunal, tentou falar com o juiz, foi expulso e fotografado como pregador fanático; mesmo assim ficou na cidade e começou a pregar nas ruas aos membros de gangues. Num comício de 1958 converteu-se Nicky Cruz, líder dos Mau Maus. Do trabalho nasceu o Desafio Jovem (Teen Challenge), com casas de recuperação para dependentes de drogas que se espalharam pelo mundo, inclusive pelo Brasil.",
+          "A Cruz e o Punhal (1963), escrito com John e Elizabeth Sherrill, vendeu milhões de exemplares, virou filme em 1970 e levou leitores católicos e protestantes a buscar o batismo no Espírito; estudantes de Duquesne o leram antes do retiro de 1967. Nos anos 1970 Wilkerson fundou a World Challenge, publicou a profética The Vision (1973) e mudou-se para Lindale, no Texas.",
+          "Em 1987 voltou a Nova York e fundou a Times Square Church, em plena Broadway, que pastoreou por mais de vinte anos. Morreu em 27 de abril de 2011, numa colisão de carro no Texas."
+        ],
+        "encontro": "Wilkerson conta que, no fim dos anos 1950, decidiu vender a televisão e passar o tempo que gastava diante dela em oração, da meia-noite às duas da manhã. Foi numa dessas noites, em fevereiro de 1958, que folheou a revista Life e se sentiu tocado até as lágrimas pela foto dos adolescentes acusados de homicídio, com a convicção de que devia ir a Nova York. A partir daí entendeu seu chamado como obediência imediata a essas impressões, testadas em oração. O relato está em A Cruz e o Punhal.",
+        "tracos": [
+          "Compaixão por marginalizados, dependentes químicos e jovens de gangues",
+          "Obediência imediata a impressões recebidas em oração",
+          "Severidade profética contra o pecado e a mornidão da Igreja",
+          "Simplicidade pessoal e desconfiança do sucesso"
+        ],
+        "padroes": [
+          "Ia pessoalmente aos lugares mais perigosos para pregar",
+          "Criava estruturas de cuidado de longo prazo (casas de recuperação) e não só eventos",
+          "Publicava advertências proféticas sobre juízo e crise moral",
+          "Convocava a Igreja a reuniões de oração e arrependimento"
+        ],
+        "habilidades": [
+          "Evangelismo de rua e trabalho com dependentes",
+          "Pregação profética e pastoral",
+          "Escrita devocional de grande alcance"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração noturna",
+            "detalhe": "Vendeu a televisão e passou a orar todas as noites da meia-noite às duas da manhã, segundo A Cruz e o Punhal."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Recorria ao jejum antes de decisões e de campanhas e o pregava como parte da busca de santidade."
+          },
+          {
+            "nome": "Reuniões de oração na igreja",
+            "detalhe": "Na Times Square Church manteve reuniões semanais de oração como prioridade da congregação."
+          },
+          {
+            "nome": "Leitura dos puritanos e clássicos",
+            "detalhe": "Sob influência de Ravenhill, alimentou-se de autores puritanos e de biografias de avivalistas, que marcaram sua pregação madura."
+          }
+        ],
+        "sombras": "Suas previsões proféticas — em The Vision (1973) e em advertências posteriores sobre colapso econômico e tumultos em Nova York — em boa parte não se cumpriram como anunciado. Nos primeiros anos, segundo amigos e o próprio filho, seu ministério foi marcado por legalismo. Pesquisadores questionaram as altas taxas de recuperação de dependentes atribuídas ao Desafio Jovem em divulgações antigas.",
+        "legado": "O Desafio Jovem tornou-se uma das maiores redes cristãs de recuperação de dependentes do mundo, inclusive no Brasil. A Cruz e o Punhal influenciou o retiro de Duquesne (1967) e a Renovação Carismática Católica. Nicky Cruz e muitos ex-dependentes tornaram-se evangelistas; Steve Hill, do avivamento de Brownsville, é ligado a ele (ver g10). A Times Square Church e os sermões de Wilkerson continuam circulando."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "madrugada",
+        "jejum",
+        "obediencia",
+        "servico-pobres",
+        "santidade",
+        "arrependimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "David Wilkerson, John e Elizabeth Sherrill, The Cross and the Switchblade (Bernard Geis, 1963)",
+          "url": ""
+        },
+        {
+          "titulo": "Gary Wilkerson e R. S. B. Sawyer, David Wilkerson: The Cross, the Switchblade, and the Man Who Believed (Zondervan, 2014)",
+          "url": ""
+        },
+        {
+          "titulo": "Christianity Today (1965), 'Personalities: Challenging the Switchblade Set'",
+          "url": "https://www.christianitytoday.com/1965/01/personalites-challenging-switchblade-set"
+        }
+      ]
+    },
+    {
+      "id": "chuck-smith",
+      "nome": "Chuck Smith",
+      "anos": "1927–2013",
+      "ano_ref": 1968,
+      "local": "Estados Unidos (Ventura; Costa Mesa, Califórnia)",
+      "tradicao": "Evangelho Quadrangular; depois Calvary Chapel (evangélica independente, de raiz pentecostal moderada)",
+      "papel": "destaque",
+      "avivamento": "Movimento de Jesus (1967–1975)",
+      "resumo": "Pastor formado na Igreja do Evangelho Quadrangular que, em 1968, abriu a pequena Calvary Chapel de Costa Mesa aos hippies convertidos. Com ensino bíblico versículo a versículo e liberdade de estilo, tornou-se o pastor do Movimento de Jesus e fundou uma rede de mais de mil igrejas.",
+      "principal": {
+        "id": "aimee",
+        "nome": "Aimee Semple McPherson",
+        "como": "Smith formou-se no LIFE Bible College, a escola fundada por Aimee em Los Angeles, e foi pastor da Igreja Quadrangular, a denominação criada por ela, durante cerca de dezessete anos antes de fundar a Calvary Chapel; o pentecostalismo moderado e a ênfase evangelística da Calvary vêm dessa herança, embora ele tenha dito que sempre se sentiu deslocado ali.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Verbetes 'Chuck Smith (pastor)' e 'Calvary Chapel Association' (Wikipédia em inglês, lidos por meio de busca); Chuck Smith, Chuck Smith: A Memoir of Grace (Word for Today, 2009)."
+      },
+      "outras": [
+        {
+          "id": "frisbee",
+          "nome": "Lonnie Frisbee",
+          "como": "Em 1968 Kay Smith pediu para conhecer um hippie, e Frisbee foi levado à casa dos Smith; o jovem evangelista trouxe à Calvary Chapel centenas de jovens da contracultura e os batismos no mar, transformando a igreja e o ministério de Smith.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Larry Eskridge, God's Forever Family (Oxford University Press, 2013); Chuck Smith e Hugh Steven, The Reproducers (Regal, 1972)."
+        },
+        {
+          "id": null,
+          "nome": "Maude Smith (mãe)",
+          "como": "A mãe, cristã pentecostal dedicada, ensinou-lhe as Escrituras desde criança e, segundo a autobiografia, foi a influência espiritual decisiva da juventude.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Chuck Smith, A Memoir of Grace (2009). Não conferido diretamente nesta rodada."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Charles Ward Smith nasceu em 25 de junho de 1927, em Ventura, Califórnia, numa família da Igreja Quadrangular. Formou-se no LIFE Bible College, em Los Angeles, em meados dos anos 1940, casou-se com Kay Johnson em 1948 e foi pastor quadrangular em cidades do Arizona e da Califórnia por cerca de dezessete anos, com pouco crescimento e crescente frustração com programas e métodos denominacionais.",
+          "Ao preparar estudos bíblicos, adotou o ensino versículo a versículo de livros inteiros da Bíblia, que se tornaria sua marca. Em 1965 assumiu a pequena Calvary Chapel de Costa Mesa, com cerca de 25 pessoas.",
+          "Em 1968 Kay Smith, comovida com os hippies das praias, pediu para conhecer um deles; Lonnie Frisbee chegou à casa dos Smith, e em pouco tempo a igreja se encheu de jovens descalços. Smith abriu casas comunitárias (a House of Miracles), batizou milhares de convertidos nas enseadas de Corona del Mar e, em 1971, apoiou a criação da gravadora Maranatha! Music, berço da música cristã contemporânea. A capa da Time de junho de 1971 sobre a 'Revolução de Jesus' deu fama nacional ao movimento.",
+          "Nas décadas seguintes a Calvary Chapel tornou-se rede de mais de mil igrejas, com escolas bíblicas e rádios. Smith afastou-se de Frisbee em 1971 e de John Wimber em 1982, por discordar de ênfases carismáticas mais intensas. Morreu de câncer em 3 de outubro de 2013."
+        ],
+        "encontro": "Smith cresceu na fé pentecostal da mãe e entregou a vida ao ministério na adolescência. O momento que redefiniu seu ministério foi menos uma experiência mística que uma descoberta: depois de anos de frustração como pastor denominacional, entendeu que devia simplesmente ensinar a Bíblia inteira, livro por livro, e confiar que o Espírito Santo faria a obra. A chegada dos hippies em 1968, que Kay e ele receberam com oração e hospitalidade, ele interpretou como a resposta de Deus a essa entrega.",
+        "tracos": [
+          "Mansidão e paternalidade pastoral",
+          "Pragmatismo e simplicidade",
+          "Prudência diante de excessos carismáticos",
+          "Abertura a quem era rejeitado pelas igrejas tradicionais"
+        ],
+        "padroes": [
+          "Ensino bíblico expositivo, livro por livro, em todos os cultos",
+          "Batismos em massa no mar",
+          "Delegação de liderança a jovens convertidos, que plantavam novas igrejas",
+          "Separação de colaboradores quando divergiam da linha 'equilibrada' da Calvary"
+        ],
+        "habilidades": [
+          "Ensino bíblico acessível",
+          "Plantação e multiplicação de igrejas",
+          "Pastoreio de jovens da contracultura",
+          "Uso de música e rádio no ministério"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Estudo bíblico sequencial",
+            "detalhe": "Lia e ensinava a Bíblia inteira em ciclos, livro por livro, e esperava o mesmo dos pastores da rede."
+          },
+          {
+            "nome": "Oração em casal e hospitalidade",
+            "detalhe": "Com Kay, orava pelos jovens das praias e abriu a própria casa e casas comunitárias aos convertidos."
+          },
+          {
+            "nome": "Dependência do Espírito",
+            "detalhe": "Ensinava a buscar o enchimento do Espírito Santo em reuniões posteriores aos cultos (as 'afterglow'), sem exigir manifestações públicas."
+          }
+        ],
+        "sombras": "Em End Times (1978) Smith sugeriu que o arrebatamento ocorreria provavelmente até 1981, o que não aconteceu. Seu modelo de liderança pastoral forte, chamado de 'modelo de Moisés', foi criticado por concentrar poder; ele rompeu com Frisbee e Wimber e por anos a história oficial da Calvary minimizou o papel de Frisbee.",
+        "legado": "A Calvary Chapel e suas derivadas (Harvest, de Greg Laurie; Vineyard, que nasceu em parte dela) multiplicaram igrejas pelo mundo, inclusive no Brasil. A Maranatha! Music abriu o caminho da música de adoração contemporânea. Greg Laurie, Raul Ries, Skip Heitzig e John Wimber passaram pela Calvary."
+      },
+      "tags": [
+        "escritura",
+        "estudo",
+        "comunidade",
+        "mentoria",
+        "adoracao"
+      ],
+      "fontes": [
+        {
+          "titulo": "Chuck Smith, Chuck Smith: A Memoir of Grace (Word for Today, 2009)",
+          "url": ""
+        },
+        {
+          "titulo": "Larry Eskridge, God's Forever Family: The Jesus People Movement in America (Oxford University Press, 2013)",
+          "url": ""
+        },
+        {
+          "titulo": "Donald E. Miller, Reinventing American Protestantism (University of California Press, 1997)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "frisbee",
+      "nome": "Lonnie Frisbee",
+      "anos": "1949–1993",
+      "ano_ref": 1968,
+      "local": "Estados Unidos (Costa Mesa e San Francisco, Califórnia); África do Sul e Europa",
+      "tradicao": "Movimento de Jesus; Calvary Chapel; Vineyard (carismático)",
+      "papel": "destaque",
+      "avivamento": "Movimento de Jesus (1968–1971) e início da Vineyard (1980)",
+      "resumo": "Jovem hippie convertido que foi o evangelista carismático do Movimento de Jesus na Calvary Chapel e, em 1980, o catalisador do derramamento do Espírito na igreja de John Wimber, origem da Vineyard. Sua homossexualidade e sua morte por AIDS levaram as duas redes a apagá-lo por anos da própria história.",
+      "principal": {
+        "id": "kuhlman",
+        "nome": "Kathryn Kuhlman",
+        "como": "Frisbee admirava Kathryn Kuhlman, frequentou o círculo dela e em 1971 foi convidado do programa de televisão dela, onde falou de Jesus e dos profetas; seu estilo de invocar o Espírito Santo sobre a plateia, com pessoas caindo e sendo curadas, segue o modelo dos cultos de milagres dela, o que Chuck Smith via com desconforto.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "MinistryWatch, 'Lonnie Frisbee: The Sad Story of a Hippie Preacher' (https://ministrywatch.com/lonnie-frisbee-the-sad-story-of-a-hippie-preacher/); KQED, sobre o documentário Frisbee: The Life and Death of a Hippie Preacher, de David Di Sabatino, 2005 (https://www.kqed.org/trulyca/54/frisbee-the-life-and-death-of-a-hippie-preacher). A influência é afirmada por fontes secundárias, sem declaração direta dele que eu tenha conferido."
+      },
+      "outras": [
+        {
+          "id": "chuck-smith",
+          "nome": "Chuck Smith",
+          "como": "A partir de 1968 Smith o acolheu em casa, deu-lhe a direção de uma casa comunitária e a liderança das reuniões de jovens da Calvary Chapel; foi seu pastor até a ruptura de 1971.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Larry Eskridge, God's Forever Family (2013); verbete 'Lonnie Frisbee' (Wikipédia em inglês, lido por meio de busca)."
+        },
+        {
+          "id": null,
+          "nome": "Ted Wise e a comunidade The Living Room",
+          "como": "Em San Francisco, em 1967, Frisbee ligou-se à missão The Living Room e à comunidade House of Acts, de Ted e Liz Wise, entre os primeiros 'Jesus people' de Haight-Ashbury, onde foi discipulado depois da conversão.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Eskridge, God's Forever Family (2013); documentário de Di Sabatino (2005). Não conferido diretamente nesta rodada."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Lonnie Ray Frisbee nasceu em 6 de junho de 1949, em Costa Mesa, Califórnia, numa família desestruturada. Adolescente, mergulhou na contracultura e nas drogas; segundo seu relato, teve uma experiência de chamado em meados dos anos 1960, lendo o Evangelho de João no Tahquitz Canyon, perto de Palm Springs. Em San Francisco, onde estudava arte, ligou-se em 1967 aos primeiros 'Jesus people' de Haight-Ashbury, em torno de Ted Wise.",
+          "Em 1968 chegou à casa de Chuck e Kay Smith e começou a evangelizar nas praias. Suas reuniões de quarta-feira na Calvary Chapel levaram centenas de jovens à conversão, ao batismo no mar e ao batismo no Espírito, com curas e manifestações que inquietavam Smith. Em 1971 deixou a Calvary e, segundo seus biógrafos, passou alguns anos ligado ao movimento de discipulado (Shepherding) da Flórida.",
+          "No Dia das Mães de 1980, convidado por John Wimber a dar testemunho na Calvary Chapel de Yorba Linda, convidou o Espírito Santo a vir sobre os jovens presentes; seguiram-se tremores, línguas e choro, e o episódio é contado como o início do ministério de sinais de Wimber e da Vineyard. Frisbee viajou com Wimber à África do Sul e à Europa no início dos anos 1980.",
+          "Afastado por causa de relações homossexuais que vieram a público, viveu os últimos anos à margem das igrejas que ajudara a fazer crescer. Morreu de AIDS em 12 de março de 1993, aos 43 anos."
+        ],
+        "encontro": "Frisbee contava ter tido, ainda sob efeito de drogas, uma visão de Jesus e um chamado ao ministério no Tahquitz Canyon, lendo o Evangelho de João; o relato é autobiográfico, recolhido no documentário de Di Sabatino (2005), e não tem verificação independente. Pouco depois buscou o batismo no Espírito Santo entre os primeiros cristãos hippies de San Francisco. Seu ministério girou em torno de uma oração simples, invocando o Espírito Santo sobre as pessoas, como fez em Yorba Linda em 1980.",
+        "tracos": [
+          "Carisma e espontaneidade de profeta hippie",
+          "Ousadia para orar em público por manifestações do Espírito",
+          "Fragilidade emocional e conflitos interiores",
+          "Desapego de cargos e estruturas"
+        ],
+        "padroes": [
+          "Pregação curta seguida de convite ao Espírito Santo sobre toda a plateia",
+          "Evangelização nas praias e batismos no mar",
+          "Ministério itinerante, sempre à sombra de um pastor mais estruturado"
+        ],
+        "habilidades": [
+          "Comunicação com a contracultura",
+          "Ministério de cura e de 'imposição' do Espírito sobre grupos",
+          "Evangelismo pessoal"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Leitura do Novo Testamento",
+            "detalhe": "Começou a vida cristã lendo os Evangelhos e Atos com os 'Jesus people' de San Francisco, que tomavam a igreja de Atos como modelo literal."
+          },
+          {
+            "nome": "Oração e jejum",
+            "detalhe": "Segundo companheiros, jejuava e orava antes das reuniões; não há dados verificáveis sobre frequência."
+          }
+        ],
+        "sombras": "Manteve, ao longo do ministério, relações homossexuais que escondia e que levaram ao seu afastamento da Calvary Chapel e da Vineyard; morreu de AIDS em 1993. As duas redes por anos minimizaram ou omitiram seu papel nas próprias histórias, o que o documentário de 2005 e historiadores posteriores criticaram. Críticos também apontam excessos emocionais nas reuniões que conduzia.",
+        "legado": "Foi a faísca evangelística do Movimento de Jesus em Costa Mesa e do derramamento de 1980 que deu origem ao ministério de sinais de John Wimber e à Vineyard; por meio da Vineyard, sua oração de convite ao Espírito Santo chegou a Toronto e às igrejas carismáticas do mundo."
+      },
+      "tags": [
+        "busca-espirito",
+        "cura-milagres",
+        "pregacao-itinerante",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Larry Eskridge, God's Forever Family: The Jesus People Movement in America (Oxford University Press, 2013)",
+          "url": ""
+        },
+        {
+          "titulo": "KQED, 'Frisbee: The Life and Death of a Hippie Preacher' (documentário de David Di Sabatino, 2005)",
+          "url": "https://www.kqed.org/trulyca/54/frisbee-the-life-and-death-of-a-hippie-preacher"
+        },
+        {
+          "titulo": "MinistryWatch, 'Lonnie Frisbee: The Sad Story of a Hippie Preacher'",
+          "url": "https://ministrywatch.com/lonnie-frisbee-the-sad-story-of-a-hippie-preacher/"
+        }
+      ]
+    },
+    {
+      "id": "wimber",
+      "nome": "John Wimber",
+      "anos": "1934–1997",
+      "ano_ref": 1980,
+      "local": "Estados Unidos (Yorba Linda e Anaheim, Califórnia); Reino Unido",
+      "tradicao": "Quacre evangélico; Calvary Chapel; Vineyard (terceira onda)",
+      "papel": "destaque",
+      "avivamento": "Terceira onda e Vineyard (1980–1997); ver 'terceira-onda-vineyard' em g10",
+      "resumo": "Músico profissional convertido que, a partir de 1980, uniu a teologia do Reino de George Eldon Ladd a um ministério de cura praticado por toda a congregação. Fundador da Associação Vineyard e professor do famoso curso MC510 no Seminário Fuller, foi o principal nome da 'terceira onda' e influenciou fortemente a renovação anglicana britânica.",
+      "principal": {
+        "id": "frisbee",
+        "nome": "Lonnie Frisbee",
+        "como": "No Dia das Mães de 1980, Wimber convidou Frisbee a dar testemunho no culto da noite da igreja que pastoreava em Yorba Linda; Frisbee invocou o Espírito Santo sobre os jovens e o derramamento que se seguiu marcou o início do ministério de sinais e curas de Wimber e da Vineyard. Frisbee trabalhou com ele nos anos seguintes.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Vineyard USA, 'John Wimber (1934-1997)' (https://vineyardusa.org/about/john-wimber/); Carol Wimber, John Wimber: The Way It Was (Hodder & Stoughton, 1999). No plano teológico, a referência principal seria George Eldon Ladd, fora do roteiro."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "George Eldon Ladd",
+          "como": "Os livros de Ladd, professor do Seminário Fuller, sobre o Reino de Deus já presente e ainda não consumado deram a Wimber a estrutura teológica que justificava esperar curas e dons do Espírito hoje; a aplicação dessa teologia à cura é a marca da Vineyard.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Christian History Institute, 'Healing power' (https://christianhistoryinstitute.org/magazine/article/healing-power-ch-142); John Wimber e Kevin Springer, Power Evangelism (Harper & Row, 1986)."
+        },
+        {
+          "id": null,
+          "nome": "C. Peter Wagner",
+          "como": "Wagner o levou ao Instituto Fuller de Evangelismo e Crescimento de Igreja (1975–1978) e, em 1982, abriu-lhe as portas do Seminário Fuller para o curso MC510, 'Sinais, maravilhas e crescimento da igreja'; foi Wagner quem cunhou o termo 'terceira onda'.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "C. Peter Wagner, The Third Wave of the Holy Spirit (Vine, 1988); Vineyard USA (https://vineyardusa.org/about/john-wimber/)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "John Richard Wimber nasceu em 25 de fevereiro de 1934, em Kirksville, Missouri, e cresceu sem igreja. Músico talentoso, fez carreira no pop dos anos 1960 como arranjador e tecladista dos Righteous Brothers. Em 1963, com o casamento em crise, ele e a esposa, Carol, entraram num estudo bíblico conduzido por Gunner Payne, um leigo quacre de Yorba Linda, e se converteram.",
+          "Wimber deixou a música, evangelizou com intensidade e tornou-se copastor da igreja dos Amigos (quacres) de Yorba Linda. De 1975 a 1978 trabalhou com C. Peter Wagner no Instituto Fuller de Evangelismo e Crescimento de Igreja, onde conheceu relatos de crescimento acompanhado de curas no Terceiro Mundo. Em 1977 um grupo de oração da esposa deu origem a uma nova igreja, filiada à Calvary Chapel.",
+          "Depois de meses orando por enfermos sem resultados visíveis, viu as primeiras curas em 1978; no Dia das Mães de 1980, com Lonnie Frisbee, a igreja viveu um derramamento do Espírito. Em 1982 deixou a Calvary Chapel e assumiu a Vineyard, rede iniciada por Kenn Gulliksen; a igreja de Anaheim cresceu para milhares de membros. No Seminário Fuller ensinou o curso MC510 (1982–1985), e o livro Power Evangelism (1986) espalhou sua proposta.",
+          "Nas conferências britânicas dos anos 1980, ensinou anglicanos como David Pytches e Sandy Millar a orar pelos doentes com o convite 'Vem, Espírito Santo'. Enfrentou o câncer a partir de 1993 e, em 1995, desligou a Toronto Airport Vineyard da associação. Morreu em 17 de novembro de 1997."
+        ],
+        "encontro": "A conversão veio em 1963, no estudo bíblico de Gunner Payne: Wimber conta que, ao ver os outros orarem, caiu de joelhos em lágrimas e entregou a vida a Cristo. O segundo marco foi a busca, em 1977–1978, por um ministério de cura: pregou por meses sobre Lucas e orou pelos doentes sem ver resultado, até que uma mulher foi curada. O terceiro foi o Dia das Mães de 1980, quando o Espírito Santo caiu sobre os jovens da igreja; ele passou a noite em dúvida, pediu a Deus uma confirmação e, segundo seu relato, a recebeu.",
+        "tracos": [
+          "Humildade e humor desarmantes, sem pose de 'homem de Deus'",
+          "Pragmatismo de músico e de consultor de igrejas",
+          "Sede de autenticidade e desconfiança de espetáculo",
+          "Coragem para arriscar e admitir erros"
+        ],
+        "padroes": [
+          "Treinar toda a congregação, e não só o pastor, para orar pelos doentes e exercer os dons",
+          "Oração de cura com entrevista, diagnóstico, convite ao Espírito e verificação",
+          "Cultos com longos períodos de adoração íntima antes do ensino",
+          "Conferências de treinamento em outras igrejas e países"
+        ],
+        "habilidades": [
+          "Composição e liderança de música de adoração",
+          "Ensino acessível, com humor",
+          "Formação de líderes e plantação de igrejas",
+          "Diálogo entre carismáticos e evangélicos históricos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Adoração íntima",
+            "detalhe": "Fez da adoração prolongada, com canções dirigidas a Deus e não sobre Deus, o centro do culto, e ensinou isso a toda a Vineyard."
+          },
+          {
+            "nome": "Oração por enfermos como prática regular",
+            "detalhe": "Orou pelos doentes por meses sem ver resultado antes das primeiras curas e manteve a prática como disciplina, não como evento."
+          },
+          {
+            "nome": "Estudo bíblico do Reino",
+            "detalhe": "Estudava os Evangelhos à luz da teologia do Reino de Ladd e ensinou a Vineyard a ler o ministério de Jesus como modelo."
+          }
+        ],
+        "sombras": "Teólogos evangélicos criticaram a 'evangelização com poder' por dar peso excessivo às experiências; o Christian Research Institute e outros publicaram avaliações críticas. Entre 1989 e 1991 ele acolheu os 'profetas de Kansas City', cujas profecias erradas causaram crise, e depois reconheceu falhas de supervisão. A relação com Frisbee foi minimizada nas narrativas oficiais da Vineyard por muitos anos. O desligamento de Toronto (1995) gerou dor e divisão.",
+        "legado": "A Vineyard espalhou-se por dezenas de países e sua música de adoração marcou as igrejas do mundo inteiro. Influenciou diretamente Randy Clark, Bill Johnson e John Arnott (ver g10), Mike Bickle e, na Inglaterra, Sandy Millar, Nicky Gumbel e o curso Alpha."
+      },
+      "tags": [
+        "cura-milagres",
+        "adoracao",
+        "busca-espirito",
+        "estudo",
+        "comunidade",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "John Wimber e Kevin Springer, Power Evangelism (Harper & Row, 1986)",
+          "url": ""
+        },
+        {
+          "titulo": "Carol Wimber, John Wimber: The Way It Was (Hodder & Stoughton, 1999)",
+          "url": ""
+        },
+        {
+          "titulo": "Vineyard USA, 'John Wimber (1934-1997)'",
+          "url": "https://vineyardusa.org/about/john-wimber/"
+        },
+        {
+          "titulo": "Christian History Institute, 'Healing power'",
+          "url": "https://christianhistoryinstitute.org/magazine/article/healing-power-ch-142"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 4 de 5 do grupo g9. (1) David Wilkerson: confirmado Leonard Ravenhill como principal, mas 'provável' (afirmado pelo filho Gary Wilkerson e por fontes secundárias; a relação é sobretudo dos anos de Lindale). Mudei o ano_ref de 1958 para 1959 para respeitar a regra de que o principal (Ravenhill, ano_ref 1959 no roteiro) não pode ser posterior; o ministério de rua em Nova York começou em 1958–1959. As outras são pai e avô (documentada) e Kathryn Kuhlman (documentada: a fundação dela patrocinou as reuniões de Wilkerson em Pittsburgh). (2) Chuck Smith: Aimee confirmada, mas como ligação de tradição (LIFE Bible College e 17 anos na Igreja Quadrangular; Aimee morreu em 1944, antes de ele entrar no ministério). Outras: Lonnie Frisbee e a mãe, Maude Smith. (3) Lonnie Frisbee: mantive Kathryn Kuhlman como principal, rebaixada para 'provável' (participou do programa de TV dela em 1971; a influência sobre o seu estilo é afirmada por fontes secundárias). Outras: Chuck Smith e Ted Wise. A conversão no Tahquitz Canyon e a ligação com Ted Wise não foram verificadas nesta rodada. (4) John Wimber: mantive Lonnie Frisbee como principal (Dia das Mães de 1980, documentado pela Vineyard USA); George Eldon Ladd (leitura) e C. Peter Wagner (pessoal) são as outras. Gunner Payne, que o levou à conversão em 1963, aparece no texto; não o confirmei por busca."
+}

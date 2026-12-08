@@ -1,0 +1,250 @@
+{
+  "grupo": "g8",
+  "pessoas": [
+    {
+      "id": "wade-harris",
+      "nome": "William Wadé Harris",
+      "anos": "c. 1860–1929",
+      "ano_ref": 1913,
+      "local": "Libéria; Costa do Marfim; Costa do Ouro (hoje Gana)",
+      "tradicao": "Metodista de origem; catequista episcopal; profeta independente",
+      "papel": "destaque",
+      "avivamento": "Movimento do profeta Harris (1913–1915)",
+      "resumo": "Profeta liberiano que, em cerca de dezoito meses de pregação a pé pela costa da Costa do Marfim e da Costa do Ouro, levou dezenas de milhares de pessoas a abandonar os fetiches e receber o batismo, no maior movimento de conversão em massa da África Ocidental até então.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley",
+        "como": "Ligação de tradição: Harris foi criado e convertido na missão metodista episcopal da Libéria e pregou no idioma do revivalismo metodista (arrependimento, batismo, domingo, Dez Mandamentos); ao partir, mandava os convertidos esperar mestres com a Bíblia, e foram os metodistas britânicos que os acolheram a partir de 1924.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Wikipedia (en), William Wadé Harris: https://en.wikipedia.org/wiki/William_Wad%C3%A9_Harris; David A. Shank, Prophet Harris, the “Black Elijah” of West Africa (1994)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Jesse Lowrie",
+          "como": "Pastor da missão metodista episcopal em cuja casa Harris passou parte da juventude, aprendeu a ler e escrever e por quem foi batizado, por volta de 1881–1882.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en), William Wadé Harris; Christianity Today / Christian History: A Soul of Fire"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu por volta de 1860 entre os grebos, perto do cabo Palmas, no sudeste da Libéria. Criado em parte na casa do pastor metodista Jesse Lowrie, aprendeu a ler e a escrever e converteu-se por volta de 1881–1882. Trabalhou como marinheiro e, a partir de 1888, como professor e catequista da Igreja Episcopal.",
+          "Envolvido na política grebo e favorável aos britânicos, foi preso em 1909 ou 1910 depois de hastear a bandeira britânica durante uma revolta contra o governo liberiano. Na prisão relatou a visão do anjo Gabriel que o chamou a ser profeta. Libertado, abandonou as roupas ocidentais e passou a andar de túnica branca e turbante, com uma cruz de bambu, uma Bíblia, uma cabaça e uma taça para batizar.",
+          "Em 1913, acompanhado de algumas mulheres que cantavam, seguiu a pé pela costa da Costa do Marfim até a Costa do Ouro, pregando o Deus único, a queima dos fetiches, a guarda do domingo e o batismo imediato; as estimativas falam em mais de cem mil batizados em cerca de dezoito meses. As autoridades francesas, temendo o movimento em plena guerra, expulsaram-no no fim de 1914 ou início de 1915.",
+          "De volta à Libéria, continuou a pregar em escala menor e morreu pobre em 1929. As comunidades que deixou permaneceram anos sem pastores, até serem encontradas pelos metodistas britânicos em 1924; outra parte formou a Igreja Harrista."
+        ],
+        "encontro": "Na prisão, em 1910 segundo a maioria das fontes, Harris relatou que o anjo Gabriel lhe apareceu e o chamou a ser profeta dos últimos tempos, mandando-o abandonar os fetiches e as roupas europeias e batizar os povos. Segundo os depoimentos colhidos por historiadores, descreveu também a descida do Espírito sobre ele como água derramada na cabeça. O relato vem dele mesmo, não de registros contemporâneos.",
+        "tracos": [
+          "Autoridade profética simples e direta",
+          "Coragem diante de autoridades coloniais",
+          "Desapego: não cobrava pelo batismo nem pelas curas",
+          "Fidelidade à Bíblia como fonte única"
+        ],
+        "padroes": [
+          "Batizava imediatamente quem renunciava aos fetiches",
+          "Mandava os convertidos construir capelas e esperar mestres com a Bíblia",
+          "Viajava a pé com um pequeno grupo de mulheres que cantavam"
+        ],
+        "habilidades": [
+          "Pregação simbólica e direta, com intérpretes, em muitas línguas locais",
+          "Liderança de massas",
+          "Confronto com as práticas religiosas tradicionais"
+        ],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Carregava sempre a Bíblia e pregava a partir de Moisés, Elias e dos Evangelhos, insistindo nos Dez Mandamentos e no domingo." },
+          { "nome": "Oração", "detalhe": "Orava pelos enfermos e pelos possessos ao batizar, usando a cruz e a Bíblia como sinais." },
+          { "nome": "Simplicidade", "detalhe": "Vestia uma túnica branca simples, vivia da hospitalidade e recusava pagamento." }
+        ],
+        "sombras": "Segundo os historiadores, viajava com mais de uma companheira e não condenava a poligamia entre os convertidos, o que gerou atrito com as missões. Seu envolvimento político pró-britânico na Libéria e a pretensão de ser profeta dos últimos tempos foram questionados, e as datas e detalhes de sua vida dependem em grande parte de seus próprios relatos.",
+        "legado": "A Igreja Metodista da Costa do Marfim, que recebeu a maior parte dos convertidos a partir de 1924; a Igreja Harrista, cujo líder John Ahui foi designado por ele em 1928; igrejas independentes de Gana, como a Igreja dos Doze Apóstolos."
+      },
+      "tags": ["pregacao-itinerante", "obediencia", "arrependimento", "missoes", "simplicidade", "cura-milagres"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): William Wadé Harris", "url": "https://en.wikipedia.org/wiki/William_Wad%C3%A9_Harris" },
+        { "titulo": "Christian History: A Soul of Fire", "url": "https://christianhistoryinstitute.org/magazine/article/soul-of-fire" },
+        { "titulo": "Boston University, artigo de Gabriel Allen sobre Harris (OpenBU)", "url": "https://open.bu.edu/server/api/core/bitstreams/67c20554-2426-4cf6-ad2d-576ffc7f7d9d/content" },
+        { "titulo": "David A. Shank, Prophet Harris, the “Black Elijah” of West Africa (Brill, 1994)", "url": "" }
+      ]
+    },
+    {
+      "id": "kimbangu",
+      "nome": "Simon Kimbangu",
+      "anos": "c. 1887–1951",
+      "ano_ref": 1921,
+      "local": "Congo Belga (Nkamba, Baixo Congo; Elisabethville)",
+      "tradicao": "Batista (Baptist Missionary Society); fundador do kimbanguismo",
+      "papel": "destaque",
+      "avivamento": "Movimento profético de Nkamba (1921)",
+      "resumo": "Catequista batista congolês cujos cinco meses de pregação e curas em 1921 atraíram multidões a Nkamba; condenado pelos belgas, passou trinta anos preso, e de seu movimento nasceu uma das maiores igrejas independentes da África.",
+      "principal": {
+        "id": "carey",
+        "nome": "William Carey",
+        "como": "Ligação institucional: Kimbangu foi formado e batizado pela Baptist Missionary Society, fundada por Carey em 1792, na estação de Ngombe Lutete. Não há influência pessoal nem leitura de Carey; a herança é a da missão batista britânica.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Wikipedia (en), Simon Kimbangu: https://en.wikipedia.org/wiki/Simon_Kimbangu"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Missionários batistas da BMS em Ngombe Lutete",
+          "como": "Na missão estudou, foi batizado com a esposa Marie Muilu em 1915 e tornou-se pregador leigo e evangelista, aprendendo a Bíblia na tradução em kikongo feita pelos batistas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en), Simon Kimbangu; Christian History 79, The People's Prophet: https://www.christianitytoday.com/history/issues/issue-79/peoples-prophet.html"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Nkamba, no Baixo Congo, em 1887 ou 1889 (as fontes divergem). Ficou órfão cedo e passou muitos anos na escola e missão batista de Ngombe Lutete, da Baptist Missionary Society; ali foi batizado com a esposa, Marie Muilu, em 1915, e mais tarde atuou como pregador leigo.",
+          "Relatou ter ouvido, por volta de 1918, um chamado para pastorear e curar; resistiu e foi trabalhar em Léopoldville (Kinshasa). Em março de 1921 teve nova visão e, em 6 de abril, data que a igreja kimbanguista celebra, curou uma mulher doente. Multidões acorreram a Nkamba, que passou a ser chamada de Nova Jerusalém: pregação bíblica, curas, abandono de fetiches, condenação da poligamia e das danças tradicionais, e escolas e igrejas das missões cheias.",
+          "As autoridades belgas, temendo agitação política e o abandono do trabalho, ordenaram sua prisão em 6 de junho de 1921. Ele fugiu, entregou-se em setembro e, em 3 de outubro, foi condenado à morte por um tribunal militar; a pena foi comutada em prisão perpétua. Passou cerca de trinta anos preso em Elisabethville (Lubumbashi), onde morreu em 12 de outubro de 1951, enquanto seus seguidores eram deportados para outras regiões.",
+          "O movimento sobreviveu na clandestinidade e foi reconhecido em 1959 como Igreja de Jesus Cristo sobre a Terra pelo Profeta Simon Kimbangu, a primeira igreja independente africana a entrar no Conselho Mundial de Igrejas."
+        ],
+        "encontro": "Segundo os relatos recolhidos por historiadores e pela tradição kimbanguista, ouviu em 1918 uma voz que se identificou como Cristo e o mandou cuidar do rebanho; fugiu do chamado, até que a visão de março de 1921 e a cura de 6 de abril o levaram a começar o ministério público.",
+        "tracos": [
+          "Relutância inicial diante do chamado",
+          "Mansidão e recusa da violência",
+          "Firmeza e paciência na prisão",
+          "Rigor moral"
+        ],
+        "padroes": [
+          "Impunha as mãos e orava pelos enfermos",
+          "Exigia o abandono dos fetiches e da poligamia",
+          "Pregava com leitura bíblica e cânticos em kikongo"
+        ],
+        "habilidades": [
+          "Pregação popular em kikongo",
+          "Liderança de multidões",
+          "Ensino bíblico simples"
+        ],
+        "disciplinas": [
+          { "nome": "Oração pelos enfermos", "detalhe": "Oração com imposição de mãos, centro dos cinco meses de ministério em 1921." },
+          { "nome": "Escritura", "detalhe": "Pregação a partir da Bíblia em kikongo traduzida pelos batistas, com ênfase nos Dez Mandamentos." },
+          { "nome": "Paciência no sofrimento", "detalhe": "Trinta anos de prisão sem incitar revolta, segundo os relatos dos seguidores e de historiadores." }
+        ],
+        "sombras": "A sentença foi desproporcional e é hoje vista como injusta; missionários batistas e católicos também desconfiaram do movimento. Por outro lado, a teologia kimbanguista posterior atribuiu a Kimbangu e a seus descendentes um papel quase messiânico, o que levou à suspensão da igreja no Conselho Mundial de Igrejas em 2021; esses desenvolvimentos são dos seguidores, não do breve ministério do próprio Kimbangu.",
+        "legado": "A Igreja Kimbanguista, dirigida por seus filhos (entre eles Joseph Diangienda) e netos, com membresia estimada entre 5 e 20 milhões (números disputados); Nkamba como centro de peregrinação; modelo para movimentos proféticos congoleses."
+      },
+      "tags": ["cura-milagres", "sofrimento", "obediencia", "arrependimento", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Simon Kimbangu", "url": "https://en.wikipedia.org/wiki/Simon_Kimbangu" },
+        { "titulo": "Christian History 79: The People's Prophet", "url": "https://www.christianitytoday.com/history/issues/issue-79/peoples-prophet.html" },
+        { "titulo": "Boston University, biografia de Kimbangu (OpenBU)", "url": "https://open.bu.edu/server/api/core/bitstreams/324ec610-4504-4ff1-9e6a-dd1f526e1e17/content" },
+        { "titulo": "Marie-Louise Martin, Kimbangu: An African Prophet and His Church (1975)", "url": "" }
+      ]
+    },
+    {
+      "id": "babalola",
+      "nome": "Joseph Ayo Babalola",
+      "anos": "1904–1959",
+      "ano_ref": 1930,
+      "local": "Nigéria (Ilesa e terra iorubá)",
+      "tradicao": "Pentecostal aladura: Faith Tabernacle, Igreja Apostólica e Christ Apostolic Church",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Oke-Oye, Ilesa (1930)",
+      "resumo": "Ex-operador de rolo compressor que, chamado por uma voz em 1928, liderou o avivamento de Ilesa de 1930, origem da Christ Apostolic Church e um dos marcos do pentecostalismo africano.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes: retorno direto ao Evangelho",
+        "como": "Seu chamado, em 1928, veio segundo ele por uma voz e por visões, sem mestre humano; começou a pregar arrependimento e cura pela oração antes de se filiar a qualquer igreja pentecostal.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Wikipedia (en), Joseph Ayo Babalola: https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola; DACB, Babalola, Joseph Ayo: https://dacb.org/stories/nigeria/babalola4-joseph/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "David O. Odubanjo",
+          "como": "Líder do Faith Tabernacle em Lagos, elo com a igreja-mãe americana; acolheu Babalola, convidou-o à reunião de Ilesa de 1930 e dividiu com ele e Isaac Akinyele a liderança do movimento que virou a Christ Apostolic Church.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "DACB, Odubanjo, David Osmond: https://dacb.org/stories/nigeria/odubanjo-david-osmond/"
+        },
+        {
+          "id": "evan-roberts",
+          "nome": "Evan Roberts",
+          "como": "Ligação de tradição: a Igreja Apostólica britânica, à qual o movimento se filiou em 1931, nasceu de convertidos do Avivamento Galês, como D. P. Williams; seus missionários trouxeram o modelo de apóstolos e profetas que Babalola seguiu até a separação, por volta de 1939–1940.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Wikipedia (en), Joseph Ayo Babalola; Guardian (Nigéria), Revival and reformation: https://guardian.ng/sunday-magazine/ibru-ecumenical-centre/revival-and-reformation-4/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 25 de abril de 1904 em Odo-Owa, no atual estado de Kwara, em família anglicana. Estudou pouco e trabalhou como operador de rolo compressor no Departamento de Obras Públicas, na construção de estradas.",
+          "Em 1928, segundo seu relato, ouviu uma voz que o chamava a deixar o emprego e pregar; depois de jejuar e ter visões, começou a anunciar arrependimento e cura pela oração, tocando um sino e usando água abençoada. Ligou-se ao Faith Tabernacle, ramo nigeriano de uma igreja de Filadélfia que rejeitava remédios.",
+          "Em 1930, durante um encontro de líderes do Faith Tabernacle em Ilesa, orou por um menino morto que, segundo os relatos, voltou à vida. As reuniões passaram para o morro de Oke-Oye e por semanas atraíram multidões, com curas relatadas, queima de ídolos e amuletos e conversões em massa em toda a terra iorubá. Muitos membros de igrejas anglicanas e metodistas aderiram, o que despertou a oposição do clero das missões e a vigilância das autoridades coloniais.",
+          "Em 1931 o movimento filiou-se à Igreja Apostólica britânica; por volta de 1939–1940, divergências sobre a cura divina e o uso de remédios levaram à separação e à formação da Christ Apostolic Church, com Odubanjo e Akinyele. Babalola seguiu como evangelista itinerante até morrer em 1959."
+        ],
+        "encontro": "Em 1928, enquanto trabalhava com o rolo compressor, relatou ter ouvido uma voz que o chamou pelo nome e o mandou largar o emprego. Seguiu-se um período de jejum, em que contou ter visto um homem vestido de branco e recebido instruções para pregar e curar. A narrativa vem dele e da tradição da igreja.",
+        "tracos": [
+          "Simplicidade de homem do povo",
+          "Ousadia na fé pela cura divina",
+          "Obediência a visões e impressões",
+          "Desprendimento quanto à liderança institucional"
+        ],
+        "padroes": [
+          "Tocava um sino para reunir o povo e chamar ao arrependimento",
+          "Queimava ídolos e amuletos entregues pelos convertidos",
+          "Retirava-se para orar e jejuar em montes e matas"
+        ],
+        "habilidades": [
+          "Ministério de cura e libertação",
+          "Pregação itinerante em iorubá",
+          "Formação de profetas e evangelistas leigos"
+        ],
+        "disciplinas": [
+          { "nome": "Jejum", "detalhe": "Jejuns prolongados marcaram o chamado de 1928 e a preparação de suas campanhas." },
+          { "nome": "Oração nos montes", "detalhe": "Oração em montes e lugares isolados, prática que a Christ Apostolic Church manteve nos seus montes de oração." },
+          { "nome": "Escritura", "detalhe": "Pregação a partir da Bíblia iorubá, com ênfase nas curas dos Evangelhos e de Atos." }
+        ],
+        "sombras": "A recusa a todo remédio, herdada do Faith Tabernacle, custou vidas e provocou conflito com os missionários; houve tensões com as autoridades coloniais por campanhas contra a feitiçaria. Os relatos de ressurreições e curas em massa vêm sobretudo de testemunhos da própria igreja, e as fontes divergem sobre datas e sobre quem deve ser chamado de fundador da Christ Apostolic Church (Babalola, Odubanjo ou Akinyele).",
+        "legado": "A Christ Apostolic Church, uma das maiores igrejas pentecostais iorubás; a tradição dos montes de oração; a geração aladura e pentecostal nigeriana que veio depois."
+      },
+      "tags": ["jejum", "cura-milagres", "pregacao-itinerante", "obediencia", "arrependimento", "oracao-prolongada"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Joseph Ayo Babalola", "url": "https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola" },
+        { "titulo": "DACB: Babalola, Joseph Ayo", "url": "https://dacb.org/stories/nigeria/babalola4-joseph/" },
+        { "titulo": "Boston University, estudo sobre Babalola (OpenBU)", "url": "https://open.bu.edu/server/api/core/bitstreams/8048d2d8-acc5-4891-940f-a6c97530fd2d/content" },
+        { "titulo": "Pew Research Center: Historical Overview of Pentecostalism in Nigeria (2006)", "url": "https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-nigeria/" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "harris-1913",
+      "nome": "Movimento do profeta Harris",
+      "ano_inicio": 1913,
+      "ano_fim": 1915,
+      "local": "Litoral da Costa do Marfim e oeste da Costa do Ouro (Gana)",
+      "descricao": "William Wadé Harris percorreu a pé a costa pregando o Deus único, a destruição dos fetiches, a guarda do domingo e o batismo; as estimativas falam em mais de cem mil batizados em cerca de dezoito meses, até sua expulsão pelas autoridades francesas. As aldeias construíram capelas e esperaram dez anos por mestres, até a chegada dos metodistas britânicos em 1924.",
+      "pessoas": ["wade-harris"],
+      "fonte": "Wikipedia (en), William Wadé Harris: https://en.wikipedia.org/wiki/William_Wad%C3%A9_Harris; David A. Shank, Prophet Harris (1994)"
+    },
+    {
+      "id": "kimbangu-1921",
+      "nome": "Movimento profético de Nkamba",
+      "ano_inicio": 1921,
+      "ano_fim": 1921,
+      "local": "Nkamba e Baixo Congo, Congo Belga",
+      "descricao": "De abril a setembro de 1921, as curas e a pregação de Simon Kimbangu atraíram multidões a Nkamba, com abandono de fetiches e igrejas missionárias cheias. A repressão belga, a condenação de Kimbangu e a deportação de seguidores empurraram o movimento para a clandestinidade, de onde saiu a Igreja Kimbanguista, reconhecida em 1959.",
+      "pessoas": ["kimbangu"],
+      "fonte": "Wikipedia (en), Simon Kimbangu: https://en.wikipedia.org/wiki/Simon_Kimbangu; Christian History 79"
+    },
+    {
+      "id": "oke-oye-1930",
+      "nome": "Avivamento de Oke-Oye (Ilesa)",
+      "ano_inicio": 1930,
+      "ano_fim": 1931,
+      "local": "Ilesa e terra iorubá, sudoeste da Nigéria",
+      "descricao": "Começou em julho ou setembro de 1930 (as fontes divergem), num encontro do Faith Tabernacle em Ilesa, quando Joseph Ayo Babalola orou por um menino morto que, segundo os relatos, reviveu; as reuniões no morro de Oke-Oye atraíram multidões, com curas relatadas e queima de ídolos. Daí saíram a filiação à Igreja Apostólica britânica e, depois, a Christ Apostolic Church.",
+      "pessoas": ["babalola"],
+      "fonte": "Wikipedia (en), Joseph Ayo Babalola: https://en.wikipedia.org/wiki/Joseph_Ayo_Babalola; DACB"
+    }
+  ],
+  "ajustes": "Parte 4 (Wadé Harris, Kimbangu e Babalola). MUDANÇAS: (1) wade-harris: mantido john-wesley como tradição, agora provável (foi criado e batizado na missão metodista episcopal; os convertidos foram depois acolhidos pelos metodistas); a referência pessoal documentada é Jesse Lowrie, que entra como única outra porque as fontes não sustentam uma segunda pessoa (a visão do anjo Gabriel está no encontro). (2) kimbangu: mantido carey só como herança institucional da Baptist Missionary Society, inferida; a única outra referência sustentada são os missionários batistas de Ngombe Lutete, sem nome individual verificado. (3) babalola: troquei o principal de evan-roberts para pentecostes (leitura, provável), porque o chamado de 1928 veio sem mestre humano e o avivamento de 1930 é anterior à filiação à Igreja Apostólica (1931). D. O. Odubanjo (pessoal) e evan-roberts (tradição galesa da Igreja Apostólica, inferida) ficaram em outras; D. P. Williams é citado no texto."
+}

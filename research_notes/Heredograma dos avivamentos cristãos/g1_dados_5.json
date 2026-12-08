@@ -1,0 +1,266 @@
+{
+  "grupo": "g1",
+  "pessoas": [
+    {
+      "id": "cassiano",
+      "nome": "João Cassiano",
+      "anos": "c. 360–c. 435",
+      "ano_ref": 420,
+      "local": "Belém, Egito (Scetis), Constantinopla, Roma e Marselha",
+      "tradicao": "Monaquismo egípcio levado ao Ocidente latino",
+      "papel": "destaque",
+      "avivamento": "Monaquismo provençal: Marselha e Lérins (c. 410–435)",
+      "resumo": "Monge que passou cerca de quinze anos entre os pais do deserto egípcio e depois, em Marselha, traduziu a experiência deles para o Ocidente nas Instituições e nas Conferências. Por meio de Bento, sua doutrina da oração contínua e da pureza de coração formou todo o monaquismo latino.",
+      "principal": {
+        "id": "crisostomo",
+        "nome": "João Crisóstomo",
+        "como": "Ao sair do Egito (c. 399–400), Cassiano foi a Constantinopla, onde Crisóstomo o ordenou diácono; quando o bispo foi deposto, levou a Roma, com Germano, a carta do clero de Constantinopla em sua defesa (404–405). Trinta anos depois, em Sobre a Encarnação (VII.31), ainda lembra com afeto a cidade de sua ordenação e o bispo que o consagrou ao ministério. É o mestre pessoal documentado; o conteúdo de sua espiritualidade, porém, veio dos abades do Egito (veja outras).",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Cassiano, Sobre a Encarnação do Senhor contra Nestório VII.30–31: https://www.ccel.org/ccel/schaff/npnf211.iv.vii.viii.xxx.html; Paládio, Diálogo 3"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Evágrio Pôntico",
+          "como": "Desde o estudo de Salvatore Marsili (anos 1930), aceita-se que a teologia ascética de Cassiano depende fortemente de Evágrio: os oito vícios principais, a pureza de coração, a oração sem imagens. Cassiano viveu no Egito no tempo em que Evágrio ensinava em Kellia, mas não o cita pelo nome, provavelmente por causa da condenação do origenismo; a convivência pessoal é provável, não documentada.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Columba Stewart, Cassian the Monk (Oxford, 1998); https://en.wikipedia.org/wiki/John_Cassian"
+        },
+        {
+          "id": null,
+          "nome": "Abba Moisés e os abades de Scetis",
+          "como": "As Conferências apresentam Cassiano e Germano interrogando os anciãos do deserto: Moisés, o Etíope (conferências 1–2, sobre o objetivo da vida monástica e a discrição), Pafnúcio, Isaac (sobre a oração, 9–10), Queremon e outros. As conversas são reconstruções literárias escritas vinte e cinco anos depois, mas os encontros fazem parte da biografia aceita.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Cassiano, Conferências 1–2, 9–10 e prefácios"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu por volta de 360, provavelmente na Cítia Menor (Dobruja, na atual Romênia), segundo Genádio; alguns estudiosos preferem a Gália. Bilíngue em latim e grego, entrou jovem, com o amigo Germano, num mosteiro de Belém.",
+          "Por volta de 385 os dois foram ao Egito, visitaram os monges do delta e depois Scetis e a região de Kellia, onde ficaram, com uma breve volta a Belém, cerca de quinze anos. Quando o bispo Teófilo de Alexandria se voltou contra os monges origenistas (399–400), partiram para Constantinopla, onde Crisóstomo ordenou Cassiano diácono.",
+          "Depois do exílio de Crisóstomo, Cassiano foi a Roma em sua defesa (404–405) e ali talvez tenha sido ordenado presbítero. Por volta de 415 fixou-se em Marselha e fundou dois mosteiros, um masculino (São Vítor) e um feminino. A pedido do bispo Castor de Apt escreveu as Instituições (c. 420–424), sobre a vida comum e os oito vícios, e depois as 24 Conferências (c. 425–429), dedicadas em parte a Honorato e Euquério, monges de Lérins.",
+          "Em 430, a pedido do futuro papa Leão, escreveu Sobre a Encarnação contra Nestório. Morreu em Marselha por volta de 435. Sua Conferência 13, sobre graça e livre-arbítrio, foi atacada por Próspero de Aquitânia e mais tarde rotulada de “semipelagiana”."
+        ],
+        "encontro": "Cassiano não narra conversão. O momento decisivo foi a primeira conferência com Abba Moisés em Scetis, que lhe mostrou que o alvo do monge é a pureza de coração e o fim é o Reino de Deus. Nas conferências 9 e 10, Abba Isaac ensina a oração contínua por meio de um único versículo e descreve a “oração de fogo”, que ultrapassa as palavras e brota do Espírito, experiência que Cassiano apresenta como o cume da vida monástica.",
+        "tracos": [
+          "Curiosidade espiritual de peregrino que busca mestres",
+          "Equilíbrio e discrição, avesso a excessos ascéticos",
+          "Fidelidade a amigos e mestres (Germano, Crisóstomo)",
+          "Talento de tradutor entre culturas"
+        ],
+        "padroes": [
+          "Viajar em busca de anciãos experientes e interrogá-los",
+          "Adaptar com moderação os costumes egípcios ao clima e à cultura da Gália",
+          "Ensinar por meio de diálogos e casos concretos"
+        ],
+        "habilidades": [
+          "Sistematização da vida espiritual (vícios, virtudes, oração)",
+          "Fundação e direção de mosteiros",
+          "Escrita didática que transmitiu o deserto ao Ocidente"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração contínua com um versículo",
+            "detalhe": "Repetir sem cessar “Ó Deus, vem em meu auxílio; Senhor, apressa-te em socorrer-me” (Sl 70.1) em toda situação, no trabalho, na tentação e ao adormecer (Conferências X.10)."
+          },
+          {
+            "nome": "Ofício dos doze salmos",
+            "detalhe": "Os monges egípcios cantavam doze salmos nas reuniões da tarde e da noite, com orações em silêncio depois de cada um (Instituições II.4–11)."
+          },
+          {
+            "nome": "Jejum moderado e constante",
+            "detalhe": "Abba Moisés recomenda uma refeição diária moderada em vez de jejuns extremos seguidos de excessos; a medida citada é de dois pães pequenos por dia (Conferências II.19–26)."
+          },
+          {
+            "nome": "Abertura dos pensamentos ao ancião",
+            "detalhe": "Revelar ao ancião os pensamentos e tentações, sem esconder nada, é para Moisés o caminho da discrição (Conferências II.10–11)."
+          },
+          {
+            "nome": "Trabalho manual meditativo",
+            "detalhe": "Trabalhar com as mãos na cela, como os egípcios trançando cestos, enquanto se medita a Escritura (Instituições II.14)."
+          }
+        ],
+        "frase": {
+          "texto": "Ó Deus, vem em meu auxílio; Senhor, apressa-te em socorrer-me.",
+          "fonte": "Salmo 70.1, fórmula de oração contínua ensinada por Abba Isaac em Cassiano, Conferências X.10"
+        },
+        "sombras": "Sua defesa da cooperação humana no início da salvação (Conferência 13) foi combatida por Próspero de Aquitânia como contrária a Agostinho, e o Decreto Gelasiano (séc. VI) incluiu suas obras entre as de leitura não recomendada; o Ocidente nunca o canonizou de forma universal. Os diálogos atribuídos aos abades misturam suas palavras com a teologia do próprio Cassiano e de Evágrio. Seu silêncio sobre Evágrio esconde a fonte real de parte do que ensina.",
+        "legado": "Os monges de Lérins (Honorato, Euquério) e o monaquismo provençal; Bento de Núrsia, cuja Regra manda ler as Conferências e as Instituições (capítulos 42 e 73); Gregório Magno, que transformou seus oito vícios nos sete pecados capitais; o “Deus in adiutorium” que abre as horas do ofício divino. As Igrejas ortodoxas o veneram como santo."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "jejum",
+        "solitude",
+        "comunidade",
+        "mentoria",
+        "escritura",
+        "madrugada",
+        "simplicidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "João Cassiano, Instituições e Conferências (Nicene and Post-Nicene Fathers, série 2, vol. 11)",
+          "url": "https://www.ccel.org/ccel/schaff/npnf211.iv.vii.viii.xxx.html"
+        },
+        {
+          "titulo": "Columba Stewart, Cassian the Monk (Oxford University Press, 1998)",
+          "url": ""
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Semi-Pelagianism” (sobre Cassiano e os mosteiros de Marselha)",
+          "url": "https://www.britannica.com/topic/semi-Pelagianism"
+        }
+      ]
+    },
+    {
+      "id": "patricio",
+      "nome": "Patrício da Irlanda",
+      "anos": "c. 385/390–c. 461 (datas discutidas)",
+      "ano_ref": 432,
+      "local": "Britânia romana e Irlanda",
+      "tradicao": "Igreja britânica (latina)",
+      "papel": "destaque",
+      "avivamento": "Evangelização da Irlanda (séc. V)",
+      "resumo": "Britânico levado escravo à Irlanda aos 16 anos, converteu-se na solidão do cativeiro pela oração, fugiu e voltou anos depois como bispo para evangelizar seus antigos captores. Sua Confissão, escrita por ele mesmo, é o documento mais pessoal de um missionário da Antiguidade.",
+      "principal": {
+        "id": "paulo",
+        "nome": "Apóstolo Paulo",
+        "como": "Patrício não nomeia nenhum mestre humano; sua conversão foi direta, no cativeiro. Mas lê a própria vida pelas lentes de Paulo: a Confissão e a Carta a Corótico estão saturadas de citações paulinas, defendem seu apostolado como Paulo em 2 Coríntios e Gálatas e o apresentam como enviado aos gentios “até os confins da terra”. Ao sentir o Espírito orar dentro de si, lembra Romanos 8.26.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Patrício, Confissão 25, 38–40 e passim; Thomas O’Loughlin, Saint Patrick: The Man and His Works (1999)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Germano de Auxerre",
+          "como": "Muirchú, que escreveu no fim do séc. VII, diz que Patrício ficou muito tempo como discípulo de Germano, bispo de Auxerre. Patrício não menciona Germano nem estudos na Gália, e os historiadores suspeitam de confusão com a missão de Paládio (431), ligada a Germano. É tradição, não fato.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Muirchú, Vida de Patrício I.6–9; https://pages.ucsd.edu/~dkjordan/xy/Patrick/Muirchu.html"
+        },
+        {
+          "id": "martinho-tours",
+          "nome": "Martinho de Tours",
+          "como": "Vidas medievais tardias ligam Patrício a Martinho, fazendo dele parente do santo ou aluno em Tours. Nada disso aparece nos escritos de Patrício; o que é plausível é apenas a influência geral do monaquismo gaulês de tradição martiniana sobre a Igreja da Britânia.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Tradição hagiográfica irlandesa medieval (Vida Tripartida); J. B. Bury, The Life of St. Patrick and His Place in History (1905): https://gutenberg.org/ebooks/71431"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu na Britânia romana, num lugar chamado Bannavem Taburniae, ainda não identificado. Era filho de Calpúrnio, diácono e decurião, e neto de Potito, presbítero, mas diz que na juventude “não conhecia o verdadeiro Deus”. Com quase 16 anos foi capturado por piratas irlandeses com milhares de outras pessoas e passou seis anos como escravo pastoreando rebanhos.",
+          "No cativeiro converteu-se pela oração. Uma voz em sonho anunciou que voltaria para casa e que o navio estava pronto; caminhou cerca de 200 milhas até a costa, embarcou e, depois de uma travessia e de uma marcha por região deserta em que a comida faltou, chegou de volta à família. Ali teve a visão de um homem chamado Victoricus com cartas intituladas “A voz dos irlandeses”, que lhe pediam que voltasse a andar entre eles.",
+          "Formado de modo que ele mesmo julgava insuficiente, foi ordenado diácono e mais tarde bispo, e voltou à Irlanda. Diz ter batizado milhares, ordenado clérigos por toda parte e visto filhos e filhas de reis se consagrarem como monges e virgens; pagava presentes a reis e juízes para circular, foi preso e acorrentado e esperava diariamente a morte ou a escravidão. Na Carta a Corótico excomungou soldados britânicos que mataram e escravizaram neoconvertidos no dia seguinte ao batismo.",
+          "A data tradicional da missão (432) e da morte (461, ou 493 noutra tradição) vem de anais posteriores; Próspero de Aquitânia registra que Paládio foi enviado em 431 “aos irlandeses que creem em Cristo”, o que mostra que já havia cristãos na ilha. O trevo, a expulsão das serpentes e o fogo pascal de Tara são lendas posteriores."
+        ],
+        "encontro": "No cativeiro, segundo a Confissão (2 e 16), “o Senhor abriu o entendimento da minha incredulidade”: o amor e o temor de Deus cresciam nele, a ponto de fazer até cem orações num dia e quase outras tantas à noite, nos bosques e no monte, levantando-se antes do amanhecer na neve, na geada e na chuva, “porque o espírito então fervia” dentro dele. Mais tarde viu em sonho alguém orando dentro dele e entendeu que era o Espírito, lembrando que “o Espírito ajuda a fraqueza da nossa oração” (Confissão 25; Rm 8.26).",
+        "tracos": [
+          "Humildade consciente de sua pouca instrução",
+          "Gratidão por ter sido escolhido apesar da indignidade",
+          "Coragem diante de reis e de perigo de morte",
+          "Amor pelo povo que o escravizou",
+          "Escrúpulo com dinheiro: devolvia os presentes deixados no altar"
+        ],
+        "padroes": [
+          "Seguir sonhos e vozes interiores como direção de Deus",
+          "Batizar, ordenar clérigos locais e consagrar virgens onde passava",
+          "Recusar presentes para não dar motivo de escândalo",
+          "Defender publicamente os convertidos contra a violência"
+        ],
+        "habilidades": [
+          "Domínio da língua e dos costumes irlandeses aprendidos na escravidão",
+          "Evangelização itinerante entre clãs e reinos rivais",
+          "Formação de um clero nativo"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração muito frequente",
+            "detalhe": "Até cem orações por dia e quase outras tantas à noite durante o cativeiro (Confissão 16)."
+          },
+          {
+            "nome": "Vigília antes do amanhecer",
+            "detalhe": "Levantava-se para orar antes do alvorecer, na neve, na geada e na chuva (Confissão 16)."
+          },
+          {
+            "nome": "Jejum",
+            "detalhe": "Ouviu em sonho “Jejuas bem; logo voltarás para a tua pátria” (Confissão 17); jejuava enquanto esperava direção."
+          },
+          {
+            "nome": "Escritura de memória",
+            "detalhe": "Seus dois textos são tecidos de citações bíblicas, sobretudo de Paulo, dos Salmos e de Atos, quase sempre de memória."
+          },
+          {
+            "nome": "Exame e confissão",
+            "detalhe": "A Confissão é um exame público da própria vida, incluindo um pecado da adolescência que seus acusadores usaram contra ele (Confissão 26–27)."
+          }
+        ],
+        "frase": {
+          "texto": "Eu, Patrício, pecador, o mais rústico e o menor de todos os fiéis, e o mais desprezível para muitos.",
+          "fonte": "Patrício, Confissão 1"
+        },
+        "sombras": "Quase nada além de seus dois escritos é confiável; datas, lugares e a extensão real de sua missão são incertos, e houve até a hipótese de “dois Patrícios” (O’Rahilly, 1942). Foi acusado por superiores na Britânia, com base num pecado de juventude, e se defende também de suspeitas sobre dinheiro. A hagiografia do séc. VII (Muirchú, Tírechán) inflou sua figura para sustentar a primazia de Armagh, com milagres e maldições de tom lendário.",
+        "legado": "A Igreja da Irlanda e sua cultura monástica, da qual nasceram Columba de Iona e Columbano, missionários da Escócia e do continente; a Confissão como modelo de autobiografia espiritual missionária; Armagh como sé primacial."
+      },
+      "tags": [
+        "missoes",
+        "pregacao-itinerante",
+        "oracao-prolongada",
+        "madrugada",
+        "jejum",
+        "sofrimento",
+        "obediencia",
+        "escritura"
+      ],
+      "fontes": [
+        {
+          "titulo": "Patrício, Confissão e Carta aos soldados de Corótico (Royal Irish Academy, Saint Patrick’s Confessio)",
+          "url": "https://www.confessio.ie"
+        },
+        {
+          "titulo": "Thomas O’Loughlin, Saint Patrick: The Man and His Works (1999)",
+          "url": ""
+        },
+        {
+          "titulo": "J. B. Bury, The Life of St. Patrick and His Place in History (1905)",
+          "url": "https://gutenberg.org/ebooks/71431"
+        },
+        {
+          "titulo": "Encyclopaedia Britannica, “Saint Patrick”",
+          "url": "https://www.britannica.com/biography/Saint-Patrick"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "monaquismo-provencal",
+      "nome": "Monaquismo provençal: Marselha e Lérins",
+      "ano_inicio": 410,
+      "ano_fim": 435,
+      "local": "Marselha e ilhas de Lérins (sul da Gália)",
+      "descricao": "Honorato fundou a comunidade de Lérins por volta de 400–410 e Cassiano os mosteiros de Marselha por volta de 415; os escritos de Cassiano deram a esse movimento a doutrina do deserto egípcio adaptada à Gália. Lérins tornou-se viveiro de bispos (Hilário de Arles, Euquério de Lião, Lupo de Troyes, Fausto de Riez) e transmitiu o ideal monástico às igrejas da Gália e, indiretamente, a Bento.",
+      "pessoas": [
+        "cassiano"
+      ],
+      "fonte": "Cassiano, Conferências, prefácios às partes II e III; Columba Stewart, Cassian the Monk (1998); Britannica, “Semi-Pelagianism”: https://www.britannica.com/topic/semi-Pelagianism"
+    },
+    {
+      "id": "irlanda-patricio",
+      "nome": "Evangelização da Irlanda por Patrício",
+      "ano_inicio": 432,
+      "ano_fim": 461,
+      "local": "Irlanda (sobretudo norte e oeste)",
+      "descricao": "Já havia cristãos na ilha quando o papa Celestino enviou Paládio (431), mas foi a missão de Patrício que alcançou a Irlanda além do mundo romano: ele próprio diz ter batizado milhares, ordenado clérigos em toda parte e visto filhos e filhas de chefes se consagrarem como monges e virgens. Desse movimento nasceu a Igreja monástica irlandesa, que nos séculos seguintes enviaria missionários à Escócia, à Inglaterra e ao continente. As datas são as tradicionais e são discutidas.",
+      "pessoas": [
+        "patricio"
+      ],
+      "fonte": "Patrício, Confissão 38–42 e 50–52 (https://www.confessio.ie); Próspero de Aquitânia, Crônica (ano 431)"
+    }
+  ],
+  "ajustes": "Parte 5 de 5 do g1 (cassiano, patricio). (1) cassiano: mantido crisostomo como principal, documentado (ordenação como diácono, missão a Roma em defesa dele, lembrança em Sobre a Encarnação VII.31, conferida por busca na nota da edição NPNF); a ressalva é que o conteúdo espiritual de Cassiano vem do deserto: Evágrio Pôntico (leitura, provável, pois Cassiano nunca o nomeia) e Abba Moisés com os abades de Scetis (pessoal, documentada pelas Conferências). Não acrescentei Evágrio como pessoa nova porque o mestre que ele mesmo reconhece, Gregório de Nazianzo, não está no roteiro. (2) patricio: principal trocado de martinho-tours (V) para paulo por leitura, com confiança provável: a Confissão não menciona Martinho nem Germano e mostra conversão direta no cativeiro, lida nas categorias de Paulo. Germano de Auxerre (Muirchú, séc. VII) e Martinho de Tours (lendas medievais) ficam em outras como inferidas. A linha Gália → Irlanda permanece só como tradição. Avivamentos desta parte: monaquismo provençal e evangelização da Irlanda."
+}

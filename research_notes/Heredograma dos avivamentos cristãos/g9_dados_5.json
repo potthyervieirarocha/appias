@@ -1,0 +1,240 @@
+{
+  "grupo": "g9",
+  "pessoas": [
+    {
+      "id": "choi-ja-shil",
+      "nome": "Choi Ja-shil",
+      "anos": "1915–1989",
+      "ano_ref": 1958,
+      "local": "Coreia (Haeju; Seul; Osanri, Paju)",
+      "tradicao": "Pentecostal (Assembleias de Deus da Coreia)",
+      "papel": "ponte",
+      "avivamento": "Crescimento da Igreja do Evangelho Pleno de Yoido (1958– )",
+      "resumo": "Cofundadora, com David Yonggi Cho, da igreja que se tornaria a do Evangelho Pleno de Yoido, futura sogra dele e criadora do Monte de Oração de Osanri, que fez da oração com jejum uma prática de massa no pentecostalismo coreano.",
+      "principal": {
+        "id": "kil-sun-ju",
+        "nome": "Kil Sun-ju",
+        "como": "A oração de madrugada diária e a oração prolongada nos montes, que ela levou ao extremo com o retiro de jejum de Osanri, são herança da piedade coreana inaugurada no avivamento de Pyongyang, em que Kil Sun-ju começou as reuniões de oração de madrugada. Não há contato pessoal nem declaração dela sobre Kil.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004), sobre a herança da oração de madrugada e dos montes de oração; ligação inferida."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Escola bíblica do Evangelho Pleno (Assembleias de Deus, Seul)",
+          "como": "Já viúva e com mais de 40 anos, entrou em 1956 no Instituto Bíblico do Evangelho Pleno, das Assembleias de Deus, onde conheceu o estudante Cho Yong-gi e recebeu formação pentecostal.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Verbete 'David Yonggi Cho' (Wikipédia em inglês, lido por meio de busca); David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)."
+        },
+        {
+          "id": "cho",
+          "nome": "David Yonggi Cho",
+          "como": "Parceria de vida inteira: abriu com ele a igreja da tenda em 1958, sustentou-a em oração e tornou-se sua sogra quando ele se casou com a filha dela, Kim Sung-hae, em 1965.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Verbete 'David Yonggi Cho' (Wikipédia em inglês, lido por meio de busca)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Choi Ja-shil nasceu em 1915 em Haeju, no atual território da Coreia do Norte, e, como milhões, foi para o Sul com a Guerra da Coreia. Viúva e arruinada, entrou em 1956 no Instituto Bíblico do Evangelho Pleno, em Seul, onde conheceu o jovem Cho Yong-gi. Em maio de 1958 os dois abriram uma igreja numa tenda velha em Daejo-dong, bairro pobre na periferia de Seul; ela pregava, visitava e orava por doentes ao lado dele. Em 1965 Cho casou-se com a filha dela. Em 1973 fundou o Monte de Oração de Osanri, retiro de jejum e oração aberto a cristãos de todas as igrejas, e pregou sobre jejum na Coreia e no exterior. Morreu em 1989, durante uma viagem de pregação."
+        ],
+        "encontro": "As fontes consultadas não trazem o relato detalhado da sua conversão; sabe-se que, depois das perdas da guerra, entregou-se ao ministério e entrou na escola bíblica pentecostal em 1956, já madura.",
+        "tracos": ["Tenacidade materna e pastoral", "Fé ardente na oração e no jejum", "Coragem para pregar numa época em que poucas mulheres o faziam"],
+        "padroes": ["Visitação de casa em casa e oração pelos doentes nos primeiros anos da igreja", "Retiros de jejum e oração em Osanri, para onde levava pessoas em crise"],
+        "habilidades": ["Liderança de mulheres e de oração", "Ensino prático sobre jejum"],
+        "disciplinas": [
+          { "nome": "Jejum com oração", "detalhe": "Fez do jejum com oração no monte a sua marca; Osanri recebe até hoje pessoas que passam dias em jejum e oração em pequenas grutas de oração." },
+          { "nome": "Oração de madrugada", "detalhe": "Participava das reuniões de oração de madrugada que se tornaram rotina da igreja desde a tenda de 1958." }
+        ],
+        "sombras": "As fontes consultadas não registram controvérsias públicas sobre ela; os relatos de milagres ligados ao seu ministério são de autorrelato da igreja.",
+        "legado": "O Monte de Oração de Osanri, que hoje leva o seu nome, tornou-se um dos centros de oração mais visitados do mundo e modelo para montes de oração na Coreia e no exterior; sua parceria com Cho deu à igreja de Yoido a base de oração e de liderança feminina."
+      },
+      "tags": ["jejum", "madrugada", "oracao-prolongada", "intercessao", "solitude"],
+      "fontes": [
+        { "titulo": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)", "url": "" },
+        { "titulo": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)", "url": "" }
+      ]
+    },
+    {
+      "id": "cho",
+      "nome": "David Yonggi Cho",
+      "anos": "1936–2021",
+      "ano_ref": 1958,
+      "local": "Coreia do Sul (Ulju; Seul, Yoido)",
+      "tradicao": "Pentecostal (Assembleias de Deus da Coreia)",
+      "papel": "destaque",
+      "avivamento": "Crescimento da Igreja do Evangelho Pleno de Yoido (1958– )",
+      "resumo": "Ex-budista convertido em 1954, quando morria de tuberculose, que fundou com Choi Ja-shil a igreja da tenda de 1958 e a transformou, com grupos familiares liderados por mulheres, oração de madrugada e jejum, na maior congregação local do mundo. Seu ensino da 'bênção tríplice' marcou o pentecostalismo asiático e mundial.",
+      "principal": {
+        "id": "choi-ja-shil",
+        "nome": "Choi Ja-shil",
+        "como": "Colega de escola bíblica mais velha, cofundadora da igreja de 1958, parceira de oração e depois sogra; foi ela quem sustentou a disciplina de oração e jejum da igreja e criou o Monte de Oração de Osanri, que Cho apresentava como o motor espiritual do crescimento.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Verbete 'David Yonggi Cho' (Wikipédia em inglês, lido por meio de busca); David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)."
+      },
+      "outras": [
+        {
+          "id": "oral-roberts",
+          "nome": "Oral Roberts",
+          "como": "A 'bênção tríplice' de Cho (salvação da alma, prosperidade nas circunstâncias e saúde do corpo) parte de 3 João 2, o mesmo texto que guiou Oral Roberts em 1947, e os dois ministérios se aproximaram; a relação entre ambos é tema de estudo publicado pela Oral Roberts University.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Younghoon Lee, artigo sobre Oral Roberts e Yonggi Cho em Spiritus: ORU Journal of Theology, vol. 4, n. 1 (2019) (https://digitalshowcase.oru.edu/spiritus/vol4/iss1/4), não lido na íntegra."
+        },
+        {
+          "id": null,
+          "nome": "John Hurston",
+          "como": "Missionário das Assembleias de Deus americanas que se associou a Cho em 1961 no centro de avivamento de Seodaemun e o ajudou a organizar a igreja e, depois, a rede Church Growth International.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "David Yonggi Cho, Successful Home Cell Groups (1981). Não confirmado por busca nesta rodada."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Cho Yong-gi nasceu em 14 de fevereiro de 1936, em Ulju, perto de Ulsan, numa família budista. No segundo ano do ensino médio foi diagnosticado com tuberculose e recebeu poucos meses de vida; em 1954, por meio de uma colega que o visitou com a Bíblia, converteu-se a Cristo e se recuperou. Em 1956 entrou no Instituto Bíblico do Evangelho Pleno, das Assembleias de Deus, em Seul, onde conheceu Choi Ja-shil.",
+          "Em maio de 1958 os dois abriram uma igreja numa tenda velha em Daejo-dong, bairro pobre de Seul, com poucas pessoas. Em 1961 a igreja passou a um centro de avivamento em Seodaemun, com apoio do missionário John Hurston. Em 1964, depois de desmaiar de exaustão ao batizar centenas de convertidos, Cho entendeu, a partir do conselho de Jetro a Moisés (Êxodo 18), que precisava delegar: criou grupos familiares (células) liderados sobretudo por mulheres, que se tornaram o sistema da igreja. Em 1965 casou-se com Kim Sung-hae, filha de Choi.",
+          "Em 1973 a igreja mudou-se para a ilha de Yoido e sediou a Conferência Mundial Pentecostal; no mesmo ano Choi abriu o Monte de Oração de Osanri. A congregação chegou a centenas de milhares de membros nos anos 1980 e Cho fundou a Church Growth International (1976), passando a pregar sobre crescimento de igreja no mundo inteiro, inclusive no Brasil. Adotou o nome Paul e depois David.",
+          "Aposentou-se do pastorado em 2008. Em 2014 foi condenado em Seul por quebra de confiança e evasão fiscal, com pena suspensa. Morreu em 14 de setembro de 2021."
+        ],
+        "encontro": "A conversão, em 1954, veio no leito da tuberculose: uma estudante cristã o visitou repetidas vezes e lhe deixou uma Bíblia, e ele aceitou a Cristo; Cho relatou depois uma experiência de chamado e o batismo no Espírito Santo com línguas, que o levou à escola bíblica pentecostal. O segundo marco foi o colapso de 1964, que ele leu como lição de Deus para dividir o ministério com os leigos. Os relatos são autobiográficos.",
+        "tracos": [
+          "Visão grandiosa e confiança em metas de crescimento",
+          "Disciplina pessoal e capacidade de trabalho",
+          "Habilidade para adaptar o pentecostalismo à cultura coreana",
+          "Sensibilidade à experiência de sofrimento e pobreza do pós-guerra"
+        ],
+        "padroes": [
+          "Delegação a líderes leigos, sobretudo mulheres, em células semanais",
+          "Oração de madrugada diária e vigílias de sexta-feira à noite",
+          "Ensino da 'visualização' de pedidos de oração e da fé que 'incuba' sonhos",
+          "Conferências internacionais de crescimento de igreja"
+        ],
+        "habilidades": [
+          "Organização de uma megaigreja em rede de células",
+          "Pregação transcultural",
+          "Formação de líderes e de pastores",
+          "Escrita de ensino prático"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração de madrugada",
+            "detalhe": "Manteve e liderou a reunião de oração ao amanhecer, prática diária da igreja desde os anos da tenda."
+          },
+          {
+            "nome": "Vigília semanal",
+            "detalhe": "A igreja de Yoido mantém vigílias de oração nas noites de sexta-feira, com participação de milhares."
+          },
+          {
+            "nome": "Jejum no monte",
+            "detalhe": "Ele e os membros se retiravam para jejuar no Monte de Oração de Osanri, fundado por Choi Ja-shil em 1973."
+          },
+          {
+            "nome": "Prestação de contas em células",
+            "detalhe": "Cada membro participava de uma célula semanal com líder treinado, sistema descrito em Successful Home Cell Groups (1981)."
+          }
+        ],
+        "sombras": "Em fevereiro de 2014 um tribunal de Seul o condenou por quebra de confiança, por ter feito a igreja comprar ações da empresa de um filho por preço inflado, com prejuízo de bilhões de wons, e por evasão fiscal; recebeu pena de prisão suspensa e multa. Teólogos criticaram a 'bênção tríplice' como evangelho da prosperidade e o livro The Fourth Dimension (1979), sobre visualizar pedidos, como próximo do pensamento positivo e de práticas esotéricas.",
+        "legado": "A Igreja do Evangelho Pleno de Yoido tornou-se referência mundial de crescimento por células e de oração; o modelo influenciou igrejas em toda a Ásia, na América Latina e no Brasil, inclusive o movimento de células e de igrejas em 'G12'. A rede Church Growth International formou pastores de dezenas de países."
+      },
+      "tags": ["madrugada", "oracao-prolongada", "jejum", "comunidade", "cura-milagres", "mentoria", "sofrimento"],
+      "fontes": [
+        { "titulo": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)", "url": "" },
+        { "titulo": "Younghoon Lee, artigo em Spiritus: ORU Journal of Theology 4, n. 1 (2019)", "url": "https://digitalshowcase.oru.edu/spiritus/vol4/iss1/4" },
+        { "titulo": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)", "url": "" }
+      ]
+    },
+    {
+      "id": "bonnke",
+      "nome": "Reinhard Bonnke",
+      "anos": "1940–2019",
+      "ano_ref": 1975,
+      "local": "Alemanha (Königsberg; Glückstadt; Frankfurt); Lesoto; África do Sul; toda a África",
+      "tradicao": "Pentecostal (Bund Freikirchlicher Pfingstgemeinden, Alemanha)",
+      "papel": "destaque",
+      "avivamento": "Cruzadas na África, Christ for all Nations (1975–2017)",
+      "resumo": "Missionário pentecostal alemão que, a partir de meados dos anos 1970, realizou na África as maiores campanhas evangelísticas da história, com tendas gigantes e multidões de centenas de milhares. Herdeiro declarado de George Jeffreys, sua organização, Christ for all Nations, registrou dezenas de milhões de decisões.",
+      "principal": {
+        "id": "george-jeffreys",
+        "nome": "George Jeffreys",
+        "como": "Em janeiro de 1962, voltando para casa depois do curso no Bible College of Wales, Bonnke visitou o idoso Jeffreys em Clapham, Londres; ao ouvir sobre seu chamado para a África, Jeffreys ajoelhou-se, puxou-o consigo e impôs-lhe as mãos, abençoando-o como um pai abençoa o filho. Jeffreys morreu logo depois, e Bonnke viu nessa bênção a passagem de um 'manto'.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Reinhard Bonnke, Living a Life of Fire (E-R Productions, 2009); verbete 'George Jeffreys (pastor)' (Wikipédia em inglês, lido por meio de busca). Relato do próprio Bonnke; a imagem do 'manto' é interpretação dele."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Hermann Bonnke (pai)",
+          "como": "Ex-oficial do exército que se tornou pastor pentecostal na Alemanha do pós-guerra; foi em sua igreja e em sua casa que Reinhard se converteu, recebeu o batismo no Espírito Santo e sentiu, ainda menino, o chamado para a África.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Bonnke, Living a Life of Fire (2009); Christ for all Nations, obituário oficial (https://www.cfan.eu/legacy-of-harvest/obituary/)."
+        },
+        {
+          "id": "rees-howells",
+          "nome": "Rees Howells",
+          "como": "Bonnke estudou no Bible College of Wales, em Swansea, fundado por Rees Howells em 1924, e foi inspirado pelo diretor, Samuel Rees Howells, filho do fundador, que mantinha a tradição de fé para a provisão e de intercessão do pai.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Verbete 'Reinhard Bonnke' e 'Bible College of Wales' (Wikipédia em inglês, lidos por meio de busca); Bonnke, Living a Life of Fire (2009)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Reinhard Willi Gottfried Bonnke nasceu em 19 de abril de 1940, em Königsberg, na Prússia Oriental. Em 1945 a família fugiu do avanço soviético e passou anos como refugiada na Dinamarca antes de se fixar no norte da Alemanha, onde o pai, Hermann, tornou-se pastor pentecostal. Reinhard converteu-se aos 9 anos e, segundo seu relato, aos 10 sentiu o chamado para pregar na África.",
+          "Estudou no Bible College of Wales, em Swansea, e em janeiro de 1962 recebeu a oração de George Jeffreys em Londres. Casou-se em 1964 com Anni Sülzle, pastoreou em Flensburg e, em 1967, foi como missionário para o Lesoto. Frustrado com o crescimento lento do trabalho missionário tradicional, passou a pregar em campanhas abertas; uma reunião em Gaborone, Botsuana, em meados dos anos 1970, marcou a virada, e ele fundou a Christ for all Nations (CfaN).",
+          "Nos anos 1980 usou uma tenda para dezenas de milhares de pessoas, destruída por uma tempestade, e depois uma maior; a sede mudou-se para Frankfurt e as campanhas passaram a campos abertos. Na Nigéria, em 2000, a CfaN anunciou 1,6 milhão de pessoas numa única reunião em Lagos. Bonnke organizou também as Conferências de Fogo para formar evangelistas africanos.",
+          "Entregou a liderança a Daniel Kolenda nos anos 2010, fez sua última grande campanha em 2017 e morreu em 7 de dezembro de 2019, em Orlando, Flórida. A CfaN afirma ter registrado mais de 79 milhões de decisões por Cristo."
+        ],
+        "encontro": "Bonnke contava ter aceitado Cristo aos 9 anos, depois de a mãe o confrontar com um pecado, e ter recebido o batismo no Espírito Santo pouco depois, na igreja do pai; aos 10 ouviu interiormente que um dia pregaria na África. O momento que selou o chamado foi a oração de George Jeffreys em janeiro de 1962. Em meados dos anos 1970 relatou um sonho recorrente de um mapa da África 'lavado no sangue de Jesus', que se tornou o lema da CfaN. Todos os relatos são autobiográficos.",
+        "tracos": [
+          "Ousadia e otimismo inabaláveis quanto à salvação de multidões",
+          "Simplicidade de mensagem: cruz, sangue de Jesus, Espírito Santo",
+          "Paixão pela África e respeito pelas igrejas locais",
+          "Senso de urgência e escala"
+        ],
+        "padroes": [
+          "Campanhas ao ar livre com pregação do evangelho, apelo e oração em massa pelos doentes",
+          "Cooperação com centenas de igrejas locais para acompanhar os convertidos",
+          "Equipes de intercessão orando dias antes e durante as reuniões",
+          "Distribuição de literatura de discipulado aos que tomavam decisão"
+        ],
+        "habilidades": [
+          "Pregação para multidões com tradução simultânea",
+          "Logística de eventos de massa",
+          "Formação de evangelistas (Conferências de Fogo)",
+          "Comunicação por livros, filmes e televisão"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Intercessão organizada",
+            "detalhe": "As cruzadas eram precedidas e acompanhadas por equipes de intercessão; por anos essas equipes foram dirigidas pela sul-africana Suzette Hattingh."
+          },
+          {
+            "nome": "Fé para a provisão",
+            "detalhe": "Herdou do Bible College of Wales a prática de pedir a Deus os recursos antes de cada passo, financiando tendas e campanhas com doações."
+          },
+          {
+            "nome": "Pregação centrada na cruz",
+            "detalhe": "Repetia em todas as campanhas a mesma mensagem central sobre o sangue de Jesus e o Espírito Santo, preparada em oração."
+          }
+        ],
+        "sombras": "Em outubro de 1991, a anunciada campanha em Kano, no norte da Nigéria, desencadeou violentos conflitos entre muçulmanos e cristãos, com muitas mortes, e Bonnke ficou anos sem voltar ao país. Os números de presença e de decisões são da própria organização e não foram auditados de modo independente; relatos de milagres, como o de um pastor nigeriano dado por ressuscitado em 2001, foram contestados. Críticos questionaram o pouco acompanhamento dos convertidos em algumas campanhas.",
+        "legado": "Mudou a escala do evangelismo na África e acelerou o crescimento pentecostal no continente. Daniel Kolenda, seu sucessor, continua a CfaN (ver g10). As Conferências de Fogo formaram milhares de evangelistas africanos."
+      },
+      "tags": ["pregacao-itinerante", "missoes", "intercessao", "fe-provisao", "cura-milagres", "busca-espirito"],
+      "fontes": [
+        { "titulo": "Reinhard Bonnke, Living a Life of Fire: An Autobiography (E-R Productions, 2009)", "url": "" },
+        { "titulo": "Christ for all Nations, obituário oficial de Reinhard Bonnke", "url": "https://www.cfan.eu/legacy-of-harvest/obituary/" },
+        { "titulo": "Christ for all Nations, 'Biography Evangelist Reinhard Bonnke' (PDF)", "url": "https://www.cfan.eu/fileadmin/bilder/press_material/Biography_Evangelist_Reinhard_Bonnke.pdf" }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 5 de 5 do grupo g9. (1) Pessoa nova: Choi Ja-shil (ponte), cofundadora da igreja de Yoido em 1958, sogra de Cho e fundadora do Monte de Oração de Osanri. Ela é a referência principal real de Cho, documentada, e não estava no roteiro; seu próprio principal é Kil Sun-ju (g8), por tradição e 'inferida' (oração de madrugada e de montes da piedade coreana), porque não achei mestre pessoal dela. (2) David Yonggi Cho: troquei o principal de Oral Roberts para Choi Ja-shil. Oral Roberts passou a 'outra', como leitura 'provável' (bênção tríplice a partir de 3 João 2; relação estudada por Younghoon Lee em Spiritus, 2019, que não li na íntegra). John Hurston fica como 'provável' (não confirmado por busca). (3) Reinhard Bonnke: confirmado George Jeffreys (documentado pelo próprio Bonnke: Clapham, janeiro de 1962). Outras: o pai, Hermann Bonnke, e Rees Howells, por tradição do Bible College of Wales, onde Bonnke estudou sob Samuel Rees Howells."
+}

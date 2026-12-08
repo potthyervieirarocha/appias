@@ -1,0 +1,356 @@
+{
+  "grupo": "g5",
+  "pessoas": [
+    {
+      "id": "palmer",
+      "nome": "Phoebe Palmer",
+      "anos": "1807–1874",
+      "ano_ref": 1837,
+      "local": "Nova York, EUA; Canadá; Grã-Bretanha e Irlanda",
+      "tradicao": "Igreja Metodista Episcopal (movimento de santidade)",
+      "papel": "destaque",
+      "avivamento": "Movimento de Santidade; avivamento de 1857–1858 (Hamilton, Ontário) e campanhas nas Ilhas Britânicas (1859–1863)",
+      "resumo": "Leiga metodista de Nova York que, com a Reunião das Terças e o livro The Way of Holiness (1843), difundiu a “teologia do altar”: a santificação total recebida por consagração e fé. Foi a mãe do movimento de santidade e uma das primeiras grandes pregadoras do evangelicalismo americano.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley",
+        "como": "Palmer tomou de Wesley a doutrina da perfeição cristã e da santificação total como segunda obra da graça, e apresentava seu ensino como recuperação do metodismo primitivo. Simplificou o caminho wesleyano: em vez de esperar o testemunho interior, ensinou que quem se consagra inteiramente e crê na promessa já pode se considerar santificado.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Phoebe Palmer, The Way of Holiness (1843); Richard Wheatley, The Life and Letters of Mrs. Phoebe Palmer (1876)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Sarah Worrall Lankford (irmã)",
+          "como": "Viveu a santificação em maio de 1835, antes de Phoebe, e reuniu as reuniões de oração de mulheres que se tornaram a Reunião das Terças para a Promoção da Santidade, na casa que as duas famílias dividiam. Phoebe assumiu a direção a partir de 1840.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wheatley, Life and Letters (1876); Charles E. White, The Beauty of Holiness (1986)."
+        },
+        {
+          "id": "fletcher",
+          "nome": "John Fletcher",
+          "como": "Palmer lia e citava os clássicos do metodismo primitivo, como Fletcher e o relato de Hester Ann Rogers, cuja linguagem de batismo e plenitude do Espírito ligada à santificação ela adotou.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "White, The Beauty of Holiness (1986); Harold E. Raser, Phoebe Palmer: Her Life and Thought (1987)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 18 de dezembro de 1807 em Nova York, filha de Henry Worrall, metodista inglês formado no avivamento wesleyano, e de Dorothea Wade. Em 1827 casou-se com o médico Walter C. Palmer. Entre 1828 e 1836 perdeu três filhos pequenos; a filha Eliza morreu em 1836 quando o cortinado do berço pegou fogo. Palmer interpretou as perdas como chamado a não pôr nada acima de Deus.",
+          "Em 26 de julho de 1837, depois de anos de busca, viveu a santificação total. A partir de 1840 dirigiu a Reunião das Terças, que passou a receber homens em 1839 (o professor congregacional Thomas Upham foi um dos primeiros) e influenciou bispos, pastores e leigos por décadas. The Way of Holiness (1843), Entire Devotion to God (1845) e Faith and Its Effects (1848) espalharam a “teologia do altar”.",
+          "Com o marido pregou em igrejas e reuniões campais nos EUA e no Canadá; em outubro de 1857 suas reuniões em Hamilton, Ontário, abriram a fase canadense do avivamento de 1857–1858. De 1859 a 1863 fez campanhas na Inglaterra, Escócia, País de Gales e Irlanda. Em The Promise of the Father (1859) defendeu o direito de mulheres pregarem.",
+          "Ajudou a criar a Missão de Five Points (1850), no bairro mais pobre de Nova York, visitava presos e, em 1864, comprou o periódico Guide to Holiness, que editou até morrer, em 2 de novembro de 1874."
+        ],
+        "encontro": "Em 26 de julho de 1837, o “dia dos dias” de seu diário, Palmer desistiu de esperar uma emoção como prova e decidiu tomar a Bíblia por regra: depositou tudo “no altar”, que é Cristo, e, apoiada em Mateus 23.19 (o altar santifica a oferta) e Romanos 12.1, considerou-se consagrada e aceita por Deus. A paz e a certeza vieram depois do ato de fé. Mais tarde passou a chamar essa experiência também de batismo ou plenitude do Espírito Santo.",
+        "tracos": [
+          "Lógica bíblica rigorosa aplicada à experiência",
+          "Iniciativa e liderança numa época que restringia mulheres",
+          "Disciplina e organização incansáveis",
+          "Compaixão prática pelos pobres e presos"
+        ],
+        "padroes": [
+          "Reduzia a santificação a passos claros: consagração total, fé na promessa, testemunho público",
+          "Pedia testemunho imediato a quem dizia ter recebido a bênção",
+          "Unia reuniões de oração em casa com pregação pública e trabalho social"
+        ],
+        "habilidades": [
+          "Ensino teológico popular por escrito",
+          "Condução de reuniões de oração e de avivamento",
+          "Edição de periódico e articulação de redes interdenominacionais"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reunião das Terças",
+            "detalhe": "Reunião semanal de oração, leitura bíblica e testemunho sobre santidade, dirigida por ela de 1840 até a morte, na própria casa."
+          },
+          {
+            "nome": "Diário espiritual",
+            "detalhe": "Manteve por décadas diários minuciosos de autoexame, depois usados por Wheatley na biografia de 1876."
+          },
+          {
+            "nome": "Bíblia como única regra",
+            "detalhe": "Decidiu provar cada experiência apenas pela Escritura, e não pelos sentimentos; esse método estrutura The Way of Holiness."
+          },
+          {
+            "nome": "Consagração no altar",
+            "detalhe": "Ato deliberado de entregar a Deus cada área da vida (família, bens, reputação), renovado conscientemente."
+          },
+          {
+            "nome": "Visitação de pobres e presos",
+            "detalhe": "Visitas a cortiços e prisões de Nova York e apoio à Missão de Five Points."
+          }
+        ],
+        "sombras": "Críticos metodistas, como Hiram Mattison e, com reservas, Nathan Bangs, acusaram a teologia do altar de transformar a santificação num ato mental sem o testemunho do Espírito, um atalho do ensino de Wesley. Sua leitura das mortes dos filhos como remoção de ídolos soa dura hoje. Evitou o abolicionismo para não dividir o metodismo. Mesmo pregando, evitava chamar sua atividade de pregação.",
+        "legado": "Mãe do movimento de santidade: influenciou John Inskip e as reuniões campais nacionais (1867), Thomas Upham, Frances Willard e Catherine Booth, que escreveu Female Ministry (1859) em sua defesa. Dela descendem igrejas de santidade (nazarenos, metodistas livres, Exército de Salvação, em parte) e a linguagem da “promessa do Pai” herdada pelo pentecostalismo."
+      },
+      "tags": ["santidade", "busca-espirito", "escritura", "diario", "comunidade", "servico-pobres", "pregacao-itinerante", "estudo"],
+      "fontes": [
+        { "titulo": "Phoebe Palmer, The Way of Holiness (1843)", "url": null },
+        { "titulo": "Richard Wheatley, The Life and Letters of Mrs. Phoebe Palmer (1876)", "url": null },
+        { "titulo": "Christian History: Holiness Fire-Starter", "url": "https://christianhistoryinstitute.org/magazine/article/holiness-fire-starter" },
+        { "titulo": "Charles E. White, The Beauty of Holiness: Phoebe Palmer as Theologian, Revivalist, Feminist, and Humanitarian (1986)", "url": null }
+      ]
+    },
+    {
+      "id": "inskip",
+      "nome": "John S. Inskip",
+      "anos": "1816–1884",
+      "ano_ref": 1867,
+      "local": "Pensilvânia, Nova York e Nova Jersey, EUA",
+      "tradicao": "Igreja Metodista Episcopal (movimento de santidade)",
+      "papel": "ponte",
+      "avivamento": "Reuniões campais nacionais de santidade (desde 1867)",
+      "resumo": "Pastor metodista que presidiu a Associação Nacional de Reuniões Campais para a Promoção da Santidade desde 1867. Sob sua pregação, Amanda Berry Smith viveu a santificação em 1868.",
+      "principal": {
+        "id": "palmer",
+        "nome": "Phoebe Palmer",
+        "como": "Inskip pertencia ao círculo de santidade de Nova York formado em torno do ensino de Palmer e pregou a santificação imediata pela consagração e fé que ela difundia; historiadores do movimento o apresentam como diretamente influenciado por ela. Não conferi registro de encontro pessoal datado.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Seedbed, artigo sobre Inskip e Palmer: https://seedbed.com/?p=8703; Melvin E. Dieter, The Holiness Revival of the Nineteenth Century (1980)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Martha Jane Foster Inskip (esposa)",
+          "como": "Buscou e recebeu a santificação total antes do marido, que a princípio se opôs com força; a experiência dela antecedeu a virada dele. Foi depois organizadora, levantadora de fundos e professora ao lado dele.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "W. McDonald e J. E. Searles, The Life of Rev. John S. Inskip (1885): https://archive.org/download/lifeofrevjohnsin00mcdo/lifeofrevjohnsin00mcdo.pdf"
+        },
+        {
+          "id": "john-wesley",
+          "nome": "John Wesley",
+          "como": "Herança metodista da perfeição cristã, que a associação nacional dizia restaurar.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "McDonald e Searles (1885)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 10 de agosto de 1816 em Huntingdon, Inglaterra, e emigrou criança com a família para os EUA. Converteu-se jovem entre os metodistas, foi licenciado para pregar em meados da década de 1830 e casou-se em 1836 com Martha Jane Foster. Pastoreou igrejas na Pensilvânia, em Ohio e em Nova York. Opôs-se de início à experiência de santificação da esposa, mas por volta de 1864 a buscou e passou a pregá-la. Em 1867, em Vineland, Nova Jersey, a primeira reunião campal nacional de santidade criou a associação que ele presidiu até a morte: conduziu 49 reuniões campais nacionais e 11 reuniões em tabernáculos, segundo seus biógrafos. Editou o Christian Standard e, com William McDonald e John A. Wood, levou o movimento a outros países. Morreu em Ocean Grove, Nova Jersey, em 7 de março de 1884."
+        ],
+        "encontro": "Depois de resistir à santificação que a esposa testemunhava, Inskip passou pela mesma consagração e a anunciou publicamente à congregação, por volta de 1864, segundo a biografia de McDonald e Searles; não conferi o relato exato.",
+        "tracos": [
+          "Zelo de organizador",
+          "Pregação calorosa e direta"
+        ],
+        "padroes": [
+          "Pregava a santificação imediata pela fé em reuniões campais de vários dias",
+          "Chamava os ouvintes a uma decisão pública de consagração"
+        ],
+        "habilidades": [
+          "Liderança de reuniões campais de massa",
+          "Edição e articulação do movimento"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões campais de santidade",
+            "detalhe": "Dez dias de pregação, oração no altar e testemunho, com milhares de pessoas acampadas."
+          }
+        ],
+        "sombras": "Sob sua liderança o movimento se manteve dentro do metodismo, mas a pressão interna levou, depois de sua morte, à saída de grupos que formaram as igrejas de santidade; o tom de alguns críticos metodistas contra o movimento já era forte em seu tempo.",
+        "legado": "Fez das reuniões campais nacionais o motor do movimento de santidade, base das futuras igrejas de santidade e de parte do pentecostalismo; foi o instrumento da santificação de Amanda Berry Smith."
+      },
+      "tags": ["santidade", "pregacao-itinerante", "comunidade"],
+      "fontes": [
+        { "titulo": "W. McDonald e J. E. Searles, The Life of Rev. John S. Inskip (1885)", "url": "https://archive.org/download/lifeofrevjohnsin00mcdo/lifeofrevjohnsin00mcdo.pdf" },
+        { "titulo": "Melvin E. Dieter, The Holiness Revival of the Nineteenth Century (1980)", "url": null }
+      ]
+    },
+    {
+      "id": "lanphier",
+      "nome": "Jeremiah Lanphier",
+      "anos": "1809–1898",
+      "ano_ref": 1857,
+      "local": "Nova York, EUA",
+      "tradicao": "Igreja Reformada Holandesa (missionário leigo); convertido no Broadway Tabernacle, congregacional",
+      "papel": "destaque",
+      "avivamento": "Avivamento de oração de 1857–1858 (Fulton Street)",
+      "resumo": "Comerciante que virou missionário leigo no sul de Manhattan e, em 23 de setembro de 1857, começou uma reunião de oração ao meio-dia para homens de negócios na Fulton Street. Com a crise financeira de outubro, ela se multiplicou em milhares de reuniões e deu início ao “Avivamento de Oração” de 1857–1858.",
+      "principal": {
+        "id": "finney",
+        "nome": "Charles G. Finney (via Broadway Tabernacle)",
+        "como": "Lanphier tornou-se cristão evangélico no Broadway Tabernacle, a igreja que Lewis Tappan organizou para Finney, onde cantava no coro. Finney já havia deixado Nova York (1837) quando Lanphier se converteu (1842 ou 1845, as fontes divergem), e não encontrei registro de que tenham se conhecido: a ligação é com a igreja e a cultura de oração e de reuniões leigas que Finney deixou.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Wikipedia (en): Jeremiah Lanphier, https://en.wikipedia.org/wiki/Jeremiah_Lanphier; Banner of Truth (data de 1845): https://banneroftruth.org/uk/?p=17700"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Pastores do consistório da Igreja Reformada Holandesa Colegiada (como Talbot W. Chambers)",
+          "como": "O consistório da North Dutch Church contratou Lanphier em julho de 1857 como missionário leigo, supervisionou seu trabalho e cedeu a sala onde a reunião começou; Chambers, pastor da Igreja Colegiada, escreveu a história da reunião do meio-dia (1858), com extratos dos registros do próprio Lanphier.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Talbot W. Chambers, The Noon Prayer Meeting of the North Dutch Church (1858)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1809 em Coxsackie, Nova York, e trabalhou cerca de vinte anos como comerciante de tecidos em Manhattan. Tornou-se evangélico no Broadway Tabernacle, onde cantava no coro; as fontes divergem sobre o ano (1842 ou 1845).",
+          "Em 1º de julho de 1857, aos 48 anos, foi contratado pela North Dutch Church, na esquina das ruas Fulton e William, como missionário leigo para visitar famílias, pensões, marinheiros e imigrantes da parte baixa da ilha, de onde as igrejas fugiam. Os resultados das visitas eram pequenos, e ele passou a levar as dificuldades à oração na sala do consistório.",
+          "Em 23 de setembro de 1857 abriu ao meio-dia uma reunião de oração de uma hora para homens de negócios. Ficou sozinho a primeira meia hora; até o fim, seis homens apareceram. Na semana seguinte foram cerca de vinte e, no início de outubro, a reunião passou a ser diária. Com o pânico financeiro de outubro de 1857 e a quebra de bancos, as salas lotaram, outras igrejas e teatros abriram reuniões semelhantes, e a imprensa e o telégrafo espalharam o modelo por Filadélfia, Boston, Chicago e centenas de cidades.",
+          "Lanphier continuou como missionário da Fulton Street por décadas, solteiro e discreto, longe da fama do movimento que iniciou. Morreu em 26 de dezembro de 1898."
+        ],
+        "encontro": "Além da conversão no Broadway Tabernacle, a experiência decisiva de Lanphier foi a oração solitária dos meses de 1857: frustrado com a visitação, levava cada dificuldade a Deus e, segundo o relato preservado por Chambers, foi andando pelas ruas em suas visitas que lhe veio a ideia de uma hora de oração ao meio-dia para os comerciantes. A reunião de 23 de setembro, começada sozinho, foi obediência a essa impressão.",
+        "tracos": [
+          "Humildade e anonimato voluntário",
+          "Perseverança em trabalho de pouco resultado visível",
+          "Sensibilidade às necessidades dos homens de negócios e dos pobres"
+        ],
+        "padroes": [
+          "Levava cada etapa do trabalho à oração antes de agir",
+          "Fazia visitação sistemática de porta em porta",
+          "Mantinha regras simples e leigas, sem dependência de pregadores famosos"
+        ],
+        "habilidades": [
+          "Organização leiga simples e reproduzível",
+          "Visitação e aconselhamento pessoal"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração do meio-dia",
+            "detalhe": "Reunião de uma hora, das 12h às 13h, aberta a quem pudesse ficar cinco minutos ou a hora inteira, primeiro semanal e depois diária."
+          },
+          {
+            "nome": "Regra dos cinco minutos",
+            "detalhe": "Orações e exortações limitadas a cinco minutos, início e fim pontuais e proibição de temas controversos, para manter a reunião centrada na oração e aberta a todas as denominações."
+          },
+          {
+            "nome": "Oração particular",
+            "detalhe": "Oração na sala do consistório antes e depois das visitas, registrada em suas notas citadas por Chambers."
+          },
+          {
+            "nome": "Visitação",
+            "detalhe": "Visitas diárias a casas, pensões e locais de trabalho do sul de Manhattan, distribuindo literatura e convidando para a igreja."
+          }
+        ],
+        "sombras": "Não encontrei falhas pessoais documentadas. As críticas recaem sobre o movimento: os números de “um milhão de convertidos” circularam sem verificação, e historiadores como Kathryn Long mostram que o avivamento, moldado pela imprensa, evitou a questão da escravidão às vésperas da Guerra Civil.",
+        "legado": "A reunião de oração do meio-dia, leiga e interdenominacional, tornou-se modelo para cidades americanas e para os avivamentos de 1859 no Ulster e na Grã-Bretanha. A YMCA de Chicago, onde o jovem Moody atuou, manteve reuniões diárias de oração ao meio-dia nessa tradição."
+      },
+      "tags": ["intercessao", "comunidade", "obediencia", "servico-pobres"],
+      "fontes": [
+        { "titulo": "Talbot W. Chambers, The Noon Prayer Meeting of the North Dutch Church (1858)", "url": null },
+        { "titulo": "Kathryn Teresa Long, The Revival of 1857–58: Interpreting an American Religious Awakening (1998)", "url": null },
+        { "titulo": "Christian History Institute: Jeremy Lanphier led the world in a prayer revival", "url": "https://christianhistoryinstitute.org/dailystory/permalink/jeremy-lanphier-led-the-world-in-a-prayer-revival" },
+        { "titulo": "Wikipedia (en): Jeremiah Lanphier", "url": "https://en.wikipedia.org/wiki/Jeremiah_Lanphier" }
+      ]
+    },
+    {
+      "id": "amanda-smith",
+      "nome": "Amanda Berry Smith",
+      "anos": "1837–1915",
+      "ano_ref": 1870,
+      "local": "EUA; Inglaterra; Índia; Libéria e África Ocidental",
+      "tradicao": "Igreja Metodista Episcopal Africana (movimento de santidade)",
+      "papel": "destaque",
+      "avivamento": "Reuniões campais de santidade (desde 1867) e missões na Índia e na África",
+      "resumo": "Nascida escrava, lavadeira e viúva, recebeu a santificação em 1868 e tornou-se evangelista e cantora do movimento de santidade nos EUA, na Inglaterra, na Índia e na Libéria. Sua Autobiografia (1893) é um dos grandes testemunhos espirituais de uma mulher negra do séc. XIX.",
+      "principal": {
+        "id": "inskip",
+        "nome": "John S. Inskip",
+        "como": "Em setembro de 1868, ouvindo Inskip pregar sobre a santificação na igreja metodista da Green Street, recebeu a bênção que buscava e que marcou toda a sua vida. Por meio do círculo de Inskip passou a pregar e cantar nas reuniões campais nacionais de santidade.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Amanda Smith, An Autobiography (1893); Boston University, History of Missiology: https://www.bu.edu/missiology/missionary-biography/r-s/smith-amanda-berry-1837-1915"
+      },
+      "outras": [
+        {
+          "id": "palmer",
+          "nome": "Phoebe Palmer",
+          "como": "A doutrina que Amanda abraçou (santificação imediata por consagração e fé, seguida de testemunho) é a de Palmer, difundida pelo círculo de Inskip e das reuniões campais. Não encontrei registro de contato pessoal entre as duas.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Adrienne M. Israel, Amanda Berry Smith: From Washerwoman to Evangelist (1998)."
+        },
+        {
+          "id": null,
+          "nome": "A mãe e a avó",
+          "como": "Na Autobiografia Amanda atribui à fé e às orações da avó e da mãe, ainda na escravidão, a base de sua vida espiritual.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Amanda Smith, An Autobiography (1893)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 23 de janeiro de 1837 em Long Green, Maryland, filha de pais escravizados. O pai, Samuel Berry, comprou a própria liberdade e depois a da família, trabalhando à noite depois da jornada; a família mudou-se para a Pensilvânia, e a casa serviu de abrigo na rede de fuga de escravos. Amanda teve poucos meses de escola. Casou-se em 1854 com Calvin Devine, morto na Guerra Civil, e converteu-se em março de 1856, depois de dias de oração.",
+          "Em 1863 casou-se com James Smith, diácono da Igreja Metodista Episcopal Africana, que morreu em 1869. Dos filhos, só uma filha chegou à idade adulta. Sustentava-se lavando e passando roupa em Nova York quando, em setembro de 1868, foi santificada ao ouvir John Inskip na Green Street (a maioria das fontes situa a igreja em Nova York; algumas, em Filadélfia).",
+          "A partir de 1869–1870 passou a pregar e cantar em igrejas negras e em reuniões campais de santidade, onde enfrentou preconceito e também conquistou plateias brancas. Em 1878 foi à Inglaterra, onde falou em convenções como Keswick; de 1879 a 1881 trabalhou na Índia, com apoio do bispo metodista James Thoburn; de 1882 a 1890 atuou na Libéria e na África Ocidental, com ênfase em temperança e escolas.",
+          "De volta aos EUA, publicou a Autobiografia (1893) e, em 1899, abriu em Harvey, Illinois, um orfanato e escola para crianças negras. Aposentou-se em Sebring, Flórida, onde morreu em 24 de fevereiro de 1915."
+        ],
+        "encontro": "Em setembro de 1868, numa manhã de domingo, sentiu-se impelida a ir ouvir John Inskip. Durante o sermão sobre a santificação, a presença de Deus a envolveu de tal modo que, segundo a Autobiografia, ela soube que a bênção que buscava havia anos era sua; saiu da igreja livre e cheia de alegria. Daí em diante descreveu sua vida como obediência a direções do Senhor, que ela relata com precisão no livro.",
+        "tracos": [
+          "Fé simples e prática, sem medo de pedir a Deus coisas concretas",
+          "Coragem diante do racismo e da pobreza",
+          "Humor e franqueza",
+          "Voz e presença que comoviam multidões"
+        ],
+        "padroes": [
+          "Esperava uma direção clara de Deus antes de aceitar convites e viagens",
+          "Cantava como parte central de sua pregação",
+          "Ia aonde era chamada sem salário fixo, confiando a Deus as passagens e o sustento"
+        ],
+        "habilidades": [
+          "Canto evangelístico",
+          "Testemunho e pregação simples e comoventes",
+          "Trabalho missionário em contextos muito diversos"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração de fé por provisão",
+            "detalhe": "Na Autobiografia relata repetidas vezes ter orado por dinheiro de passagens, roupas e sustento, sem pedir a pessoas."
+          },
+          {
+            "nome": "Escuta e obediência",
+            "detalhe": "Registrava as impressões que atribuía ao Senhor e as seguia em decisões concretas, como viagens e convites."
+          },
+          {
+            "nome": "Canto",
+            "detalhe": "Hinos e cânticos espirituais em quase todas as reuniões, marca de seu ministério."
+          },
+          {
+            "nome": "Trabalho de temperança",
+            "detalhe": "Organizou sociedades de temperança na Libéria e falou contra o álcool em suas campanhas."
+          }
+        ],
+        "sombras": "Seus escritos sobre a África reproduzem o olhar missionário da época, que tratava as culturas africanas como “pagãs” e atrasadas. O orfanato de Harvey viveu em crise financeira constante e não sobreviveu muito tempo à sua morte. Nunca foi ordenada, e parte da liderança da sua própria denominação resistia a mulheres pregadoras.",
+        "legado": "Tornou-se referência para mulheres negras pregadoras e para o movimento de santidade negro; o bispo Thoburn a apontou como exemplo de vida santificada. Segundo a tradição da Igreja de Deus em Cristo, Charles H. Mason buscou a santificação depois de ler a Autobiografia dela."
+      },
+      "tags": ["santidade", "adoracao", "pregacao-itinerante", "missoes", "sofrimento", "fe-provisao", "obediencia", "servico-pobres"],
+      "fontes": [
+        { "titulo": "Amanda Smith, An Autobiography: The Story of the Lord's Dealings with Mrs. Amanda Smith (1893), Documenting the American South", "url": "https://www.docsouth.unc.edu/neh/smitham/summary.html" },
+        { "titulo": "Boston University, History of Missiology: Smith, Amanda Berry", "url": "https://www.bu.edu/missiology/missionary-biography/r-s/smith-amanda-berry-1837-1915" },
+        { "titulo": "Adrienne M. Israel, Amanda Berry Smith: From Washerwoman to Evangelist (1998)", "url": null }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "oracao-1857",
+      "nome": "Avivamento de Oração (Fulton Street)",
+      "ano_inicio": 1857,
+      "ano_fim": 1858,
+      "local": "Nova York e cidades dos EUA e do Canadá",
+      "descricao": "A reunião de oração do meio-dia iniciada por Jeremiah Lanphier em 23 de setembro de 1857 multiplicou-se com o pânico financeiro de outubro: no início de 1858 havia reuniões diárias, leigas e interdenominacionais, em igrejas, teatros e salões de muitas cidades, amplamente noticiadas pela imprensa. No Canadá, as reuniões de Phoebe Palmer em Hamilton (outubro de 1857) fizeram parte da mesma onda. Estimativas de até um milhão de convertidos circularam na época, sem verificação; o modelo influenciou os avivamentos de 1859 no Ulster e na Grã-Bretanha.",
+      "pessoas": ["lanphier", "palmer"],
+      "fonte": "Talbot W. Chambers, The Noon Prayer Meeting of the North Dutch Church (1858); Kathryn T. Long, The Revival of 1857–58 (1998); https://christianhistoryinstitute.org/dailystory/permalink/jeremy-lanphier-led-the-world-in-a-prayer-revival"
+    },
+    {
+      "id": "santidade-1867",
+      "nome": "Reuniões campais nacionais de santidade",
+      "ano_inicio": 1867,
+      "ano_fim": 1884,
+      "local": "Vineland (Nova Jersey), Manheim (Pensilvânia), Round Lake (Nova York), Ocean Grove e outras, EUA",
+      "descricao": "Em julho de 1867, metodistas do círculo de Phoebe Palmer reuniram em Vineland, Nova Jersey, a primeira reunião campal nacional para a promoção da santidade e criaram a associação presidida por John S. Inskip. A segunda, em Manheim (1868), atraiu multidões. Durante a gestão de Inskip houve dezenas de reuniões nacionais, com pregação da santificação total, altar de oração e testemunhos, inclusive de Amanda Berry Smith. O movimento gerou depois as igrejas de santidade e preparou o terreno do pentecostalismo.",
+      "pessoas": ["inskip", "palmer", "amanda-smith"],
+      "fonte": "McDonald e Searles, The Life of Rev. John S. Inskip (1885); Melvin E. Dieter, The Holiness Revival of the Nineteenth Century (1980)."
+    }
+  ],
+  "ajustes": "Parte 3 de 5 do g5 (Phoebe Palmer, John S. Inskip, Jeremiah Lanphier, Amanda Berry Smith). MUDANÇAS: (1) palmer: mantido john-wesley (leitura, documentada); outras trocadas para Sarah Lankford (irmã, documentada) e [fletcher] (provável); Hester Ann Rogers fica mencionada junto a Fletcher. (2) PESSOA NOVA inskip (ponte, 2ª das 2 permitidas), ligado a palmer (pessoal, provável); é a ligação real de Amanda Smith e o líder das reuniões campais de 1867. (3) lanphier: mantido finney como principal, mas como tradição e inferida: converteu-se no Broadway Tabernacle, a igreja construída para Finney, depois que Finney deixou Nova York; não encontrei ligação pessoal documentada. Retirei James W. Alexander das outras referências, porque não achei registro de influência sobre Lanphier; registrei uma só outra referência (os pastores do consistório reformado, como Talbot W. Chambers), por falta de fontes para uma segunda. (4) amanda-smith: principal trocado de palmer para inskip (pessoal, documentada: santificação em setembro de 1868 ouvindo Inskip na Green Street; a cidade varia entre Nova York e Filadélfia nas fontes); [palmer] passa a outra referência (tradição, inferida); acrescentadas mãe e avó (provável)."
+}

@@ -1,0 +1,291 @@
+{
+  "grupo": "g8",
+  "pessoas": [
+    {
+      "id": "tozer",
+      "nome": "A. W. Tozer",
+      "anos": "1897–1963",
+      "ano_ref": 1948,
+      "local": "Estados Unidos (Akron, Chicago); Canadá (Toronto)",
+      "tradicao": "Aliança Cristã e Missionária (movimento de santidade)",
+      "papel": "destaque",
+      "avivamento": "Chamado à busca de Deus no evangelicalismo do pós-guerra (The Pursuit of God, 1948)",
+      "resumo": "Pastor autodidata da Aliança Cristã e Missionária que reintroduziu os místicos cristãos no evangelicalismo e chamou a igreja à adoração e à busca pessoal de Deus; seus livros seguem entre os clássicos devocionais mais lidos.",
+      "principal": {
+        "id": "simpson",
+        "nome": "A. B. Simpson",
+        "como": "Tozer entrou na Aliança fundada por Simpson em 1919, ano da morte do fundador, sem conhecê-lo pessoalmente; adotou sua mensagem de Cristo como santificador e sua devoção, e escreveu a biografia oficial Wingspread (1943), em que o apresenta como modelo de vida no Espírito.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "A. W. Tozer, Wingspread: Albert B. Simpson, A Study in Spiritual Altitude (1943); James L. Snyder, In Pursuit of God: The Life of A. W. Tozer (1991)"
+      },
+      "outras": [
+        {
+          "id": "fenelon",
+          "nome": "François Fénelon",
+          "como": "Entre os místicos que Tozer lia, citava e recomendava aos membros; a tradição do “amor puro” francês aparece em seus sermões e livros.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "James L. Snyder, In Pursuit of God (1991); Lyle W. Dorsett, A Passion for God (2008)"
+        },
+        {
+          "id": "lourenco",
+          "nome": "Irmão Lourenço da Ressurreição",
+          "como": "A prática da presença de Deus estava entre as leituras que recomendava; com Frederick Faber, Nicolau de Cusa e A Nuvem do Não-Saber, forma o núcleo dos autores que ele chamava de místicos.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "James L. Snyder, In Pursuit of God (1991)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Aiden Wilson Tozer nasceu em 21 de abril de 1897 numa fazenda pobre da Pensilvânia e teve pouca escola formal. Em Akron, Ohio, onde trabalhava numa fábrica de pneus, ouviu em 1915 um pregador de rua dizer que quem não sabia como ser salvo podia clamar a Deus; voltou para casa e entregou-se a Cristo no sótão, aos 17 anos.",
+          "Sem formação teológica, entrou na Aliança Cristã e Missionária e foi ordenado em 1920. Casou-se em 1918 com Ada Cecelia Pfautz, com quem teve sete filhos. Depois de pastorados em Virgínia Ocidental, Ohio e Indiana, foi de 1928 a 1959 pastor da Southside Alliance Church, em Chicago, e a partir de 1950 editou a revista da denominação. Sem diploma, recebeu doutorados honorários de faculdades evangélicas e atraía ao seu púlpito estudantes e pastores de outras igrejas, que o chamavam de profeta.",
+          "Leitor voraz de teologia, poesia e místicos, escreveu The Pursuit of God (1948), redigido em boa parte numa viagem de trem de Chicago ao Texas, e The Knowledge of the Holy (1961), sobre os atributos de Deus, além de editoriais reunidos em muitos volumes depois da sua morte. Em 1959 mudou-se para Toronto, para a Avenue Road Church, e morreu de ataque cardíaco em 12 de maio de 1963."
+        ],
+        "encontro": "A virada de 1915, num sótão de Akron, foi seguida, segundo seus biógrafos, por uma busca contínua de Deus pela oração e pela leitura dos místicos, que ele resumiu em The Pursuit of God: a fome de conhecer Deus por experiência pessoal, e não só por doutrina correta.",
+        "tracos": [
+          "Fome de Deus e reverência diante da santidade divina",
+          "Independência profética diante do evangelicalismo popular",
+          "Austeridade e desapego do dinheiro",
+          "Reserva e distância emocional na vida familiar"
+        ],
+        "padroes": [
+          "Passava longos períodos de oração a sós no escritório antes de pregar",
+          "Lia clássicos espirituais e poesia, e os recomendava à igreja",
+          "Vivia de modo simples, sem carro, e abria mão de direitos autorais"
+        ],
+        "habilidades": [
+          "Prosa devocional concisa e aforística",
+          "Tradução dos místicos clássicos para o leitor evangélico",
+          "Pregação e editoriais de tom profético"
+        ],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "Oração prolongada e silenciosa a sós, muitas vezes prostrado, que considerava a principal preparação do sermão (relatos de Snyder e Dorsett)." },
+          { "nome": "Leitura devocional", "detalhe": "Lia e relia místicos e hinos antigos; compilou The Christian Book of Mystical Verse (1963) e recomendava usar o hinário com a Bíblia nas devoções." },
+          { "nome": "Solitude", "detalhe": "Buscava a prática da presença de Deus em silêncio, tema de The Pursuit of God." },
+          { "nome": "Simplicidade", "detalhe": "Vivia modestamente e destinava parte dos direitos autorais a outros." }
+        ],
+        "sombras": "Os biógrafos James L. Snyder (1991) e Lyle W. Dorsett (2008) registram que a devoção de Tozer conviveu com frieza e ausência em casa: a esposa Ada se sentiu negligenciada e, já viúva e casada de novo, disse que só então se sentia amada. Também foi criticado por julgamentos ásperos e por certo elitismo espiritual.",
+        "legado": "Gerações de evangélicos, pentecostais e carismáticos; Warren Wiersbe e outros editores difundiram seus textos; Leonard Ravenhill foi seu amigo. The Pursuit of God e The Knowledge of the Holy continuam entre os livros devocionais mais vendidos."
+      },
+      "tags": ["oracao-prolongada", "leitura-devocional", "solitude", "santidade", "simplicidade", "estudo", "adoracao"],
+      "fontes": [
+        { "titulo": "James L. Snyder, In Pursuit of God: The Life of A. W. Tozer (1991)", "url": "" },
+        { "titulo": "Lyle W. Dorsett, A Passion for God: The Spiritual Journey of A. W. Tozer (2008)", "url": "" },
+        { "titulo": "A. W. Tozer, Wingspread (1943) e The Pursuit of God (1948)", "url": "" },
+        { "titulo": "Wikipedia (en): A. W. Tozer", "url": "https://en.wikipedia.org/wiki/A._W._Tozer" }
+      ]
+    },
+    {
+      "id": "chadwick",
+      "nome": "Samuel Chadwick",
+      "anos": "1860–1932",
+      "ano_ref": 1913,
+      "local": "Inglaterra (Burnley, Leeds, Cliff College, Derbyshire)",
+      "tradicao": "Metodismo wesleyano (movimento de santidade)",
+      "papel": "ponte",
+      "avivamento": "Missões populares de Leeds e formação de evangelistas no Cliff College",
+      "resumo": "Pregador wesleyano de santidade e diretor do Cliff College, mestre de oração de uma geração de evangelistas leigos, entre eles Leonard Ravenhill.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley",
+        "como": "Chadwick foi o principal mestre da perfeição cristã wesleyana no metodismo britânico do início do século XX; sua pregação sobre o poder e a santidade do Espírito é uma retomada consciente de Wesley.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Wikipedia (en), Samuel Chadwick: https://en.wikipedia.org/wiki/Samuel_Chadwick; Evangelical Times, Samuel Chadwick (1860–1932): https://www.evangelical-times.org/samuel-chadwick-1860-1932/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Thomas Cook (evangelista wesleyano, 1859–1912)",
+          "como": "Primeiro diretor do Cliff College e mestre de santidade, com quem Chadwick trabalhou a partir de 1907 e a quem sucedeu na direção.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Wikipedia (en), Samuel Chadwick"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Burnley, Lancashire, em 1860, numa família operária, e trabalhou desde menino numa fábrica de algodão; converteu-se aos 10 anos numa capela wesleyana. Como jovem evangelista leigo em Stacksteads, no início dos anos 1880, viveu uma crise de esvaziamento e de busca do Espírito que, segundo seu relato, transformou seu ministério. Estudou no Didsbury College, foi ministro em Leeds, onde suas missões populares atraíram multidões, e a partir de 1907 lecionou no Cliff College, que dirigiu de 1913 até morrer, em 1932. Foi presidente da Conferência Metodista Wesleyana em 1918; The Way to Pentecost e The Path of Prayer, publicados no fim da vida, tornaram-se clássicos."
+        ],
+        "encontro": "Em Stacksteads, frustrado com a falta de fruto, queimou os sermões que preparara e passou a buscar o poder do Espírito; relatou ter recebido nessa época o enchimento do Espírito, seguido de conversões imediatas.",
+        "tracos": ["Paixão pela santidade e pelo poder do Espírito", "Firmeza de mestre"],
+        "padroes": ["Formava jovens pregadores leigos e os enviava em equipes evangelísticas"],
+        "habilidades": ["Formação de evangelistas"],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "Ensinava que a oração é o centro do ministério (The Path of Prayer) e fez do Cliff College uma escola de oração." }
+        ],
+        "sombras": "Sua ênfase na santificação como experiência definida foi contestada por metodistas liberais e por reformados.",
+        "legado": "Leonard Ravenhill e gerações de evangelistas leigos metodistas formados no Cliff College."
+      },
+      "tags": ["busca-espirito", "santidade", "oracao-prolongada", "mentoria", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Samuel Chadwick", "url": "https://en.wikipedia.org/wiki/Samuel_Chadwick" },
+        { "titulo": "Evangelical Times: Samuel Chadwick (1860–1932)", "url": "https://www.evangelical-times.org/samuel-chadwick-1860-1932/" }
+      ]
+    },
+    {
+      "id": "ravenhill",
+      "nome": "Leonard Ravenhill",
+      "anos": "1907–1994",
+      "ano_ref": 1959,
+      "local": "Inglaterra (Leeds); Estados Unidos (Minnesota e Lindale, Texas)",
+      "tradicao": "Metodista de formação; evangelista independente de santidade",
+      "papel": "destaque",
+      "avivamento": "Chamado à oração por avivamento (Why Revival Tarries, 1959)",
+      "resumo": "Evangelista inglês formado no Cliff College, autor de Por que tarda o pleno avivamento, cuja insistência na oração moldou pregadores como David Wilkerson, Keith Green e Steve Hill.",
+      "principal": {
+        "id": "chadwick",
+        "nome": "Samuel Chadwick",
+        "como": "Estudou no Cliff College quando Chadwick ainda era diretor; contava que aprendeu a orar com ele e citou-o repetidamente em seus livros.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Wikipedia (en), Leonard Ravenhill: https://en.wikipedia.org/wiki/Leonard_Ravenhill; Leonard Ravenhill, Why Revival Tarries (1959)"
+      },
+      "outras": [
+        {
+          "id": "bounds",
+          "nome": "E. M. Bounds",
+          "como": "Os livros de Bounds sobre oração estão entre os clássicos que Ravenhill recomendava e que inspiram o tom de Why Revival Tarries.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Leonard Ravenhill, Why Revival Tarries (1959)"
+        },
+        {
+          "id": "finney",
+          "nome": "Charles G. Finney",
+          "como": "Finney e seus avivamentos são exemplo constante nos livros e sermões de Ravenhill sobre o preço do avivamento.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Leonard Ravenhill, Why Revival Tarries (1959) e Revival Praying (1962)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Leeds, Inglaterra, em 18 de junho de 1907, numa família metodista. Estudou no Cliff College, em Derbyshire, nos últimos anos em que Samuel Chadwick o dirigia, e ali saiu em equipes de evangelismo itinerante.",
+          "Pregou como evangelista pela Grã-Bretanha nas décadas de 1930 e 1940, com campanhas que atraíram grandes públicos durante a Segunda Guerra. Casou-se em 1939 com a enfermeira irlandesa Martha, com quem teve três filhos, e mudou-se para os Estados Unidos por volta de 1950, onde seguiu como evangelista itinerante e lecionou por anos na Bethany Fellowship, em Minnesota, cuja editora publicou seus livros. O filho David Ravenhill também se tornou pregador.",
+          "Why Revival Tarries (1959), lançado no Brasil como Por que tarda o pleno avivamento, tornou-se um clássico sobre oração e avivamento; seguiram-se Revival Praying (1962) e Sodom Had No Bible (1971). Mais tarde fixou-se perto de Lindale, no Texas, vizinho do Last Days Ministries, onde recebia jovens líderes e músicos; foi mentor do cantor Keith Green até a morte deste, em 1982, e amigo de David Wilkerson e de A. W. Tozer. Continuou pregando em igrejas e escolas bíblicas até a velhice e morreu em 27 de novembro de 1994; seus sermões gravados seguem circulando amplamente na internet."
+        ],
+        "encontro": "As fontes consultadas não registram uma experiência datada. O próprio Ravenhill atribuía a Chadwick e ao Cliff College o aprendizado da oração, e sua vida posterior foi marcada por longas horas de oração, que tinha como o verdadeiro trabalho do ministro.",
+        "tracos": [
+          "Inconformismo profético com a igreja confortável",
+          "Gravidade e intensidade",
+          "Generosidade com jovens líderes",
+          "Frases cortantes e memoráveis"
+        ],
+        "padroes": [
+          "Orava várias horas por dia a sós",
+          "Recebia jovens pregadores e músicos em casa para conversar e orar",
+          "Repetia em livros e sermões que a igreja ora pouco e por isso não vê avivamento"
+        ],
+        "habilidades": [
+          "Escrita de impacto sobre oração e avivamento",
+          "Mentoria informal",
+          "Pregação itinerante"
+        ],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "Relatos de familiares e discípulos descrevem horas diárias de oração solitária, que ele tinha como a principal tarefa do pregador." },
+          { "nome": "Intercessão", "detalhe": "A intercessão por avivamento era o tema central de sua pregação e de sua própria oração." },
+          { "nome": "Leitura devocional", "detalhe": "Lia biografias de avivalistas e clássicos de oração (Bounds, Finney, Wesley, Booth), que cita amplamente em Why Revival Tarries." }
+        ],
+        "sombras": "Críticos apontam o tom severo e às vezes desanimador de seus livros, a tendência a idealizar avivamentos do passado e o julgamento duro sobre igrejas e pregadores contemporâneos.",
+        "legado": "David Wilkerson, Keith Green, Steve Hill (Brownsville) e muitos leitores de Why Revival Tarries; sua mensagem alimentou movimentos de oração por avivamento nos EUA e no Brasil."
+      },
+      "tags": ["oracao-prolongada", "intercessao", "leitura-devocional", "pregacao-itinerante", "mentoria", "santidade"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Leonard Ravenhill", "url": "https://en.wikipedia.org/wiki/Leonard_Ravenhill" },
+        { "titulo": "Leonard Ravenhill, Why Revival Tarries (1959)", "url": "" },
+        { "titulo": "Christian Crier (Patheos): Who Was Leonard Ravenhill?", "url": "https://www.patheos.com/blogs/christiancrier/?p=8295" }
+      ]
+    },
+    {
+      "id": "duncan-campbell",
+      "nome": "Duncan Campbell",
+      "anos": "1898–1972",
+      "ano_ref": 1949,
+      "local": "Escócia (Highlands; ilha de Lewis e Hébridas Exteriores)",
+      "tradicao": "Presbiteriano (Igreja Livre Unida da Escócia) e Faith Mission (santidade)",
+      "papel": "destaque",
+      "avivamento": "Avivamento das Hébridas (Lewis, 1949–1952)",
+      "resumo": "Pregador gaélico da Faith Mission, associado ao avivamento de Lewis de 1949–1952, cujo relato tornou-se uma das narrativas de avivamento mais difundidas do século XX.",
+      "principal": {
+        "id": "mcheyne",
+        "nome": "Robert Murray M'Cheyne",
+        "como": "Ferido numa carga de cavalaria perto de Amiens, em 1918, e julgando que ia morrer, Campbell orou a oração de M'Cheyne pedindo ser tão santo quanto um pecador salvo pode ser, e contou que se sentiu envolvido por poder e santidade. A espiritualidade escocesa de M'Cheyne deu o vocabulário da santidade que ele buscou a vida inteira.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Relato do próprio Campbell, resumido em Wikipedia (en), Duncan Campbell (revivalist): https://en.wikipedia.org/wiki/Duncan_Campbell_(revivalist); Andrew Woolsey, Channel of Revival (1974)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "John George Govan e a Faith Mission",
+          "como": "Os “peregrinos” da Faith Mission, fundada por Govan em Glasgow em 1886, converteram seus pais em 1901 e foram instrumento da conversão dele em 1913; Campbell estudou no colégio bíblico da missão em 1919, voltou a ela em 1949 e dirigiu o colégio a partir de 1958.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Duncan Campbell, The Faith Mission 1886–1964 (sermão): https://sermonindex.net/speakers/duncan-campbell/the-faith-mission-1886-1964; Wikipedia (en), John George Govan"
+        },
+        {
+          "id": null,
+          "nome": "Peggy e Christine Smith",
+          "como": "Irmãs idosas de Barvas cuja oração, com a dos presbíteros da paróquia, Campbell sempre apontou como a causa humana do avivamento de Lewis; foi a convite do pastor James Murray MacKay, movido por elas, que chegou a Lewis em dezembro de 1949.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Duncan Campbell, The Lewis Awakening 1949–1953 (1954): https://www.electricscotland.com/bible/TheLewisAwakening1949-1953-ByDuncanCampbell_text.pdf"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1898 em Argyll, nas Terras Altas escocesas, numa família de língua gaélica. Os pais se converteram em 1901 pela pregação de duas jovens da Faith Mission, e ele, gaiteiro em festas, entregou-se a Cristo em 1913 numa reunião da missão.",
+          "Na Primeira Guerra serviu nos Argyll and Sutherland Highlanders e depois na cavalaria; gravemente ferido perto de Amiens em 1918, viveu a experiência de santificação que marcaria sua vida. Estudou no colégio da Faith Mission em Edimburgo e atuou como evangelista nas Highlands, com despertamentos locais. Casou-se com Shona Gray e foi ministro da Igreja Livre Unida em Skye, Balintore e Falkirk entre 1925 e 1949.",
+          "Ao fim desses anos reconheceu aridez espiritual, buscou renovação e voltou à Faith Mission em 1949. Em dezembro chegou a Lewis para uma série curta de reuniões e acabou ficando quase três anos; ali o avivamento se estendeu até 1952, com reuniões em Barvas, Shader, Arnol e outras aldeias, e depois em Harris e North Uist. Dirigiu o colégio da Faith Mission de 1958 a 1966 e passou os últimos anos pregando em conferências na Europa, na América do Norte e na África do Sul. Morreu em Lausanne, Suíça, em 28 de março de 1972."
+        ],
+        "encontro": "Em 1918, ferido e certo de que ia morrer, orou a oração de M'Cheyne e relatou ter sido tomado por poder e paz, experiência que entendeu como santificação. Uma segunda crise veio no fim dos anos 1940, quando, depois de anos de pastorado que julgava estéreis, passou por quebrantamento e reconsagração que o devolveram à Faith Mission pouco antes de Lewis.",
+        "tracos": [
+          "Humildade ao atribuir o avivamento à oração de outros",
+          "Seriedade diante do pecado e da santidade de Deus",
+          "Calor pastoral e senso de humor gaélico",
+          "Perseverança"
+        ],
+        "padroes": [
+          "Pregava várias vezes por noite, seguindo o povo de casa em casa até a madrugada",
+          "Distinguia o avivamento, obra soberana de Deus, das campanhas evangelísticas organizadas",
+          "Contava o avivamento sempre a partir das reuniões de oração que o precederam"
+        ],
+        "habilidades": [
+          "Pregação em gaélico e em inglês",
+          "Discernimento pastoral em reuniões de despertamento",
+          "Formação de obreiros no colégio da Faith Mission"
+        ],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "Participava de noites de oração com os homens de Barvas e outros grupos, que durante o avivamento iam até a madrugada." },
+          { "nome": "Consagração", "detalhe": "Buscava e ensinava a santificação na linha da Faith Mission, com reconsagrações explícitas nas crises de 1918 e do fim dos anos 1940." },
+          { "nome": "Arrependimento", "detalhe": "Pregava a convicção de pecado e a confissão como marcas do verdadeiro avivamento." }
+        ],
+        "sombras": "A Igreja Livre da Escócia em Lewis desconfiou dele por sua teologia de santidade e pelos fenômenos físicos nas reuniões (desmaios, prostrações) e desaconselhou seus membros a frequentá-las. Historiadores observam também que os relatos posteriores do próprio Campbell, repetidos por anos em conferências, ampliaram detalhes e apresentaram como início do avivamento o que já vinha de despertamentos locais anteriores.",
+        "legado": "Convertidos de Lewis que se tornaram pastores e missionários, como Mary Peckham, coautora de Sounds from Heaven; o colégio da Faith Mission; gerações de intercessores inspirados por The Lewis Awakening e pelas gravações de seus sermões."
+      },
+      "tags": ["intercessao", "santidade", "pregacao-itinerante", "arrependimento", "oracao-prolongada", "madrugada"],
+      "fontes": [
+        { "titulo": "Duncan Campbell, The Lewis Awakening 1949–1953 (1954)", "url": "https://www.electricscotland.com/bible/TheLewisAwakening1949-1953-ByDuncanCampbell_text.pdf" },
+        { "titulo": "Wikipedia (en): Duncan Campbell (revivalist)", "url": "https://en.wikipedia.org/wiki/Duncan_Campbell_(revivalist)" },
+        { "titulo": "Andrew Woolsey, Channel of Revival: A Biography of Duncan Campbell (1974)", "url": "" },
+        { "titulo": "Colin e Mary Peckham, Sounds from Heaven: The Revival on the Isle of Lewis 1949–1952 (2004)", "url": "" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "hebridas-1949",
+      "nome": "Avivamento das Hébridas (Lewis)",
+      "ano_inicio": 1949,
+      "ano_fim": 1952,
+      "local": "Ilha de Lewis e outras ilhas das Hébridas Exteriores, Escócia",
+      "descricao": "Depois de meses de oração das irmãs Peggy e Christine Smith e de um grupo de homens em Barvas, a chegada de Duncan Campbell em dezembro de 1949 coincidiu com reuniões que se prolongavam pela madrugada, forte convicção de pecado e conversões em aldeias inteiras, sobretudo de jovens. O movimento alcançou Harris e North Uist e gerou pastores e missionários, mas também tensão com a Igreja Livre local.",
+      "pessoas": ["duncan-campbell"],
+      "fonte": "Duncan Campbell, The Lewis Awakening 1949–1953 (1954): https://www.electricscotland.com/bible/TheLewisAwakening1949-1953-ByDuncanCampbell_text.pdf; Colin e Mary Peckham, Sounds from Heaven (2004)"
+    }
+  ],
+  "ajustes": "Parte 3 (Tozer, Chadwick, Ravenhill e Duncan Campbell). MUDANÇAS: (1) tozer: principal simpson confirmado como tradição documentada (Tozer não o conheceu; escreveu a biografia oficial Wingspread); outras fenelon e lourenco mantidas como leitura provável, porque não houve como reconferir as listas de leitura nos biógrafos. (2) chadwick: mantido john-wesley como tradição, agora provável; uma só outra referência sustentada (Thomas Cook, do Cliff College). (3) ravenhill: principal chadwick confirmado (estudou no Cliff College sob ele e dizia ter aprendido a orar com ele); outras: bounds e finney no lugar de william-booth, porque Finney é muito mais presente em seus livros; ambas como leitura provável. (4) duncan-campbell: troquei o principal de moody para mcheyne (leitura, provável): não achei nenhuma ligação com Moody, enquanto o próprio Campbell contou que orou a oração de M'Cheyne no campo de batalha em 1918, a experiência que considerava decisiva. Govan e a Faith Mission ficaram em outras como tradição documentada (seus pais se converteram pela missão em 1901 e ele em 1913). Quanto a quem Campbell creditou o avivamento: sempre às orações das irmãs Peggy e Christine Smith e dos homens de Barvas, por isso elas entram como segunda referência."
+}

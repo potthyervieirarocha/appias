@@ -1,0 +1,266 @@
+{
+  "grupo": "g2",
+  "pessoas": [
+    {
+      "id": "francisco",
+      "nome": "Francisco de Assis",
+      "anos": "1181/1182–1226",
+      "ano_ref": 1209,
+      "local": "Assis e Úmbria (Itália); Egito (Damieta, 1219)",
+      "tradicao": "Frades Menores (franciscanos)",
+      "papel": "destaque",
+      "avivamento": "Ordens mendicantes (a partir de 1209)",
+      "resumo": "Filho de mercador que abraçou a pobreza para viver “segundo a forma do santo Evangelho”. Seus frades levaram uma pregação simples de penitência e paz às cidades da Europa e geraram o maior movimento de renovação do século XIII.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "O Evangelho e a vida apostólica",
+        "como": "Francisco declara no Testamento que ninguém lhe mostrou o que fazer: foi o próprio Altíssimo que lhe revelou que devia viver segundo o Evangelho. O texto que o lançou foi a missão dos Doze (Mt 10), ouvida na missa na Porciúncula; com os primeiros companheiros abriu os Evangelhos e tomou como regra Mt 19.21, Lc 9.3 e Mt 16.24.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Francisco, Testamento (1226); Tomás de Celano, Vida primeira 22 (1228–1229); Legenda dos Três Companheiros 28–29"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Guido II, bispo de Assis",
+          "como": "Protetor e conselheiro: em 1206, quando Francisco se despiu diante do pai e renunciou à herança, o bispo o cobriu com o próprio manto; continuou a apoiá-lo e o acompanhou a Roma na aprovação da primeira regra.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Tomás de Celano, Vida primeira 15; Legenda dos Três Companheiros 19–20"
+        },
+        {
+          "id": null,
+          "nome": "Clara de Assis (e frei Silvestre)",
+          "como": "Amizade espiritual mútua, não mestrado: em dúvida entre a vida de oração e a pregação, Francisco mandou pedir a Clara e a frei Silvestre que orassem, e ambos responderam que Deus o queria pregador. Nos últimos anos, foi em São Damião, junto de Clara, que compôs o Cântico do Irmão Sol (1225).",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Boaventura, Legenda maior 12,2 (c. 1263); Compilação de Assis"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Assis em 1181 ou 1182, filho do rico mercador de tecidos Pietro di Bernardone e de Pica. Jovem festeiro e generoso, sonhava ser cavaleiro: lutou na guerra contra Perúgia (1202), ficou cerca de um ano preso e adoeceu. Em 1205 partiu para a guerra na Apúlia, mas voltou depois de um sonho em Espoleto.",
+          "Seguiram-se meses de busca: o beijo num leproso, que o Testamento apresenta como o início da conversão, e a oração diante do crucifixo de São Damião, que segundo as biografias posteriores lhe disse “vai e repara a minha casa”. Vendeu tecidos do pai para restaurar a igreja; em 1206, processado pelo pai diante do bispo, devolveu-lhe até as roupas. Restaurou capelas com as próprias mãos.",
+          "Em 1208 ou 1209 ouviu na Porciúncula o Evangelho da missão dos Doze e passou a pregar penitência e paz. Vieram companheiros; em 1209 ou 1210 Inocêncio III aprovou oralmente a primeira regra. Em 1212 recebeu Clara. Tentou chegar aos muçulmanos e, em 1219, em Damieta, atravessou as linhas e pregou ao sultão al-Kamil, fato registrado por Jacques de Vitry. A Ordem cresceu tão rápido que ele deixou o governo em 1220; a Regra definitiva foi aprovada em 1223, ano do presépio de Greccio.",
+          "Em setembro de 1224, no monte Alverne, recebeu os estigmas, segundo os companheiros; quase cego e doente, compôs o Cântico do Irmão Sol e ditou o Testamento. Morreu na Porciúncula em 3 de outubro de 1226, deitado no chão, e foi canonizado em 1228."
+        ],
+        "encontro": "A conversão foi um processo de 1205 a 1208. No Testamento, Francisco a resume no encontro com os leprosos: o Senhor o levou entre eles, ele usou de misericórdia, e o que lhe parecia amargo se converteu em doçura da alma e do corpo. O momento decisivo da vocação, segundo Celano (Vida primeira 22), foi ouvir na missa que os discípulos não devem levar ouro, bolsa, bastão nem calçado: “exultando no Espírito de Deus”, exclamou que era isso que queria e buscava de todo o coração, descalçou-se e começou a pregar.",
+        "tracos": [
+          "Alegria contagiante, mesmo na doença",
+          "Cortesia cavalheiresca com todos, inclusive animais e criaturas",
+          "Literalismo radical na obediência ao Evangelho",
+          "Humildade: recusou o sacerdócio e ficou diácono",
+          "Sensibilidade poética e dramática"
+        ],
+        "padroes": [
+          "Retirar-se para ermidas (Carceri, Greccio, Alverne) em longos períodos de oração",
+          "Encenar o Evangelho com gestos (o presépio, o despojamento público)",
+          "Buscar os marginalizados, a começar pelos leprosos",
+          "Pregar a paz entre facções urbanas"
+        ],
+        "habilidades": [
+          "Pregação popular breve e concreta",
+          "Poesia e canto em língua vulgar (Cântico das Criaturas)",
+          "Liderança carismática de uma fraternidade em expansão",
+          "Mediação de conflitos"
+        ],
+        "disciplinas": [
+          { "nome": "Quaresmas de oração", "detalhe": "Vários períodos de quarenta dias por ano em jejum e oração solitária, como a Quaresma de São Miguel no Alverne em 1224." },
+          { "nome": "Vida nos eremitérios", "detalhe": "Escreveu uma regra para eremitérios: três ou quatro frades, dois como “mães” que servem e dois como “filhos” que se dedicam à contemplação, alternando os papéis." },
+          { "nome": "Pobreza absoluta", "detalhe": "A Regra de 1223 proíbe aos frades receber dinheiro e possuir casas; viviam do trabalho e de esmolas." },
+          { "nome": "Jejum", "detalhe": "A Regra prescreve jejum de Todos os Santos ao Natal e, para quem quiser, a Quaresma da Epifania, além das sextas-feiras." },
+          { "nome": "Ofício da Paixão", "detalhe": "Compôs um ofício de salmos centrado na paixão de Cristo, rezado além das horas canônicas." }
+        ],
+        "frase": { "texto": "Ninguém me mostrava o que eu deveria fazer, mas o próprio Altíssimo me revelou que eu deveria viver segundo a forma do santo Evangelho.", "fonte": "Francisco de Assis, Testamento (1226)" },
+        "sombras": "A ascese extrema arruinou sua saúde (doença dos olhos contraída no Oriente, cauterizações em 1225). Esteve com o exército cruzado em Damieta, ainda que pregando a conversão e não a guerra. A Ordem que fundou dividiu-se logo sobre a pobreza (espirituais e conventuais), e ele mesmo se sentiu ultrapassado por ela. Sua imagem foi moldada por hagiografias rivais: em 1266 o capítulo geral mandou destruir as vidas anteriores à de Boaventura.",
+        "legado": "Clara de Assis e as Clarissas; Antônio de Lisboa; Boaventura; a Ordem Terceira para leigos. A pregação franciscana marcou as cidades da Europa; o presépio e a devoção à humanidade de Cristo vêm dele. Inácio de Loyola se converteu lendo vidas de santos que incluíam a de Francisco."
+      },
+      "tags": ["simplicidade", "pregacao-itinerante", "servico-pobres", "solitude", "jejum", "obediencia", "adoracao", "missoes"],
+      "fontes": [
+        { "titulo": "Francisco de Assis, Escritos (Testamento, Regras, Cântico); Fontes Franciscanas", "url": "" },
+        { "titulo": "Tomás de Celano, Vida primeira de São Francisco (1228–1229)", "url": "" },
+        { "titulo": "Britannica, Saint Francis of Assisi", "url": "https://www.britannica.com/biography/Saint-Francis-of-Assisi" },
+        { "titulo": "Augustine Thompson, Francis of Assisi: A New Biography (2012)", "url": "" }
+      ]
+    },
+    {
+      "id": "domingos",
+      "nome": "Domingos de Gusmão",
+      "anos": "c. 1170–1221",
+      "ano_ref": 1215,
+      "local": "Castela (Caleruega, Palência, Osma); Languedoc (Prouille, Toulouse); Roma; Bolonha",
+      "tradicao": "Ordem dos Pregadores (dominicanos)",
+      "papel": "destaque",
+      "avivamento": "Ordens mendicantes (Pregadores, a partir de 1215–1216)",
+      "resumo": "Cônego castelhano que, ao ver o fracasso dos pregadores ricos diante dos cátaros, passou a pregar a pé e em pobreza. Fundou uma ordem de pregadores estudiosos e itinerantes que uniu oração, estudo e missão.",
+      "principal": {
+        "id": "agostinho",
+        "nome": "Agostinho de Hipona (Regra de Agostinho)",
+        "como": "Domingos foi cônego regular sob a Regra de Agostinho em Osma desde a juventude e, quando o IV Concílio de Latrão (1215) proibiu novas regras, deu aos Pregadores essa mesma Regra, com costumes de Prémontré. A vida comum, a pobreza partilhada e a unidade de coração do Praeceptum são a base da Ordem.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Jordão da Saxônia, Libellus de principiis Ordinis Praedicatorum (c. 1233); bula de Honório III (22/12/1216)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Diego de Acebes (Diego de Osma)",
+          "como": "Prior e depois bispo de Osma, levou Domingos nas viagens de 1203 e 1205 e, em Montpellier (1206), propôs aos legados cistercienses deixar cavalos e séquito e pregar aos cátaros a pé e em pobreza apostólica. Fundou com Domingos o mosteiro de Prouille. É a referência pessoal decisiva; ficou aqui porque não está no roteiro.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Jordão da Saxônia, Libellus 13–30; M.-H. Vicaire, Saint Dominic and His Times (1964)"
+        },
+        {
+          "id": "cassiano",
+          "nome": "João Cassiano",
+          "como": "Jordão da Saxônia conta que em Osma Domingos lia as Conferências dos Padres de Cassiano, e que esse livro o levou à pureza de coração, às lágrimas e à oração contínua.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Jordão da Saxônia, Libellus 13"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Caleruega, Castela, por volta de 1170, filho de Félix de Gusmão e Joana de Aza. Estudou artes e teologia em Palência por cerca de dez anos; numa fome, vendeu os livros anotados para alimentar os pobres, segundo testemunhas do processo de canonização. Por volta de 1196 tornou-se cônego regular do cabido de Osma, reformado por Diego de Acebes.",
+          "Em 1203, acompanhando Diego numa missão diplomática, passou uma noite em Toulouse discutindo com o dono da hospedagem, um cátaro, até convertê-lo. Em 1206, em Montpellier, Diego e ele adotaram a pregação pobre e itinerante; em Prouille reuniram mulheres convertidas do catarismo. Diego morreu em 1207; em 1208 o legado Pedro de Castelnau foi assassinado e começou a Cruzada Albigense. Domingos continuou pregando no Languedoc durante a guerra.",
+          "Em 1215 reuniu em Toulouse um grupo de pregadores, aprovado pelo bispo Fulco; adotou a Regra de Agostinho e obteve de Honório III a confirmação da Ordem (22 de dezembro de 1216). Em agosto de 1217 dispersou os poucos frades para Paris, Bolonha e Espanha, aposta que fez a Ordem crescer junto às universidades.",
+          "Nos capítulos de Bolonha (1220 e 1221) deu à Ordem constituições com eleições, mendicância e estudo. Morreu em Bolonha em 6 de agosto de 1221, prometendo aos frades que lhes seria mais útil depois da morte; foi canonizado em 1234."
+        ],
+        "encontro": "Não há conversão dramática. Jordão da Saxônia situa o despertar interior em Osma: lendo as Conferências de Cassiano, Domingos passou noites em oração e pediu a Deus a graça de uma caridade verdadeira, capaz de se gastar pela salvação dos outros; Jordão diz que recebeu um dom especial de lágrimas e de compaixão pelos pecadores. A vocação de pregador nasceu da noite de 1203 com o hospedeiro cátaro e do encontro de Montpellier em 1206.",
+        "tracos": [
+          "Alegria serena, notada pelas testemunhas do processo",
+          "Compaixão pelos pecadores, expressa em lágrimas",
+          "Firmeza doce: rigoroso consigo, indulgente com os frades",
+          "Confiança em delegar e dispersar"
+        ],
+        "padroes": [
+          "Passar a noite na igreja em oração e dormir pouco, muitas vezes no chão",
+          "Caminhar descalço entre cidades, cantando hinos e falando de Deus",
+          "Debater publicamente com hereges",
+          "Fundar casas perto das universidades"
+        ],
+        "habilidades": [
+          "Organização institucional (constituições com governo eletivo)",
+          "Pregação e debate doutrinal",
+          "Formação de pregadores e discernimento de vocações"
+        ],
+        "disciplinas": [
+          { "nome": "Vigílias noturnas", "detalhe": "Testemunhas do processo de Bolonha (1233) dizem que raramente usava cama e passava noites inteiras na igreja, com gemidos e lágrimas." },
+          { "nome": "Oração corporal", "detalhe": "Os Nove modos de orar, texto anônimo da segunda metade do século XIII, descrevem suas posturas: inclinação, prostração, genuflexões, de pé com os braços abertos, leitura meditada. É tradição, não testemunho direto." },
+          { "nome": "Escritura sempre à mão", "detalhe": "Levava consigo o Evangelho de Mateus e as cartas de Paulo, que sabia em grande parte de cor." },
+          { "nome": "Jejum e penitência", "detalhe": "Jejuns frequentes e disciplina corporal, segundo as testemunhas da canonização." },
+          { "nome": "Pobreza mendicante", "detalhe": "Pregação sem cavalos nem séquito; a Ordem renunciou a propriedades rendosas em 1220." }
+        ],
+        "sombras": "Atuou dentro da Cruzada Albigense e manteve relações próximas com Simão de Montfort. Reconciliava hereges impondo penitências públicas (há uma carta dele para Ponce Roger). Não foi inquisidor, mas a Inquisição medieval foi entregue em grande parte aos dominicanos poucos anos depois de sua morte. A atribuição do rosário a ele é lenda do século XV.",
+        "legado": "Jordão da Saxônia e a primeira geração; Alberto Magno, Tomás de Aquino, Mestre Eckhart, João Tauler, Catarina de Siena, Vicente Ferrer e Savonarola. A Ordem uniu estudo teológico e pregação popular, e as monjas de Prouille continuam como ramo contemplativo."
+      },
+      "tags": ["pregacao-itinerante", "madrugada", "oracao-prolongada", "intercessao", "simplicidade", "estudo", "escritura", "comunidade"],
+      "fontes": [
+        { "titulo": "Jordão da Saxônia, Libellus de principiis Ordinis Praedicatorum (c. 1233)", "url": "" },
+        { "titulo": "Atas do processo de canonização de São Domingos (Bolonha e Toulouse, 1233)", "url": "" },
+        { "titulo": "M.-H. Vicaire, Saint Dominic and His Times (1964)", "url": "" },
+        { "titulo": "Britannica, Saint Dominic", "url": "https://www.britannica.com/biography/Saint-Dominic" }
+      ]
+    },
+    {
+      "id": "antonio-padua",
+      "nome": "Antônio de Lisboa (de Pádua)",
+      "anos": "c. 1195–1231",
+      "ano_ref": 1225,
+      "local": "Lisboa e Coimbra (Portugal); Marrocos; Itália (Romanha, Bolonha, Pádua); sul da França",
+      "tradicao": "Franciscano (antes cônego regular agostiniano)",
+      "papel": "destaque",
+      "avivamento": "Ordens mendicantes; Quaresma de Pádua (1231)",
+      "resumo": "Cônego lisboeta de grande cultura bíblica que se fez frade menor ao ver os mártires franciscanos de Marrocos. Primeiro professor de teologia da Ordem, foi o pregador popular que mais arrastou multidões no seu tempo e morreu aos 36 anos.",
+      "principal": {
+        "id": "francisco",
+        "nome": "Francisco de Assis",
+        "como": "Antônio deixou os cônegos para seguir a forma de vida de Francisco e o viu no capítulo geral de 1221 em Assis. Francisco escreveu-lhe uma carta curta autorizando-o a ensinar teologia aos frades, contanto que o estudo não apagasse o espírito de oração; a carta é aceita como autêntica pela maioria dos editores dos escritos de Francisco.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Francisco de Assis, Carta a Santo Antônio (c. 1223–1224), em Fontes Franciscanas; Assidua (Vida primeira, 1232); https://www.vaticannews.va/en/saints/06/13/saint-anthony-of-padua.html"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Mártires franciscanos de Marrocos (Berardo e companheiros)",
+          "como": "Os cinco frades mortos em Marrocos em 16 de janeiro de 1220 tiveram as relíquias levadas a Coimbra; o impacto levou Fernando a pedir o hábito franciscano e a partir para Marrocos em busca do martírio.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Assidua 5; https://www.vaticannews.va/en/saints/06/13/saint-anthony-of-padua.html"
+        },
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona (cônegos regulares)",
+          "como": "Cerca de dez anos como cônego regular de Santo Agostinho, em São Vicente de Fora (Lisboa) e Santa Cruz (Coimbra), deram-lhe o domínio da Bíblia e dos Padres que aparece nos Sermões.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Assidua 4; Sermones dominicales et festivi"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Lisboa por volta de 1195, numa família nobre, e foi batizado Fernando. Por volta de 1210 entrou para os cônegos regulares de Santo Agostinho em São Vicente de Fora; dois anos depois pediu transferência para Santa Cruz de Coimbra, para fugir das visitas de amigos, e ali estudou a fundo a Escritura e os Padres. Foi ordenado sacerdote.",
+          "Em 1220, diante das relíquias dos mártires de Marrocos, entrou para os frades menores no eremitério de Santo Antão dos Olivais e tomou o nome de Antônio. Partiu para Marrocos, adoeceu e, na volta, uma tempestade levou o navio à Sicília. Em 1221 foi ao capítulo geral de Assis, onde ninguém o conhecia, e foi enviado ao eremitério de Montepaolo, perto de Forlì, onde vivia numa gruta e servia na cozinha.",
+          "Em 1222, numa ordenação em Forlì, mandaram-no pregar de improviso, e todos descobriram sua cultura. Passou a pregar na Romanha e no norte da Itália, ensinou teologia aos frades em Bolonha e, de 1224 a 1227, pregou no sul da França contra o catarismo. Foi ministro provincial no norte da Itália e esteve em Roma em 1230 numa delegação ao papa sobre a interpretação da Regra.",
+          "Na Quaresma de 1231 pregou todos os dias em Pádua para multidões, com confissões até a noite, reconciliações e, em março, uma lei municipal que aliviava os devedores insolventes. Exausto, retirou-se para Camposampiero, numa cabana sobre uma nogueira, e morreu em 13 de junho de 1231, perto de Pádua. Foi canonizado menos de um ano depois."
+        ],
+        "encontro": "As fontes não descrevem uma experiência mística datada. O momento decisivo foi o encontro com as relíquias dos mártires de Marrocos e o desejo de dar a vida pelo Evangelho, seguido do fracasso da missão e de um ano escondido em Montepaolo. A Assidua apresenta a pregação de Forlì como o momento em que o dom guardado em silêncio foi revelado.",
+        "tracos": [
+          "Humildade que escondia o saber",
+          "Memória bíblica prodigiosa",
+          "Compaixão pelos pobres e endividados",
+          "Coragem diante de poderosos e usurários"
+        ],
+        "padroes": [
+          "Pregar contra a usura, a avareza e o ódio entre facções",
+          "Ouvir confissões por horas depois de pregar, muitas vezes em jejum",
+          "Retirar-se para ermidas e grutas entre as campanhas de pregação"
+        ],
+        "habilidades": [
+          "Exegese bíblica com concordâncias e alegorias (Sermões dominicais e festivos)",
+          "Pregação popular para multidões ao ar livre",
+          "Ensino de teologia",
+          "Debate com os cátaros"
+        ],
+        "disciplinas": [
+          { "nome": "Estudo e memorização da Escritura", "detalhe": "Anos de estudo na biblioteca de Santa Cruz de Coimbra; os Sermões costuram centenas de citações bíblicas de memória." },
+          { "nome": "Solidão", "detalhe": "Vida numa gruta em Montepaolo (1221–1222) e, no fim, retiro em Camposampiero." },
+          { "nome": "Ministério da confissão", "detalhe": "Na Quaresma de 1231, ouvia confissões até o pôr do sol, muitas vezes sem ter comido, segundo a Assidua." },
+          { "nome": "Pobreza franciscana", "detalhe": "Viagens a pé e vida de esmolas, segundo a Regra de 1223." }
+        ],
+        "sombras": "O Antônio histórico está encoberto por lendas tardias (sermão aos peixes, a mula que se ajoelha diante da Eucaristia, o Menino Jesus nos braços), sem base nas fontes do século XIII. Sua pregação contra os cátaros fazia parte de um contexto de repressão. O excesso de trabalho e de penitência minou a saúde e contribuiu para a morte precoce.",
+        "legado": "Inaugurou os estudos teológicos franciscanos, que culminaram em Boaventura. A Quaresma de Pádua de 1231 antecipou a Grande Devoção (Aleluia) de 1233. Doutor da Igreja desde 1946, é um dos santos mais populares de Portugal e do Brasil."
+      },
+      "tags": ["pregacao-itinerante", "escritura", "estudo", "solitude", "servico-pobres", "arrependimento", "missoes"],
+      "fontes": [
+        { "titulo": "Assidua (Vida primeira de Santo Antônio, 1232)", "url": "" },
+        { "titulo": "Santo Antônio, Sermones dominicales et festivi", "url": "" },
+        { "titulo": "Vatican News, Saint Anthony of Padua", "url": "https://www.vaticannews.va/en/saints/06/13/saint-anthony-of-padua.html" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "ordens-mendicantes-1209",
+      "nome": "Ordens mendicantes (franciscanos e dominicanos)",
+      "ano_inicio": 1209,
+      "ano_fim": 1274,
+      "local": "Itália, Languedoc e toda a Europa latina; missões no Oriente e no norte da África",
+      "descricao": "Os Frades Menores de Francisco (1209) e os Pregadores de Domingos (1215–1216) trocaram a estabilidade monástica pela pregação itinerante nas cidades, vivendo de esmolas. Levaram penitência, confissão e pacificação a multidões urbanas e, ao mesmo tempo, ocuparam as universidades. Em poucas décadas tinham milhares de frades; Antônio de Lisboa é o grande pregador da primeira geração.",
+      "pessoas": ["francisco", "domingos", "antonio-padua"],
+      "fonte": "Tomás de Celano, Vida primeira; Jordão da Saxônia, Libellus; C. H. Lawrence, The Friars (1994)"
+    },
+    {
+      "id": "grande-devocao-1233",
+      "nome": "Grande Devoção (o “Aleluia”) de 1233",
+      "ano_inicio": 1233,
+      "ano_fim": 1233,
+      "local": "Norte da Itália (Parma, Bolonha, Verona, Pádua, Vicenza e outras cidades)",
+      "descricao": "Onda de pregação penitencial liderada por frades dominicanos e franciscanos, como João de Vicenza: multidões cantavam “Aleluia”, inimigos se reconciliavam, prisioneiros eram soltos e as cidades reescreviam seus estatutos. O cronista Salimbene a descreve; o historiador Augustine Thompson a estuda como um “avivamento”. A Quaresma de Antônio em Pádua (1231) é vista como precursora.",
+      "pessoas": ["antonio-padua"],
+      "fonte": "Salimbene de Adam, Crônica; Augustine Thompson, Revival Preachers and Politics in Thirteenth-Century Italy: The Great Devotion of 1233 (1992)"
+    }
+  ],
+  "ajustes": "Parte 3 de 6 do grupo g2 (Francisco, Domingos, Antônio). MUDANÇAS: (1) francisco: principal pentecostes mantido e agora documentado (Testamento: “ninguém me mostrava o que fazer...”; Celano, Vida primeira 22). Não há mestre humano; as referências humanas identificáveis são o bispo Guido II de Assis (protetor, documentado) e Clara com frei Silvestre (discernimento sobre a pregação, provável, via Boaventura). Não há ligação documentada com Valdo. (2) domingos: principal agostinho mantido, mas como ligação de tradição (Regra de Agostinho, documentada). A referência pessoal decisiva é Diego de Osma, que ficou em outras com id null por não estar no roteiro; se o coordenador quiser, Diego é o melhor candidato a ponte nesse ramo. A segunda referência é cassiano (leitura das Conferências em Osma, documentada por Jordão da Saxônia), no lugar do traço vazio do roteiro. (3) antonio-padua: principal francisco mantido e confirmado (pessoal, documentada: capítulo de 1221 e carta de Francisco autorizando-o a ensinar teologia); outras: mártires de Marrocos (documentada) e agostinho, agora como tradição dos cônegos regulares onde se formou."
+}

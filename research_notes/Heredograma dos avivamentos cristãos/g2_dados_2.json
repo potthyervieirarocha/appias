@@ -1,0 +1,330 @@
+{
+  "grupo": "g2",
+  "pessoas": [
+    {
+      "id": "simeao-estudita",
+      "nome": "Simeão, o Estudita (Simeão Eulabes, “o Piedoso”)",
+      "anos": "séc. X (†c. 986/987)",
+      "ano_ref": 960,
+      "local": "Constantinopla (mosteiro de Estúdio)",
+      "tradicao": "Monaquismo bizantino (tradição estudita)",
+      "papel": "ponte",
+      "avivamento": "Renovação monástica de São Mamas (Constantinopla, 980–1005)",
+      "resumo": "Monge leigo do grande mosteiro de Estúdio, pai espiritual de Simeão, o Novo Teólogo. Quase tudo o que sabemos dele vem do discípulo, que o venerou como santo.",
+      "principal": {
+        "id": "basilio",
+        "nome": "Basílio de Cesareia",
+        "como": "Ligação de tradição: a vida comum de Estúdio foi reorganizada por Teodoro Estudita (†826) sobre os escritos ascéticos de Basílio, e era nesse molde que Simeão vivia e formava discípulos.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "J. A. McGuckin, The Book of Mystical Chapters (introdução); H. Alfeyev, St Symeon the New Theologian and Orthodox Tradition (2000)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Teodoro Estudita",
+          "como": "Reformador de Estúdio no século IX; sua regra e suas catequeses moldaram a disciplina de obediência ao pai espiritual que Simeão praticava.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Alfeyev, St Symeon the New Theologian and Orthodox Tradition"
+        },
+        {
+          "id": null,
+          "nome": "Marcos, o Eremita",
+          "como": "Foi Simeão, o Estudita, quem deu ao jovem discípulo o tratado de Marcos Sobre a lei espiritual, sinal de que esse autor era parte da sua própria formação.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Simeão, o Novo Teólogo, Catequese 22"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Monge de Estúdio, aparentemente sem ordenação, conhecido pela ascese e por uma liberdade em relação às convenções que alguns estranhavam. Por volta de 963 tornou-se pai espiritual do adolescente Jorge, futuro Simeão, o Novo Teólogo: deu-lhe uma pequena regra de oração e livros dos Padres, recebeu-o em Estúdio em 977 e, diante da desconfiança da comunidade com essa ligação, encaminhou-o ao mosteiro de São Mamas. Morreu por volta de 986/987. O discípulo compôs hinos e um encômio em sua honra e celebrou sua festa com um ícone, o que provocou o conflito com Estêvão de Nicomédia e o exílio de 1009. Não restam escritos atribuídos com segurança ao próprio Simeão, o Estudita."
+        ],
+        "encontro": "Não há relato próprio. Segundo o Novo Teólogo, na visão de luz que teve por volta dos vinte anos viu o pai espiritual de pé junto à luz divina, sinal de que o considerava mediador da graça.",
+        "tracos": ["Liberdade interior diante de convenções monásticas", "Paternidade espiritual atenta e exigente"],
+        "padroes": ["Formar discípulos pela obediência pessoal e por pequenas regras de oração"],
+        "habilidades": ["Direção espiritual de jovens"],
+        "disciplinas": [
+          { "nome": "Regra pessoal de oração", "detalhe": "Dava ao discípulo uma regra curta de salmos, prostrações e invocações, acompanhada de leitura dos Padres." },
+          { "nome": "Abertura do coração", "detalhe": "Confissão regular dos pensamentos ao pai espiritual, prática central em Estúdio." }
+        ],
+        "sombras": "Seu comportamento pouco convencional foi criticado em vida, e o culto que o discípulo lhe prestou sem aprovação episcopal foi motivo de conflito com a hierarquia.",
+        "legado": "Simeão, o Novo Teólogo, e por meio dele a valorização bizantina do pai espiritual carismático."
+      },
+      "tags": ["mentoria", "comunidade", "santidade"],
+      "fontes": [
+        { "titulo": "Simeão, o Novo Teólogo, Catequeses (trad. C. J. de Catanzaro, The Discourses, Paulist Press, 1980), esp. Catequese 22", "url": "" },
+        { "titulo": "Hilarion Alfeyev, St Symeon the New Theologian and Orthodox Tradition (Oxford, 2000)", "url": "" }
+      ]
+    },
+    {
+      "id": "simeao-nt",
+      "nome": "Simeão, o Novo Teólogo",
+      "anos": "949–1022",
+      "ano_ref": 990,
+      "local": "Paflagônia; Constantinopla (Estúdio e São Mamas); Crisópolis (Santa Marina)",
+      "tradicao": "Ortodoxia bizantina (monaquismo)",
+      "papel": "destaque",
+      "avivamento": "Renovação monástica de São Mamas (980–1005); precursor do hesicasmo",
+      "resumo": "Monge e abade bizantino que ensinou que todo cristão pode e deve ter experiência consciente do Espírito Santo e da luz divina. Pagou com conflito e exílio a defesa do pai espiritual carismático e tornou-se uma das fontes da mística ortodoxa.",
+      "principal": {
+        "id": "simeao-estudita",
+        "nome": "Simeão, o Estudita",
+        "como": "Pai espiritual desde os 14 anos: deu-lhe uma regra de oração e o livro de Marcos, o Eremita, recebeu-o em Estúdio e o enviou a São Mamas. O Novo Teólogo o viu junto à luz divina em sua primeira visão e, depois da morte dele, compôs hinos, encomendou um ícone e celebrou sua festa, o que lhe custou o exílio.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Simeão, Catequese 22; Nicetas Estetatos, Vida de Simeão; https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/symeon-new-theologian-monk-studion"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Marcos, o Eremita",
+          "como": "Do tratado Sobre a lei espiritual, que recebeu do pai espiritual, Simeão guardou sobretudo a máxima de seguir a consciência em tudo; diz que dessa leitura nasceu a busca que levou à visão da luz.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Simeão, Catequese 22"
+        },
+        {
+          "id": null,
+          "nome": "Pseudo-Macário (Homilias espirituais)",
+          "como": "A insistência de Simeão numa experiência sentida e consciente da graça, com lágrimas e luz, é próxima das homilias macarianas, que os estudiosos apontam entre suas fontes.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "B. Krivochéine, In the Light of Christ (1986); Alfeyev, St Symeon the New Theologian and Orthodox Tradition (2000)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 949 em Galata, na Paflagônia, numa família de pequena nobreza provincial, e foi batizado Jorge. Por volta dos onze anos foi para Constantinopla, sob a proteção de um tio ligado à corte; recebeu título palaciano e lugar no senado. Aos 14 conheceu Simeão, o Estudita, que passou a orientá-lo.",
+          "Por volta dos vinte anos, numa noite de oração, teve a visão da luz divina que narra na Catequese 22. Mesmo assim voltou por alguns anos à vida mundana, até entrar em Estúdio em 977, aos 27. A ligação estreita com o mestre incomodou a comunidade, e ele passou ao mosteiro de São Mamas, onde foi tonsurado e, em 980, ordenado sacerdote e eleito abade.",
+          "Restaurou o mosteiro arruinado e pregou aos monges as Catequeses: sem experiência viva do Espírito, dizia, ninguém é verdadeiramente cristão, nem deveria ligar e desligar pecados. Por volta de 995–998, cerca de trinta monges se revoltaram e o atacaram durante uma catequese; o patriarca Sisínio os exilou, e Simeão intercedeu por eles. Depois, a festa que instituíra em honra do pai espiritual o pôs em choque com Estêvão de Nicomédia, teólogo da corte.",
+          "Renunciou ao cargo de abade em 1005 e, em 1009, foi exilado para a outra margem do Bósforo, perto de Crisópolis, onde fundou o pequeno mosteiro de Santa Marina. O patriarca depois suspendeu a pena e lhe ofereceu um arcebispado, que ele recusou. Morreu em 12 de março de 1022. O discípulo Nicetas Estetatos editou suas obras (Catequeses, Hinos do amor divino, Capítulos) e escreveu sua Vida."
+        ],
+        "encontro": "Catequese 22, escrita na terceira pessoa (“um jovem chamado Jorge”): numa noite, de pé em oração, dizendo de coração “Deus, tem piedade de mim, pecador”, uma luz divina encheu de repente o quarto; ele perdeu a noção do lugar, viu-se todo luz, foi tomado de alegria e lágrimas e, no alto, viu o pai espiritual de pé junto à luz. Simeão ensinou depois que essa experiência consciente da graça, que chamava também batismo no Espírito e batismo de lágrimas, é o que distingue o cristão vivo do apenas batizado na forma.",
+        "tracos": [
+          "Ardor místico e linguagem de amor apaixonado por Deus",
+          "Autoridade carismática que não se curvava a títulos",
+          "Sensibilidade às lágrimas e ao arrependimento",
+          "Intransigência com a mornidão dos monges"
+        ],
+        "padroes": [
+          "Falar abertamente das próprias experiências de Deus, coisa rara na tradição",
+          "Defender o pai espiritual até contra a hierarquia",
+          "Ensinar os monges em catequeses orais regulares",
+          "Interceder pelos que o atacaram"
+        ],
+        "habilidades": [
+          "Poesia mística (Hinos do amor divino)",
+          "Direção espiritual e catequese monástica",
+          "Restauração material e disciplinar de um mosteiro decadente"
+        ],
+        "disciplinas": [
+          { "nome": "Oração noturna", "detalhe": "Vigílias de oração com a invocação do publicano e prostrações, antes de dormir e durante a noite, segundo a regra recebida do mestre." },
+          { "nome": "Lágrimas e compunção", "detalhe": "Ensinava que não se deve passar um dia sem lágrimas de arrependimento e que a compunção acompanha a comunhão." },
+          { "nome": "Abertura dos pensamentos", "detalhe": "Confissão frequente ao pai espiritual, que defendeu por escrito mesmo quando o pai espiritual não era sacerdote (Carta sobre a confissão)." },
+          { "nome": "Comunhão frequente", "detalhe": "Exortava os monges a comungar com frequência, desde que com coração arrependido." },
+          { "nome": "Leitura dos Padres", "detalhe": "Marcos, o Eremita, Diádoco e outros textos ascéticos, lidos como guia para a experiência." }
+        ],
+        "sombras": "Sua dureza com os monges provocou uma revolta violenta. Instituiu o culto do mestre sem aprovação da Igreja e reivindicou para monges carismáticos não ordenados autoridade para perdoar pecados, o que a hierarquia viu como elitismo espiritual e desafio à ordem sacramental. A Vida escrita por Nicetas é apologética. Textos depois atribuídos a ele, como o Método da santa oração, são de outro autor.",
+        "legado": "Nicetas Estetatos, que o fez conhecido; o hesicasmo do século XIV (Gregório Palamas) e a Filocalia (1782), que difundiu textos dele e a ele atribuídos. Em tempos modernos, lido por ortodoxos, católicos e carismáticos como testemunha antiga do batismo no Espírito."
+      },
+      "tags": ["busca-espirito", "arrependimento", "oracao-prolongada", "madrugada", "mentoria", "sofrimento", "adoracao"],
+      "fontes": [
+        { "titulo": "Simeão, o Novo Teólogo, The Discourses (Catequeses), trad. C. J. de Catanzaro (Paulist Press, 1980)", "url": "" },
+        { "titulo": "Encyclopedia.com, Symeon the New Theologian, monk of the Studion", "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/symeon-new-theologian-monk-studion" },
+        { "titulo": "Patriarcado de Antioquia, Symeon the New Theologian", "url": "https://www.antiochpatriarchate.org/en/page/801/" },
+        { "titulo": "Basile Krivochéine, In the Light of Christ: St Symeon the New Theologian (SVS Press, 1986)", "url": "" }
+      ]
+    },
+    {
+      "id": "bernardo",
+      "nome": "Bernardo de Claraval",
+      "anos": "1090–1153",
+      "ano_ref": 1130,
+      "local": "Borgonha (Fontaine, Cîteaux, Claraval); França, Itália e Renânia",
+      "tradicao": "Cisterciense (monaquismo beneditino reformado)",
+      "papel": "destaque",
+      "avivamento": "Expansão cisterciense (1112–1153)",
+      "resumo": "Abade de Claraval e a voz mais influente da Igreja do século XII. Arrastou dezenas de jovens para a vida monástica, fez de Cister uma rede de centenas de abadias e deu à devoção ocidental o amor afetivo pela humanidade de Cristo.",
+      "principal": {
+        "id": "bento",
+        "nome": "Bento de Núrsia",
+        "como": "Cister nasceu (1098) para observar a Regra de Bento ao pé da letra, com trabalho manual, pobreza e simplicidade. Bernardo viveu toda a vida monástica sob essa Regra e criticou Cluny justamente por afastar-se dela (Apologia a Guilherme, c. 1125).",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Exordium parvum; Bernardo, Apologia ad Guillelmum; https://www.britannica.com/biography/Saint-Bernard-de-Clairvaux"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Estêvão Harding",
+          "como": "Abade de Cîteaux que recebeu Bernardo e seus companheiros em 1113 e, dois anos depois, o enviou para fundar Claraval. Autor da Carta de Caridade, que organizou Cister como federação de abadias.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Guilherme de Saint-Thierry e outros, Vita prima Bernardi; Exordium parvum"
+        },
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona",
+          "como": "O autor que Bernardo mais segue depois da Bíblia: o tratado Sobre a graça e o livre-arbítrio é agostiniano, e a teologia do amor de Deus (Sobre o amor de Deus) desenvolve temas das Confissões.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Bernardo, De gratia et libero arbitrio; J. Leclercq, Bernard of Clairvaux and the Cistercian Spirit (1976)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1090 em Fontaine, perto de Dijon, filho do cavaleiro Tescelin e de Aleth, mulher de grande piedade, cuja morte (c. 1107) o marcou. Estudou com os cônegos de Châtillon-sur-Seine. Decidido a ser monge, convenceu irmãos, um tio e amigos, cerca de trinta homens, e com eles entrou em 1113 no pobre “Novo Mosteiro” de Cîteaux.",
+          "Em 1115 foi enviado como abade a fundar Claraval. A ascese que impôs a si mesmo arruinou sua saúde, e o bispo Guilherme de Champeaux teve de obrigá-lo a um ano de repouso. De Claraval saíram dezenas de fundações; quando ele morreu, a ordem cisterciense tinha mais de trezentas abadias.",
+          "A partir de 1130 tornou-se árbitro da cristandade: apoiou Inocêncio II no cisma contra Anacleto II, combateu Abelardo (Sens, 1141), pregou contra Henrique de Lausanne no Languedoc (1145) e, a pedido do papa Eugênio III, seu antigo monge, pregou a Segunda Cruzada em Vézelay (1146). Em 1146 interveio na Renânia para deter um monge que incitava massacres de judeus. Escreveu centenas de cartas e tratados e, de 1135 até a morte, os 86 Sermões sobre o Cântico dos Cânticos.",
+          "O fracasso da cruzada (1147–1149) o feriu profundamente; no tratado Sobre a consideração, dirigido a Eugênio III, defende-se e critica a corte papal. Morreu em Claraval em 20 de agosto de 1153; foi canonizado em 1174 e declarado doutor da Igreja em 1830."
+        ],
+        "encontro": "As fontes hagiográficas (Vita prima) contam uma visão do nascimento de Cristo na infância e lutas da juventude, mas o testemunho mais seguro é do próprio Bernardo, no Sermão 74 sobre o Cântico: confessa que o Verbo o visitou muitas vezes, sem que ele percebesse a entrada por nenhum sentido; reconhecia a presença só pelo coração que se aquecia, pelos vícios que fugiam e pela vida que se renovava, e a ausência pela frieza que voltava. É uma descrição sóbria de visitas repetidas da graça, não de um único êxtase.",
+        "tracos": [
+          "Eloquência ardente, capaz de mover multidões e papas",
+          "Afetividade intensa (seu lamento pelo irmão Gerardo, Sermão 26, é célebre)",
+          "Intransigência polêmica com adversários",
+          "Ascetismo que beirava a autodestruição"
+        ],
+        "padroes": [
+          "Recrutar vocações em massa, a começar pela própria família",
+          "Sair do mosteiro para mediar conflitos e voltar à cela assim que possível",
+          "Escrever cartas a todos os níveis da sociedade",
+          "Pregar a Escritura aos monges em sermões longos e afetivos"
+        ],
+        "habilidades": [
+          "Retórica latina e pregação",
+          "Exegese espiritual, sobretudo do Cântico dos Cânticos",
+          "Diplomacia eclesiástica e política",
+          "Organização da expansão de uma ordem"
+        ],
+        "disciplinas": [
+          { "nome": "Ofício e trabalho cistercienses", "detalhe": "Vigílias de madrugada, horas litúrgicas e trabalho manual no campo, segundo a Regra observada à letra." },
+          { "nome": "Lectio e meditação", "detalhe": "Ruminação da Escritura, especialmente do Cântico, base dos sermões." },
+          { "nome": "Jejum severo", "detalhe": "Comia tão pouco que os biógrafos dizem que mal retinha o alimento; a saúde ficou abalada para sempre." },
+          { "nome": "Meditação na humanidade de Cristo", "detalhe": "Devoção ao nome de Jesus (Sermão 15 sobre o Cântico) e à paixão, como caminho do amor carnal ao amor espiritual de Deus." },
+          { "nome": "Silêncio e simplicidade", "detalhe": "Igrejas sem ornamentos, roupa pobre e silêncio monástico, defendidos na Apologia." }
+        ],
+        "frase": { "texto": "Confesso que o Verbo veio também a mim (falo como insensato) e muitas vezes.", "fonte": "Sermões sobre o Cântico dos Cânticos 74,5" },
+        "sombras": "Pregou a Segunda Cruzada, que terminou em desastre e mortes, e justificou-a depois. Perseguiu com dureza Abelardo e Gilberto de Poitiers, por vezes com procedimentos pouco equitativos. Defendia que a fé deve ser persuadida, não imposta, mas aceitou a repressão de hereges pelas autoridades. Seu ascetismo arruinou a própria saúde, e a crítica à arte cluniacense foi feroz. Em contraste, protegeu os judeus renanos em 1146.",
+        "legado": "Eugênio III, Guilherme de Saint-Thierry e Aelredo de Rievaulx; a rede cisterciense; a regra dos Templários. Sua devoção afetiva a Cristo preparou Francisco de Assis e a mística posterior, e foi muito lida por Tomás de Kempis, Lutero e Calvino, que o citam com frequência."
+      },
+      "tags": ["comunidade", "escritura", "jejum", "santidade", "pregacao-itinerante", "mentoria", "estudo"],
+      "fontes": [
+        { "titulo": "Guilherme de Saint-Thierry, Arnaldo de Bonneval e Geoffroy de Auxerre, Vita prima Bernardi", "url": "" },
+        { "titulo": "Bernardo de Claraval, Sermões sobre o Cântico dos Cânticos; Sobre o amor de Deus", "url": "" },
+        { "titulo": "Britannica, Saint Bernard de Clairvaux", "url": "https://www.britannica.com/biography/Saint-Bernard-de-Clairvaux" },
+        { "titulo": "Jean Leclercq, Bernard of Clairvaux and the Cistercian Spirit (1976)", "url": "" }
+      ]
+    },
+    {
+      "id": "valdo",
+      "nome": "Pedro Valdo (Valdès)",
+      "anos": "c. 1140–c. 1205/1218",
+      "ano_ref": 1175,
+      "local": "Lyon (França)",
+      "tradicao": "Valdenses (Pobres de Lyon)",
+      "papel": "destaque",
+      "avivamento": "Movimento valdense (a partir de 1173)",
+      "resumo": "Mercador rico de Lyon que em 1173 deu seus bens aos pobres, mandou traduzir os Evangelhos para a língua do povo e passou a pregar como os apóstolos. Proibido pelos bispos, recusou calar-se; o movimento que nasceu dele sobreviveu à perseguição e uniu-se à Reforma em 1532.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes e o modelo apostólico",
+        "como": "Valdo não teve mestre: a resposta decisiva veio de Mateus 19.21 (“vai, vende o que tens, dá aos pobres”) e da missão dos Doze em Mateus 10, que ele quis viver ao pé da letra, pregando de dois em dois e sem bens. Para lê-los, pagou a tradução dos Evangelhos e de outros livros bíblicos para o vernáculo.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Anônimo de Laon, Chronicon universale (c. 1220), ano de 1173; Estêvão de Bourbon, Tractatus de diversis materiis praedicabilibus"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Lenda de Santo Aleixo (cantada por um jogral)",
+          "como": "Segundo a crônica de Laon, Valdo ouviu um jogral cantar a história de Aleixo, o jovem rico que deixou a noiva e a fortuna para viver como mendigo, levou o cantor para casa e no dia seguinte foi buscar conselho.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Anônimo de Laon, Chronicon universale, ano de 1173"
+        },
+        {
+          "id": null,
+          "nome": "Mestre em teologia anônimo de Lyon",
+          "como": "Consultado sobre o caminho mais seguro para Deus, citou-lhe as palavras de Jesus ao jovem rico (Mt 19.21), que Valdo tomou como ordem pessoal.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Anônimo de Laon, Chronicon universale, ano de 1173"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Valdo (Valdesius nas fontes da época; o prenome Pedro só aparece no século XIV) era um mercador rico de Lyon, que a crônica acusa de ter enriquecido com usura. Em 1173, tocado pela canção de Santo Aleixo e pelo conselho de um teólogo, deixou à esposa os imóveis, restituiu o que tinha ganho injustamente, colocou as duas filhas na abadia de Fontevraud e distribuiu o restante aos pobres, sobretudo na fome de 1176.",
+          "Pagou ao gramático Estêvão de Anse e ao copista Bernardo Ydros para traduzir os Evangelhos, outros livros bíblicos e máximas dos Padres para a língua local, e começou a pregar nas ruas. Homens e mulheres o seguiram: os “Pobres de Lyon” iam de dois em dois, sem bolsa, chamando à penitência.",
+          "Em 1179, no Terceiro Concílio de Latrão, o papa Alexandre III aprovou o voto de pobreza, mas só permitiu pregar com licença do clero local; o cronista Walter Map zombou deles como leigos ignorantes. Em 1180 Valdo assinou uma profissão de fé ortodoxa diante do legado Henrique de Marcy. Quando o arcebispo de Lyon proibiu a pregação, respondeu com Atos 5.29, “importa obedecer antes a Deus que aos homens”, e foi expulso; em 1184 a bula Ad abolendam condenou os Pobres de Lyon.",
+          "O movimento se espalhou pelo Languedoc, pela Lombardia e pelos Alpes, dividindo-se depois entre Pobres de Lyon e Pobres Lombardos. Valdo morreu entre 1205 e 1218, em lugar desconhecido."
+        ],
+        "encontro": "A crônica de Laon descreve a conversão como uma sequência simples e prática: a canção de Aleixo o comoveu; ele perguntou ao teólogo qual era o caminho mais perfeito para Deus; ouviu Mateus 19.21 e obedeceu de imediato, vendendo tudo. Não há relato de experiência mística nem menção específica ao Espírito Santo; o que marca a conversão é a decisão de levar as palavras de Jesus ao pé da letra.",
+        "tracos": [
+          "Radicalidade evangélica sem meio-termo",
+          "Determinação leiga diante do clero",
+          "Generosidade concreta com os pobres",
+          "Firmeza de consciência"
+        ],
+        "padroes": [
+          "Pregar em praças e casas, sempre em duplas",
+          "Recorrer diretamente à Escritura em língua comum",
+          "Buscar aprovação da Igreja e, negada, continuar obedecendo à própria vocação"
+        ],
+        "habilidades": [
+          "Uso do vernáculo para ensinar a Bíblia ao povo",
+          "Organização de uma rede itinerante de pregadores leigos",
+          "Memorização e recitação de longos trechos bíblicos"
+        ],
+        "disciplinas": [
+          { "nome": "Pobreza voluntária", "detalhe": "Renúncia total aos bens e vida de esmolas, sem bolsa nem reservas, segundo Mateus 10." },
+          { "nome": "Memorização das Escrituras", "detalhe": "Os primeiros valdenses aprendiam de cor os Evangelhos traduzidos; inquisidores do século XIII registram que muitos sabiam livros inteiros." },
+          { "nome": "Pregação itinerante em duplas", "detalhe": "Saídas de dois em dois, chamando à penitência e explicando o Evangelho." }
+        ],
+        "sombras": "Sabe-se muito pouco dele, e as fontes principais são de adversários ou de cronistas distantes. A renúncia envolveu a família: a esposa ficou com parte dos bens e as filhas foram encaminhadas a um convento sem que se conheça a vontade delas. A desobediência aos bispos levou à ruptura; depois da morte dele, parte do movimento passou a rejeitar o purgatório, os juramentos e a mediação do clero, e a fragmentação começou ainda em vida (Pobres Lombardos).",
+        "legado": "Os valdenses resistiram a séculos de perseguição, sobretudo nos vales do Piemonte; aderiram à Reforma no sínodo de Chanforan (1532) e financiaram a Bíblia francesa de Olivétan (1535). Não há ligação documentada com Francisco de Assis, mas os dois movimentos expressam a mesma sede de vida apostólica."
+      },
+      "tags": ["simplicidade", "pregacao-itinerante", "escritura", "servico-pobres", "sofrimento", "obediencia"],
+      "fontes": [
+        { "titulo": "Anônimo de Laon, Chronicon universale (c. 1220), relato de 1173", "url": "" },
+        { "titulo": "Euan Cameron, The Waldenses: Rejections of Holy Church in Medieval Europe (2000)", "url": "" },
+        { "titulo": "Gabriel Audisio, The Waldensian Dissent: Persecution and Survival (1999)", "url": "" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "cluny-910",
+      "nome": "Reforma de Cluny",
+      "ano_inicio": 910,
+      "ano_fim": 1109,
+      "local": "Cluny (Borgonha) e centenas de casas dependentes na Europa ocidental",
+      "descricao": "Fundada em 910 pelo duque Guilherme da Aquitânia, com o abade Bernão, sob proteção direta do papa e livre dos senhores locais. Seus grandes abades (Odão, Odilo, Hugo) renovaram a observância beneditina centrada numa liturgia quase contínua e formaram uma rede de mosteiros que apoiou a reforma do clero no século XI. Os fundadores não estão neste heredograma; Bernardo de Claraval foi crítico do luxo cluniacense.",
+      "pessoas": [],
+      "fonte": "Britannica, Cluny; Barbara Rosenwein, Rhinoceros Bound: Cluny in the Tenth Century (1982)"
+    },
+    {
+      "id": "cister-1098",
+      "nome": "Reforma cisterciense",
+      "ano_inicio": 1098,
+      "ano_fim": 1153,
+      "local": "Cîteaux e Claraval (Borgonha); toda a Europa latina",
+      "descricao": "Roberto de Molesme, Alberico e Estêvão Harding fundaram Cîteaux (1098) para viver a Regra de Bento com pobreza, trabalho manual e liturgia simples. A entrada de Bernardo com cerca de trinta companheiros (1113) desencadeou uma onda de vocações: em 1153 havia mais de trezentas abadias. Foi o grande movimento de renovação monástica do século XII.",
+      "pessoas": ["bernardo"],
+      "fonte": "Exordium parvum; Carta de Caridade; https://www.britannica.com/biography/Saint-Bernard-de-Clairvaux"
+    },
+    {
+      "id": "valdenses-1173",
+      "nome": "Movimento valdense (Pobres de Lyon)",
+      "ano_inicio": 1173,
+      "ano_fim": 1532,
+      "local": "Lyon; Languedoc, Lombardia, Alpes e vales do Piemonte; Europa central",
+      "descricao": "Movimento leigo de pobreza e pregação bíblica em vernáculo iniciado por Valdo em Lyon. Condenado em 1184, espalhou-se clandestinamente com pregadores itinerantes (os “barbas”) e famílias fiéis, apesar da Inquisição. Em 1532 aderiu à Reforma (Chanforan) e sobrevive até hoje como Igreja Valdense.",
+      "pessoas": ["valdo"],
+      "fonte": "Euan Cameron, The Waldenses (2000); Anônimo de Laon, Chronicon universale"
+    }
+  ],
+  "ajustes": "Parte 2 de 6 do grupo g2 (Simeão, o Estudita; Simeão, o Novo Teólogo; Bernardo; Valdo). MUDANÇAS: (1) Acrescentei simeao-estudita como ponte (uma das duas pessoas extras permitidas), porque é a referência principal documentada de Simeão, o Novo Teólogo, segundo as próprias Catequeses dele e a Vida escrita por Nicetas. O principal dele é basilio, só por tradição e com confiança inferida (vida estudita moldada pelos escritos ascéticos de Basílio via Teodoro Estudita). (2) simeao-nt: principal trocado de basilio (palpite V) para simeao-estudita (pessoal, documentada); outras: Marcos, o Eremita (documentada, Catequese 22) e Pseudo-Macário (provável, apontado pelos estudiosos). Basílio saiu da lista por ser uma ligação genérica de tradição. (3) bernardo: principal bento mantido como tradição documentada (Cister = observância literal da Regra); outras: Estêvão Harding (pessoal, documentada) e agostinho (leitura, documentada), como no roteiro. (4) valdo: principal pentecostes mantido (leitura de Mt 19.21 e Mt 10, documentada pela crônica de Laon). Valdo não teve mestre humano; as duas referências humanas identificáveis são pontuais: a lenda de Santo Aleixo, ouvida de um jogral, e um mestre em teologia anônimo que lhe citou Mt 19.21. As datas de morte são incertas (entre 1205 e 1218)."
+}

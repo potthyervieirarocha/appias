@@ -1,0 +1,382 @@
+{
+  "grupo": "g4",
+  "pessoas": [
+    {
+      "id": "stoddard",
+      "nome": "Solomon Stoddard",
+      "anos": "1643–1729",
+      "ano_ref": 1690,
+      "local": "Northampton, Massachusetts",
+      "tradicao": "Congregacionalismo puritano da Nova Inglaterra",
+      "papel": "ponte",
+      "avivamento": "“Colheitas” de Northampton (1679–1718)",
+      "resumo": "Pastor de Northampton por quase sessenta anos e avô de Jonathan Edwards. Suas cinco “colheitas” de conversões e sua pregação voltada para despertar fizeram do vale do Connecticut o berço do Grande Despertamento.",
+      "principal": {
+        "id": "calvino",
+        "nome": "João Calvino (tradição reformada puritana)",
+        "como": "Formado em Harvard (1662) no puritanismo reformado da Nova Inglaterra; não identifiquei nas fontes consultadas um mestre pessoal, por isso a ligação é de tradição.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Britannica, “Solomon Stoddard”: https://www.britannica.com/biography/Solomon-Stoddard"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Thomas Hooker e Thomas Shepard (puritanismo da primeira geração)",
+          "como": "Sua doutrina da preparação para a conversão e do discernimento da graça dialoga com a teologia desses pregadores fundadores da Nova Inglaterra, mesmo quando ele diverge deles.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "Perry Miller, The New England Mind: From Colony to Province (1953); Paul R. Lucas, Valley of Discord (1976)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Boston em 1643, formou-se em Harvard em 1662 e foi o primeiro bibliotecário do colégio. Em 1669 começou a pregar em Northampton, onde foi ordenado em 1672 e ficou até a morte, em 11 de fevereiro de 1729. Defendeu que a Ceia fosse aberta a todos os moradores de vida exterior decente, como “ordenança de conversão”, o que o pôs em polêmica com Increase Mather. Pregava com simplicidade e urgência sobre o juízo e a necessidade do novo nascimento e viu cinco “colheitas” de conversões, que o neto enumera na Faithful Narrative (as datas usualmente dadas são 1679, 1683, 1696, 1712 e 1718). Escreveu, entre outras obras, A Guide to Christ (1714), lido por David Brainerd no período de sua conversão, e The Defects of Preachers Reproved (1723). Em 1727 recebeu Jonathan Edwards como assistente."
+        ],
+        "encontro": "Não encontrei relato autobiográfico de conversão. Historiadores repetem a tradição de que Stoddard só teve certeza da própria conversão depois de anos de ministério, durante a celebração da Ceia, o que explicaria sua visão da Ceia como meio de conversão; trate-se como tradição não verificada.",
+        "tracos": [
+          "Autoridade regional (apelidado de “papa” do vale do Connecticut)",
+          "Pragmatismo pastoral",
+          "Pregação clara e direta"
+        ],
+        "padroes": [
+          "Pregava para despertar o temor do juízo e conduzir à conversão",
+          "Admitia à Ceia sem exigir relato de experiência de conversão"
+        ],
+        "habilidades": [
+          "Pregação de despertamento",
+          "Liderança sobre os pastores do vale"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Pregação de despertamento",
+            "detalhe": "Sustentou por escrito (The Efficacy of the Fear of Hell, 1713) que pregar o juízo é meio legítimo de despertar os pecadores, e fez disso o centro do púlpito."
+          },
+          {
+            "nome": "Ceia aberta",
+            "detalhe": "Tratava a Ceia como meio de graça para os ainda não convertidos, não como selo reservado aos que já relatavam conversão."
+          }
+        ],
+        "sombras": "A admissão ampla à Ceia deixou em Northampton uma igreja mista que se voltaria contra Edwards em 1750, quando este tentou revertê-la; seu poder regional foi visto pelos contemporâneos como autoritário.",
+        "legado": "Jonathan Edwards (neto e sucessor); David Brainerd, por meio de A Guide to Christ; a tradição de “colheitas” de Northampton que preparou o despertamento de 1734–35."
+      },
+      "tags": [
+        "arrependimento",
+        "mentoria",
+        "estudo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “Solomon Stoddard”",
+          "url": "https://www.britannica.com/biography/Solomon-Stoddard"
+        },
+        {
+          "titulo": "Jonathan Edwards, A Faithful Narrative of the Surprising Work of God (1737)"
+        }
+      ]
+    },
+    {
+      "id": "edwards",
+      "nome": "Jonathan Edwards",
+      "anos": "1703–1758",
+      "ano_ref": 1735,
+      "local": "Nova Inglaterra (East Windsor, Northampton, Stockbridge); Nova Jersey (Princeton)",
+      "tradicao": "Congregacionalismo puritano (calvinista)",
+      "papel": "destaque",
+      "avivamento": "Despertamento de Northampton (1734–35) e Grande Despertamento (1740–42)",
+      "resumo": "Pastor de Northampton, teólogo e filósofo, considerado o maior pensador do protestantismo americano. Viveu dois avivamentos, os descreveu e os defendeu, e escreveu a análise mais influente da verdadeira e da falsa experiência religiosa (Religious Affections).",
+      "principal": {
+        "id": "stoddard",
+        "nome": "Solomon Stoddard",
+        "como": "Avô materno e antecessor em Northampton: Edwards foi seu assistente de 1727 até a morte dele, em 1729, e herdou a congregação, a ênfase em pregar para a conversão e a memória das cinco “colheitas”, que descreve na Faithful Narrative. Depois rompeu com a prática do avô de admitir à Ceia sem profissão de conversão, o que lhe custou o púlpito.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Edwards, A Faithful Narrative (1737); George M. Marsden, Jonathan Edwards: A Life (2003); Jonathan Edwards Center, Yale: https://edwards.yale.edu"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Timothy Edwards (pai)",
+          "como": "Pastor em East Windsor, educou-o em casa nas línguas clássicas antes de Yale. No Personal Narrative, Edwards situa sua primeira estação de despertamento na infância, “num tempo de notável despertamento na congregação de meu pai”, quando orava cinco vezes por dia e construiu com colegas uma cabana de oração no pântano.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Jonathan Edwards, Personal Narrative (c. 1740)."
+        },
+        {
+          "id": null,
+          "nome": "Thomas Shepard",
+          "como": "O pregador puritano de Cambridge é o autor mais citado em Religious Affections (1746), sobretudo The Parable of the Ten Virgins; Edwards se apoiou nele para distinguir a graça verdadeira das imitações.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Jonathan Edwards, A Treatise Concerning Religious Affections (1746), ed. John E. Smith (Yale, 1959)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 5 de outubro de 1703 em East Windsor, Connecticut, único filho homem entre os onze filhos do pastor Timothy Edwards e de Esther Stoddard, filha de Solomon Stoddard. Entrou em Yale em 1716, antes de completar 13 anos, formou-se em 1720 e estudou teologia; pregou numa congregação presbiteriana de Nova York (1722–23) e foi tutor em Yale (1724–26). Nesses anos escreveu suas 70 Resoluções e viveu a experiência descrita no Personal Narrative.",
+          "Em 1727 tornou-se assistente do avô em Northampton e casou-se com Sarah Pierpont; com a morte de Stoddard (1729), assumiu sozinho a igreja. O despertamento de 1734–35 e sua narrativa (1737) o tornaram conhecido no mundo protestante. Recebeu Whitefield em 1740, pregou em Enfield “Pecadores nas mãos de um Deus irado” (8 de julho de 1741) e escreveu as obras que defenderam e criticaram o avivamento: The Distinguishing Marks (1741), Some Thoughts (1742) e Religious Affections (1746). Em 1747 publicou An Humble Attempt, em favor de um concerto internacional de oração por avivamento, e acolheu em casa David Brainerd, que ali morreu.",
+          "Em 1750 a igreja o demitiu, depois que ele passou a exigir profissão de fé de convertido para a Ceia, revertendo a prática do avô. Foi para Stockbridge, na fronteira, como pastor de colonos e missionário entre os moicanos (1751–1757), onde escreveu A liberdade da vontade (1754) e outras obras maiores. Em 1758 assumiu a presidência do Colégio de Nova Jersey (Princeton) e morreu ali em 22 de março, semanas depois, em consequência de uma inoculação contra a varíola."
+        ],
+        "encontro": "Por volta de 1721, estudante em Yale. No Personal Narrative ele escreveu: “O primeiro exemplo de que me lembro daquele tipo de deleite interior e doce em Deus e nas coisas divinas, no qual tenho vivido muito desde então, foi ao ler estas palavras de 1 Timóteo 1.17: Ao Rei eterno, imortal, invisível, ao único Deus sábio, seja honra e glória para todo o sempre. Amém.” Pouco depois, caminhando sozinho no pasto do pai e olhando o céu, teve uma percepção tão doce da majestade e da graça de Deus que não sabia expressar; a partir daí, a natureza inteira passou a lhe falar da glória divina. Para Edwards, a obra do Espírito é dar ao coração um “novo sentido” da excelência de Deus, tema de Religious Affections. Em 1737, numa cavalgada pelos bosques, teve uma visão da glória do Filho de Deus que o manteve cerca de uma hora em lágrimas.",
+        "tracos": [
+          "Intelecto filosófico rigoroso unido a sensibilidade mística à beleza de Deus",
+          "Reserva e timidez no trato social",
+          "Coragem de seguir a convicção mesmo contra a própria congregação",
+          "Equilíbrio crítico: defendeu o avivamento e denunciou seus excessos"
+        ],
+        "padroes": [
+          "Estudava longas horas diárias e anotava ideias em cadernos temáticos (Miscellanies)",
+          "Saía a cavalo ou a pé para lugares retirados para orar e contemplar",
+          "Na maior parte da carreira escreveu os sermões por extenso",
+          "Relia e examinava periodicamente as próprias Resoluções"
+        ],
+        "habilidades": [
+          "Filosofia e teologia sistemática (A liberdade da vontade, O pecado original)",
+          "Análise teológica e psicológica da experiência religiosa",
+          "Pregação doutrinária com aplicação à consciência",
+          "Narrativa de avivamento (Faithful Narrative)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Resoluções e autoexame",
+            "detalhe": "Entre 1722 e 1723 redigiu 70 Resoluções e propôs-se lê-las uma vez por semana; manteve nesses anos um diário espiritual em que avaliava o próprio progresso."
+          },
+          {
+            "nome": "Estudo",
+            "detalhe": "Segundo seu primeiro biógrafo, Samuel Hopkins, passava em geral treze horas por dia no escritório, levantando cedo."
+          },
+          {
+            "nome": "Oração solitária na natureza",
+            "detalhe": "Tinha o costume, descrito no Personal Narrative, de descer do cavalo em lugar retirado para caminhar em contemplação e oração; foi assim, em 1737, que teve a visão da glória de Cristo."
+          },
+          {
+            "nome": "Concerto de oração",
+            "detalhe": "Em An Humble Attempt (1747) promoveu a proposta escocesa de 1744: cristãos de muitos lugares orando em horários combinados, semanal e trimestralmente, por um derramamento do Espírito."
+          }
+        ],
+        "frase": {
+          "texto": "Resolvi nunca perder um momento de tempo, mas aproveitá-lo da maneira mais proveitosa possível.",
+          "fonte": "Jonathan Edwards, Resoluções, n. 5 (1722–1723), tradução"
+        },
+        "sombras": "Possuiu escravizados (comprou uma jovem, Venus, em 1731, e depois teve outros) e, embora criticasse o tráfico, defendeu a legitimidade da escravidão. No episódio do “livro ruim” (1744), expôs publicamente jovens de famílias importantes sem distinguir acusados e testemunhas, o que minou sua relação com a cidade. Mudou a regra da Ceia sem preparar a igreja e acabou demitido. Sermões como o de Enfield são criticados como pregação de terror, e os avivamentos que defendeu produziram excessos que ele mesmo teve de corrigir.",
+        "legado": "David Brainerd, cuja Vida editou (1749); discípulos teológicos como Joseph Bellamy e Samuel Hopkins; o neto Timothy Dwight, presidente de Yale; Andrew Fuller, John Sutcliff e William Carey, que tomaram de An Humble Attempt o chamado à oração de 1784 que levou à Sociedade Missionária Batista; e, no século XIX, Thomas Chalmers e Robert Murray M’Cheyne, leitores de Edwards."
+      },
+      "tags": [
+        "estudo",
+        "diario",
+        "solitude",
+        "intercessao",
+        "escritura",
+        "leitura-devocional"
+      ],
+      "fontes": [
+        {
+          "titulo": "Britannica, “Jonathan Edwards”",
+          "url": "https://www.britannica.com/biography/Jonathan-Edwards"
+        },
+        {
+          "titulo": "Jonathan Edwards Center, Yale University (Works of Jonathan Edwards Online)",
+          "url": "https://edwards.yale.edu"
+        },
+        {
+          "titulo": "George M. Marsden, Jonathan Edwards: A Life (2003)"
+        },
+        {
+          "titulo": "Samuel Hopkins, The Life and Character of the Late Reverend Mr. Jonathan Edwards (1765)"
+        }
+      ]
+    },
+    {
+      "id": "frelinghuysen",
+      "nome": "Theodorus Jacobus Frelinghuysen",
+      "anos": "1691–c. 1747",
+      "ano_ref": 1726,
+      "local": "Região de Lingen e Frísia Oriental; vale do Raritan, Nova Jersey",
+      "tradicao": "Igreja Reformada Holandesa (pietismo reformado)",
+      "papel": "destaque",
+      "avivamento": "Despertamento do vale do Raritan (desde 1726) e Grande Despertamento",
+      "resumo": "Pastor reformado de origem alemã que levou o pietismo reformado holandês às colônias e, a partir de 1726, viu despertamentos entre os colonos holandeses de Nova Jersey. Whitefield o chamou de iniciador da grande obra nas colônias centrais.",
+      "principal": {
+        "id": "spener",
+        "nome": "Philipp Jakob Spener (o pietismo, em sua vertente reformada)",
+        "como": "O pietismo de Frelinghuysen vem da corrente reformada holandesa e alemã (a “Reforma Adicional”, Nadere Reformatie), paralela ao movimento de Spener e próxima dele na ênfase no novo nascimento, nos pequenos grupos e na disciplina. Uma fonte afirma que seu pai abraçara o pietismo de Spener, mas não consegui confirmar, e não há registro de contato ou leitura direta de Spener.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "https://en.wikipedia.org/wiki/Theodorus_Jacobus_Frelinghuysen; James Tanis, Dutch Calvinistic Pietism in the Middle Colonies (1967)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Pietistas reformados holandeses (Nadere Reformatie) e puritanos ingleses",
+          "como": "Sua pregação sobre conversão, autoexame e Ceia restrita aos regenerados deriva da Reforma Adicional holandesa, que por sua vez bebia dos puritanos ingleses; foi nesse ambiente que ele se formou em Lingen.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Revival Library, “1720s Raritan Valley Revival”: https://revival-library.org/histories/1720s-raritan-valley-revival/; Tanis (1967)."
+        },
+        {
+          "id": null,
+          "nome": "O pai, pastor reformado na região de Lingen",
+          "como": "Pastor reformado que o educou e o encaminhou ao ministério; a tradição familiar de pietismo é mencionada por biógrafos, sem detalhes que eu pudesse verificar.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/Theodorus_Jacobus_Frelinghuysen"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1691 na região de Lingen, na fronteira alemã com os Países Baixos, filho de um pastor reformado. Estudou na escola superior de Lingen, onde aprendeu o holandês e absorveu o pietismo reformado da Reforma Adicional. Ordenado em 1717 na Frísia Oriental, foi pastor e depois professor numa escola latina em Enkhuizen antes de aceitar, em 1719, o chamado das igrejas holandesas do vale do Raritan, em Nova Jersey.",
+          "Desde o primeiro sermão, em janeiro de 1720, pregou que frequentar a igreja e professar a ortodoxia não salvam sem conversão; visitava as casas, examinava os membros, recusava a Ceia a quem não dava sinais de regeneração e preparou leigos auxiliares e rapazes para o ministério. A reação foi dura: membros influentes e pastores holandeses de Nova York o acusaram formalmente na “Queixa” de 1725. Mas a partir de 1726 houve despertamentos sucessivos em suas congregações, vistos como o primeiro sinal do Grande Despertamento nas colônias centrais.",
+          "Amigo de Gilbert Tennent, que chegou a New Brunswick em 1726, partilhou com ele cultos apesar da barreira da língua, e em 1739 recebeu Whitefield, que o elogiou como veterano e iniciador da obra. Defendeu que os holandeses americanos formassem e ordenassem seus pastores na própria colônia, ideia que levaria ao Queen’s College (hoje Rutgers). Os filhos seguiram o ministério. Morreu por volta de 1747; a data exata é incerta."
+        ],
+        "encontro": "Não encontrei relato autobiográfico de sua conversão. Sua teologia pressupõe um novo nascimento consciente, verificado por sinais (tristeza pelo pecado, fé em Cristo, vida santa). O que as fontes registram é a irrupção do avivamento nas congregações do Raritan a partir de 1726, depois de anos de pregação insistente sobre a conversão e de resistência aberta de parte da congregação.",
+        "tracos": [
+          "Severidade e coragem na denúncia da religião formal",
+          "Intransigência que alienava opositores",
+          "Zelo pastoral minucioso"
+        ],
+        "padroes": [
+          "Visitava famílias e examinava pessoalmente a vida espiritual dos membros",
+          "Restringia a Ceia aos que mostravam sinais de conversão",
+          "Pregava sermões que separavam claramente convertidos e não convertidos"
+        ],
+        "habilidades": [
+          "Pregação de convicção em holandês",
+          "Formação de leigos e de candidatos ao ministério",
+          "Cooperação com presbiterianos de outra língua"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Visitação e exame",
+            "detalhe": "Visitas regulares às casas para catequese e exame espiritual dos membros, prática herdada do pietismo reformado holandês."
+          },
+          {
+            "nome": "Ceia guardada",
+            "detalhe": "Antes da Ceia examinava os comungantes e afastava os que considerava não regenerados."
+          },
+          {
+            "nome": "Pequenos grupos e auxiliares leigos",
+            "detalhe": "Reunia os despertados para oração e leitura e treinava leigos auxiliares para conduzi-los e catequizar."
+          }
+        ],
+        "sombras": "Sua severidade e seus juízos sobre o estado espiritual alheio dividiram as congregações e provocaram a Queixa de 1725 e anos de litígio com a classe de Amsterdã e os pastores de Nova York. Foi acusado de orgulho, de desprezar a ordem eclesiástica e de afastar da Ceia membros respeitáveis.",
+        "legado": "Gilbert Tennent, que reconheceu ter aprendido muito com ele; o pietismo reformado holandês na América; os filhos pastores; a tradição que levou ao Queen’s College (Rutgers) e ao seminário de New Brunswick."
+      },
+      "tags": [
+        "arrependimento",
+        "comunidade",
+        "mentoria",
+        "santidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Theodorus Jacobus Frelinghuysen (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Theodorus_Jacobus_Frelinghuysen"
+        },
+        {
+          "titulo": "Revival Library, “1720s Raritan Valley Revival”",
+          "url": "https://revival-library.org/histories/1720s-raritan-valley-revival/"
+        },
+        {
+          "titulo": "James Tanis, Dutch Calvinistic Pietism in the Middle Colonies: A Study in the Life and Theology of Theodorus Jacobus Frelinghuysen (1967)"
+        }
+      ]
+    },
+    {
+      "id": "gilbert-tennent",
+      "nome": "Gilbert Tennent",
+      "anos": "1703–1764",
+      "ano_ref": 1735,
+      "local": "Irlanda (Armagh); Nova Jersey (New Brunswick); Pensilvânia (Filadélfia)",
+      "tradicao": "Presbiterianismo (New Side)",
+      "papel": "destaque",
+      "avivamento": "Primeiro Grande Despertamento (1739–1742)",
+      "resumo": "Pastor presbiteriano de origem irlandesa que, sob a influência de Frelinghuysen, passou a pregar pela conversão dos ouvintes e se tornou, ao lado de Whitefield, a principal voz do Grande Despertamento nas colônias centrais e na Nova Inglaterra. Seu sermão sobre o perigo de um ministério não convertido dividiu o presbiterianismo americano.",
+      "principal": {
+        "id": "frelinghuysen",
+        "nome": "Theodorus Jacobus Frelinghuysen",
+        "como": "Ao chegar a New Brunswick em 1726, encontrou Frelinghuysen e seus despertamentos; tornaram-se amigos, partilharam cultos e Tennent declarou ter aprendido muito com a pregação do holandês, adotando a pregação de convicção, a busca de sinais de conversão e o exame dos comungantes.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "https://en.wikipedia.org/wiki/Gilbert_Tennent; Christianity Today, “Colonial religious awakenings” (1958): https://www.christianitytoday.com/1958/09/colonial-religious-awakenings/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William Tennent (pai)",
+          "como": "Ex-clérigo anglicano irlandês que se tornou presbiteriano, educou-o em casa nas línguas e na teologia e fundou em Neshaminy a Log College (c. 1727), seminário rústico que formou os pregadores do avivamento, inclusive os irmãos de Gilbert.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Gilbert_Tennent; Milton J. Coalter, Gilbert Tennent, Son of Thunder (1986)."
+        },
+        {
+          "id": "whitefield",
+          "nome": "George Whitefield",
+          "como": "A partir de 1739, parceria íntima: Whitefield elogiou sua pregação perscrutadora, pediu-lhe que continuasse sua obra na Nova Inglaterra (1740–41) e reforçou nele a pregação itinerante e ao ar livre.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "George Whitefield, Journals (novembro de 1739 e 1740); Coalter (1986)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 5 de fevereiro de 1703 no condado de Armagh, na Irlanda, filho mais velho de William Tennent, clérigo anglicano que se tornaria presbiteriano. A família emigrou para a Pensilvânia em 1718. Educado pelo pai, recebeu o título de mestre de Yale em 1725 e foi licenciado pelo presbitério de Filadélfia no mesmo ano.",
+          "Em 1726 assumiu a igreja presbiteriana de New Brunswick, Nova Jersey, vizinha das igrejas de Frelinghuysen. Influenciado por ele e, segundo seu relato, abalado por uma doença grave, decidiu pregar para a conversão dos ouvintes, e despertamentos se seguiram. Com os irmãos e os formados da Log College do pai, liderou a ala evangélica dos presbiterianos. Em 1739 tornou-se aliado de Whitefield; em 8 de março de 1740, em Nottingham, Pensilvânia, pregou The Danger of an Unconverted Ministry, que comparava os pastores não convertidos aos fariseus; no inverno de 1740–41 percorreu a Nova Inglaterra a pedido de Whitefield.",
+          "O sermão e as itinerâncias contribuíram para a cisão de 1741 entre Old Side e New Side. A partir de 1743 pastoreou a Segunda Igreja Presbiteriana de Filadélfia, formada por convertidos de Whitefield, combateu os morávios e o radicalismo de James Davenport e moderou o próprio tom: em Irenicum Ecclesiasticum (1749) defendeu a paz e trabalhou pela reunificação dos sínodos, alcançada em 1758. Em 1753–1755 viajou à Grã-Bretanha com Samuel Davies para levantar fundos para o Colégio de Nova Jersey. Morreu em Filadélfia em 23 de julho de 1764."
+        ],
+        "encontro": "Segundo seu próprio relato, a virada foi um processo: um tempo de convicção de pecado antes de chegar à paz em Cristo e, já pastor em New Brunswick, uma doença grave em que se viu diante da morte, lamentou ter feito tão pouco por Deus e pediu mais tempo de vida para pregar com mais fidelidade. Recuperado, passou a pregar a lei para produzir convicção e a necessidade do novo nascimento, e viu os primeiros frutos. Whitefield, ao ouvi-lo em 1739, anotou que nunca ouvira sermão tão perscrutador.",
+        "tracos": [
+          "Veemência e severidade de “filho do trovão”",
+          "Coragem polêmica",
+          "Capacidade de reconhecer excessos e mudar de tom na maturidade"
+        ],
+        "padroes": [
+          "Pregava a lei antes do evangelho para produzir convicção",
+          "Itinerava por paróquias alheias, desafiando as fronteiras paroquiais",
+          "Publicava sermões e polêmicas"
+        ],
+        "habilidades": [
+          "Pregação de avivamento em turnês",
+          "Polêmica teológica impressa",
+          "Captação de recursos para a educação (Colégio de Nova Jersey)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Pregação perscrutadora",
+            "detalhe": "Sermões que descreviam em detalhe os sinais da falsa e da verdadeira conversão, para que os ouvintes se examinassem."
+          },
+          {
+            "nome": "Exame dos comungantes",
+            "detalhe": "Na linha de Frelinghuysen, examinava os sinais de conversão antes de admitir à Ceia."
+          },
+          {
+            "nome": "Formação de pregadores",
+            "detalhe": "Participou da formação de jovens na tradição da Log College e da criação e sustento do Colégio de Nova Jersey (1746)."
+          }
+        ],
+        "sombras": "The Danger of an Unconverted Ministry chamou colegas de fariseus e incentivou os ouvintes a buscar pregadores convertidos fora de suas paróquias, o que dividiu igrejas e o sínodo (1741). Atacou os morávios e Zinzendorf com dureza. Mais tarde reconheceu publicamente excessos do avivamento e do próprio tom.",
+        "legado": "A ala New Side e a reunificação presbiteriana de 1758; o Colégio de Nova Jersey (Princeton); a turnê de 1741 incendiou Yale, onde estudava David Brainerd; parceria com Samuel Davies; a defesa, com Whitefield, da pregação itinerante."
+      },
+      "tags": [
+        "pregacao-itinerante",
+        "arrependimento",
+        "mentoria",
+        "estudo"
+      ],
+      "fontes": [
+        {
+          "titulo": "Gilbert Tennent (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Gilbert_Tennent"
+        },
+        {
+          "titulo": "Milton J. Coalter Jr., Gilbert Tennent, Son of Thunder (1986)"
+        },
+        {
+          "titulo": "Christianity Today, “Colonial Religious Awakenings” (1958)",
+          "url": "https://www.christianitytoday.com/1958/09/colonial-religious-awakenings/"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 3 (Stoddard, Edwards, Frelinghuysen, Gilbert Tennent). MUDANÇAS: (1) stoddard (ponte): mantido calvino como principal, explicitado como tradição INFERIDA; registrei uma só outra referência (Hooker e Shepard, inferida), pois as fontes acessíveis não nomeiam um mestre pessoal. (2) edwards: mantido stoddard (documentada); outras = Timothy Edwards (pai; despertamento na congregação dele citado no Personal Narrative) e Thomas Shepard (autor mais citado em Religious Affections), como no roteiro. (3) frelinghuysen: mantido spener como principal, mas só como tradição INFERIDA: a matriz real é o pietismo reformado holandês (Nadere Reformatie), paralelo a Spener; não encontrei contato ou leitura direta (a busca não confirmou o suposto mentor Verschuir). Acrescentei duas outras referências com id null (Nadere Reformatie e puritanos, provável; o pai, provável). Se o coordenador preferir, calvino seria alternativa igualmente defensável como tradição. (4) gilbert-tennent: mantido frelinghuysen (documentada: Tennent declarou ter aprendido muito com ele); outras = William Tennent pai (Log College) e [whitefield], como no roteiro."
+}

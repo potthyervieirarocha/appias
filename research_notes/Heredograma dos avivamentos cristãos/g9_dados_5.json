@@ -42,20 +42,48 @@
           "Choi Ja-shil nasceu em 1915 em Haeju, no atual território da Coreia do Norte, e, como milhões, foi para o Sul com a Guerra da Coreia. Viúva e arruinada, entrou em 1956 no Instituto Bíblico do Evangelho Pleno, em Seul, onde conheceu o jovem Cho Yong-gi. Em maio de 1958 os dois abriram uma igreja numa tenda velha em Daejo-dong, bairro pobre na periferia de Seul; ela pregava, visitava e orava por doentes ao lado dele. Em 1965 Cho casou-se com a filha dela. Em 1973 fundou o Monte de Oração de Osanri, retiro de jejum e oração aberto a cristãos de todas as igrejas, e pregou sobre jejum na Coreia e no exterior. Morreu em 1989, durante uma viagem de pregação."
         ],
         "encontro": "As fontes consultadas não trazem o relato detalhado da sua conversão; sabe-se que, depois das perdas da guerra, entregou-se ao ministério e entrou na escola bíblica pentecostal em 1956, já madura.",
-        "tracos": ["Tenacidade materna e pastoral", "Fé ardente na oração e no jejum", "Coragem para pregar numa época em que poucas mulheres o faziam"],
-        "padroes": ["Visitação de casa em casa e oração pelos doentes nos primeiros anos da igreja", "Retiros de jejum e oração em Osanri, para onde levava pessoas em crise"],
-        "habilidades": ["Liderança de mulheres e de oração", "Ensino prático sobre jejum"],
+        "tracos": [
+          "Tenacidade materna e pastoral",
+          "Fé ardente na oração e no jejum",
+          "Coragem para pregar numa época em que poucas mulheres o faziam"
+        ],
+        "padroes": [
+          "Visitação de casa em casa e oração pelos doentes nos primeiros anos da igreja",
+          "Retiros de jejum e oração em Osanri, para onde levava pessoas em crise"
+        ],
+        "habilidades": [
+          "Liderança de mulheres e de oração",
+          "Ensino prático sobre jejum"
+        ],
         "disciplinas": [
-          { "nome": "Jejum com oração", "detalhe": "Fez do jejum com oração no monte a sua marca; Osanri recebe até hoje pessoas que passam dias em jejum e oração em pequenas grutas de oração." },
-          { "nome": "Oração de madrugada", "detalhe": "Participava das reuniões de oração de madrugada que se tornaram rotina da igreja desde a tenda de 1958." }
+          {
+            "nome": "Jejum com oração",
+            "detalhe": "Fez do jejum com oração no monte a sua marca; Osanri recebe até hoje pessoas que passam dias em jejum e oração em pequenas grutas de oração."
+          },
+          {
+            "nome": "Oração de madrugada",
+            "detalhe": "Participava das reuniões de oração de madrugada que se tornaram rotina da igreja desde a tenda de 1958."
+          }
         ],
         "sombras": "As fontes consultadas não registram controvérsias públicas sobre ela; os relatos de milagres ligados ao seu ministério são de autorrelato da igreja.",
         "legado": "O Monte de Oração de Osanri, que hoje leva o seu nome, tornou-se um dos centros de oração mais visitados do mundo e modelo para montes de oração na Coreia e no exterior; sua parceria com Cho deu à igreja de Yoido a base de oração e de liderança feminina."
       },
-      "tags": ["jejum", "madrugada", "oracao-prolongada", "intercessao", "solitude"],
+      "tags": [
+        "jejum",
+        "madrugada",
+        "oracao-prolongada",
+        "intercessao",
+        "solitude"
+      ],
       "fontes": [
-        { "titulo": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)", "url": "" },
-        { "titulo": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)", "url": "" }
+        {
+          "titulo": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)",
+          "url": ""
+        },
+        {
+          "titulo": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)",
+          "url": ""
+        }
       ]
     },
     {
@@ -141,11 +169,28 @@
         "sombras": "Em fevereiro de 2014 um tribunal de Seul o condenou por quebra de confiança, por ter feito a igreja comprar ações da empresa de um filho por preço inflado, com prejuízo de bilhões de wons, e por evasão fiscal; recebeu pena de prisão suspensa e multa. Teólogos criticaram a 'bênção tríplice' como evangelho da prosperidade e o livro The Fourth Dimension (1979), sobre visualizar pedidos, como próximo do pensamento positivo e de práticas esotéricas.",
         "legado": "A Igreja do Evangelho Pleno de Yoido tornou-se referência mundial de crescimento por células e de oração; o modelo influenciou igrejas em toda a Ásia, na América Latina e no Brasil, inclusive o movimento de células e de igrejas em 'G12'. A rede Church Growth International formou pastores de dezenas de países."
       },
-      "tags": ["madrugada", "oracao-prolongada", "jejum", "comunidade", "cura-milagres", "mentoria", "sofrimento"],
+      "tags": [
+        "madrugada",
+        "oracao-prolongada",
+        "jejum",
+        "comunidade",
+        "cura-milagres",
+        "mentoria",
+        "sofrimento"
+      ],
       "fontes": [
-        { "titulo": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)", "url": "" },
-        { "titulo": "Younghoon Lee, artigo em Spiritus: ORU Journal of Theology 4, n. 1 (2019)", "url": "https://digitalshowcase.oru.edu/spiritus/vol4/iss1/4" },
-        { "titulo": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)", "url": "" }
+        {
+          "titulo": "David Yonggi Cho, Successful Home Cell Groups (Logos, 1981)",
+          "url": ""
+        },
+        {
+          "titulo": "Younghoon Lee, artigo em Spiritus: ORU Journal of Theology 4, n. 1 (2019)",
+          "url": "https://digitalshowcase.oru.edu/spiritus/vol4/iss1/4"
+        },
+        {
+          "titulo": "Allan Anderson, An Introduction to Pentecostalism (Cambridge University Press, 2004)",
+          "url": ""
+        }
       ]
     },
     {
@@ -191,7 +236,7 @@
           "Nos anos 1980 usou uma tenda para dezenas de milhares de pessoas, destruída por uma tempestade, e depois uma maior; a sede mudou-se para Frankfurt e as campanhas passaram a campos abertos. Na Nigéria, em 2000, a CfaN anunciou 1,6 milhão de pessoas numa única reunião em Lagos. Bonnke organizou também as Conferências de Fogo para formar evangelistas africanos.",
           "Entregou a liderança a Daniel Kolenda nos anos 2010, fez sua última grande campanha em 2017 e morreu em 7 de dezembro de 2019, em Orlando, Flórida. A CfaN afirma ter registrado mais de 79 milhões de decisões por Cristo."
         ],
-        "encontro": "Bonnke contava ter aceitado Cristo aos 9 anos, depois de a mãe o confrontar com um pecado, e ter recebido o batismo no Espírito Santo pouco depois, na igreja do pai; aos 10 ouviu interiormente que um dia pregaria na África. O momento que selou o chamado foi a oração de George Jeffreys em janeiro de 1962. Em meados dos anos 1970 relatou um sonho recorrente de um mapa da África 'lavado no sangue de Jesus', que se tornou o lema da CfaN. Todos os relatos são autobiográficos.",
+        "encontro": "Bonnke contava ter aceitado Cristo aos 9 anos, depois de uma conversa com a mãe, e ter recebido o batismo no Espírito Santo pouco depois, na igreja do pai; aos 10 ouviu interiormente que um dia pregaria na África. O momento que selou o chamado foi a oração de George Jeffreys em janeiro de 1962. Em meados dos anos 1970 relatou um sonho recorrente de um mapa da África 'lavado no sangue de Jesus', que se tornou o lema da CfaN. Todos os relatos são autobiográficos.",
         "tracos": [
           "Ousadia e otimismo inabaláveis quanto à salvação de multidões",
           "Simplicidade de mensagem: cruz, sangue de Jesus, Espírito Santo",
@@ -227,11 +272,27 @@
         "sombras": "Em outubro de 1991, a anunciada campanha em Kano, no norte da Nigéria, desencadeou violentos conflitos entre muçulmanos e cristãos, com muitas mortes, e Bonnke ficou anos sem voltar ao país. Os números de presença e de decisões são da própria organização e não foram auditados de modo independente; relatos de milagres, como o de um pastor nigeriano dado por ressuscitado em 2001, foram contestados. Críticos questionaram o pouco acompanhamento dos convertidos em algumas campanhas.",
         "legado": "Mudou a escala do evangelismo na África e acelerou o crescimento pentecostal no continente. Daniel Kolenda, seu sucessor, continua a CfaN (ver g10). As Conferências de Fogo formaram milhares de evangelistas africanos."
       },
-      "tags": ["pregacao-itinerante", "missoes", "intercessao", "fe-provisao", "cura-milagres", "busca-espirito"],
+      "tags": [
+        "pregacao-itinerante",
+        "missoes",
+        "intercessao",
+        "fe-provisao",
+        "cura-milagres",
+        "busca-espirito"
+      ],
       "fontes": [
-        { "titulo": "Reinhard Bonnke, Living a Life of Fire: An Autobiography (E-R Productions, 2009)", "url": "" },
-        { "titulo": "Christ for all Nations, obituário oficial de Reinhard Bonnke", "url": "https://www.cfan.eu/legacy-of-harvest/obituary/" },
-        { "titulo": "Christ for all Nations, 'Biography Evangelist Reinhard Bonnke' (PDF)", "url": "https://www.cfan.eu/fileadmin/bilder/press_material/Biography_Evangelist_Reinhard_Bonnke.pdf" }
+        {
+          "titulo": "Reinhard Bonnke, Living a Life of Fire: An Autobiography (E-R Productions, 2009)",
+          "url": ""
+        },
+        {
+          "titulo": "Christ for all Nations, obituário oficial de Reinhard Bonnke",
+          "url": "https://www.cfan.eu/legacy-of-harvest/obituary/"
+        },
+        {
+          "titulo": "Christ for all Nations, 'Biography Evangelist Reinhard Bonnke' (PDF)",
+          "url": "https://www.cfan.eu/fileadmin/bilder/press_material/Biography_Evangelist_Reinhard_Bonnke.pdf"
+        }
       ]
     }
   ],

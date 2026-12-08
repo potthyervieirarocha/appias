@@ -1,0 +1,339 @@
+{
+  "grupo": "g5",
+  "pessoas": [
+    {
+      "id": "moody",
+      "nome": "Dwight L. Moody",
+      "anos": "1837–1899",
+      "ano_ref": 1873,
+      "local": "Chicago e Northfield, EUA; Grã-Bretanha e Irlanda",
+      "tradicao": "Evangélico interdenominacional (origem congregacional)",
+      "papel": "destaque",
+      "avivamento": "Campanhas de Moody e Sankey nas Ilhas Britânicas (1873–1875) e nos EUA (1875–1877)",
+      "resumo": "Vendedor de sapatos quase sem estudo que se tornou o maior evangelista do fim do séc. XIX. Depois do revestimento de poder de 1871, suas campanhas com Ira Sankey nas Ilhas Britânicas e nos EUA alcançaram milhões, e suas escolas e conferências formaram uma geração de missionários e pregadores.",
+      "principal": {
+        "id": "spurgeon",
+        "nome": "Charles H. Spurgeon",
+        "como": "Moody lia os sermões de Spurgeon e foi à Grã-Bretanha em 1867 em boa parte para ouvi-lo e para conhecer George Müller. Spurgeon era o modelo do pregador popular, bíblico e sem diploma que Moody queria ser; a amizade continuou e Spurgeon apoiou suas campanhas em Londres. A escolha de Spurgeon como principal é avaliação: as influências pessoais mais pontuais vêm de Kimball, Moorhouse e das intercessoras de 1871.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "W. R. Moody, The Life of Dwight L. Moody (1900), cap. sobre a primeira visita à Grã-Bretanha: https://archive.org/download/lifeofdwight00mood/lifeofdwight00mood.pdf; Lyle W. Dorsett, A Passion for Souls (1997)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Henry Moorhouse",
+          "como": "Jovem pregador inglês que Moody conheceu em Dublin em 1867. Pregou sete noites seguidas sobre João 3.16 na igreja de Moody em Chicago (fevereiro de 1868, segundo a maioria das fontes; 1866 em outras) e transformou sua pregação, que passou a centrar-se no amor de Deus; também lhe ensinou o estudo da Bíblia por temas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "W. R. Moody, Life (1900); Revival Library: https://revival-library.org/heroes/d-l-moody/"
+        },
+        {
+          "id": null,
+          "nome": "Edward Kimball",
+          "como": "Professor da escola dominical da Igreja Congregacional de Mount Vernon, em Boston, que em 21 de abril de 1855 foi à loja de sapatos onde Moody trabalhava e o levou a entregar a vida a Cristo.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "W. R. Moody, Life (1900); James F. Findlay, Dwight L. Moody: American Evangelist (1969)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 5 de fevereiro de 1837 em Northfield, Massachusetts. O pai morreu em 1841 e deixou a viúva com nove filhos; Moody teve pouca escola. Aos 17 anos foi trabalhar na loja de sapatos de um tio em Boston, com a condição de frequentar a igreja de Mount Vernon, onde o professor Edward Kimball o levou à fé em 1855.",
+          "Em 1856 mudou-se para Chicago como vendedor. Lotava bancos de igreja com rapazes, abriu em 1858 uma escola dominical para crianças pobres e em 1860 deixou os negócios pela obra cristã: YMCA, Comissão Cristã na Guerra Civil e a Illinois Street Church (1864). Casou-se com Emma Revell em 1862. Na viagem de 1867 à Grã-Bretanha conheceu Spurgeon, Müller, Henry Varley e Henry Moorhouse; em 1870 juntou-se ao cantor Ira Sankey.",
+          "Depois do incêndio de Chicago e da experiência de 1871, voltou às Ilhas Britânicas com Sankey em 1873: começo fraco em York e depois Edimburgo, Glasgow, Belfast, Dublin, as cidades inglesas e Londres (1875), com plateias enormes. Seguiram-se campanhas em Brooklyn, Filadélfia, Nova York, Chicago e Boston (1875–1877).",
+          "Fundou em Northfield escolas para moças (1879) e rapazes (1881) e as conferências de verão (desde 1880), de onde saiu o Movimento de Estudantes Voluntários (1886). Em Chicago criou a escola que, desde 1889, foi dirigida por Torrey (o Instituto Bíblico Moody). Morreu em Northfield em 22 de dezembro de 1899."
+        ],
+        "encontro": "Em 1871, duas metodistas livres, Sarah Cooke e Mrs. Hawxhurst, sentavam na primeira fila de suas reuniões em Chicago e lhe disseram que oravam para que ele fosse batizado com o Espírito Santo e com fogo. Surpreso e depois convencido, Moody passou a orar com elas às sextas-feiras; segundo o relato de Cooke, na sexta antes do grande incêndio de outubro rolou no chão clamando pelo batismo do Espírito. O incêndio destruiu sua igreja e sua casa. Semanas depois, em Nova York, enquanto levantava fundos, teve uma experiência do amor de Deus tão avassaladora que, segundo ele mesmo contou, pediu a Deus que contivesse a mão. Voltou a pregar os mesmos sermões, mas agora, nas palavras atribuídas a ele, onde antes havia dez conversões havia centenas.",
+        "tracos": [
+          "Energia empreendedora e senso prático de organização",
+          "Humildade consciente das próprias limitações de estudo",
+          "Ternura e humor na pregação",
+          "Espírito interdenominacional e generoso com outros líderes"
+        ],
+        "padroes": [
+          "Pregava sermões simples e cheios de histórias, centrados no amor de Deus e na decisão",
+          "Fazia salas de inquiridores com conselheiros treinados depois de cada reunião",
+          "Fundava instituições (escolas, conferências, editoras) para fixar os frutos das campanhas"
+        ],
+        "habilidades": [
+          "Pregação popular para massas urbanas",
+          "Organização de campanhas e captação de recursos",
+          "Identificação e mobilização de líderes"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Estudo bíblico por temas",
+            "detalhe": "Método aprendido com Moorhouse: seguir uma palavra ou tema (amor, graça, sangue) pela Bíblia inteira, base de suas “leituras bíblicas”."
+          },
+          {
+            "nome": "Reunião de oração diária",
+            "detalhe": "Participou e liderou em Chicago as reuniões de oração do meio-dia da YMCA, herança do avivamento de 1857–1858."
+          },
+          {
+            "nome": "Evangelismo pessoal",
+            "detalhe": "Segundo biógrafos, nos anos de Chicago fixou a regra de não deixar passar um dia sem falar a alguém sobre a salvação."
+          },
+          {
+            "nome": "Leitura devocional",
+            "detalhe": "Sermões de Spurgeon e a narrativa de Müller foram suas leituras de cabeceira antes da viagem de 1867."
+          }
+        ],
+        "sombras": "Sem formação teológica, foi criticado pela gramática, pela simplificação da teologia e pela organização quase empresarial das campanhas. Aceitou reuniões racialmente segregadas no Sul, o que Ida B. Wells denunciou nos anos 1890. Sua visão pré-milenarista pessimista do mundo foi criticada por reformadores sociais; conservadores, por outro lado, reprovaram que acolhesse em Northfield estudiosos como Henry Drummond e George Adam Smith.",
+        "legado": "Formou ou lançou R. A. Torrey, J. Wilbur Chapman, John R. Mott e o Movimento de Estudantes Voluntários; o Instituto Bíblico Moody, as escolas de Northfield e as conferências de verão moldaram o evangelicalismo do séc. XX, de Billy Sunday a Billy Graham."
+      },
+      "tags": ["busca-espirito", "pregacao-itinerante", "escritura", "mentoria", "servico-pobres", "adoracao", "intercessao", "missoes"],
+      "fontes": [
+        { "titulo": "William R. Moody, The Life of Dwight L. Moody (1900)", "url": "https://archive.org/download/lifeofdwight00mood/lifeofdwight00mood.pdf" },
+        { "titulo": "Lyle W. Dorsett, A Passion for Souls: The Life of D. L. Moody (1997)", "url": null },
+        { "titulo": "Christian History 25: “The world has yet to see…”", "url": "https://www.christianitytoday.com/history/issues/issue-25/world-has-yet-to-see.html" },
+        { "titulo": "Revival Library: Sarah A. Cooke (com base em Wayside Sketches)", "url": "https://revival-library.org/david-smithers/sarah-a-cooke/" }
+      ]
+    },
+    {
+      "id": "torrey",
+      "nome": "R. A. Torrey",
+      "anos": "1856–1928",
+      "ano_ref": 1902,
+      "local": "EUA (Minneapolis, Chicago, Los Angeles); campanhas na Austrália, Ásia e Grã-Bretanha",
+      "tradicao": "Congregacional; evangélico interdenominacional (fundamentalista)",
+      "papel": "destaque",
+      "avivamento": "Campanhas mundiais de Torrey e Alexander (1902–1905)",
+      "resumo": "Formado em Yale e na Alemanha, foi o braço teológico de Moody: dirigiu o Instituto Bíblico Moody, ensinou o batismo com o Espírito Santo como revestimento de poder para o serviço e fez com Charles Alexander campanhas que deram a volta ao mundo.",
+      "principal": {
+        "id": "moody",
+        "nome": "Dwight L. Moody",
+        "como": "Moody o chamou em 1889 para dirigir a escola bíblica de Chicago e depois para pastorear a igreja da Chicago Avenue. Em Why God Used D. L. Moody (1923), Torrey resume o que viu nele: entrega total, oração, estudo da Bíblia, humildade, desapego do dinheiro, paixão pelos perdidos e um revestimento definido de poder do alto.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "R. A. Torrey, Why God Used D. L. Moody (1923); Roger Martin, R. A. Torrey: Apostle of Certainty (1976)."
+      },
+      "outras": [
+        {
+          "id": "muller",
+          "nome": "George Müller",
+          "como": "Em Minneapolis, no fim dos anos 1880, Torrey decidiu sustentar a família e a obra sem pedir dinheiro a ninguém, no modelo de Müller, cujos relatos de oração respondida ele recontava com frequência.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Martin, R. A. Torrey (1976); Torrey, How to Pray (1900)."
+        },
+        {
+          "id": "finney",
+          "nome": "Charles G. Finney",
+          "como": "Torrey usou o testemunho de Finney sobre o batismo do Espírito como exemplo em seus livros sobre o Espírito Santo, ao lado do de Moody.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "R. A. Torrey, The Baptism with the Holy Spirit (1895)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 28 de janeiro de 1856 em Hoboken, Nova Jersey, numa família rica. Formou-se em Yale em 1875 e no seminário de Yale em 1878. Converteu-se em 1875, numa noite de desespero em seu quarto no colégio, prometendo pregar se Deus o livrasse; nas reuniões de Moody em New Haven (1878) aprendeu o trabalho de evangelização pessoal.",
+          "Ordenado pastor congregacional em 1878, serviu em Garrettsville, Ohio, e casou-se com Clara Smith em 1879. Estudou em Leipzig e Erlangen (1882–1883), onde enfrentou a alta crítica e saiu convencido da autoridade da Bíblia. Em Minneapolis pastoreou uma igreja independente e dirigiu a sociedade missionária da cidade, vivendo pela fé.",
+          "Em 1889 Moody o chamou para dirigir o Instituto Bíblico de Chicago; de 1894 a 1906 pastoreou também a igreja da Chicago Avenue. Escreveu The Baptism with the Holy Spirit (1895), What the Bible Teaches (1898) e How to Pray (1900). Em 1898 perdeu a filha Elizabeth. De 1902 a 1905, com o cantor Charles M. Alexander, fez campanhas na Austrália, Nova Zelândia, Índia e Grã-Bretanha.",
+          "Foi deão do Instituto Bíblico de Los Angeles (Biola) de 1912 a 1924, pastor da Church of the Open Door e um dos editores de The Fundamentals (1910–1915). Morreu em 26 de outubro de 1928."
+        ],
+        "encontro": "Além da conversão de 1875, Torrey testemunhou que, já pastor, estudando o livro de Atos se convenceu de que não devia pregar sem o batismo com o Espírito Santo; separou tempo para buscá-lo e, depois de um período de espera, recebeu-o pela fé e com uma consciência nova do poder de Deus. Não conferi a data exata que ele dá. Ensinou essa experiência como distinta da regeneração e destinada ao serviço, não à santificação.",
+        "tracos": [
+          "Precisão intelectual e gosto por argumentos ordenados",
+          "Convicção firme, avessa a meios-termos",
+          "Disciplina pessoal",
+          "Zelo evangelístico persistente"
+        ],
+        "padroes": [
+          "Organizava a doutrina bíblica em proposições numeradas",
+          "Mobilizava círculos de oração nas casas antes de cada campanha",
+          "Treinava estudantes no evangelismo pessoal com textos bíblicos para cada objeção"
+        ],
+        "habilidades": [
+          "Ensino bíblico sistemático",
+          "Direção de instituições de formação",
+          "Pregação evangelística em grandes campanhas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Estudo bíblico sistemático",
+            "detalhe": "Estudo da Bíblia por temas e livros, ensinado em How to Study the Bible for Greatest Profit e What the Bible Teaches."
+          },
+          {
+            "nome": "Oração",
+            "detalhe": "Ensinou e praticou a oração definida e persistente (How to Pray, 1900); as campanhas eram precedidas de reuniões de oração em casas, como em Melbourne (1902)."
+          },
+          {
+            "nome": "Vida de fé",
+            "detalhe": "Em Minneapolis deixou de pedir sustento a pessoas e passou a pedir só a Deus."
+          },
+          {
+            "nome": "Evangelismo pessoal",
+            "detalhe": "Abordagem pessoal diária de não convertidos, ensinada como disciplina obrigatória aos alunos do instituto."
+          }
+        ],
+        "sombras": "Condenou o pentecostalismo nascente em termos duros, embora sua doutrina do batismo com o Espírito como segunda experiência tenha alimentado o próprio movimento pentecostal. Militante do fundamentalismo, foi rígido em polêmicas com o liberalismo teológico. Saiu de Biola em 1924 em meio a tensões internas.",
+        "legado": "Moldou o Instituto Bíblico Moody e Biola, formou milhares de obreiros e deixou livros sobre oração e o Espírito Santo lidos até hoje; suas campanhas com Alexander ligaram o avivalismo americano à Austrália e à Grã-Bretanha às vésperas do Avivamento Galês."
+      },
+      "tags": ["busca-espirito", "escritura", "estudo", "intercessao", "fe-provisao", "mentoria", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "R. A. Torrey, Why God Used D. L. Moody (1923)", "url": null },
+        { "titulo": "R. A. Torrey, The Baptism with the Holy Spirit (1895); How to Pray (1900), CCEL", "url": "https://ccel.org/ccel/torrey/pray.i_1.xv.html" },
+        { "titulo": "Roger Martin, R. A. Torrey: Apostle of Certainty (1976)", "url": null }
+      ]
+    },
+    {
+      "id": "chapman",
+      "nome": "J. Wilbur Chapman",
+      "anos": "1859–1918",
+      "ano_ref": 1905,
+      "local": "Indiana, Filadélfia e Nova York, EUA; campanhas na Austrália e na Ásia",
+      "tradicao": "Presbiteriano",
+      "papel": "ponte",
+      "avivamento": "Campanhas evangelísticas simultâneas (1904–1918)",
+      "resumo": "Pastor e evangelista presbiteriano que recebeu de Moody a certeza da salvação, levou Billy Sunday ao ministério como seu assistente e criou as campanhas simultâneas em várias igrejas de uma cidade.",
+      "principal": {
+        "id": "moody",
+        "nome": "Dwight L. Moody",
+        "como": "Ainda estudante, numa reunião de Moody em Chicago, recebeu dele, a partir de João 5.24, a certeza da salvação que lhe faltava; mais tarde ligou-se a Northfield e ao círculo de Moody.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Ford C. Ottman, J. Wilbur Chapman: A Biography (1920)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "F. B. Meyer",
+          "como": "Numa conferência em Northfield, uma pergunta de Meyer (se não estava disposto a entregar tudo, estaria disposto a ser tornado disposto?) levou Chapman à rendição que ele considerou a virada de seu ministério.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Ottman, J. Wilbur Chapman (1920)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 17 de junho de 1859 em Richmond, Indiana. Estudou no Lake Forest College e no Seminário Lane (1882) e foi pastor presbiteriano em Indiana, Nova York e Filadélfia (Bethany Church, a igreja de John Wanamaker). De 1893 a 1895 atuou como evangelista, tendo Billy Sunday como assistente; dirigiu a conferência bíblica de Winona Lake e, a partir de 1904, organizou com o cantor Charles M. Alexander campanhas “simultâneas”, com dezenas de pregadores em várias igrejas de uma cidade ao mesmo tempo, como em Filadélfia e Boston, e viagens pela Austrália e Ásia. Foi moderador da Assembleia Geral presbiteriana em 1917 e escreveu o hino “One Day”. Morreu em 25 de dezembro de 1918."
+        ],
+        "encontro": "Recebeu a certeza da salvação numa conversa com Moody sobre João 5.24 e, anos depois, em Northfield, viveu uma rendição completa ao ouvir F. B. Meyer.",
+        "tracos": [
+          "Talento organizador",
+          "Espírito pastoral"
+        ],
+        "padroes": [
+          "Combinava pastorado e campanhas evangelísticas",
+          "Trabalhava em equipe com cantores e pregadores associados"
+        ],
+        "habilidades": [
+          "Organização de campanhas urbanas",
+          "Pregação evangelística"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Consagração",
+            "detalhe": "Entrega pessoal renovada, ensinada nas conferências de vida cristã mais profunda de Northfield e Winona Lake."
+          }
+        ],
+        "sombras": "O método das campanhas simultâneas, muito organizado e caro, foi criticado por produzir números de decisões difíceis de verificar.",
+        "legado": "Formou Billy Sunday e influenciou o modelo das grandes campanhas urbanas do início do séc. XX."
+      },
+      "tags": ["pregacao-itinerante", "mentoria", "santidade"],
+      "fontes": [
+        { "titulo": "Ford C. Ottman, J. Wilbur Chapman: A Biography (1920)", "url": null },
+        { "titulo": "Lyle W. Dorsett, Billy Sunday and the Redemption of Urban America (1991)", "url": null }
+      ]
+    },
+    {
+      "id": "billy-sunday",
+      "nome": "Billy Sunday",
+      "anos": "1862–1935",
+      "ano_ref": 1910,
+      "local": "Iowa e Chicago; campanhas em cidades dos EUA",
+      "tradicao": "Presbiteriano (evangelista independente)",
+      "papel": "destaque",
+      "avivamento": "Campanhas urbanas de Billy Sunday (1896–1920)",
+      "resumo": "Jogador profissional de beisebol convertido numa missão de resgate de Chicago, tornou-se o evangelista mais popular dos EUA nas décadas de 1900 e 1910, com tabernáculos de madeira, o “caminho de serragem” e uma cruzada contra o álcool que ajudou a aprovar a Lei Seca.",
+      "principal": {
+        "id": "chapman",
+        "nome": "J. Wilbur Chapman",
+        "como": "De 1893 a 1895 Sunday foi o “advance man” de Chapman: preparava comitês, montava tendas, cantava e às vezes pregava. Aprendeu ali o modelo de campanha e, quando Chapman voltou ao pastorado, começou as próprias campanhas, usando de início sermões aprendidos com ele.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Lyle W. Dorsett, Billy Sunday and the Redemption of Urban America (1991); William G. McLoughlin, Billy Sunday Was His Real Name (1955)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Harry Monroe e a Pacific Garden Mission",
+          "como": "Uma equipe de rua da missão de resgate Pacific Garden, ligada a Harry Monroe, cantava hinos que a mãe de Sunday cantava; ele os seguiu até a missão e ali se converteu em 1886.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Dorsett (1991); McLoughlin (1955)."
+        },
+        {
+          "id": null,
+          "nome": "Helen “Nell” Thompson Sunday (esposa)",
+          "como": "Presbiteriana que o firmou na igreja de Jefferson Park; casados em 1888, ela administrou suas campanhas e foi sua principal conselheira.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Dorsett (1991)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 19 de novembro de 1862 perto de Ames, Iowa. O pai, soldado da União, morreu de doença semanas depois; a pobreza levou Billy e o irmão a orfanatos para filhos de soldados. Trabalhou desde menino e destacou-se como corredor.",
+          "Em 1883 entrou para o Chicago White Stockings e ficou famoso pela velocidade nas bases. Em 1886, bebendo com colegas numa rua de Chicago, ouviu a equipe da Pacific Garden Mission cantar hinos da infância, foi à missão e se converteu. Ligou-se à igreja presbiteriana de Jefferson Park, casou-se com Nell Thompson em 1888 e, em 1891, deixou o beisebol para trabalhar na YMCA de Chicago.",
+          "Depois de dois anos como assistente de J. Wilbur Chapman, fez em janeiro de 1896 sua primeira campanha, em Garner, Iowa. Foi ordenado pelos presbiterianos em 1903. Com tabernáculos de madeira e chão de serragem, coral e o músico Homer Rodeheaver, levou suas campanhas de cidades pequenas a Filadélfia (1915), Boston (1916) e Nova York (1917). O sermão contra a bebida fez dele um dos maiores promotores da Lei Seca.",
+          "Depois de 1920 sua popularidade caiu com o rádio, o cinema e as críticas; problemas dos filhos o abalaram. Morreu em Chicago em 6 de novembro de 1935."
+        ],
+        "encontro": "Num domingo de 1886, sentado com companheiros de bebida numa calçada de Chicago, Sunday ouviu a equipe da Pacific Garden Mission cantar hinos que a mãe cantava. Aceitou o convite para ir à missão, voltou várias noites e ali entregou a vida a Cristo. Contava que no dia seguinte enfrentou as zombarias dos colegas do time e que, para sua surpresa, muitos o apoiaram.",
+        "tracos": [
+          "Energia física e teatralidade",
+          "Coragem de falar de modo cru e direto",
+          "Devoção sincera à esposa e à causa da temperança",
+          "Gosto pela simplicidade da “velha religião”"
+        ],
+        "padroes": [
+          "Pregava com movimentos atléticos, correndo, saltando e imitando personagens",
+          "Chamava as pessoas a “percorrer o caminho de serragem” e apertar sua mão como sinal de decisão",
+          "Exigia que as igrejas da cidade se unissem e preparassem a campanha com antecedência"
+        ],
+        "habilidades": [
+          "Comunicação popular e humor",
+          "Organização de grandes campanhas com equipe profissional",
+          "Mobilização moral e política (Lei Seca)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Reuniões de oração nas casas",
+            "detalhe": "As campanhas eram precedidas de milhares de pequenas reuniões de oração em casas da cidade, organizadas por sua equipe."
+          },
+          {
+            "nome": "Estudo bíblico",
+            "detalhe": "Estudou a Bíblia nos anos de trabalho na YMCA de Chicago, antes de começar a pregar."
+          },
+          {
+            "nome": "Abstinência",
+            "detalhe": "Abandonou a bebida na conversão e fez da abstinência total uma bandeira pessoal e pública."
+          }
+        ],
+        "sombras": "Foi criticado pela vulgaridade, pelos insultos a adversários, pelo anti-intelectualismo e pelas grandes ofertas de amor que o enriqueceram. Na Primeira Guerra adotou uma retórica antigermânica virulenta e um patriotismo militante. As decisões contadas nas campanhas foram questionadas por estudiosos e pastores, e os escândalos dos filhos marcaram seus últimos anos.",
+        "legado": "Último grande evangelista das campanhas de tabernáculo antes do rádio; ajudou a aprovar a 18ª Emenda (Lei Seca) e seu modelo de campanha de tabernáculo continuou com evangelistas como Mordecai Ham, em cuja campanha de 1934 Billy Graham se converteu."
+      },
+      "tags": ["pregacao-itinerante", "arrependimento", "sofrimento", "escritura"],
+      "fontes": [
+        { "titulo": "William G. McLoughlin, Billy Sunday Was His Real Name (1955)", "url": null },
+        { "titulo": "Lyle W. Dorsett, Billy Sunday and the Redemption of Urban America (1991)", "url": null },
+        { "titulo": "Robert F. Martin, Hero of the Heartland: Billy Sunday and the Transformation of American Society (2002)", "url": null }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "moody-1873",
+      "nome": "Campanha de Moody e Sankey nas Ilhas Britânicas",
+      "ano_inicio": 1873,
+      "ano_fim": 1875,
+      "local": "Inglaterra, Escócia e Irlanda (York, Edimburgo, Glasgow, Belfast, Dublin, Liverpool, Londres e outras)",
+      "descricao": "Iniciada sem alarde em York, em junho de 1873, a campanha de Moody e do cantor Ira Sankey explodiu em Edimburgo no fim daquele ano e passou por Glasgow, Belfast, Dublin e pelas cidades inglesas até Londres (1875), com plateias que as estimativas da época contaram em milhões. Pregação simples sobre o amor de Deus, salas de inquiridores e os hinos de Sankey marcaram o movimento, que fez de Moody figura internacional e inaugurou as grandes campanhas urbanas interdenominacionais.",
+      "pessoas": ["moody"],
+      "fonte": "W. R. Moody, The Life of Dwight L. Moody (1900); John Kent, Holding the Fort: Studies in Victorian Revivalism (1978); https://archive.org/download/lifeofdwight00mood/lifeofdwight00mood.pdf"
+    }
+  ],
+  "ajustes": "Parte 4 de 5 do g5 (Moody, Torrey, Chapman, Billy Sunday). MUDANÇAS: (1) moody: mantido spurgeon como principal, rebaixado para provável e explicado como modelo e amizade (viagem de 1867 para ouvi-lo e conhecer Müller); outras: Henry Moorhouse (documentada) e Edward Kimball (documentada). Müller, Henry Varley e as intercessoras Sarah Cooke e Mrs. Hawxhurst ficam no texto. A frase de Varley (“o mundo ainda não viu…”) tem data disputada (1867 ou 1872–73) e não foi usada como citação; a data de Moorhouse em Chicago varia entre 1866 e 1868. O detalhe de que a experiência de 1871 se deu em Wall Street não foi confirmado e ficou fora. (2) torrey: confirmado moody (documentada); [muller] e [finney] ficam como prováveis. (3) chapman: confirmado moody (documentada); registrei só uma outra referência (F. B. Meyer, provável), porque não achei fonte para uma segunda. (4) billy-sunday: confirmado chapman (documentada); outras: Harry Monroe e a Pacific Garden Mission (provável) e a esposa Nell (documentada)."
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "titulo": "Uma palavra ouvida como pessoal e obedecida no mesmo dia",
+    "texto": "Muitas viradas começam com um texto bíblico ouvido como se fosse dirigido só àquela pessoa, e com uma obediência imediata e concreta. Antão ouve Mateus 19.21 na igreja e vende tudo naquele dia; Agostinho abre Romanos sob a figueira porque lembra de Antão; Lutero entende Romanos 1.17 e Wesley sente o coração aquecido ouvindo o prefácio de Lutero a Romanos. No século XX, Evan Roberts transforma a obediência pronta ao Espírito em um dos quatro pontos do avivamento galês.",
+    "exemplos": ["antao", "agostinho", "francisco", "lutero", "john-wesley", "evan-roberts"]
+  },
+  {
+    "titulo": "A segunda crise: esvaziar-se para ser cheio",
+    "texto": "Depois da conversão, muitos relatam uma segunda experiência, quase sempre precedida de esgotamento ou de fracasso: o fim do esforço próprio e uma entrega total. Simeão, o Novo Teólogo, descreve a luz divina; Phoebe Palmer põe tudo no altar; Hudson Taylor aprende a descansar em Cristo; Moody é alcançado pela oração de duas mulheres metodistas. Kathryn Kuhlman fala da morte do eu, e Randy Clark é lembrado como o homem que pediu mais.",
+    "exemplos": ["simeao-nt", "palmer", "hudson-taylor", "moody", "kuhlman", "randy-clark"]
+  },
+  {
+    "titulo": "Madrugadas e vigílias como hora marcada",
+    "texto": "A oração antes do amanhecer atravessa todas as eras e funciona como compromisso fixo, não como inspiração ocasional. Patrício se levantava na neve e na chuva; Domingos passava noites na igreja; Asbury acordava às 4 horas antes de cavalgar, e Bounds orava três horas de madrugada aos 75 anos. Kil Sun-ju criou em 1906 a oração da madrugada coreana, e Wilkerson trocou a televisão pela oração da meia-noite às duas.",
+    "exemplos": ["patricio", "domingos", "asbury", "bounds", "kil-sun-ju", "wilkerson"]
+  },
+  {
+    "titulo": "Intercessão organizada vem antes do avivamento",
+    "texto": "Os grandes despertamentos costumam ser precedidos por oração combinada, com escala, pacto ou horário. Herrnhut manteve de 1727 em diante uma corrente de oração hora a hora; Edwards propôs um concerto de oração entre igrejas; a reunião do meio-dia de Lanphier espalhou o avivamento de 1857; Hyde e a União de Oração do Punjab prepararam Sialkot. Rees Howells transformou a intercessão em escola, e Pete Greig reacendeu o modelo de Herrnhut com o 24-7.",
+    "exemplos": ["zinzendorf", "edwards", "lanphier", "hyde", "rees-howells", "pete-greig"]
+  },
+  {
+    "titulo": "Pequenos grupos, regra comum e confissão mútua",
+    "texto": "A intimidade com Deus raramente foi cultivada sozinha: quase sempre havia um grupo pequeno com regra, prestação de contas e confissão. Basílio fixou as horas comuns, Groote reuniu casas de vida comum sem votos, Spener criou os collegia pietatis e Wesley as classes e bandas. Na África Oriental, Joe Church e os balokole andavam na luz confessando uns aos outros, e Cho estruturou a maior igreja do mundo em células.",
+    "exemplos": ["basilio", "groote", "spener", "john-wesley", "joe-church", "cho"]
+  },
+  {
+    "titulo": "Deserto interior: solidão, silêncio e exame de si",
+    "texto": "Antes da obra pública vem um tempo escondido de solidão, muitas vezes com exame de consciência por escrito. Bento na gruta de Subiaco, Catarina em três anos de silêncio no quarto, Inácio em Manresa com o exame três vezes ao dia, Brainerd e seu diário nos bosques. Finney orava em bosques e quartos fechados e Sundar Singh tentou quarenta dias de jejum na floresta. A prática diminui muito depois de 1800, quando a vida pública do avivalista ganha peso.",
+    "exemplos": ["bento", "catarina-siena", "inacio-loyola", "brainerd", "finney", "sundar-singh"]
+  },
+  {
+    "titulo": "Escritura ruminada, memorizada e lida de joelhos",
+    "texto": "A leitura lenta e repetida da Bíblia é a disciplina mais constante entre os nomes antigos e continua forte até o início do século XX. Crisóstomo decorou as Escrituras na caverna, Tomás de Kempis copiou uma Bíblia inteira em doze anos, Bunyan tinha praticamente só a Bíblia na prisão e Whitefield passou a lê-la de joelhos, orando sobre cada linha. Watchman Nee fez do estudo metódico do texto a base de toda a sua obra.",
+    "exemplos": ["crisostomo", "kempis", "bunyan", "whitefield", "nee"]
+  },
+  {
+    "titulo": "Livros e biografias que geram herdeiros",
+    "texto": "Quase metade das ligações principais da árvore passa por leitura ou tradição, e não por convivência: um livro, um diário ou uma biografia faz o papel de mestre. Teresa de Ávila foi formada por Osuna e pelas Confissões de Agostinho; Carey foi movido pelas reuniões de oração inspiradas em Edwards; M'Cheyne lia o diário de Brainerd; Goforth tirou das Lições de Finney a convicção de que o avivamento tem condições. Tozer passou a vida lendo os místicos, de Fénelon ao Irmão Lourenço.",
+    "exemplos": ["teresa-avila", "carey", "mcheyne", "goforth", "tozer"]
+  },
+  {
+    "titulo": "Mentoria de perto e imposição de mãos em cadeia",
+    "texto": "As cadeias mais bem documentadas são pessoais: alguém que viu, conviveu e depois impôs as mãos ou confiou a obra a outro. Policarpo ouviu o apóstolo João e foi lembrado por Ireneu; Zinzendorf foi aluno de Francke em Halle; Böhler aconselhou John Wesley semanas antes de Aldersgate; Durham e Mason receberam a experiência pentecostal na missão de Seymour em Azusa. Bonnke escolheu Kolenda como sucessor, numa linha que remonta ao Avivamento Galês.",
+    "exemplos": ["policarpo", "francke", "bohler", "seymour", "bonnke", "kolenda"]
+  },
+  {
+    "titulo": "Jejum, renúncia e vida simples",
+    "texto": "O jejum e o despojamento aparecem em mais da metade dos nomes da igreja primitiva e voltam com força nos avivamentos africanos e brasileiros do século XX. Ambrósio só almoçava aos sábados e domingos e Valdo vendeu tudo e viveu de esmolas. William Booth exigia abstinência total e instituiu a Semana de Renúncia. Babalola preparava as campanhas com jejuns prolongados, e Enéas Tognini fez do jejum uma marca da Renovação batista no Brasil.",
+    "exemplos": ["ambrosio", "valdo", "william-booth", "babalola", "tognini"]
+  },
+  {
+    "titulo": "Fé para o sustento a serviço dos pobres",
+    "texto": "Uma linha direta liga a oração pelo pão de cada dia ao cuidado de órfãos, viúvas e doentes. Basílio ergueu a Basilíada; Francke sustentou o orfanato de Halle pela oração e publicou as respostas; Müller leu Francke e fez o mesmo em Bristol, e Pandita Ramabai seguiu Müller em Mukti. William Booth levou a santidade aos bairros pobres, e Heidi Baker alimenta milhares de crianças em Moçambique contando com a mesma dependência.",
+    "exemplos": ["basilio", "francke", "muller", "william-booth", "ramabai", "heidi-baker"]
+  },
+  {
+    "titulo": "Sofrimento e prisão como escola",
+    "texto": "Perseguição, prisão e doença não interrompem a vida com Deus dessas pessoas; muitas vezes a aprofundam e a tornam fecunda. Paulo escreveu cartas da prisão, Hus orou e escreveu no cárcere de Constança, e Bunyan concebeu O Peregrino na prisão de Bedford. Kalley enfrentou prisão e turbas na Madeira antes de chegar ao Brasil; Kimbangu passou trinta anos preso sem incitar revolta, e Watchman Nee morreu depois de vinte anos de prisão na China.",
+    "exemplos": ["paulo", "hus", "bunyan", "kalley", "kimbangu", "nee"]
+  }
+]

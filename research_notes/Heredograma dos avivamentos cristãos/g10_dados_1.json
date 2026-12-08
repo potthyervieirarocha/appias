@@ -1,0 +1,737 @@
+{
+  "grupo": "g10",
+  "pessoas": [
+    {
+      "id": "tommy-hicks",
+      "nome": "Tommy Hicks",
+      "anos": "1909–1973",
+      "ano_ref": 1954,
+      "local": "Estados Unidos; Argentina (Buenos Aires)",
+      "tradicao": "Pentecostal (Evangelho Quadrangular; círculo da revista The Voice of Healing)",
+      "papel": "destaque",
+      "avivamento": "Campanha de Buenos Aires (1954)",
+      "resumo": "Evangelista de cura norte-americano pouco conhecido cuja campanha de 1954 em Buenos Aires lotou estádios e quebrou a resistência social às igrejas evangélicas na Argentina. É o precedente que o avivamento argentino dos anos 1980 costuma evocar.",
+      "principal": {
+        "id": "lindsay",
+        "nome": "Gordon Lindsay",
+        "como": "Lindsay pregou em 1939 a campanha que Hicks organizou em Billings, Montana, celebrou o casamento dele e, em 1954, divulgou a campanha de Buenos Aires em The Voice of Healing, a rede que dava plataforma aos evangelistas de cura.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Biografia de Hicks em Healing and Revival (https://www.healingandrevival.com/BioTMHicks.htm), lida por meio de busca. Não há declaração do próprio Hicks nomeando sua principal referência; por isso 'provável'."
+      },
+      "outras": [
+        {
+          "id": "aimee",
+          "nome": "Aimee Semple McPherson",
+          "como": "Segundo as biografias, Hicks formou-se em 1935 no LIFE Bible College, fundado por ela em Los Angeles, e trabalhou como evangelista da Igreja Quadrangular nos anos 1940.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Revival Library, 'Tommy Hicks – 1909-1973' (https://revival-library.org/?p=840); a fonte usa 'reportedly' para a formatura."
+        },
+        {
+          "id": "shakarian",
+          "nome": "Demos Shakarian",
+          "como": "Hicks foi apoiador e evangelista ligado aos Homens de Negócio do Evangelho Pleno (FGBMFI), fundados por Shakarian em 1951, que lhe deram plataforma depois da Argentina.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Revival Library, 'Tommy Hicks – 1909-1973' (https://revival-library.org/?p=840)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Tommy Hicks nasceu no Texas; as fontes divergem entre 1908 e 1909 para o ano de nascimento. Segundo as biografias disponíveis, formou-se em 1935 no LIFE Bible College, a escola fundada por Aimee Semple McPherson em Los Angeles, e trabalhou como evangelista da Igreja Quadrangular nos anos 1940. Em 1939 organizou em Billings, Montana, uma campanha pregada por Gordon Lindsay, que também celebrou o seu casamento. Entre 1950 e 1954 percorreu igrejas e tendas dos Estados Unidos, no circuito do avivamento de cura do pós-guerra, e aproximou-se dos Homens de Negócio do Evangelho Pleno, de Demos Shakarian.",
+          "Em 1954 líderes evangélicos argentinos o convidaram no lugar de um evangelista mais conhecido, que recusara o convite (as fontes consultadas não dizem quem). Hicks pediu um estádio de 25 mil lugares, quando os organizadores achavam suficiente um décimo disso. Começou em abril no estádio do Atlanta, quase vazio; as multidões cresceram depressa e a campanha passou para um estádio maior (o do Huracán, segundo os relatos). As versões sobre a audiência com o presidente Juan Perón, que teria aberto estádios e rádio à campanha, variam muito de fonte para fonte.",
+          "Em cerca de dois meses os organizadores anunciaram 3 milhões de presenças acumuladas e 300 mil decisões. São números de autorrelato, que variam entre as fontes e que há quem considere exagerados. O consenso é mais modesto e mais sólido: a campanha atraiu multidões inéditas, quebrou a resistência da sociedade argentina às igrejas evangélicas e deu impulso duradouro ao pentecostalismo do país.",
+          "Depois de 1954 Hicks pregou na Europa e na União Soviética. Circula com seu nome o relato de uma visão de 1961 sobre um 'gigante' — a Igreja dos últimos dias — que se levanta; não consegui conferir a fonte primária. Nos anos seguintes ele saiu de cena; um colaborador afirmou que se tornou alcoólatra. Morreu em 6 de janeiro de 1973, e o paradeiro de seu túmulo é desconhecido. Seu próprio relato da campanha, Millions Found Christ, é hoje quase inencontrável."
+        ],
+        "encontro": "Não localizei relato primário de sua conversão nem de seu batismo no Espírito Santo. O momento que as fontes apresentam como decisivo é a visão que o levou à Argentina: um mapa da América do Sul coberto por um vasto trigal dourado, pronto para a colheita. A tradição devocional acrescenta que, a caminho de Buenos Aires, o nome 'Perón' lhe veio à mente sem que ele soubesse de quem se tratava; é relato não verificado em fonte primária, e as versões do encontro com o presidente divergem.",
+        "tracos": [
+          "Ousadia desproporcional aos recursos: pediu um estádio dez vezes maior do que os anfitriões julgavam necessário",
+          "Disposição para substituir nomes maiores, sem preocupação com prestígio",
+          "Fé simples e direta na cura como sinal do evangelho",
+          "Fragilidade pessoal nos anos finais, longe dos holofotes"
+        ],
+        "padroes": [
+          "Agia a partir de impressões e visões e só depois buscava os meios",
+          "Procurava as autoridades civis para abrir espaços públicos de pregação",
+          "Pregava noite após noite por semanas, com oração pelos enfermos ao final",
+          "Trabalhava com comitês interdenominacionais locais, sem fundar igreja própria"
+        ],
+        "habilidades": [
+          "Pregação evangelística a multidões por meio de intérprete",
+          "Oração pública pelos enfermos em escala de estádio",
+          "Mobilização de igrejas de denominações diferentes para uma campanha comum"
+        ],
+        "disciplinas": [
+          { "nome": "Oração por direção", "detalhe": "As fontes ligam a ida à Argentina a uma visão (o mapa da América do Sul como trigal dourado). Não há registro confiável de horários ou duração de sua rotina de oração." },
+          { "nome": "Oração pelos enfermos", "detalhe": "Encerrava as reuniões orando pelos doentes; numa das versões, foi o pedido de cura de um guarda do estádio que abriu caminho até Perón." },
+          { "nome": "Pregação diária", "detalhe": "Em Buenos Aires pregou seguidamente por cerca de dois meses, a partir de abril de 1954." },
+          { "nome": "Relato escrito", "detalhe": "Publicou seu próprio relato da campanha, Millions Found Christ, hoje raro." }
+        ],
+        "sombras": "Os números da campanha (3 milhões de presenças, 300 mil decisões) são de autorrelato e foram contestados; os relatos do encontro com Perón divergem. Depois de 1954 seu ministério perdeu força, e um colaborador afirmou que ele se tornou alcoólatra, informação que só encontrei numa fonte. Morreu quase esquecido. A documentação sobre sua vida é escassa e em boa parte devocional; o estudo acadêmico de Seth N. Zielicke é indicado como a fonte menos sensacionalista.",
+        "legado": "Abriu a Argentina à evangelização de massa e fortaleceu as igrejas pentecostais do país. É o precedente que se evoca ao narrar o avivamento iniciado em 1982 com Carlos Annacondia (ligação de tradição, sem contato pessoal documentado). Sua campanha foi divulgada ao mundo pentecostal por Gordon Lindsay em The Voice of Healing."
+      },
+      "tags": ["cura-milagres", "pregacao-itinerante", "missoes", "obediencia"],
+      "fontes": [
+        { "titulo": "Christian History Institute, 'Tommy Hicks Astonished Argentina with Hope and Healing'", "url": "https://christianhistoryinstitute.org/dailystory/permalink/tommy-hicks-and-argentina" },
+        { "titulo": "Healing and Revival, biografia de Tommy Hicks", "url": "https://www.healingandrevival.com/BioTMHicks.htm" },
+        { "titulo": "Revival Library, 'Tommy Hicks – 1909-1973'", "url": "https://revival-library.org/?p=840" },
+        { "titulo": "Christian History Magazine nº 153, 'God in the villa miseria'", "url": "https://christianhistoryinstitute.org/magazine/article/ch153-latin-american-revival" }
+      ]
+    },
+    {
+      "id": "annacondia",
+      "nome": "Carlos Annacondia",
+      "anos": "1944–",
+      "ano_ref": 1982,
+      "local": "Argentina (Quilmes e Grande Buenos Aires)",
+      "tradicao": "Pentecostal interdenominacional (ministério Mensaje de Salvación)",
+      "papel": "destaque",
+      "avivamento": "Avivamento argentino (1982 em diante)",
+      "resumo": "Empresário convertido em 1979 que, a partir de 1982, se tornou o evangelista do avivamento argentino, com campanhas ao ar livre marcadas pela unidade dos pastores, pela oração de confronto e pelo atendimento de libertação. Por ele passaram Steve Hill e John Arnott antes de Brownsville e Toronto.",
+      "principal": {
+        "id": "tommy-hicks",
+        "nome": "Tommy Hicks",
+        "como": "Ligação apenas de tradição: a campanha de Hicks em 1954 abriu a Argentina à evangelização de massa em estádios e praças, modelo que Annacondia retomou em 1982. Não encontrei fonte em que Annacondia cite Hicks como referência, e ele tinha dez anos em 1954.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Inferência a partir das narrativas históricas que encadeiam 1954 e 1982 (Christian History nº 153, https://christianhistoryinstitute.org/magazine/article/ch153-latin-american-revival). As referências pessoais documentadas estão em 'outras' e não fazem parte do roteiro."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Manuel A. Ruiz",
+          "como": "Evangelista panamenho em cuja campanha, em San Justo, Annacondia e a esposa se converteram em 19 de maio de 1979. No livro, Annacondia agradece a Ruiz, que o 'alcançou com a mensagem do evangelho'.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Annacondia, Listen to Me, Satan! (Creation House, 1998), agradecimentos; Christian Post, 'This week in Christian history' (https://www.christianpost.com/news/this-week-in-christian-history-episcopal-missionary-bishop-dies.html?page=2)."
+        },
+        {
+          "id": null,
+          "nome": "Jorge Gomelsky",
+          "como": "Pastor a quem Annacondia agradece, junto com Pedro Ibarra, por ter fortalecido a vida cristã do casal 'em diferentes etapas' da caminhada.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Annacondia, Listen to Me, Satan! (Creation House, 1998), agradecimentos. O livro não detalha o papel de Gomelsky."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Carlos Annacondia nasceu em 1944 em Quilmes, na Grande Buenos Aires. Empresário, dirigia com a família uma fábrica de parafusos e porcas. Casado com María, é pai de nove filhos. Até os 35 anos não tinha vida de igreja.",
+          "Em 19 de maio de 1979, numa campanha do evangelista panamenho Manuel A. Ruiz em San Justo, ele e a esposa responderam ao apelo. No livro Oíme bien, Satanás ele agradece a Ruiz, que o 'alcançou com a mensagem do evangelho', e aos pastores Jorge Gomelsky e Pedro Ibarra, que Deus usou 'em diferentes etapas' para firmar a vida cristã do casal.",
+          "Começou o ministério público de evangelista em 1982, ano da Guerra das Malvinas, com a equipe Mensaje de Salvación. Pregava ao ar livre, em terrenos baldios e bairros populares, noite após noite, por semanas. O traço que o tornou conhecido é a oração de confronto que abre com o brado 'Oíme bien, Satanás!', seguida do atendimento, numa tenda à parte, das pessoas que manifestam opressão. Só aceitava ir a uma cidade com os pastores locais unidos. Em 1987 a Christianity Today já registrava a estimativa de um milhão de decisões desde 1982, e C. Peter Wagner data dali o início do avivamento argentino.",
+          "Annacondia continuou sendo um leigo de origem empresarial, sem carreira pastoral anterior. Seu método marcou uma geração: o missionário Steve Hill acompanhou suas campanhas por sete anos antes de Brownsville, e John Arnott recebeu sua oração na Argentina em novembro de 1993, semanas antes de Toronto. Em 2017 ainda pregava em campanhas internacionais, segundo entrevista à revista britânica Premier Christianity."
+        ],
+        "encontro": "Annacondia situa a virada na noite de 19 de maio de 1979, na campanha de Manuel A. Ruiz em San Justo, quando ele e a esposa atenderam ao apelo. Os relatos devocionais dizem que recebeu o batismo no Espírito Santo pouco depois e que passou a sentir um peso de compaixão pelos bairros pobres, onde começaria a pregar; não pude reconferir esses detalhes na fonte primária nesta sessão.",
+        "tracos": [
+          "Simplicidade de leigo: fala como empresário convertido, não como teólogo",
+          "Compaixão pelos bairros pobres e pelos oprimidos",
+          "Autoridade direta e sem rodeios na oração de confronto",
+          "Insistência na unidade dos pastores como condição para a campanha"
+        ],
+        "padroes": [
+          "Abria a oração final com o brado 'Oíme bien, Satanás!' e ordenava que os espíritos saíssem",
+          "Encaminhava os que manifestavam opressão a uma tenda de atendimento, com equipe treinada",
+          "Pregava ao ar livre por semanas seguidas na mesma cidade",
+          "Recusava convites de igrejas isoladas: exigia o convite conjunto dos pastores locais"
+        ],
+        "habilidades": [
+          "Evangelização de massa ao ar livre, com mensagem curta e apelo claro",
+          "Organização de equipes de libertação e de conselheiros",
+          "Articulação da unidade entre denominações em torno de uma campanha"
+        ],
+        "disciplinas": [
+          { "nome": "Oração de autoridade", "detalhe": "Em toda reunião faz uma oração em voz alta de confronto direto aos poderes espirituais, aberta com 'Oíme bien, Satanás!'; C. Peter Wagner descreve o brado como sua marca." },
+          { "nome": "Atendimento de libertação", "detalhe": "Mantém, junto à plataforma, uma tenda onde obreiros treinados atendem um a um os que manifestam opressão; o colaborador Pablo Bottari sistematizou o método (informação citada de memória da literatura sobre as campanhas)." },
+          { "nome": "Intercessão de retaguarda", "detalhe": "Equipes de intercessores oram enquanto ele prega, prática destacada pelos observadores da escola de Fuller (citado de memória, sem números conferidos)." },
+          { "nome": "Unidade pastoral", "detalhe": "Só inicia uma campanha a convite conjunto dos pastores da cidade, que depois recebem os convertidos." },
+          { "nome": "Pregação noturna continuada", "detalhe": "Reuniões ao ar livre todas as noites, por semanas, na mesma localidade." }
+        ],
+        "frase": {
+          "texto": "Oíme bien, Satanás! (Ouça-me bem, Satanás!)",
+          "fonte": "Brado com que abre a oração de confronto em suas campanhas e título de seu livro; descrito por C. Peter Wagner no prefácio de Listen to Me, Satan! (Creation House, 1998)."
+        },
+        "sombras": "Os números de decisões são contados pela própria equipe e não têm verificação independente. A ênfase em demônios, manifestações e 'guerra espiritual' foi criticada por evangélicos tradicionais e por estudiosos, que também apontam a crise nacional do pós-Malvinas como fator do crescimento. Não encontrei, nas fontes consultadas, escândalo moral ou financeiro documentado. O noticiário de 2025–2026 não pôde ser conferido nesta sessão.",
+        "legado": "Influenciou diretamente Steve Hill e John Arnott e criou o ambiente em que surgiu Claudio Freidzon. Foi estudado por C. Peter Wagner e pela escola de crescimento de igrejas de Fuller. Deixou o modelo argentino de campanha: unidade de pastores, oração de confronto e atendimento pessoal."
+      },
+      "tags": ["pregacao-itinerante", "cura-milagres", "intercessao", "arrependimento", "obediencia"],
+      "fontes": [
+        { "titulo": "Carlos Annacondia, Listen to Me, Satan! (Creation House, 1998), com prefácio de C. Peter Wagner", "url": "" },
+        { "titulo": "Premier Christianity, 'Carlos Annacondia: The evangelist at the forefront of revival' (2017)", "url": "https://www.premierchristianity.com/interviews/carlos-annacondia-the-evangelist-at-the-forefront-of-revival/2092.article" },
+        { "titulo": "Charisma, 'Carlos Annacondia: A Tiny Match of Personal Revival That Sparked a Blazing Fire'", "url": "https://charismamag.com/church-ministry/40-people-who-radically-changed-our-world-carlos-annacondia/" },
+        { "titulo": "Christianity Today (1987), 'War, Political Change Fuel Church Growth in Argentina'", "url": "https://www.christianitytoday.com/1987/07/evangelism-war-political-change-fuel-church-growth-in/" },
+        { "titulo": "Christian History Magazine nº 153, 'God in the villa miseria'", "url": "https://christianhistoryinstitute.org/magazine/article/ch153-latin-american-revival" }
+      ]
+    },
+    {
+      "id": "freidzon",
+      "nome": "Claudio Freidzon",
+      "anos": "1955–",
+      "ano_ref": 1992,
+      "local": "Argentina (Buenos Aires)",
+      "tradicao": "Assembleias de Deus da Argentina (Iglesia Rey de Reyes)",
+      "papel": "destaque",
+      "avivamento": "Avivamento argentino, fase da 'unção' (1992 em diante)",
+      "resumo": "Pastor das Assembleias de Deus em Buenos Aires que, depois de receber oração de Benny Hinn em 1992, se tornou o rosto da segunda fase do avivamento argentino. Orou por John Arnott em novembro de 1993, elo direto entre Buenos Aires e Toronto.",
+      "principal": {
+        "id": "hinn",
+        "nome": "Benny Hinn",
+        "como": "Freidzon leu Bom Dia, Espírito Santo, viajou a Orlando em 1992 e, num culto de domingo à noite no Orlando Christian Center, Hinn o chamou à plataforma e orou por ele. De volta a Buenos Aires, seu ministério mudou de escala.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Freidzon, Holy Spirit, I Hunger for You (Creation House, 1997), com texto de abertura de Hinn; Revival Library, '1992 Argentina – Claudio Freidzon' (https://revival-library.org/histories/1992-argentina-claudio-freidzon/); Romans1015, '1992 Argentine Revival' (https://romans1015.com/?p=22193)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Werner Kniesel",
+          "como": "Pastor a quem Freidzon 'respeitava muito' e que o visitou em 1992, no período de busca que antecedeu a viagem a Orlando.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Revival Library, '1992 Argentina – Claudio Freidzon' (https://revival-library.org/histories/1992-argentina-claudio-freidzon/). As fontes acessadas não detalham o conteúdo da conversa."
+        },
+        {
+          "id": "annacondia",
+          "nome": "Carlos Annacondia",
+          "como": "As campanhas de Annacondia, a partir de 1982, criaram o ambiente de avivamento e de evangelismo ao ar livre em que Freidzon plantou a igreja Rey de Reyes. Não localizei declaração de Freidzon nomeando Annacondia como mestre.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Inferência de contexto a partir das histórias do avivamento argentino (Renewal Journal, 'Argentine Revival', https://renewaljournal.com/?p=2035)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Claudio Freidzon nasceu em Buenos Aires em 1955. Estudou no seminário Río de la Plata, das Assembleias de Deus argentinas, onde, segundo seu testemunho, também lecionou teologia. Casou-se em 1982 com Betty, que pastoreia com ele.",
+          "Seu primeiro pastorado, no bairro portenho de Parque Chas, foi um longo período de esterilidade: ele conta que passou anos pregando para um punhado de pessoas. Em meados dos anos 1980, já no clima criado pelas campanhas de Carlos Annacondia, abriu no bairro de Belgrano a igreja Rey de Reyes, que cresceu rapidamente (datas e detalhes deste parágrafo vêm de seu testemunho, citado de memória).",
+          "Em 1992, pastor de uma igreja numerosa mas sentindo-se seco, recebeu a visita do pastor Werner Kniesel, a quem respeitava muito, e leu Bom Dia, Espírito Santo, de Benny Hinn. Viajou a Orlando. Num culto de domingo à noite no Orlando Christian Center, Hinn, que não o conhecia, chamou-o à plataforma e orou por ele. De volta a Buenos Aires, os cultos passaram a ter quedas, riso, choro e longos períodos de adoração, e pastores de todo o país e do exterior começaram a chegar.",
+          "Freidzon passou a alugar estádios; a reunião no estádio do Vélez Sarsfield reuniu mais de 65 mil pessoas. Em novembro de 1993 orou por John Arnott, de Toronto. A Christianity Today aponta os ministérios dele e de Rodney Howard-Browne como raízes do 'riso santo' dos anos 1990. Publicou o livro Espírito Santo, tenho fome de ti e segue à frente da Rey de Reyes, com forte presença em rádio e televisão."
+        ],
+        "encontro": "O encontro decisivo foi um processo, em 1992: a secura confessada, a visita de Kniesel, a leitura de Hinn e a oração recebida em Orlando. Benny Hinn relata que Freidzon lhe contou que, desde o momento em que começou a ler Bom Dia, Espírito Santo, algo profundo dentro dele clamava: 'Espírito Santo, tenho fome de te conhecer'. Depois da oração de Hinn, ele voltou a Buenos Aires e viu a mudança primeiro nos cultos da própria igreja.",
+        "tracos": [
+          "Perseverança forjada em anos de ministério sem fruto visível",
+          "Franqueza ao admitir a própria secura, mesmo à frente de uma igreja grande",
+          "Sensibilidade à adoração e ao clima da reunião",
+          "Formação de professor: organiza e explica o que viveu"
+        ],
+        "padroes": [
+          "Dedicava longos períodos do culto à adoração antes de pregar",
+          "Impunha as mãos sobre pastores visitantes para que levassem a experiência às suas igrejas",
+          "Ia atrás de quem tinha o que lhe faltava, mesmo em outro país",
+          "Falava do Espírito Santo como pessoa com quem se convive, não como força"
+        ],
+        "habilidades": [
+          "Condução de reuniões de renovação em estádios",
+          "Ensino bíblico e teológico",
+          "Comunicação em mídia e escrita devocional"
+        ],
+        "disciplinas": [
+          { "nome": "Comunhão diária com o Espírito Santo", "detalhe": "A partir de 1992 passou a enfatizar o tempo a sós para conversar com o Espírito Santo como pessoa, na linha do livro de Hinn. As fontes acessadas não trazem horários ou duração." },
+          { "nome": "Adoração prolongada", "detalhe": "Longos períodos de louvor e espera silenciosa nos cultos, antes e depois da pregação." },
+          { "nome": "Leitura devocional", "detalhe": "A leitura de Bom Dia, Espírito Santo foi o gatilho de sua busca em 1992." },
+          { "nome": "Estudo e ensino", "detalhe": "Formação no seminário das Assembleias de Deus e, segundo seu testemunho, anos de docência em teologia." },
+          { "nome": "Imposição de mãos", "detalhe": "Ora individualmente por pastores e líderes, prática pela qual a experiência chegou a Toronto por meio de John Arnott." }
+        ],
+        "frase": {
+          "texto": "Espírito Santo, tenho fome de te conhecer.",
+          "fonte": "Clamor que Freidzon disse sentir ao ler Hinn, relatado por Benny Hinn na abertura de Holy Spirit, I Hunger for You (Creation House, 1997); tradução livre."
+        },
+        "sombras": "A 'unção' de 1992 foi criticada dentro e fora da Argentina pelas manifestações (quedas, riso, 'embriaguez espiritual') e pela dependência de Benny Hinn, que entre 1991 e 1993 foi publicamente admoestado por líderes evangélicos por erros doutrinários e admitiu equívocos, segundo a Christianity Today. Parte do meio evangélico viu no fenômeno a importação de um modismo. Não encontrei escândalo pessoal documentado nas fontes consultadas. O noticiário de 2025–2026 não pôde ser conferido nesta sessão.",
+        "legado": "Orou por John Arnott em novembro de 1993, semanas antes de Toronto; recebeu milhares de pastores latino-americanos em busca de renovação; consolidou a Rey de Reyes como uma das grandes igrejas da Argentina."
+      },
+      "tags": ["busca-espirito", "adoracao", "leitura-devocional", "estudo", "cura-milagres", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Claudio Freidzon, Holy Spirit, I Hunger for You (Creation House, 1997)", "url": "" },
+        { "titulo": "Revival Library, '1992 Argentina – Claudio Freidzon'", "url": "https://revival-library.org/histories/1992-argentina-claudio-freidzon/" },
+        { "titulo": "Romans1015, '1992 Argentine Revival'", "url": "https://romans1015.com/?p=22193" },
+        { "titulo": "Christianity Today (1993), 'Christian Leaders Admonish Hinn'", "url": "https://www.christianitytoday.com/1993/08/update-christian-leaders-admonish-hinn/" },
+        { "titulo": "Renewal Journal, 'Argentine Revival'", "url": "https://renewaljournal.com/?p=2035" }
+      ]
+    },
+    {
+      "id": "howard-browne",
+      "nome": "Rodney Howard-Browne",
+      "anos": "1961–",
+      "ano_ref": 1993,
+      "local": "África do Sul (Port Elizabeth, Joanesburgo); Estados Unidos (Tampa, Flórida)",
+      "tradicao": "Pentecostal, com passagem pela Palavra da Fé (Rhema)",
+      "papel": "destaque",
+      "avivamento": "Reuniões de 'riso santo' (Clifton Park 1989; Lakeland e Tulsa 1993)",
+      "resumo": "Evangelista sul-africano radicado nos Estados Unidos cujas reuniões de 1989 a 1993 popularizaram o 'riso santo'. Foi numa delas, em Tulsa, que Randy Clark recebeu o que levaria a Toronto.",
+      "principal": {
+        "id": "hagin",
+        "nome": "Kenneth E. Hagin",
+        "como": "Howard-Browne frequentou e ensinou na Rhema de Joanesburgo, braço sul-africano do ministério de Hagin, e em 1995 pregou no centro Rhema de Hagin em Tulsa. Sua linguagem de fé e de 'unção' vem dessa escola.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Wikipedia, 'Rodney Howard-Browne' (https://en.wikipedia.org/wiki/Rodney_Howard-Browne); Christian Research Institute, 'The Counterfeit Revival' (https://www.equip.org/articles/the-counterfeit-revival/). Não localizei declaração dele nomeando Hagin como principal referência; por isso 'provável'."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Ray McCauley",
+          "como": "Fundador da Rhema Bible Church de Joanesburgo, formado por Hagin em 1978–79; foi no ministério dele que Howard-Browne lecionou nos anos 1980.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Wikipedia, 'Ray McCauley' (https://en.wikipedia.org/wiki/Ray_McCauley) e 'Rodney Howard-Browne'. A relação pessoal entre os dois não está descrita nas fontes acessadas."
+        },
+        {
+          "id": null,
+          "nome": "Pais (família pentecostal)",
+          "como": "Cresceu em lar pentecostal em Port Elizabeth; diz ter se convertido e recebido o Espírito ainda criança, sob a influência dos pais.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Biografia oficial (https://www.revival.com/a/6152-about-drs-rodney-adonica-howard-browne) e Charisma News (https://www.charismanews.com/opinion/evangelist-rodney-howard-browne-holy-spirit-called-me-to-america-at-5-years-old/), lidas por meio de busca."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Rodney Howard-Browne nasceu em 12 de junho de 1961 em Port Elizabeth, África do Sul, e cresceu com três irmãos numa família pentecostal. Em sua biografia oficial conta que se converteu aos cinco anos e foi cheio do Espírito aos oito. Em julho de 1979, aos 18, numa reunião de oração interdenominacional com cerca de dezoito jovens, teve a experiência que considera o início de seu ministério.",
+          "Nos anos 1980 trabalhou como voluntário na Mocidade para Cristo, pregou como itinerante e deu aulas na escola bíblica Rhema de Joanesburgo, ligada à igreja de Ray McCauley, discípulo de Kenneth Hagin; uma fonte secundária diz que foi também pastor auxiliar ali. Casou-se com Adonica, com quem divide o ministério.",
+          "No fim de 1987 mudou-se para os Estados Unidos, dizendo-se enviado como missionário à América. Em abril de 1989, numa semana de reuniões em Clifton Park, no estado de Nova York, registrou-se o primeiro surto de riso, quedas e choro que marcaria suas reuniões. Em 1993 as reuniões na Carpenter's Home Church, em Lakeland, Flórida, estenderam-se por semanas e atraíram pastores de todo o país. Em agosto daquele ano, em Tulsa, Randy Clark foi tocado numa delas, e dali a corrente chegou a Toronto.",
+          "Em 1995 pregou no centro Rhema de Hagin, em Tulsa, e na Universidade Oral Roberts. Em 1996 fundou em Tampa a igreja The River at Tampa Bay, que ainda pastoreia. Perdeu a filha Kelly, de 18 anos, em 2002, vítima de fibrose cística. Em março de 2020 foi preso por manter cultos presenciais contra a ordem sanitária do condado durante a pandemia."
+        ],
+        "encontro": "Julho de 1979, Port Elizabeth, numa reunião de oração de jovens. Em seu livro The Touch of God (resumido aqui de memória, sem reconferir a redação exata), ele conta que, depois de meses de fome espiritual, disse a Deus que ou Ele descia para tocá-lo ou ele subiria para tocá-Lo, e que então sentiu algo como fogo percorrer o corpo, com riso, choro e línguas por dias.",
+        "tracos": [
+          "Humor e irreverência no púlpito",
+          "Combatividade diante de críticos e autoridades",
+          "Autoimagem de missionário enviado da África à América",
+          "Persistência: anos de itinerância obscura antes de 1989"
+        ],
+        "padroes": [
+          "Interrompia a pregação para 'deixar o Espírito agir', em reuniões longas e sem roteiro fixo",
+          "Impunha as mãos em filas enormes, até tarde da noite",
+          "Prolongava as campanhas na mesma igreja, semana a semana, enquanto houvesse resposta",
+          "Descrevia a ação do Espírito com a linguagem de 'vinho novo' e alegria"
+        ],
+        "habilidades": [
+          "Condução de reuniões de renovação para pastores e líderes",
+          "Comunicação popular e bem-humorada",
+          "Organização de evangelismo de rua em larga escala"
+        ],
+        "disciplinas": [
+          { "nome": "Busca persistente do Espírito", "detalhe": "Situa em 1979 meses de oração insistente por um toque de Deus, que culminaram na experiência de julho daquele ano." },
+          { "nome": "Imposição de mãos", "detalhe": "Ora pessoalmente pelos participantes ao final das reuniões, prática central de suas campanhas." },
+          { "nome": "Reuniões continuadas", "detalhe": "Mantém cultos diários por semanas quando percebe resposta, como em Lakeland em 1993." },
+          { "nome": "Evangelismo pessoal", "detalhe": "Treina e envia equipes para abordar pessoas nas ruas com um roteiro curto do evangelho, nas campanhas que chama de 'Great Awakening'." }
+        ],
+        "sombras": "Críticos como Hank Hanegraaff (Counterfeit Revival) acusaram suas reuniões de manipulação e de falta de base bíblica para o 'riso santo'; ele é associado à teologia da Palavra da Fé. Em 30 de março de 2020 foi preso na Flórida por manter cultos lotados em desobediência à ordem de isolamento da Covid-19; a promotoria retirou as acusações semanas depois (a prisão está documentada; o desfecho é citado de memória). O noticiário de 2025–2026 não pôde ser conferido nesta sessão.",
+        "legado": "Randy Clark (Tulsa, agosto de 1993) levou a experiência a Toronto; pastores pentecostais de todo o país foram tocados em Lakeland em 1993. A Christianity Today o aponta, com Claudio Freidzon, como raiz do 'riso santo' dos anos 1990."
+      },
+      "tags": ["busca-espirito", "pregacao-itinerante", "missoes", "obediencia", "sofrimento"],
+      "fontes": [
+        { "titulo": "Wikipedia, 'Rodney Howard-Browne'", "url": "https://en.wikipedia.org/wiki/Rodney_Howard-Browne" },
+        { "titulo": "Revival Ministries International, 'About Drs. Rodney & Adonica Howard-Browne'", "url": "https://www.revival.com/a/6152-about-drs-rodney-adonica-howard-browne" },
+        { "titulo": "Revival Library, '1979 Port Elizabeth, South Africa – Rodney Howard-Browne'", "url": "https://revival-library.org/histories/1979-port-elizabeth-south-africa-rodney-howard-brown/" },
+        { "titulo": "Christian Research Institute, 'The Counterfeit Revival: Rodney Howard-Browne and the Toronto Blessing'", "url": "https://www.equip.org/articles/the-counterfeit-revival/" },
+        { "titulo": "Voice of America, 'African-born Pastor Brings Holy Laughter Revival to Washington'", "url": "https://voanews.com/a/1954350.html" }
+      ]
+    },
+    {
+      "id": "randy-clark",
+      "nome": "Randy Clark",
+      "anos": "1952–",
+      "ano_ref": 1994,
+      "local": "Estados Unidos (Illinois; St. Louis, Missouri; Pensilvânia)",
+      "tradicao": "Batista de origem; Vineyard; depois independente (Global Awakening)",
+      "papel": "destaque",
+      "avivamento": "Bênção de Toronto (1994)",
+      "resumo": "Ex-pastor batista que entrou na Vineyard por influência de John Wimber e, em janeiro de 1994, pregou as reuniões que deram início à Bênção de Toronto. Depois fundou a Global Awakening, dedicada a cura e 'impartição'.",
+      "principal": {
+        "id": "wimber",
+        "nome": "John Wimber",
+        "como": "Em 1984 Wimber profetizou que Clark tinha um chamado apostólico e teria um ministério translocal de 'impartição'. Depois de muitos encontros com Wimber, Clark deixou os batistas e plantou em 1986 uma igreja Vineyard em St. Louis.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "CBN, 'Randy Clark: Waking the Church' (https://cbn.com/article/not-selected/randy-clark-waking-church); Charisma News, 'The Healing Miracles Preacher' (https://www.charismanews.com/opinion/the-healing-miracles-preacher/); correspondência de 1986 no acervo Wimber da Regent University (https://www.regent.edu/lib/special-collections/wimber-files/JohnWimberCollectionBox21-26.htm)."
+      },
+      "outras": [
+        {
+          "id": "howard-browne",
+          "nome": "Rodney Howard-Browne",
+          "como": "Em agosto de 1993, numa reunião de Howard-Browne em Tulsa, Clark caiu, riu no chão e diz ter sido curado de um problema nervoso; de volta a St. Louis, as mesmas manifestações apareceram em sua igreja.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "David Hilborn, 'A Chronicle of the Toronto Blessing' (https://www.banner.org.uk/media/books/A%20chronicle%20of%20the%20TB%20by%20David%20Hilborn.pdf); artigo em Churchman 109/1 (https://gospelstudies.org.uk/biblicalstudies/pdf/churchman/109-01_037.pdf)."
+        },
+        {
+          "id": null,
+          "nome": "Blaine Cook",
+          "como": "Membro da equipe de Wimber que, em 1984, conduziu um seminário de cura na igreja batista de Clark, ocasião em que ele próprio foi tocado fisicamente pela primeira vez.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Relato do próprio Clark em Lighting Fires (1998), citado de memória; não consegui reconferi-lo nas fontes acessadas nesta sessão, por isso 'provável'."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Randy Clark nasceu em 1952 no sul de Illinois e cresceu numa igreja batista de linha fundamentalista. Aos 18 anos sofreu um grave acidente de carro; a recuperação aproximou-o de Deus e levou-o ao ministério. Estudou teologia em seminário batista e pastoreou igrejas batistas na região.",
+          "Em 1984 conheceu o ministério de John Wimber. Segundo seu relato, um membro da equipe da Vineyard, Blaine Cook, conduziu um seminário de cura em sua igreja batista, e ali ele próprio foi tocado fisicamente pela primeira vez. Naquele ano Wimber profetizou que Clark tinha um chamado apostólico e teria um ministério translocal de 'impartição'. Depois de muitos encontros com Wimber, deixou os batistas e plantou em 1986 uma igreja Vineyard em St. Louis.",
+          "Em 1993, esgotado, foi a uma reunião de Rodney Howard-Browne em Tulsa, reduto da Palavra da Fé, corrente que ele criticava. Caiu, riu no chão e diz ter sido curado de um problema nervoso. De volta a St. Louis, as mesmas manifestações apareceram em sua igreja. Em outubro contou a história num encontro regional da Vineyard em Wisconsin, e John Arnott o convidou a Toronto. As reuniões marcadas para 20 a 23 de janeiro de 1994 tornaram-se o início da 'Bênção de Toronto'.",
+          "Fundou o ministério Global Awakening e passou a viajar com equipes de cura, com atuação especialmente intensa no Brasil. Em Toronto, sua palavra a Heidi Baker sobre Moçambique tornou-se o caso mais citado de 'impartição'. Mais tarde deixou a associação Vineyard, concluiu um doutorado em ministério e abriu um seminário próprio. Escreveu, entre outros, Lighting Fires e There Is More!."
+        ],
+        "encontro": "Dois momentos. Em 1984, no contato com a equipe de Wimber, experimentou pela primeira vez o poder do Espírito no corpo e recebeu a profecia sobre seu chamado. Em agosto de 1993, em Tulsa, numa reunião de Howard-Browne, foi ao chão rindo e saiu, segundo conta, curado de um problema nervoso e renovado para o ministério; meses depois, o que recebera ali se repetiu em Toronto.",
+        "tracos": [
+          "Honestidade sobre o próprio esgotamento e as próprias dúvidas",
+          "Humildade para receber de quem ele criticava teologicamente",
+          "Perfil de professor: explica e procura documentar o que prega",
+          "Generosidade em passar adiante o que recebeu"
+        ],
+        "padroes": [
+          "Antes de orar pelos enfermos, ensina e conta testemunhos para despertar fé",
+          "Usa 'palavras de conhecimento' ditas pela equipe para iniciar a oração de cura",
+          "Impõe as mãos para 'impartição' e envia as pessoas ao campo missionário",
+          "Leva equipes de leigos em viagens para que aprendam orando"
+        ],
+        "habilidades": [
+          "Treinamento de leigos para orar por cura, em roteiro de passos herdado de Wimber",
+          "Ensino sistemático sobre cura e história dos avivamentos",
+          "Formação de redes internacionais de pastores e missionários"
+        ],
+        "disciplinas": [
+          { "nome": "Buscar 'mais'", "detalhe": "Em 1993, exausto, foi atrás de oração numa reunião de alguém de quem discordava; a Charisma o chamou de 'o homem que pediu mais a Deus'." },
+          { "nome": "Imposição de mãos e impartição", "detalhe": "Ora individualmente por líderes e missionários, com palavras proféticas, como fez com Heidi Baker em Toronto." },
+          { "nome": "Testemunho", "detalhe": "Abre o ensino sobre cura com relatos de curas anteriores, que usa como meio de despertar fé." },
+          { "nome": "Estudo", "detalhe": "Formação em seminário batista e, já maduro, doutorado em ministério; escreve sobre a base bíblica e histórica da cura." },
+          { "nome": "Viagens missionárias com equipes", "detalhe": "Organiza viagens regulares de equipes leigas a campanhas de cura, especialmente na América Latina." }
+        ],
+        "sombras": "Toronto foi duramente criticada pelas manifestações físicas incomuns, e a Vineyard de John Wimber desligou a igreja de Toronto em dezembro de 1995; Clark, então pastor Vineyard, viveu essa tensão e mais tarde deixou a associação. Críticos cessacionistas e apologistas questionam a doutrina da 'impartição' e a falta de documentação médica de muitas curas relatadas. Ele próprio relata esgotamento antes de 1993. Não encontrei escândalo pessoal documentado nas fontes consultadas. O noticiário de 2025–2026 não pôde ser conferido nesta sessão.",
+        "legado": "Catalisador de Toronto; palavra profética a Heidi Baker sobre Moçambique; parceria com Bill Johnson em escolas de cura; influência sobre uma geração de pastores e missionários, inclusive no Brasil, por meio das viagens da Global Awakening."
+      },
+      "tags": ["cura-milagres", "busca-espirito", "pregacao-itinerante", "mentoria", "missoes", "estudo"],
+      "fontes": [
+        { "titulo": "CBN, 'Randy Clark: Waking the Church'", "url": "https://cbn.com/article/not-selected/randy-clark-waking-church" },
+        { "titulo": "Charisma, 'The Man Who Asked God for More'", "url": "https://charismamag.com/charisma-archive/the-man-who-asked-god-for-more/" },
+        { "titulo": "David Hilborn, 'A Chronicle of the Toronto Blessing' (em 'Toronto' in Perspective, 2001)", "url": "https://www.banner.org.uk/media/books/A%20chronicle%20of%20the%20TB%20by%20David%20Hilborn.pdf" },
+        { "titulo": "Charisma News, 'The Healing Miracles Preacher'", "url": "https://www.charismanews.com/opinion/the-healing-miracles-preacher/" },
+        { "titulo": "Randy Clark, Lighting Fires (1998)", "url": "" }
+      ]
+    },
+    {
+      "id": "arnott",
+      "nome": "John Arnott",
+      "anos": "1940–",
+      "ano_ref": 1994,
+      "local": "Canadá (Toronto)",
+      "tradicao": "Carismática; Vineyard até 1995; depois Catch The Fire",
+      "papel": "destaque",
+      "avivamento": "Bênção de Toronto (1994–2006)",
+      "resumo": "Pastor da igreja de Toronto onde, em 20 de janeiro de 1994, começou a renovação que atraiu centenas de milhares de visitantes e se espalhou pelo mundo. Conduziu o avivamento por doze anos com ênfase no amor do Pai.",
+      "principal": {
+        "id": "kuhlman",
+        "nome": "Kathryn Kuhlman",
+        "como": "Entre o fim dos anos 1960 e o início dos 1970 Arnott frequentou várias reuniões de Kuhlman em Toronto e ficou profundamente tocado; a expectativa da presença do Espírito que viu ali moldou o que ele buscou a vida toda.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "David Hilborn, 'A Chronicle of the Toronto Blessing' e 'The Evangelical Alliance and the Toronto Blessing' (https://www.banner.org.uk/media/books/A%20chronicle%20of%20the%20TB%20by%20David%20Hilborn.pdf): Arnott 'tirara muito' de Kuhlman e de Hinn."
+      },
+      "outras": [
+        {
+          "id": "hinn",
+          "nome": "Benny Hinn",
+          "como": "Arnott frequentou as primeiras reuniões de Hinn em Toronto, nos anos 1970, e os dois se tornaram amigos próximos; voltou a buscar oração nas reuniões dele no início dos anos 1990.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "David Hilborn, 'A Chronicle of the Toronto Blessing' (https://www.banner.org.uk/media/books/A%20chronicle%20of%20the%20TB%20by%20David%20Hilborn.pdf)."
+        },
+        {
+          "id": "freidzon",
+          "nome": "Claudio Freidzon",
+          "como": "Em novembro de 1993 Arnott viajou à Argentina 'esperando que a unção passasse' para ele e recebeu oração de Freidzon; dois meses depois veio 20 de janeiro de 1994.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Relato de Arnott reproduzido em Revival Library, '1994 Toronto' (https://revival-library.org/histories/1994-toronto-john-arnott-randy-clark/); Romans1015 (https://romans1015.com/?p=13893), que acrescenta a oração de Annacondia."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "John Arnott nasceu em 1940 e cresceu na região de Toronto. Estudou num instituto bíblico da cidade e seguiu carreira nos negócios. Entre o fim dos anos 1960 e o início dos 1970 frequentou várias reuniões de Kathryn Kuhlman e, pouco depois, as do jovem Benny Hinn, de quem se tornou amigo próximo; o historiador David Hilborn registra que ficou profundamente tocado por ambos.",
+          "Casado com Carol, sentiu o chamado pastoral e plantou no início dos anos 1980 uma igreja em Stratford, Ontário. Em meados da década o casal participou de conferências de John Wimber e, em 1987, filiou-se à Vineyard. No mesmo período começou em Toronto o pequeno grupo caseiro que se tornaria a Toronto Airport Vineyard.",
+          "No início dos anos 1990, sentindo-se seco, o casal passou a reservar as manhãs para buscar a Deus e foi atrás de quem parecia ter 'mais': as reuniões de Hinn e, em novembro de 1993, a Argentina, onde Claudio Freidzon (e, segundo uma fonte, também Carlos Annacondia) orou por ele. Ao saber do que acontecera com Randy Clark em Tulsa, convidou-o a pregar. Em 20 de janeiro de 1994, uma quinta-feira, a maior parte dos presentes caiu, riu ou chorou; as reuniões continuaram noite após noite, por anos.",
+          "A igreja recebeu visitantes de todo o mundo; a imprensa britânica cunhou o nome 'Bênção de Toronto', e Arnott preferia 'a Bênção do Pai'. Em dezembro de 1995 a Vineyard desligou a igreja, que passou a se chamar Toronto Airport Christian Fellowship e, mais tarde, Catch The Fire. Arnott passou o pastorado local a Steve Long e seguiu viajando com Carol, ensinando sobre o amor do Pai, o perdão e a oração de 'soaking'."
+        ],
+        "encontro": "Arnott descreve uma busca longa, mais que um instante: as reuniões de Kuhlman na juventude, as de Hinn e, em novembro de 1993, a oração de Freidzon em Buenos Aires. Em The Father's Blessing (resumido aqui de memória), conta que Freidzon lhe perguntou se queria a unção e lhe disse que então a tomasse, e que ali entendeu que podia receber pela fé, como criança. Ele data de 20 de janeiro de 1994 o dia em que 'a Bênção do Pai' caiu sobre a igreja.",
+        "tracos": [
+          "Mansidão e tom pastoral, mesmo sob crítica",
+          "Fome espiritual confessada: ia buscar onde houvesse 'mais'",
+          "Abertura a manifestações que não entendia, com disposição de avaliá-las pelos frutos",
+          "Ênfase no amor do Pai mais que em poder"
+        ],
+        "padroes": [
+          "Viajava para receber oração de quem estivesse vivendo renovação (Hinn, Freidzon, Clark)",
+          "Mantinha reuniões quase todas as noites, com longos períodos de oração individual ao final",
+          "Entrevistava pessoas no púlpito para avaliar o fruto do que tinham vivido",
+          "Treinava equipes leigas de oração para atender milhares de visitantes"
+        ],
+        "habilidades": [
+          "Hospedar e administrar um avivamento prolongado, com fluxo constante de visitantes",
+          "Formar equipes de ministração e redes de igrejas",
+          "Ensinar perdão e cura interior de forma simples"
+        ],
+        "disciplinas": [
+          { "nome": "Manhãs de oração", "detalhe": "Antes de 1994, John e Carol passaram a separar as manhãs para oração e adoração por um período longo (em The Father's Blessing ele fala em cerca de um ano e meio; dado citado de memória)." },
+          { "nome": "Soaking", "detalhe": "Popularizou a oração de 'soaking': permanecer em silêncio, deitado ou sentado, com música de adoração, apenas recebendo a presença de Deus." },
+          { "nome": "Buscar oração de outros", "detalhe": "Viajou repetidas vezes para receber imposição de mãos, inclusive à Argentina em novembro de 1993." },
+          { "nome": "Perdão", "detalhe": "Ensina e pratica a liberação de perdão como caminho de cura interior." },
+          { "nome": "Discernir pelos frutos", "detalhe": "Colhia testemunhos públicos para verificar se as experiências resultavam em amor a Deus e mudança de vida." }
+        ],
+        "sombras": "As manifestações de Toronto (riso incontrolável, tremores, quedas e, em alguns casos, sons de animais) geraram forte oposição. Em dezembro de 1995 a Association of Vineyard Churches, de John Wimber, desligou a igreja por entender que ela saíra dos limites do movimento. Em 1999 relatos de obturações que teriam virado ouro foram recebidos com ceticismo, e em junho de 2008 Arnott esteve entre os líderes que impuseram as mãos sobre Todd Bentley em Lakeland, semanas antes de Bentley se afastar por conduta imprópria (estes dois episódios são citados de memória da cobertura de imprensa). O noticiário de 2025–2026 não pôde ser conferido nesta sessão.",
+        "legado": "Bill Johnson (1995), Heidi e Rolland Baker (a partir de 1996), a Holy Trinity Brompton de Sandy Millar e Nicky Gumbel (1994, por meio de Eleanor Mumford), Sunderland e, indiretamente, Steve Hill e Brownsville receberam de Toronto. A rede Catch The Fire permanece."
+      },
+      "tags": ["busca-espirito", "oracao-prolongada", "adoracao", "mentoria", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "David Hilborn, 'A Chronicle of the Toronto Blessing' (em 'Toronto' in Perspective, 2001)", "url": "https://www.banner.org.uk/media/books/A%20chronicle%20of%20the%20TB%20by%20David%20Hilborn.pdf" },
+        { "titulo": "World Religions and Spirituality Project, 'The Toronto Blessing (Catch the Fire)'", "url": "https://wrldrels.org/?p=3339" },
+        { "titulo": "Christianity Today (1996), 'Vineyard Severs Ties with Toronto Blessing Church'", "url": "https://www.christianitytoday.com/1996/01/vineyard-severs-ties-with-toronto-blessing-church" },
+        { "titulo": "Revival Library, '1994 Toronto – John Arnott, Randy Clark'", "url": "https://revival-library.org/histories/1994-toronto-john-arnott-randy-clark/" },
+        { "titulo": "John Arnott, The Father's Blessing (1995)", "url": "" }
+      ]
+    },
+    {
+      "id": "steve-hill",
+      "nome": "Steve Hill",
+      "anos": "1954–2014",
+      "ano_ref": 1995,
+      "local": "Estados Unidos (Alabama, Texas, Pensacola); Argentina",
+      "tradicao": "Assembleias de Deus (formado no Desafio Jovem)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Brownsville (Pensacola, 1995–2000)",
+      "resumo": "Ex-dependente químico formado pelo Desafio Jovem, missionário na Argentina e evangelista do avivamento de Brownsville, em Pensacola, onde pregou arrependimento e santidade por cinco anos.",
+      "principal": {
+        "id": "ravenhill",
+        "nome": "Leonard Ravenhill",
+        "como": "Na Twin Oaks Academy, no Texas, Hill aprendeu a orar com Ravenhill, e a Christianity Today registra que ele estudou com o avivalista. A pregação de quebrantamento e santidade de Brownsville tem a marca de Ravenhill.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Wikipedia, 'Steve Hill (evangelist)' (https://en.wikipedia.org/wiki/Steve_Hill_(evangelist)); Christianity Today, 'Pensacola Outpouring Keeps Gushing' (https://christianitytoday.com/?p=140344)."
+      },
+      "outras": [
+        {
+          "id": "wilkerson",
+          "nome": "David Wilkerson",
+          "como": "Hill foi recuperado no Desafio Jovem, obra fundada por Wilkerson, e formou-se na Twin Oaks Academy, escola de liderança criada por ele no Texas.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia, 'Steve Hill (evangelist)'; Teen Challenge USA, 'Steve Hill passes away' (https://staff.teenchallengeusa.org/?p=7194)."
+        },
+        {
+          "id": "annacondia",
+          "nome": "Carlos Annacondia",
+          "como": "Missionário na Argentina, Hill 'andou junto' de Annacondia por sete anos; na primeira campanha que viu, de quinze a vinte mil pessoas num campo de futebol 'ansiavam por Deus'.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Renewal Journal, 'Evangelist Steve Hill' (https://renewaljournal.com/?p=1682); Good News Magazine, entrevista com Steve Hill (https://goodnewsmag.org/the-good-news-interview-with-steve-hill/)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Steve Hill nasceu em 1954 em Ancara, na Turquia, filho de militar americano, e cresceu no Alabama (dados de memória). Viciou-se em drogas ainda adolescente e teve várias passagens pela polícia. Em 28 de outubro de 1975, aos 21 anos, em meio a uma crise física grave, um ministro luterano foi à sua casa, disse que não podia ajudá-lo mas conhecia quem podia, e orou; Hill começou a repetir o nome de Jesus e se converteu.",
+          "Em vez da prisão, foi encaminhado pela Justiça ao programa Desafio Jovem (Teen Challenge). Dali seguiu para a Twin Oaks Academy, escola de liderança fundada por David Wilkerson no Texas, onde aprendeu oração com Leonard Ravenhill e evangelismo com Nicky Cruz. Casou-se com Jeri, trabalhou em equipes do Desafio Jovem e foi ordenado pelas Assembleias de Deus.",
+          "Nos anos 1980 foi como missionário à Argentina, onde plantou igrejas e acompanhou por sete anos as campanhas de Carlos Annacondia. Em janeiro de 1995, de passagem por Londres, procurou o vigário Sandy Millar, na Holy Trinity Brompton, então tocada pela renovação vinda de Toronto, pediu oração e foi tomado pela presença de Deus.",
+          "Em 18 de junho de 1995, Dia dos Pais nos Estados Unidos, pregou na Brownsville Assembly of God, em Pensacola, cujo pastor, John Kilpatrick, conduzia a igreja em oração por avivamento. O culto não terminou: Hill ficou cinco anos, pregando arrependimento e santidade várias noites por semana a multidões que faziam fila por horas. Ajudou a fundar a escola de ministério do avivamento. Por volta de 2000 mudou-se para o Texas, onde fundou uma igreja na região de Dallas. Enfrentou um câncer por anos e morreu em 9 de março de 2014, aos 60 anos."
+        ],
+        "encontro": "Dois momentos. A conversão de 28 de outubro de 1975, quando, depois da oração de um ministro luterano, clamou repetidamente o nome de Jesus e foi liberto do vício. E janeiro de 1995, na Holy Trinity Brompton, em Londres, quando recebeu a oração de Sandy Millar e foi, em suas palavras relatadas, literalmente vencido pela presença de Deus; cinco meses depois contou essa experiência no culto que deu início a Brownsville.",
+        "tracos": [
+          "Urgência: pregava como quem foi tirado do fogo",
+          "Franqueza dura sobre o pecado, sem suavizar",
+          "Gratidão prática ao Desafio Jovem, que continuou sustentando",
+          "Coragem diante da doença nos últimos anos"
+        ],
+        "padroes": [
+          "Encerrava toda pregação com um apelo ao altar longo e insistente",
+          "Pregava arrependimento e santidade antes de falar de bênção",
+          "Buscava oração e conselho de homens mais velhos (Ravenhill, Wilkerson, Millar)",
+          "Abria igrejas e as entregava a líderes locais, seguindo adiante"
+        ],
+        "habilidades": [
+          "Pregação evangelística de confronto, com apelo",
+          "Plantação de igrejas em contexto transcultural",
+          "Formação de evangelistas na escola de ministério de Brownsville"
+        ],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "Aprendeu a orar com Leonard Ravenhill na Twin Oaks Academy e manteve a convicção dele de que avivamento nasce de oração e quebrantamento." },
+          { "nome": "Apelo ao arrependimento", "detalhe": "Em Brownsville, toda noite terminava com chamada pública à confissão e à entrega, diante do altar." },
+          { "nome": "Apoio na oração da igreja", "detalhe": "Sua pregação em Pensacola se apoiou nas reuniões de oração por avivamento que a igreja de Kilpatrick já mantinha antes de junho de 1995." },
+          { "nome": "Evangelismo pessoal", "detalhe": "Treinado por Nicky Cruz no trabalho de rua do Desafio Jovem." },
+          { "nome": "Buscar oração de pais na fé", "detalhe": "Marcou encontro com Sandy Millar em janeiro de 1995 expressamente para receber oração." }
+        ],
+        "sombras": "Em novembro de 1997 o Pensacola News Journal publicou reportagens sobre as finanças do avivamento e do ministério de Hill; os registros fornecidos por seu advogado mostravam, por exemplo, 93.202 dólares doados ao Desafio Jovem entre agosto de 1996 e agosto de 1997. Segundo o jornal, havia também exageros em seu testemunho autobiográfico; Hill e a igreja rejeitaram as acusações (este último ponto é citado de memória). O avivamento foi criticado por emocionalismo e terminou, por volta de 2000, em meio a tensões na liderança.",
+        "legado": "Brownsville recebeu multidões de visitantes e formou milhares de obreiros; a escola de ministério do avivamento formou, entre outros, Daniel Kolenda. Trabalharam ao seu lado John Kilpatrick, Michael L. Brown e Lindell Cooley. Deixou o modelo do evangelista de avivamento que prega arrependimento."
+      },
+      "tags": ["arrependimento", "santidade", "pregacao-itinerante", "missoes", "mentoria", "sofrimento", "intercessao"],
+      "fontes": [
+        { "titulo": "Wikipedia, 'Steve Hill (evangelist)'", "url": "https://en.wikipedia.org/wiki/Steve_Hill_(evangelist)" },
+        { "titulo": "Good News Magazine, 'The Good News Interview with Steve Hill'", "url": "https://goodnewsmag.org/the-good-news-interview-with-steve-hill/" },
+        { "titulo": "Renewal Journal, 'Evangelist Steve Hill', por Sharon Wissemann", "url": "https://renewaljournal.com/?p=1682" },
+        { "titulo": "World Religions and Spirituality Project, 'Brownsville Revival Timeline'", "url": "https://wrldrels.org/?p=3162" },
+        { "titulo": "Pensacola News Journal, 18 de novembro de 1997 (reprodução)", "url": "https://banner.org.uk/brn/nov18_07.htm" }
+      ]
+    },
+    {
+      "id": "bill-johnson",
+      "nome": "Bill Johnson",
+      "anos": "1951–",
+      "ano_ref": 1996,
+      "local": "Estados Unidos (Weaverville e Redding, Califórnia)",
+      "tradicao": "Assembleias de Deus de origem; carismática independente (Bethel Church)",
+      "papel": "destaque",
+      "avivamento": "Bethel Church, Redding (1996 em diante)",
+      "resumo": "Pastor de quinta geração que fez da Bethel Church, em Redding, um centro mundial de ensino sobre cura, adoração e 'cultura de avivamento', com escola de ministério e música de alcance global.",
+      "principal": {
+        "id": "wimber",
+        "nome": "John Wimber",
+        "como": "Em 1987 Johnson foi a conferências de sinais e maravilhas de Wimber em busca de um avivamento de cura. Concluiu que lhe faltava assumir riscos, e as curas começaram em sua igreja depois disso.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Bill Johnson, When Heaven Invades Earth (2003), p. 88, citado em Wikipedia, 'Bill Johnson (pastor)' (https://en.wikipedia.org/wiki/Bill_Johnson_(pastor))."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Earl Johnson (pai)",
+          "como": "Pastor da Bethel Church de 1968 a 1982, sob quem Bill serviu como pastor de jovens; Bill atribui ao pai a prioridade da adoração e a herança de cinco gerações de ministério.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia, 'Bill Johnson (pastor)' e 'Bethel Church (Redding)' (https://en.wikipedia.org/wiki/Bethel_Church_(Redding)). A ênfase do pai na adoração é relato de Bill, citado de memória."
+        },
+        {
+          "id": "arnott",
+          "nome": "John Arnott",
+          "como": "Em 1995 Johnson visitou as reuniões da Bênção de Toronto, na igreja de Arnott, e voltou decidido a não 'mudar de assunto'; no ano seguinte assumiu a Bethel com essa condição.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia, 'Bill Johnson (pastor)'; Christian Research Institute, 'Bill Johnson and the Extrabiblical Teaching of Bethel Church' (https://www.equip.org/articles/off-map-bill-johnson-pursuit-extrabiblical-authentication)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Bill Johnson nasceu em 1951 numa família de pastores: é pastor de quinta geração. Seu pai, Earl Johnson, assumiu em 1968 a Bethel Church de Redding, Califórnia, então das Assembleias de Deus, e a conduziu até 1982. Bill conta que se entregou por inteiro a Deus no início dos anos 1970, em meio ao Movimento de Jesus; casou-se com Beni e trabalhou com jovens sob a liderança do pai.",
+          "De 1978 a 1996 pastoreou a Mountain Chapel, na pequena Weaverville. Em 1987 foi a conferências de sinais e maravilhas de John Wimber em busca de um avivamento de cura; voltou desanimado por não ver resultados e concluiu que lhe faltava assumir riscos. Escreveu depois: 'Havia um fator de risco em que eu não tinha entrado — Wimber o chamava de fé'. A partir daí as curas começaram a acontecer em sua igreja.",
+          "Em 1995 visitou as reuniões da Bênção de Toronto. Em 1996 aceitou voltar à Bethel de Redding com a condição de que a busca de avivamento fosse inegociável; segundo a própria igreja, parte considerável da membresia saiu nos primeiros anos. Em 1998 fundou, com Kris Vallotton, a Bethel School of Supernatural Ministry, para formar 'avivalistas'.",
+          "A igreja deixou as Assembleias de Deus nos anos 2000, cresceu de cerca de 2 mil para mais de 11 mil membros em 2019 e tornou-se centro mundial de música de adoração, de escolas de ministério e de uma teologia que Johnson resume em 'na terra como no céu'. Ele escreveu When Heaven Invades Earth (2003) e dezenas de outros livros, e cita com frequência Smith Wigglesworth, John G. Lake e Kathryn Kuhlman como heróis. Beni morreu em 2022, depois de um câncer."
+        ],
+        "encontro": "Um processo em etapas. Em 1987, com Wimber, entendeu a fé como risco. Em 1995, em Toronto, conta que prometeu a Deus que, se fosse tocado de novo, nunca mais mudaria de assunto. E, segundo relata em seus livros, numa noite daquele mesmo ano acordou com a sensação de uma corrente de poder atravessando o corpo, depois de meses orando por mais de Deus 'a qualquer custo' (as duas últimas passagens são resumidas de memória, sem reconferir a redação exata).",
+        "tracos": [
+          "Calma e humor seco no púlpito",
+          "Otimismo teológico: insiste na bondade de Deus",
+          "Honra explícita aos pais e heróis da fé",
+          "Tolerância a risco e a desordem em nome do avivamento"
+        ],
+        "padroes": [
+          "Estuda e cita os avivalistas do passado como herança a ser retomada",
+          "Dá espaço a testemunhos de cura em quase todo culto",
+          "Assume riscos públicos ao orar por doentes, mesmo depois de fracassos",
+          "Forma e libera líderes jovens em vez de centralizar"
+        ],
+        "habilidades": [
+          "Ensino bíblico em frases curtas e memoráveis",
+          "Construção de cultura de igreja em torno de honra, risco e adoração",
+          "Formação em massa de ministros leigos"
+        ],
+        "disciplinas": [
+          { "nome": "Adoração como prioridade", "detalhe": "Atribui ao pai a convicção de que o primeiro ministério é para Deus; a adoração longa abre os encontros da Bethel." },
+          { "nome": "Meditação bíblica", "detalhe": "Ensina a ler a Escritura até que um texto se destaque e a permanecer nele, anotando; não encontrei dados de horário ou duração." },
+          { "nome": "Memória dos testemunhos", "detalhe": "Registra e repete testemunhos de cura, que considera anúncio do que Deus quer fazer de novo." },
+          { "nome": "Leitura de biografias de avivalistas", "detalhe": "Alimenta-se das vidas de Wigglesworth, Lake e Kuhlman, que cita como heróis." },
+          { "nome": "Oração pelos enfermos com risco", "detalhe": "Desde 1987 pratica orar por doentes em público e fora da igreja, aceitando a possibilidade de não ver resultado." }
+        ],
+        "frase": {
+          "texto": "Havia um fator de risco em que eu não tinha entrado — Wimber o chamava de fé.",
+          "fonte": "When Heaven Invades Earth (Destiny Image, 2003), p. 88; tradução livre."
+        },
+        "sombras": "A Bethel é alvo de críticas teológicas persistentes: o Christian Research Institute acusa Johnson de buscar autenticação 'extrabíblica', e estudiosos situam a igreja na Nova Reforma Apostólica e na tradição da Palavra da Fé. Episódios públicos controversos incluem a participação de Johnson na imposição de mãos sobre Todd Bentley em Lakeland (2008), a campanha de oração pela ressurreição da menina Olive Heiligenthal, de dois anos, em dezembro de 2019, que não ocorreu, surtos de Covid-19 entre alunos da escola em 2020 e o apoio político público a Donald Trump (episódios citados de memória da cobertura de imprensa). O noticiário de 2025–2026 sobre a Bethel não pôde ser conferido nesta sessão e deve ser verificado antes da publicação.",
+        "legado": "Kris Vallotton, a Bethel School of Supernatural Ministry e seus milhares de ex-alunos, a Bethel Music e a parceria com Randy Clark, Heidi Baker e John Arnott. Influência mundial sobre a adoração congregacional e sobre igrejas carismáticas independentes."
+      },
+      "tags": ["cura-milagres", "busca-espirito", "adoracao", "mentoria", "leitura-devocional", "escritura"],
+      "fontes": [
+        { "titulo": "Wikipedia, 'Bill Johnson (pastor)'", "url": "https://en.wikipedia.org/wiki/Bill_Johnson_(pastor)" },
+        { "titulo": "World Religions and Spirituality Project, 'Bethel Church Timeline'", "url": "https://wrldrels.org/?p=11447" },
+        { "titulo": "CalMatters (2019), 'How Redding became an unlikely epicenter of modern Christian culture'", "url": "https://calmatters.org/california-divide/2019/06/bethel-church-redding-california-modern-christian-culture/" },
+        { "titulo": "Christian Research Institute, 'Bill Johnson and the Extrabiblical Teaching of Bethel Church'", "url": "https://www.equip.org/articles/off-map-bill-johnson-pursuit-extrabiblical-authentication" },
+        { "titulo": "Bill Johnson, When Heaven Invades Earth (Destiny Image, 2003)", "url": "" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "buenos-aires-1954",
+      "nome": "Campanha de Tommy Hicks em Buenos Aires",
+      "ano_inicio": 1954,
+      "ano_fim": 1954,
+      "local": "Buenos Aires, Argentina",
+      "descricao": "Cerca de dois meses de reuniões de evangelismo e cura em estádios, a partir de abril de 1954. Os organizadores anunciaram 3 milhões de presenças acumuladas e 300 mil decisões, números de autorrelato e contestados. O efeito duradouro foi quebrar a resistência social às igrejas evangélicas e impulsionar o pentecostalismo argentino.",
+      "pessoas": ["tommy-hicks", "lindsay"],
+      "fonte": "Christian History Institute (https://christianhistoryinstitute.org/dailystory/permalink/tommy-hicks-and-argentina); Revival Library (https://revival-library.org/?p=840)."
+    },
+    {
+      "id": "avivamento-argentino-1982",
+      "nome": "Avivamento argentino",
+      "ano_inicio": 1982,
+      "ano_fim": 1997,
+      "local": "Argentina (Grande Buenos Aires, La Plata, Mar del Plata, Rosario e interior)",
+      "descricao": "Depois da Guerra das Malvinas, as campanhas ao ar livre de Carlos Annacondia reuniram multidões, com unidade de pastores, oração de confronto e atendimento de libertação; em 1987 já se falava em um milhão de decisões. Em 1992 começou a fase da 'unção' com Claudio Freidzon. O ano final é aproximado: a influência continuou, mas o auge é situado entre 1982 e meados dos anos 1990.",
+      "pessoas": ["annacondia", "freidzon", "tommy-hicks"],
+      "fonte": "Christianity Today, 1987 (https://www.christianitytoday.com/1987/07/evangelism-war-political-change-fuel-church-growth-in/); Christian History nº 153 (https://christianhistoryinstitute.org/magazine/article/ch153-latin-american-revival)."
+    },
+    {
+      "id": "terceira-onda-vineyard",
+      "nome": "Terceira onda e movimento Vineyard",
+      "ano_inicio": 1980,
+      "ano_fim": 1997,
+      "local": "Califórnia (EUA) e Grã-Bretanha",
+      "descricao": "A partir de 1980, a igreja de John Wimber, na Califórnia, tornou-se centro de um movimento de 'sinais e maravilhas' entre evangélicos não pentecostais, que C. Peter Wagner chamou de terceira onda. As visitas de Wimber à Inglaterra a partir de 1981–1982, inclusive à Holy Trinity Brompton, renovaram o anglicanismo carismático e prepararam o terreno para o Alpha. O ano final marca a morte de Wimber.",
+      "pessoas": ["wimber", "frisbee", "sandy-millar", "gumbel", "randy-clark", "bill-johnson"],
+      "fonte": "Andrew Atherstone, capítulo sobre o impacto de Wimber na Europa (https://ora.ox.ac.uk/objects/uuid:8498cd3e-b153-41a3-a89a-6856e64e3bfe/files/svh53ww448); Vineyard UK, 'Remembering John Wimber' (https://www.vineyardchurches.org.uk/resources/remembering-john-wimber/)."
+    },
+    {
+      "id": "riso-santo-1993",
+      "nome": "Reuniões de Rodney Howard-Browne (Lakeland e Tulsa)",
+      "ano_inicio": 1989,
+      "ano_fim": 1994,
+      "local": "Clifton Park (Nova York), Lakeland (Flórida) e Tulsa (Oklahoma), EUA",
+      "descricao": "O primeiro surto de riso, quedas e choro deu-se em abril de 1989 em Clifton Park. Em 1993 as reuniões em Lakeland se prolongaram por semanas e atraíram pastores de todo o país; em agosto, em Tulsa, Randy Clark foi tocado. É uma das duas raízes do 'riso santo' apontadas pela Christianity Today, ao lado da Argentina.",
+      "pessoas": ["howard-browne", "randy-clark"],
+      "fonte": "Wikipedia, 'Rodney Howard-Browne' (https://en.wikipedia.org/wiki/Rodney_Howard-Browne); David Hilborn, 'A Chronicle of the Toronto Blessing' (https://www.banner.org.uk/media/books/A%20chronicle%20of%20the%20TB%20by%20David%20Hilborn.pdf)."
+    },
+    {
+      "id": "toronto-1994",
+      "nome": "Bênção de Toronto",
+      "ano_inicio": 1994,
+      "ano_fim": 2006,
+      "local": "Toronto, Canadá",
+      "descricao": "Em 20 de janeiro de 1994, na Toronto Airport Vineyard, de John Arnott, as reuniões pregadas por Randy Clark foram marcadas por quedas, riso, choro e tremores, e se prolongaram noite após noite por anos, atraindo visitantes de todo o mundo. A Vineyard desligou a igreja em dezembro de 1995. Dali a renovação chegou a Londres, Sunderland, Pensacola, Redding e Moçambique. O ano final corresponde ao encerramento das reuniões noturnas regulares (dado aproximado).",
+      "pessoas": ["arnott", "randy-clark", "freidzon", "howard-browne", "bill-johnson", "heidi-baker"],
+      "fonte": "World Religions and Spirituality Project (https://wrldrels.org/?p=3339); Christianity Today, 1996 (https://www.christianitytoday.com/1996/01/vineyard-severs-ties-with-toronto-blessing-church); estudos de Margaret Poloma (Main Street Mystics, 2003)."
+    },
+    {
+      "id": "htb-sunderland-1994",
+      "nome": "Renovação na Holy Trinity Brompton e em Sunderland",
+      "ano_inicio": 1994,
+      "ano_fim": 1996,
+      "local": "Londres e Sunderland, Inglaterra",
+      "descricao": "Em maio de 1994 Eleanor Mumford, de volta de Toronto, falou à equipe e depois pregou na Holy Trinity Brompton (29 de maio); as fitas dos cultos circularam por milhares de igrejas inglesas. Em agosto do mesmo ano a renovação chegou a Sunderland, cidade do avivamento pentecostal de 1907, com reuniões prolongadas (dado de memória). Foi na HTB que Steve Hill recebeu oração em janeiro de 1995. O ano final é aproximado.",
+      "pessoas": ["sandy-millar", "gumbel", "steve-hill"],
+      "fonte": "Cross Rhythms, 'Holy Trinity Brompton: the London church associated with the Toronto Blessing' (https://www.crossrhythms.co.uk/articles/music/Holy_Trinity_Brompton_The_London_church_associated_with_the_Toronto_Blessing/40258/p1); David Hilborn, 'A Chronicle of the Toronto Blessing'."
+    },
+    {
+      "id": "brownsville-1995",
+      "nome": "Avivamento de Brownsville",
+      "ano_inicio": 1995,
+      "ano_fim": 2000,
+      "local": "Pensacola, Flórida, EUA",
+      "descricao": "Começou em 18 de junho de 1995, Dia dos Pais, quando Steve Hill pregou na Brownsville Assembly of God, do pastor John Kilpatrick. Durante cerca de cinco anos houve reuniões várias noites por semana, com pregação de arrependimento e santidade, longos apelos e filas de visitantes; nasceu ali uma escola de ministério. A imprensa local questionou finanças e relatos em 1997.",
+      "pessoas": ["steve-hill", "kolenda"],
+      "fonte": "World Religions and Spirituality Project, 'Brownsville Revival Timeline' (https://wrldrels.org/?p=3162); Encyclopedia.com, 'Brownsville Revival' (https://www.encyclopedia.com/religion/legal-and-political-magazines/brownsville-revival)."
+    },
+    {
+      "id": "smithton-1996",
+      "nome": "Derramamento de Smithton",
+      "ano_inicio": 1996,
+      "ano_fim": 2000,
+      "local": "Smithton, Missouri, EUA",
+      "descricao": "Avivamento numa igreja rural de Missouri, iniciado em 24 de março de 1996 sob o pastor Steve Gray, que atraiu visitantes de vários países a uma cidade de poucas centenas de habitantes; a congregação mudou-se depois para Kansas City. Dados citados de memória: não consegui conferir fontes sobre Smithton nesta sessão.",
+      "pessoas": [],
+      "fonte": "Sem fonte conferida nesta sessão (ver notas); verificar em reportagens da Charisma e da Christianity Today da época."
+    }
+  ],
+  "ajustes": "Parte 1 de 2 (Argentina, Toronto, Brownsville e Bethel). Mudanças em relação ao roteiro: (1) Tommy Hicks: troquei o principal de T. L. Osborn para Gordon Lindsay; não achei evidência de que Osborn o tenha formado, e há laço pessoal registrado com Lindsay (campanha de 1939 em Billings, casamento, divulgação em The Voice of Healing). Acrescentei Aimee Semple McPherson (LIFE Bible College, Igreja Quadrangular) e Demos Shakarian (FGBMFI). Tudo 'provável': não há declaração do próprio Hicks. (2) Annacondia: mantive Tommy Hicks como principal, mas apenas como ligação de tradição e 'inferida'; não há contato pessoal nem citação. As referências documentadas dele são Manuel A. Ruiz (conversão, 1979), Jorge Gomelsky e Pedro Ibarra, todas fora do roteiro e sem linhagem que eu pudesse rastrear; por isso não criei ponte. Se o coordenador preferir, a alternativa honesta é ligar Annacondia a uma ponte 'Manuel A. Ruiz', cuja própria origem precisaria ser pesquisada. (3) Freidzon: mantive Benny Hinn (documentado); acrescentei Werner Kniesel; Annacondia ficou como ligação de contexto, 'inferida'. (4) Howard-Browne: mantive Hagin, como tradição (Rhema de Joanesburgo) e 'provável'; acrescentei Ray McCauley e a família pentecostal. (5) Randy Clark: mantive Wimber; acrescentei Blaine Cook ('provável', relato de Lighting Fires citado de memória). (6) Arnott e Steve Hill: mantidos como no roteiro, com as três ligações documentadas. (7) Bill Johnson: mantive Wimber; nas outras, troquei John G. Lake por Earl Johnson (pai) e mantive Arnott/Toronto; Lake, Wigglesworth e Kuhlman ficam como heróis de leitura, mencionados no texto. Limitações: o acesso direto às páginas (WebFetch) estava bloqueado pela rede da sessão e a cota de buscas se esgotou antes do fim; trechos marcados 'de memória' não foram reconferidos e o noticiário de 2025–2026 não foi verificado para nenhuma pessoa viva. Campo 'url' vazio indica livro impresso sem URL."
+}

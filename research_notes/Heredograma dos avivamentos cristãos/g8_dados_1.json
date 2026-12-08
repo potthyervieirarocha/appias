@@ -1,0 +1,522 @@
+{
+  "grupo": "g8",
+  "pessoas": [
+    {
+      "id": "rees-howells",
+      "nome": "Rees Howells",
+      "anos": "1879–1950",
+      "ano_ref": 1924,
+      "local": "País de Gales (Brynamman e Swansea); sul da África",
+      "tradicao": "Evangélico galês não denominacional (herança do Avivamento Galês e de Keswick)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Rusitu (1915) e intercessão do Bible College of Wales (1924–1950)",
+      "resumo": "Mineiro galês que, depois de uma rendição total ao Espírito Santo em 1906, fez da intercessão o trabalho de uma vida, viu um avivamento no sul da África e fundou pela fé o Bible College of Wales. Tornou-se, pela biografia de Norman Grubb, a referência moderna de “intercessor”.",
+      "principal": {
+        "id": "evan-roberts",
+        "nome": "Evan Roberts (Avivamento Galês de 1904–05)",
+        "como": "Convertido nos Estados Unidos pouco antes, Howells voltou a Brynamman em 1904 e viveu o Avivamento Galês em seu próprio vale; foi cuidando dos recém-convertidos do avivamento que, segundo Grubb, descobriu a falta de intercessores e a vocação que marcaria sua vida. Não há registro de discipulado pessoal por Roberts: a ligação é com o movimento que ele liderou.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Norman Grubb, Rees Howells Intercessor (1952); Dictionary of Welsh Biography: https://biography.wales/article/s2-HOWE-REE-1879"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Maurice Reuben",
+          "como": "Judeu convertido de Pittsburgh, evangelista. Foi ouvindo o testemunho dele em Connellsville, Pensilvânia, que Howells se converteu. É a influência pessoal mais direta que as fontes registram; fica aqui, e não como principal, porque a linhagem de Reuben não alcança o roteiro.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Grubb, Rees Howells Intercessor; https://biography.wales/article/s2-HOWE-REE-1879; https://website.ukwells.org/revivalists/rees-howells"
+        },
+        {
+          "id": "muller",
+          "nome": "George Müller",
+          "como": "Modelo de vida de fé: Howells deixou o salário, não fazia apelos financeiros e ergueu o colégio bíblico e um lar-escola para filhos de missionários sustentados só por oração, em paralelo consciente com os orfanatos de Bristol.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Fontes secundárias ligadas ao colégio apontam Müller como inspiração (https://www.bcwales.org/post/a-legacy-of-faith-mr-rees-howells; https://www.jhopdc.com/rees-howells-part-1); não conferi a passagem exata em Grubb."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 10 de outubro de 1879 em Brynamman, vale mineiro do sul de Gales, em família numerosa e piedosa de capela; aos 12 anos já trabalhava numa fábrica de folha de flandres. Aos 22 emigrou para os Estados Unidos e trabalhou em usinas da Pensilvânia. Ali, depois de uma febre tifoide que o fez encarar a morte, ouviu em Connellsville o evangelista Maurice Reuben, judeu convertido de Pittsburgh, e se converteu.",
+          "Voltou a Gales em 1904, quando o Avivamento Galês começava, e trabalhou como mineiro enquanto ajudava os novos convertidos. Em 1906, na convenção de Llandrindod Wells (a “Keswick galesa”), viveu a rendição total ao Espírito Santo que dividiu sua vida em antes e depois. Seguiram-se anos de “vida oculta”: missão numa aldeia não alcançada pelo avivamento, cuidado de andarilhos e doentes, jejuns e as primeiras intercessões por pessoas concretas. Deixou o emprego para viver pela fé e, em 1910, casou-se com Elizabeth Hannah Jones.",
+          "De 1915 a 1920 o casal serviu na South Africa General Mission, em Rusitu (Gazalândia, na atual fronteira entre Zimbábue e Moçambique), deixando o filho pequeno, Samuel, com parentes em Gales. Em outubro de 1915 irrompeu ali um avivamento que Howells levou depois a outras estações da missão.",
+          "De volta a Gales, sentiu-se chamado a fundar uma escola bíblica sem apelos financeiros. Comprou a propriedade de Glynderwen, em Swansea, e abriu o Bible College of Wales na segunda-feira de Pentecostes de 1924; vieram depois Derwen Fawr, Sketty Isaf e Penllergaer, uma escola para filhos de missionários e o acolhimento de crianças judias refugiadas. Em 26 de dezembro de 1934 recebeu a “Visão de Toda Criatura”: o evangelho a todo o mundo em uma geração.",
+          "Na Segunda Guerra o colégio tornou-se uma casa de oração, com reuniões diárias de horas; Grubb atribui a essa intercessão desfechos como Dunquerque e a Batalha da Inglaterra, afirmação de fé que não pode ser verificada historicamente. Howells morreu em Swansea em 13 de fevereiro de 1950; o filho Samuel dirigiu o colégio até 2004."
+        ],
+        "encontro": "Llandrindod Wells, 1906. Depois de ouvir Evan Hopkins pregar sobre o Espírito Santo, Howells entendeu que o Espírito é uma Pessoa que queria possuir seu corpo e sua vida inteiros, e não apenas ajudá-lo. Passou cinco dias em luta, pesando item por item o que a entrega custaria (ambições, dinheiro, reputação, vontade própria), até responder: “Senhor, eu estou disposto.” Segundo Grubb, a partir daí o Espírito começou por governar sua vida de oração. A conversão anterior, nos Estados Unidos, ele a descrevia como ter visto o Calvário enquanto Maurice Reuben contava o que perdera por Cristo.",
+        "tracos": [
+          "Obediência literal e imediata ao que entendia ser a direção do Espírito, mesmo quando o expunha ao ridículo",
+          "Fé ousada em questões de dinheiro: comprava propriedades sem ter os recursos",
+          "Compaixão prática por marginalizados (andarilhos, bêbados, tuberculosos)",
+          "Autoridade forte e pouco afeita a contestação",
+          "Disposição de pagar pessoalmente o preço daquilo por que orava"
+        ],
+        "padroes": [
+          "Assumia uma “carga” de oração por vez e não a largava até ter a certeza interior de que fora atendida",
+          "Antes de pedir a Deus por alguém, colocava-se na situação da pessoa (comia como os andarilhos, hospedava doentes)",
+          "Tornava públicas, de antemão, as respostas que esperava receber",
+          "Não fazia apelos financeiros e esperava a provisão até o último prazo",
+          "Reunia a comunidade inteira para orar por acontecimentos mundiais"
+        ],
+        "habilidades": [
+          "Intercessão como ofício: discernir, sustentar e encerrar uma causa de oração",
+          "Formação de uma comunidade estável de oração (alunos e equipe do colégio)",
+          "Administração de propriedades e obras “pela fé”",
+          "Pregação testemunhal, simples e direta"
+        ],
+        "disciplinas": [
+          { "nome": "Intercessão", "detalhe": "Método em três passos descrito por Grubb: identificação com a pessoa ou causa, agonia (lutar em oração até o fim) e autoridade; a vitória numa causa dava uma “posição conquistada de intercessão”, a partir da qual se podia pedir de novo no mesmo terreno." },
+          { "nome": "Permanecer (abiding)", "detalhe": "Nos anos de formação reservava, toda noite depois do trabalho na mina, um período fixo de várias horas a sós com a Bíblia e em silêncio diante de Deus, examinando cada motivo à luz de João 15." },
+          { "nome": "Jejum", "detalhe": "Jejuns e fases de alimentação reduzida ligados a causas específicas de oração; Grubb os apresenta como obediência a ordens pontuais, não como regra fixa." },
+          { "nome": "Viver pela fé", "detalhe": "Deixou o salário por volta de 1910 e não voltou a ter renda fixa; comprou as propriedades do colégio orando pelas quantias, sem campanhas de arrecadação." },
+          { "nome": "Obediência a direções específicas", "detalhe": "Aceitava “posições” incômodas como treinamento: andar sem chapéu quando isso era escândalo, hospedar um andarilho, entregar o filho aos cuidados de parentes." },
+          { "nome": "Oração comunitária", "detalhe": "No colégio, reuniões diárias de oração; durante a guerra de 1939–45 elas ocupavam as noites até tarde, por anos seguidos, segundo os diários do colégio citados por Grubb." }
+        ],
+        "frase": { "texto": "Senhor, eu estou disposto.", "fonte": "Resposta de Howells ao Espírito Santo em Llandrindod (1906), em Norman Grubb, Rees Howells Intercessor" },
+        "sombras": "Em 1939 publicou “God Challenges the Dictators”, anunciando o juízo de Deus sobre os ditadores; críticos lembram que, naqueles meses, ele afirmou publicamente que Deus impediria ou encerraria logo a guerra, o que não ocorreu (seus defensores reinterpretam as declarações; não conferi o texto original). As afirmações de que a intercessão do colégio decidiu batalhas da Segunda Guerra vêm só de Grubb e dos diários internos e não são verificáveis. Sua liderança era centralizadora, e nos primeiros anos do colégio houve uma crise em que boa parte de professores e alunos saiu. A decisão de deixar o filho Samuel, ainda bebê, com parentes por anos é vista hoje com reservas. A biografia de Grubb é devocional e quase a única fonte.",
+        "legado": "Formou gerações de missionários no Bible College of Wales, dirigido depois por seu filho Samuel Rees Howells (1950–2004); Reinhard Bonnke estudou ali. A biografia de Norman Grubb (1952) fez dele a referência de “intercessão” para o mundo evangélico e carismático e alimentou, por leitura, os movimentos de oração do fim do século XX."
+      },
+      "tags": ["intercessao", "oracao-prolongada", "fe-provisao", "obediencia", "jejum", "santidade", "busca-espirito", "missoes"],
+      "fontes": [
+        { "titulo": "Dictionary of Welsh Biography: Howells, Rees (1879–1950)", "url": "https://biography.wales/article/s2-HOWE-REE-1879" },
+        { "titulo": "Norman Grubb, Rees Howells Intercessor (1952), extrato do cap. 12 (Lutterworth)", "url": "https://www.lutterworth.com/wp-content/uploads/extracts/rees-howells-intercessor-ch12.pdf" },
+        { "titulo": "UK Wells: Rees Howells (resumo baseado em Grubb)", "url": "https://website.ukwells.org/revivalists/rees-howells" },
+        { "titulo": "Bible College of Wales: History and Heritage", "url": "https://www.bcwales.org/history-and-heritage" },
+        { "titulo": "Wikipedia (en): Rees Howells", "url": "https://en.wikipedia.org/wiki/Rees_Howells" }
+      ]
+    },
+    {
+      "id": "goforth",
+      "nome": "Jonathan Goforth",
+      "anos": "1859–1936",
+      "ano_ref": 1908,
+      "local": "Canadá; China (Honan e Manchúria)",
+      "tradicao": "Presbiteriano (Igreja Presbiteriana do Canadá)",
+      "papel": "destaque",
+      "avivamento": "Avivamento da Manchúria (1908)",
+      "resumo": "Missionário canadense na China que, depois de ler Finney e ver o avivamento coreano, tornou-se o principal instrumento do Avivamento da Manchúria de 1908 e levou o mesmo padrão de confissão e oração a várias províncias chinesas.",
+      "principal": {
+        "id": "finney",
+        "nome": "Charles G. Finney",
+        "como": "Por volta de 1904, desanimado com os poucos frutos em Honan, recebeu as “Lectures on Revivals” e a autobiografia de Finney; convenceu-se de que o avivamento segue condições espirituais que podem ser cumpridas (confissão, oração, obediência) e passou a pregar e orar por ele segundo esse roteiro, o que desembocou na Manchúria, em 1908.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Jonathan Goforth, By My Spirit (1929); Rosalind Goforth, Goforth of China (1937); Boston University, Missiology: https://www.bu.edu/missiology/missionary-biography/g-h/goforth-jonathan-1859-1936-and-rosalind-bell-smith-1864-1942"
+      },
+      "outras": [
+        {
+          "id": "hudson-taylor",
+          "nome": "James Hudson Taylor",
+          "como": "Ainda estudante leu o livro de Hudson Taylor sobre a necessidade espiritual da China, distribuiu exemplares e chegou a oferecer-se à China Inland Mission; Rosalind registra que Taylor o aconselhou por carta a entrar em Honan “de joelhos”.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Rosalind Goforth, Goforth of China; https://www.bu.edu/missiology/missionary-biography/g-h/goforth-jonathan-1859-1936-and-rosalind-bell-smith-1864-1942"
+        },
+        {
+          "id": "mcheyne",
+          "nome": "Robert Murray M’Cheyne",
+          "como": "A leitura das “Memórias” de M’Cheyne, logo depois da conversão, fez o jovem fazendeiro trocar a ambição política pelo ministério e moldou seu ideal de santidade pastoral.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Rosalind Goforth, Goforth of China (1937), capítulos iniciais (não reconferido on-line nesta pesquisa)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 10 de fevereiro de 1859 numa fazenda perto de Thorndale, Ontário, sétimo de onze filhos. Converteu-se aos 18 anos sob a pregação do pastor presbiteriano Lachlan Cameron. A leitura das “Memórias” de Robert Murray M’Cheyne o fez desistir da política pelo ministério, e uma palestra de George Leslie Mackay, missionário em Formosa, decidiu-o pelas missões.",
+          "No Knox College, em Toronto, foi ridicularizado pelos modos de roceiro, evangelizou cortiços e prisões e leu Hudson Taylor. Os colegas levantaram fundos para enviá-lo, e a Igreja Presbiteriana do Canadá o designou para abrir o norte de Honan (Henan). Casou-se em 1887 com Rosalind Bell-Smith e chegou à China em 1888. Em Changte adotou a “casa aberta”: milhares de visitantes percorriam a residência missionária e ouviam o evangelho. Cinco dos onze filhos do casal morreram na China; em 1900 a família escapou por pouco dos boxers, e Goforth foi ferido a golpes de espada.",
+          "Insatisfeito com os resultados, mergulhou por volta de 1904 nos relatos do Avivamento Galês e nos escritos de Finney. Em 1907 acompanhou o secretário de missões R. P. MacKay à Coreia e viu o avivamento de Pyongyang. Ao contar o que vira, foi convidado à Manchúria: em fevereiro de 1908, em Mukden, Liaoyang e outras cidades, as reuniões terminaram em confissão pública de pecados e reconciliações. Nos anos seguintes levou o mesmo ministério a várias províncias chinesas.",
+          "Na década de 1920 combateu o modernismo teológico e pregou aos soldados do general cristão Feng Yuxiang. Com a união das igrejas canadenses em 1925, permaneceu presbiteriano, perdeu o campo de Honan e, já perto dos 70 anos, recomeçou na Manchúria. Ficou cego, voltou ao Canadá em meados dos anos 1930 e seguiu pregando até morrer, em 8 de outubro de 1936."
+        ],
+        "encontro": "Não houve um instante único, e sim um processo entre 1904 e 1908. Lendo Finney e os relatos de Gales, Goforth concluiu que o avivamento não era capricho divino, mas fruto de condições que podiam ser cumpridas; passou a estudar de joelhos tudo o que a Bíblia diz sobre o Espírito Santo. Conta em “By My Spirit” que o Espírito o constrangeu a procurar um colega missionário com quem tinha uma desavença e acertar a questão; só depois disso viu quebrantamento em suas reuniões. A visita à Coreia em 1907 confirmou-lhe que o mesmo poderia acontecer na China. Seu lema passou a ser Zacarias 4.6: não por força nem por poder, mas pelo Espírito de Deus.",
+        "tracos": [
+          "Zelo evangelístico incansável, dos cortiços de Toronto às aldeias de Honan",
+          "Franqueza teimosa nas convicções, que o punha em atrito com colegas",
+          "Alegria resistente às perdas (cinco filhos, os bens, o campo missionário, a visão)",
+          "Confiança simples na suficiência da Bíblia e do Espírito"
+        ],
+        "padroes": [
+          "Recomeçava do zero sem lamentar: depois dos boxers, depois da perda de Honan, depois da cegueira",
+          "Antes de cada campanha exigia de si e da equipe o acerto de pecados e desavenças conhecidos",
+          "Abria a própria casa e a própria vida aos chineses (“casa aberta”)",
+          "Preferia o trabalho itinerante e pioneiro ao posto fixo",
+          "Terminava as pregações abrindo espaço para oração espontânea, sem pressionar; a confissão vinha do auditório"
+        ],
+        "habilidades": [
+          "Pregação expositiva em mandarim para grandes auditórios",
+          "Condução de reuniões de avivamento sem técnicas de pressão",
+          "Abertura de campos pioneiros e formação de evangelistas chineses",
+          "Relato escrito dos avivamentos (“By My Spirit”, “When the Spirit’s Fire Swept Korea”)"
+        ],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Lia a Bíblia inteira repetidamente (73 vezes, segundo Rosalind) e levantava cedo para estudá-la, com lápis e caderno, antes de qualquer outra tarefa." },
+          { "nome": "Oração", "detalhe": "Oração matinal diária e períodos de oração com os missionários locais antes de cada série de reuniões; em “By My Spirit” insiste que o avivamento veio onde pequenos grupos já oravam havia meses." },
+          { "nome": "Arrependimento e reconciliação", "detalhe": "Acerto imediato de desavenças, a começar pela sua com um colega; ensinava que o pecado não confessado dos obreiros era o grande obstáculo." },
+          { "nome": "Leitura devocional", "detalhe": "Finney (“Lectures on Revivals” e autobiografia), relatos do Avivamento Galês e as “Memórias” de M’Cheyne." },
+          { "nome": "Dependência do Espírito", "detalhe": "Recusava planejar resultados: pregava sobre o pecado e o Espírito Santo e esperava, citando Zacarias 4.6." }
+        ],
+        "sombras": "Sua intransigência gerou conflitos: com o presbitério de Honan, de quem exigiu liberdade para itinerar à sua maneira, e, nos anos 1920, na controvérsia fundamentalista, em que atacou duramente colegas tidos por modernistas. Missionários contemporâneos criticaram as cenas de confissão pública em massa como emocionalismo, e houve confissões constrangedoras expostas diante de todos. A dedicação total custou caro à família: cinco filhos morreram na China e Rosalind relata longas ausências. As principais fontes são os livros dele e da esposa, de tom edificante.",
+        "legado": "Fixou no protestantismo chinês o modelo de avivamento por confissão e oração, retomado no avivamento de Shantung e por evangelistas chineses. “By My Spirit” e “Goforth of China” tornaram-se clássicos missionários, e Rosalind Goforth prolongou sua influência com os próprios livros."
+      },
+      "tags": ["escritura", "pregacao-itinerante", "arrependimento", "missoes", "intercessao", "leitura-devocional", "sofrimento", "busca-espirito"],
+      "fontes": [
+        { "titulo": "Boston University, History of Missiology: Goforth, Jonathan e Rosalind", "url": "https://www.bu.edu/missiology/missionary-biography/g-h/goforth-jonathan-1859-1936-and-rosalind-bell-smith-1864-1942" },
+        { "titulo": "Jonathan Goforth, By My Spirit (1929), edição digital", "url": "https://missiology.org.uk/blog/by-my-spirit-by-jonathan-goforth/amp/" },
+        { "titulo": "Wikipedia (en): Manchurian revival", "url": "https://en.wikipedia.org/wiki/Manchurian_revival" },
+        { "titulo": "Wheaton College Archives: Jonathan and Rosalind Goforth Papers", "url": "https://archives.wheaton.edu/repositories/4/resources/806" },
+        { "titulo": "Wikipedia (en): Jonathan Goforth", "url": "https://en.wikipedia.org/wiki/Jonathan_Goforth" }
+      ]
+    },
+    {
+      "id": "moffett",
+      "nome": "Samuel A. Moffett",
+      "anos": "1864–1939",
+      "ano_ref": 1901,
+      "local": "Estados Unidos; Coreia (Pyongyang)",
+      "tradicao": "Presbiteriano (Igreja Presbiteriana dos EUA, Norte)",
+      "papel": "ponte",
+      "avivamento": "Grande Avivamento de Pyongyang (1907)",
+      "resumo": "Pioneiro presbiteriano em Pyongyang, fundador do seminário de onde saiu Kil Sun-ju; aplicou o método Nevius, cujas classes bíblicas foram o cenário do avivamento de 1907.",
+      "principal": {
+        "id": "moody",
+        "nome": "Dwight L. Moody",
+        "como": "Não encontrei ligação pessoal documentada entre Moffett e Moody. A ligação é de ambiente: Moffett formou-se no McCormick Seminary, em Chicago (1888), no auge do movimento estudantil missionário nascido da conferência de Moody de 1886, e levou à Coreia o mesmo estilo de classe bíblica e evangelismo leigo.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Nenhuma das fontes consultadas menciona Moody: https://www.bu.edu/missiology/missionary-biography/l-m/moffett-samuel-austin-1864-1939; https://en.wikipedia.org/wiki/Samuel_Austin_Moffett"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "John L. Nevius",
+          "como": "Em 1890 Nevius passou duas semanas em Seul expondo seu método (autossustento, autogoverno, autopropagação e classes bíblicas anuais) aos jovens missionários; Moffett creditou-lhe as “sementes de pensamento” da missão coreana.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Christianity Today (1987), Nevius: Starting on the Right Foot: https://www.christianitytoday.com/1987/11/nevius-starting-on-right-foot/; Boston University, Missiology (Moffett)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Madison, Indiana, em 25 de janeiro de 1864; estudou no Hanover College e no McCormick Theological Seminary. Nomeado pela Igreja Presbiteriana em 1889, chegou a Seul em 1890 e fixou-se em Pyongyang, onde enfrentou hostilidade antes de ver a igreja crescer. Fundou a congregação que se tornou a igreja de Jangdaehyeon (Central) e o Seminário Teológico Presbiteriano (1901), de cuja primeira turma saiu Kil Sun-ju em 1907, e presidiu o colégio Soongsil. Aplicou com rigor o método Nevius, cujas classes bíblicas de inverno foram o cenário do avivamento de 1907. Deixou a Coreia em 1936 e morreu em Monrovia, Califórnia, em 1939."
+        ],
+        "encontro": "As fontes consultadas não registram uma experiência decisiva singular; sua espiritualidade é a do presbiterianismo evangélico do Meio-Oeste americano, com forte confiança na Bíblia e na oração.",
+        "tracos": ["Perseverança de pioneiro", "Confiança nos líderes coreanos"],
+        "padroes": ["Entregava cedo a liderança a obreiros locais", "Organizava a vida da igreja em torno de classes bíblicas"],
+        "habilidades": ["Plantação de igrejas e formação teológica"],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Classes bíblicas anuais (sagyeonghoe), de uma a duas semanas, para todos os membros: eixo do método Nevius." },
+          { "nome": "Oração", "detalhe": "Reuniões de oração dos missionários de Pyongyang pedindo avivamento nos meses anteriores a janeiro de 1907, segundo os relatos de colegas como William Blair." }
+        ],
+        "sombras": "Historiadores coreanos discutem se a ênfase dos missionários numa fé apolítica afastou a igreja da resistência nacional; o método Nevius também é criticado por ter adiado a formação teológica avançada dos coreanos.",
+        "legado": "Kil Sun-ju e a primeira geração de pastores presbiterianos coreanos; o seminário de Pyongyang; seus filhos, entre eles o historiador Samuel H. Moffett, continuaram a obra."
+      },
+      "tags": ["missoes", "escritura", "mentoria", "comunidade"],
+      "fontes": [
+        { "titulo": "Boston University, History of Missiology: Moffett, Samuel Austin", "url": "https://www.bu.edu/missiology/missionary-biography/l-m/moffett-samuel-austin-1864-1939" },
+        { "titulo": "Wikipedia (en): Samuel Austin Moffett", "url": "https://en.wikipedia.org/wiki/Samuel_Austin_Moffett" },
+        { "titulo": "Christianity Today (1987): Nevius: Starting on the Right Foot", "url": "https://www.christianitytoday.com/1987/11/nevius-starting-on-right-foot/" }
+      ]
+    },
+    {
+      "id": "hardie",
+      "nome": "Robert A. Hardie",
+      "anos": "1865–1949",
+      "ano_ref": 1903,
+      "local": "Canadá; Coreia (Wonsan, Seul)",
+      "tradicao": "Metodista (Igreja Metodista Episcopal do Sul, EUA)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Wonsan (1903)",
+      "resumo": "Médico e missionário canadense cuja confissão pública em Wonsan, em 1903, abriu o ciclo coreano de avivamentos que culminou em Pyongyang em 1907.",
+      "principal": {
+        "id": "john-wesley",
+        "nome": "John Wesley (tradição metodista)",
+        "como": "Hardie entrou em 1898 na missão da Igreja Metodista Episcopal do Sul e viveu sua crise de 1903 nas categorias wesleyanas: confissão, fé simples na promessa e plenitude do Espírito como obra posterior à conversão. As fontes não registram um mestre pessoal; a ligação com Wesley é só a da tradição em que serviu.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Ligação por instituição; ver https://en.wikipedia.org/wiki/R._A._Hardie e https://revival-library.org/histories/1903-wonsan-revival/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Mary Culler White",
+          "como": "Missionária metodista na China que, de passagem por Wonsan em agosto de 1903, promoveu com a presbiteriana Louise McCully a semana de oração e estudo bíblico na qual Hardie, encarregado de falar sobre a oração, chegou à sua crise.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/R._A._Hardie; https://revival-library.org/histories/1903-wonsan-revival/"
+        },
+        {
+          "id": null,
+          "nome": "Fredrik Franson",
+          "como": "O evangelista sueco-americano, ligado ao círculo de Moody em Chicago, pregou em Wonsan em outubro de 1903 e insistiu com Hardie e os colegas na oração perseverante e nas reuniões de avivamento.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://www.christianitydaily.com/news/evangelical-pneumatology-ii-process-leading-up-pyongyang-great-revival-korea.html"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Robert Alexander Hardie nasceu em 1865 em Ontário, Canadá, e formou-se em medicina em Toronto em 1890. No mesmo ano foi para a Coreia como missionário independente, sustentado por estudantes canadenses ligados à ACM; trabalhou em Busan e, a partir de 1892, em Wonsan, na costa leste. Em 1898 passou para a missão da Igreja Metodista Episcopal do Sul (EUA).",
+          "Seguiram-se anos de frustração, sobretudo um período de trabalho pioneiro na província de Gangwon quase sem fruto. Em agosto de 1903, missionárias reunidas em Wonsan organizaram uma semana de oração e estudo bíblico, conduzida por Mary Culler White, e Hardie ficou encarregado de falar sobre a oração. Ao preparar-se, sobretudo em Lucas 11.13, reconheceu que trabalhava sem o poder do Espírito. Confessou isso primeiro aos colegas e depois diante da congregação coreana, incluindo o orgulho e o sentimento de superioridade em relação aos coreanos. A confissão de um missionário diante dos convertidos foi o estopim: coreanos começaram a confessar pecados e a restituir o que deviam.",
+          "Em outubro, o evangelista Fredrik Franson pregou em Wonsan e reforçou a ênfase na oração. De 1904 a 1906 Hardie conduziu reuniões semelhantes em Wonsan, Kaesong, Seul e outras cidades; em agosto de 1906 os missionários de Pyongyang o chamaram para uma semana de estudo e oração que preparou o avivamento de janeiro de 1907.",
+          "Depois dedicou-se ao ensino teológico metodista em Seul e à literatura cristã em coreano. Aposentou-se em 1935 e morreu nos Estados Unidos em 1949. É lembrado na Coreia como o iniciador do movimento de avivamento que culminou em 1907, e o metodismo coreano celebra 1903 como marco de sua história."
+        ],
+        "encontro": "Wonsan, agosto de 1903. Estudando o que a Bíblia promete a quem pede (Lc 11.13), Hardie percebeu, conforme escreveu em relatório à missão, que seus anos de esforço tinham falhado por falta de fé e de poder espiritual. Creu na promessa, recebeu o que chamou de plenitude do Espírito Santo e sentiu-se obrigado a confessar publicamente, com vergonha, seu orgulho, dureza de coração e falta de fé. Registrou que foi a primeira vez que seus ouvintes coreanos viram na prática o que são convicção de pecado e arrependimento.",
+        "tracos": [
+          "Honestidade consigo mesmo, a ponto de expor o próprio fracasso",
+          "Persistência de médico pioneiro em regiões difíceis",
+          "Seriedade doutrinal metodista, sem gosto por sensacionalismo"
+        ],
+        "padroes": [
+          "Começava as reuniões pelo estudo bíblico e deixava a confissão surgir do auditório",
+          "Confessava primeiro os próprios pecados antes de pedir arrependimento aos outros",
+          "Trabalhava em cooperação com presbiterianos e outras missões"
+        ],
+        "habilidades": [
+          "Ensino bíblico em coreano",
+          "Condução de reuniões de avivamento interdenominacionais",
+          "Medicina missionária e, depois, ensino teológico e trabalho editorial"
+        ],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "Semanas de oração e estudo com os colegas (Wonsan, 1903; Pyongyang, 1906), pedindo especificamente o Espírito Santo com base em Lucas 11.13." },
+          { "nome": "Escritura", "detalhe": "Estudo temático da Bíblia sobre a oração e o Espírito Santo, preparado para ensinar a outros missionários." },
+          { "nome": "Arrependimento", "detalhe": "Confissão pública e específica dos próprios pecados diante da igreja local, seguida de restituição quando cabia." }
+        ],
+        "sombras": "O próprio Hardie confessou preconceito e sentimento de superioridade em relação aos coreanos. Historiadores coreanos debatem o saldo do movimento que ele iniciou: para uns, deu identidade espiritual a uma igreja nascente; para outros, canalizou para o campo interior as energias de um povo às vésperas da anexação japonesa. Os números de convertidos atribuídos às suas reuniões (como 10 mil em 1904) vêm de fontes devocionais e pedem cautela.",
+        "legado": "Abriu o ciclo coreano de avivamentos (Wonsan 1903, Pyongyang 1907) e influenciou diretamente os missionários de Pyongyang e, por eles, Kil Sun-ju; o metodismo coreano o tem como pai de seu movimento de avivamento."
+      },
+      "tags": ["arrependimento", "busca-espirito", "escritura", "intercessao", "missoes", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): R. A. Hardie", "url": "https://en.wikipedia.org/wiki/R._A._Hardie" },
+        { "titulo": "Revival Library: 1903 Wonsan Revival", "url": "https://revival-library.org/histories/1903-wonsan-revival/" },
+        { "titulo": "Korea JoongAng Daily: Lacking in faith, the preacher found his calling", "url": "https://www.koreajoongangdaily.com/lifestyle/lacking-in-faith-the-preacher-found-his-calling/11280033" },
+        { "titulo": "Christianity Daily: The Process Leading Up to the Pyongyang Great Revival in Korea", "url": "https://www.christianitydaily.com/news/evangelical-pneumatology-ii-process-leading-up-pyongyang-great-revival-korea.html" }
+      ]
+    },
+    {
+      "id": "kil-sun-ju",
+      "nome": "Kil Sun-ju (Gil Seon-ju)",
+      "anos": "1869–1935",
+      "ano_ref": 1907,
+      "local": "Coreia (Pyongyang)",
+      "tradicao": "Presbiteriano coreano",
+      "papel": "destaque",
+      "avivamento": "Grande Avivamento de Pyongyang (1907)",
+      "resumo": "Um dos primeiros pastores presbiterianos coreanos, figura central do avivamento de Pyongyang de 1907 e iniciador da oração da madrugada, que se tornou marca do cristianismo coreano.",
+      "principal": {
+        "id": "moffett",
+        "nome": "Samuel A. Moffett",
+        "como": "Kil converteu-se e cresceu na igreja de Pyongyang fundada por Moffett, foi presbítero e auxiliar na congregação de Jangdaehyeon e aluno da primeira turma do seminário que Moffett criou, formando-se e sendo ordenado em 1907. As histórias da igreja coreana tratam a relação como de mestre e discípulo; não encontrei declaração do próprio Kil.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "https://en.wikipedia.org/wiki/Kil_S%C5%8Fnju; https://www.bu.edu/missiology/missionary-biography/l-m/moffett-samuel-austin-1864-1939"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Graham Lee",
+          "como": "Missionário presbiteriano, copastor de Jangdaehyeon, que, segundo as biografias, o batizou em 1897 e dirigiu ao seu lado as reuniões de janeiro de 1907.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/Pyongyang_Revival; https://www.christianitytoday.com/2007/01/century-after-north-korean-revival-dreams-of-encore (o batismo por Lee não foi reconferido on-line)"
+        },
+        {
+          "id": "hardie",
+          "nome": "Robert A. Hardie",
+          "como": "A semana de estudo e oração de agosto de 1906 em Pyongyang, dirigida por Hardie, e as notícias dos avivamentos de Gales e da Índia trazidas pouco depois por Howard Agnew Johnston despertaram em Kil e nos colegas a busca que desembocou em 1907.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/Pyongyang_Revival; https://revival-library.org/histories/1907-pyongyang-revival/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1869 em Anju, província de Pyongan do Sul. Formado nos clássicos chineses, buscou durante anos a iluminação em práticas taoistas de meditação e ascese nas montanhas, o que lhe arruinou a vista. Um amigo convertido, Kim Chong-sop, deu-lhe literatura cristã, entre ela “O Peregrino”, de Bunyan; segundo as biografias, depois de dias de oração Kil sentiu-se chamado pelo nome e rendeu-se a Cristo, por volta de 1896–97, sendo batizado em 1897.",
+          "Tornou-se líder leigo, presbítero da igreja de Jangdaehyeon e auxiliar dos missionários; entrou no seminário de Pyongyang e formou-se em 1907 na primeira turma, um dos primeiros pastores presbiterianos coreanos. No outono de 1906 começou, com o presbítero Pak Chi-rok, a orar na igreja antes do amanhecer; a prática, aberta à congregação, deu origem à oração da madrugada (saebyeok gido) coreana.",
+          "Na classe bíblica de inverno de janeiro de 1907, com cerca de 1.500 homens, Kil pregou e, numa das noites decisivas, confessou em público o próprio pecado; a confissão desencadeou uma onda de arrependimento que durou até de madrugada e se espalhou pela cidade, pelas escolas e, com as viagens do próprio Kil, por Seul e pelo país. Pastoreou Jangdaehyeon por quase vinte anos.",
+          "Em 1919 foi um dos 33 signatários da Declaração de Independência de 1º de março e passou cerca de dois anos preso; na cadeia, quase cego, leu o Apocalipse centenas de vezes. Nos anos 1920 dedicou-se a campanhas itinerantes centradas na segunda vinda de Cristo. Conflitos com uma ala mais jovem da congregação levaram-no a deixar o pastorado em 1926. Morreu em 1935, ainda em atividade de pregador."
+        ],
+        "encontro": "Dois momentos. O primeiro, a conversão (c. 1896–97): depois de anos de ascese taoista, orando ao Deus dos cristãos, teve a experiência de ser chamado pelo nome e de chorar seus pecados, segundo a biografia escrita por um filho. O segundo, em 1906–07: os relatos tradicionais contam que, quando o pregador visitante Howard Agnew Johnston narrou os avivamentos de Gales e da Índia e perguntou quem buscaria o mesmo Espírito, Kil se apresentou; meses depois, em janeiro de 1907, confessou diante da congregação ter ficado com dinheiro da herança de um amigo falecido, que administrava para a viúva, e devolveu a quantia. Testemunhas missionárias descrevem o efeito como a descida do Espírito sobre a assembleia.",
+        "tracos": [
+          "Buscador intenso: levou para a fé cristã a disciplina da ascese taoista",
+          "Coragem de expor o próprio pecado sendo o líder mais respeitado",
+          "Memória prodigiosa, que compensava a quase cegueira",
+          "Patriotismo unido a uma esperança escatológica"
+        ],
+        "padroes": [
+          "Levantava-se antes do amanhecer para orar na igreja",
+          "Decorava longos trechos da Escritura e pregava sem anotações",
+          "Viajava continuamente para dirigir classes bíblicas e reuniões de avivamento",
+          "Voltava sempre ao tema da segunda vinda de Cristo"
+        ],
+        "habilidades": [
+          "Pregação vívida e narrativa em coreano popular",
+          "Ensino bíblico de memória",
+          "Organização da oração congregacional (madrugada, oração simultânea em voz alta)",
+          "Escrita de material devocional e escatológico"
+        ],
+        "disciplinas": [
+          { "nome": "Oração da madrugada", "detalhe": "Iniciada em 1906 com Pak Chi-rok, antes do nascer do sol, na igreja de Jangdaehyeon; segundo a tradição da igreja, em pouco tempo reunia centenas de pessoas e tornou-se prática diária das igrejas coreanas." },
+          { "nome": "Escritura", "detalhe": "Leitura repetida de livros inteiros; na prisão (1919–21) leu o Apocalipse centenas de vezes, e a tradição coreana fala em milhares de leituras ao longo da vida." },
+          { "nome": "Oração em voz alta", "detalhe": "Nas reuniões de 1907 toda a assembleia orava ao mesmo tempo em voz audível (tongseong gido), forma que se tornou marca do protestantismo coreano." },
+          { "nome": "Arrependimento", "detalhe": "Confissão pública e restituição, começando por ele mesmo." },
+          { "nome": "Classe bíblica", "detalhe": "Semanas anuais de estudo intensivo (sagyeonghoe), com oração ao amanhecer, estudo de dia e pregação à noite." }
+        ],
+        "sombras": "A historiografia coreana discute se o avivamento de 1907 despolitizou a igreja às vésperas da anexação japonesa; o próprio Kil, porém, assinou a Declaração de 1919. Segundo estudos coreanos, sua absolvição no julgamento gerou desconfiança entre nacionalistas e atrasou o reconhecimento oficial. A pregação fortemente apocalíptica dos últimos anos e o estilo de autoridade chocaram-se com a geração mais jovem de Jangdaehyeon, que forçou sua saída em 1926. Vários detalhes de sua conversão vêm de uma biografia filial, de tom hagiográfico.",
+        "legado": "Fixou as formas da piedade protestante coreana: oração da madrugada, oração em voz alta, classes bíblicas e avivamentos anuais. Formou gerações de pastores presbiterianos; o estilo foi herdado por avivalistas posteriores e pelas grandes igrejas coreanas do século XX, inclusive as pentecostais."
+      },
+      "tags": ["madrugada", "oracao-prolongada", "escritura", "arrependimento", "pregacao-itinerante", "sofrimento", "intercessao"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Kil Sŏnju", "url": "https://en.wikipedia.org/wiki/Kil_S%C5%8Fnju" },
+        { "titulo": "Encyclopaedia Britannica: Kiel Sun-chu", "url": "https://www.britannica.com/biography/Kiel-Sun-chu" },
+        { "titulo": "Wikipedia (en): Pyongyang Revival", "url": "https://en.wikipedia.org/wiki/Pyongyang_Revival" },
+        { "titulo": "The Gospel Coalition: The North Korean Revival of 1907", "url": "https://thegospelcoalition.org/blogs/evangelical-history/the-north-korean-revival-of-1907" },
+        { "titulo": "Christianity Today (2007): A Century After North Korean Revival", "url": "https://www.christianitytoday.com/2007/01/century-after-north-korean-revival-dreams-of-encore" }
+      ]
+    },
+    {
+      "id": "hyde",
+      "nome": "John “Praying” Hyde (John Nelson Hyde)",
+      "anos": "1865–1912",
+      "ano_ref": 1904,
+      "local": "Estados Unidos; Punjab (Índia britânica)",
+      "tradicao": "Presbiteriano (missão presbiteriana americana)",
+      "papel": "destaque",
+      "avivamento": "Convenções de Sialkot (1904–1910)",
+      "resumo": "Missionário americano no Punjab cuja vida de oração, com noites inteiras de intercessão, esteve no centro das Convenções de Sialkot e fez dele o “Hyde que ora”, modelo mundial de intercessor.",
+      "principal": {
+        "id": "moody",
+        "nome": "Dwight L. Moody",
+        "como": "Não há ligação pessoal documentada com Moody. Hyde formou-se no McCormick Seminary, em Chicago (1892), no ambiente do movimento estudantil missionário surgido da conferência de Moody de 1886; é só por esse ambiente que o roteiro o liga a Moody. As influências de fato registradas são familiares e estão em “outras”.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Sem fonte direta; contexto em https://en.wikipedia.org/wiki/John_Nelson_Hyde"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Smith Harris Hyde (pai)",
+          "como": "Pastor presbiteriano em Illinois, orava em casa e no púlpito para que Deus enviasse trabalhadores à seara; dois filhos se ofereceram, e John assumiu o chamado missionário depois da morte do irmão Edmund.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/John_Nelson_Hyde; https://revival-library.org/john-hyde/"
+        },
+        {
+          "id": null,
+          "nome": "Pastor amigo do pai (não nomeado nas biografias)",
+          "como": "A bordo do navio para a Índia, em 1892, Hyde leu a carta de um pastor amigo da família que dizia não parar de orar até que ele fosse cheio do Espírito Santo; irritou-se, depois se rendeu, e datava dali a busca que marcou sua vida.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Francis McGaw, Praying Hyde (https://sermonindex.net/books/praying-hyde-by-francis-mcgaw/9); episódio não reconferido no texto nesta pesquisa"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "John Nelson Hyde nasceu em 9 de novembro de 1865 em Illinois, filho de pastor presbiteriano. Formou-se no Carthage College e no McCormick Theological Seminary (1892). A morte do irmão Edmund, que se preparava para as missões, levou-o a oferecer-se em seu lugar; embarcou para a Índia em 1892.",
+          "Designado ao Punjab, teve um começo difícil: era parcialmente surdo, tímido, demorou a aprender as línguas e, contam os biógrafos, foi repreendido por gastar com a Bíblia o tempo do estudo de idiomas. Trabalhou anos em aldeias com poucos resultados. Por volta de 1899 começou a passar noites inteiras em oração.",
+          "Em abril de 1904 ajudou a fundar a União de Oração do Punjab, cujos membros se comprometiam a orar diariamente por avivamento, e no fim de agosto realizou-se a primeira Convenção de Sialkot. Hyde, R. McCheyne Paterson e George Turner passaram dias e noites em oração em torno do encontro; as convenções anuais tornaram-se foco de renovação para missionários e cristãos indianos de várias missões. Em 1908 Hyde pediu a Deus uma conversão por dia e, segundo os amigos, ao fim de um ano passavam de quatrocentas; nos anos seguintes dobrou e tornou a dobrar o pedido.",
+          "A saúde cedeu: um médico constatou que seu coração estava deslocado e recomendou repouso, que ele não fez. Deixou a Índia em 1911; na Inglaterra orou com J. Wilbur Chapman e Charles Alexander durante uma campanha, episódio que Chapman divulgou. Operado de um tumor nos Estados Unidos, morreu em 17 de fevereiro de 1912, aos 46 anos."
+        ],
+        "encontro": "A bordo do navio, em 1892: ferido pela carta que supunha faltar-lhe o Espírito Santo, amassou-a; depois reconheceu que era verdade, pediu a plenitude do Espírito e, segundo o relato reproduzido pelos biógrafos, resolveu buscá-la a qualquer custo antes de pregar na Índia. O segundo marco foi Sialkot, a partir de 1904: ali confessou em público áreas de derrota pessoal e passou a viver quase permanentemente na sala de oração, com o fardo que descrevia como participar do trabalho de Cristo pelas almas.",
+        "tracos": [
+          "Tímido, lento no falar e meio surdo; nada tinha de orador nato",
+          "Ternura no trato pessoal, sobretudo com aldeões pobres",
+          "Perseverança que beirava o descuido com a própria saúde",
+          "Humildade para confessar derrotas diante de colegas e convertidos"
+        ],
+        "padroes": [
+          "Trocava o sono e as refeições pela sala de oração durante as convenções",
+          "Fazia pedidos numéricos e precisos a Deus e não descansava até vê-los cumpridos",
+          "Evangelizava um a um, em viagens, estações de trem e aldeias",
+          "Misturava louvor em voz alta à intercessão"
+        ],
+        "habilidades": [
+          "Intercessão prolongada, partilhada com poucos companheiros de oração",
+          "Aconselhamento pessoal de obreiros",
+          "Estudo bíblico apresentado de forma simples"
+        ],
+        "disciplinas": [
+          { "nome": "Noites de oração", "detalhe": "Desde 1899; em Sialkot passava noites seguidas na sala de oração, ajoelhado ou prostrado, e os biógrafos falam de semanas quase sem dormir em cama." },
+          { "nome": "Pacto de oração", "detalhe": "União de Oração do Punjab (1904): os membros assumiam um compromisso e separavam meia hora diária para pedir avivamento." },
+          { "nome": "Jejum", "detalhe": "Durante as convenções deixava as refeições de lado para não sair da sala de oração; amigos lhe levavam comida." },
+          { "nome": "Pedido de almas", "detalhe": "Uma conversão por dia em 1908 e pedidos maiores nos anos seguintes, segundo os amigos biógrafos; quando o dia terminava sem resposta, ficava orando até entender o impedimento." },
+          { "nome": "Escritura", "detalhe": "Estudo bíblico diário prolongado desde os primeiros anos de missão." },
+          { "nome": "Louvor", "detalhe": "Intercalava a intercessão com cânticos e expressões de louvor." }
+        ],
+        "sombras": "Os colegas dos primeiros anos o consideravam relapso nas tarefas comuns (idiomas, administração). Ignorou as advertências médicas, e as vigílias e jejuns provavelmente abreviaram sua vida. Quase tudo o que se sabe dele vem de memórias devocionais de amigos (Francis McGaw, R. McCheyne Paterson, Pengwern Jones), que não permitem conferir os números de conversões nem distinguir bem o papel dele do de outros: Sialkot foi obra de um grupo, não de um homem só.",
+        "legado": "As convenções de Sialkot continuaram por décadas e renovaram as igrejas do Punjab (hoje Paquistão e Índia). Seu exemplo, divulgado por J. Wilbur Chapman e pelo livro “Praying Hyde”, tornou-se referência mundial de intercessão, citada por pregadores de avivamento como Leonard Ravenhill."
+      },
+      "tags": ["oracao-prolongada", "madrugada", "intercessao", "jejum", "busca-espirito", "missoes", "sofrimento", "arrependimento"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): John Nelson Hyde", "url": "https://en.wikipedia.org/wiki/John_Nelson_Hyde" },
+        { "titulo": "Revival Library: John Hyde 1865–1912", "url": "https://revival-library.org/john-hyde/" },
+        { "titulo": "Revival Library: Sialkot Revival (1904)", "url": "https://revival-library.org/histories/1904-sialkot-revival/" },
+        { "titulo": "Francis McGaw, Praying Hyde (texto on-line)", "url": "https://sermonindex.net/books/praying-hyde-by-francis-mcgaw/9" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "wonsan-1903",
+      "nome": "Avivamento de Wonsan",
+      "ano_inicio": 1903,
+      "ano_fim": 1906,
+      "local": "Wonsan, Coreia",
+      "descricao": "Numa semana de oração e estudo bíblico de missionários, em agosto de 1903, o metodista R. A. Hardie confessou seu fracasso e orgulho e recebeu a plenitude do Espírito; ao repetir a confissão diante da igreja coreana, desencadeou arrependimento e restituições. Hardie levou as reuniões a Kaesong, Seul e outras cidades até 1906 e preparou o caminho de Pyongyang.",
+      "pessoas": ["hardie"],
+      "fonte": "Revival Library: https://revival-library.org/histories/1903-wonsan-revival/; https://en.wikipedia.org/wiki/R._A._Hardie"
+    },
+    {
+      "id": "khasi-1905",
+      "nome": "Avivamento das Colinas Khasi",
+      "ano_inicio": 1905,
+      "ano_fim": 1906,
+      "local": "Colinas Khasi e Jaintia (hoje Meghalaya), nordeste da Índia",
+      "descricao": "Entre os cristãos da missão presbiteriana galesa, as notícias do Avivamento Galês levaram a reuniões de oração e, em 1905, a um despertamento com confissão, cânticos e milhares de conversões, que depois alcançou Mizoram. É o elo mais direto entre Gales e a Ásia e um dos relatos que animaram os missionários da Coreia em 1906.",
+      "pessoas": [],
+      "fonte": "J. Edwin Orr, Evangelical Awakenings in Southern Asia (1975); sem URL: a busca específica não pôde ser feita nesta pesquisa"
+    },
+    {
+      "id": "sialkot-1904",
+      "nome": "Convenções de Sialkot (avivamento do Punjab)",
+      "ano_inicio": 1904,
+      "ano_fim": 1910,
+      "local": "Sialkot, Punjab (hoje Paquistão)",
+      "descricao": "Depois da fundação da União de Oração do Punjab, em abril de 1904, missionários e cristãos indianos de várias missões passaram a reunir-se anualmente em Sialkot para oração e ensino. Sustentadas pelas vigílias de John Hyde, R. McCheyne Paterson e George Turner, as convenções foram marcadas por confissão de pecados, renovação de obreiros e crescimento das conversões entre os aldeões do Punjab.",
+      "pessoas": ["hyde"],
+      "fonte": "Revival Library: https://revival-library.org/histories/1904-sialkot-revival/; https://en.wikipedia.org/wiki/John_Nelson_Hyde"
+    },
+    {
+      "id": "pyongyang-1907",
+      "nome": "Grande Avivamento de Pyongyang",
+      "ano_inicio": 1907,
+      "ano_fim": 1908,
+      "local": "Pyongyang, Coreia",
+      "descricao": "Na classe bíblica de inverno dos presbiterianos, aberta em 6 de janeiro de 1907 com cerca de 1.500 homens, as noites decisivas terminaram em oração simultânea em voz alta e confissão pública de pecados até a madrugada, sob a direção de Graham Lee e Kil Sun-ju. O movimento espalhou-se por escolas, pelo seminário e pelo país e fixou as marcas do protestantismo coreano: oração da madrugada, oração em voz alta e classes bíblicas. No mesmo ano foram ordenados os primeiros pastores presbiterianos coreanos.",
+      "pessoas": ["kil-sun-ju", "moffett", "hardie"],
+      "fonte": "https://en.wikipedia.org/wiki/Pyongyang_Revival; https://revival-library.org/histories/1907-pyongyang-revival/; https://thegospelcoalition.org/blogs/evangelical-history/the-north-korean-revival-of-1907"
+    },
+    {
+      "id": "manchuria-1908",
+      "nome": "Avivamento da Manchúria",
+      "ano_inicio": 1908,
+      "ano_fim": 1909,
+      "local": "Mukden (Shenyang), Liaoyang e outras cidades da Manchúria, China",
+      "descricao": "Convidado depois de relatar o que vira na Coreia, Jonathan Goforth pregou em fevereiro de 1908 em estações presbiterianas escocesas e irlandesas da Manchúria. As reuniões terminavam em oração espontânea, confissão pública, restituições e reconciliação entre líderes; foi o primeiro avivamento desse tipo a ganhar repercussão nacional na China e abriu a Goforth um ministério semelhante em outras províncias.",
+      "pessoas": ["goforth"],
+      "fonte": "https://en.wikipedia.org/wiki/Manchurian_revival; Jonathan Goforth, By My Spirit (1929)"
+    },
+    {
+      "id": "rusitu-1915",
+      "nome": "Avivamento de Rusitu",
+      "ano_inicio": 1915,
+      "ano_fim": 1917,
+      "local": "Rusitu, Gazalândia (fronteira entre os atuais Zimbábue e Moçambique)",
+      "descricao": "Poucos meses depois da chegada de Rees e Elizabeth Howells à estação da South Africa General Mission, irrompeu em outubro de 1915 um movimento de confissão e conversão que, segundo Grubb, sustentou reuniões diárias por mais de um ano; Howells foi depois chamado a visitar outras estações da missão no sul da África. A fonte é quase só a biografia de Grubb.",
+      "pessoas": ["rees-howells"],
+      "fonte": "Norman Grubb, Rees Howells Intercessor (1952); resumo em https://website.ukwells.org/revivalists/rees-howells"
+    }
+  ],
+  "ajustes": "Parte 1 de 4 (Howells, Goforth, Coreia e Hyde). LIMITES DA PESQUISA: nesta sessão o acesso direto a páginas estava bloqueado pela rede (bdcconline.net, dacb.org, wikipedia e demais) e o limite compartilhado de buscas esgotou-se depois de cerca de 35 consultas; trabalhei com os resumos das buscas (URLs em “fontes”) e com as biografias clássicas. O que não pôde ser reconferido ficou rebaixado para provável ou inferida, ou sem “frase”. MUDANÇAS NESTA PARTE: (1) rees-howells: mantido evan-roberts como principal, mas como ligação de tradição (viveu o Avivamento Galês; não houve discipulado pessoal); a influência pessoal documentada é Maurice Reuben, instrumento da conversão, que ficou em “outras” porque sua linhagem não alcança o roteiro; Müller ficou como terceira referência (provável); Llandrindod 1906 e Evan Hopkins estão em “encontro”. (2) goforth: confirmado finney (leitura documentada em By My Spirit); Hudson Taylor e M’Cheyne confirmados. (3) moffett: nenhuma ligação com Moody apareceu nas fontes; mantive moody apenas como inferida (ambiente do movimento estudantil) e registrei John L. Nevius como a referência documentada; só uma “outra”. (4) hardie: pessoa ACRESCENTADA como destaque, por ser o iniciador do ciclo coreano (Wonsan 1903); principal john-wesley por tradição metodista, inferida. (5) kil-sun-ju: mantido moffett (provável); “outras” passaram a ser Graham Lee e Hardie; a influência de Evan Roberts é só por notícias do Avivamento Galês (via H. A. Johnston) e ficou no texto. (6) hyde: mantido moody apenas como inferida; as referências reais são o pai e a carta de um amigo do pai. As partes 2, 3 e 4 trazem os demais ajustes."
+}

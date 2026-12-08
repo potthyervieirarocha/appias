@@ -229,6 +229,8 @@ table.calor thead th{text-align:center;vertical-align:bottom;font-size:11.5px;li
 table.calor thead th i{display:block;width:100%;height:4px;border-radius:2px;background:var(--era);margin-top:4px}
 table.calor td{text-align:center;padding:5px 2px;border-radius:4px;font-variant-numeric:tabular-nums;min-width:44px}
 table.calor td.q0{background:var(--surface-2);color:var(--ink-3)}
+.escala{display:flex;align-items:center;gap:3px;font-size:12px;color:var(--ink-2);margin:2px 0 10px 6px;flex-wrap:wrap}.escala b{width:22px;height:12px;border-radius:3px;display:inline-block}.escala .sep{margin-left:10px}
+.escala .q0{background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line)}.escala .q1{background:var(--s1)}.escala .q2{background:var(--s2)}.escala .q3{background:var(--s3)}.escala .q4{background:var(--s4)}.escala .q5{background:var(--s5)}.escala .q6{background:var(--s6)}.escala .q7{background:var(--s7)}
 table.calor td.q1{background:var(--s1);color:var(--tq-a)}table.calor td.q2{background:var(--s2);color:var(--tq-a)}table.calor td.q3{background:var(--s3);color:var(--tq-a)}
 table.calor td.q4{background:var(--s4);color:#0b0b0b}
 table.calor td.q5{background:var(--s5);color:var(--tq-c)}table.calor td.q6{background:var(--s6);color:var(--tq-c)}table.calor td.q7{background:var(--s7);color:var(--tq-c)}
@@ -769,7 +771,7 @@ function montarPadroes() {
     });
     h.push('</ul></div>');
 
-    h.push('<h2>Como as práticas mudam de era para era</h2><p>Percentual das pessoas de cada era em que a prática é marcante. Quanto mais escura a célula, mais comum.</p><div class="cartao rolx"><table class="calor"><thead><tr><th scope="col">Prática</th>');
+    h.push('<h2>Como as práticas mudam de era para era</h2><p>Percentual das pessoas de cada era em que a prática é marcante. A escala de cores vai de pouco comum a muito comum.</p><div class="cartao rolx"><div class="escala" aria-hidden="true"><span>0%</span><b class="q0"></b><span class="sep">pouco</span><b class="q1"></b><b class="q2"></b><b class="q3"></b><b class="q4"></b><b class="q5"></b><b class="q6"></b><b class="q7"></b><span>muito</span></div><table class="calor"><thead><tr><th scope="col">Prática</th>');
     D.eras.forEach(function (e) { h.push('<th scope="col" class="e' + e.n + '">' + esc(e.faixa) + '<i></i></th>'); });
     h.push('</tr></thead><tbody>');
     var porEra = D.eras.map(function (e) { return dest.filter(function (p) { return p.era === e.n; }); });
@@ -836,7 +838,8 @@ function montarMetodo() {
     '<li>Quem não teve mestre humano identificável e voltou direto ao Evangelho e ao modelo dos apóstolos fica ligado à raiz, o Pentecostes, por linha tracejada.</li>' +
     '<li>Alguns elos não são nomes de avivamento, mas são a ligação real entre dois deles. Aparecem como <strong>pontes</strong>, em cartão tracejado (' + pontes + ' nesta árvore).</li></ul>' +
     '<h2>Como as ligações foram conferidas</h2>' +
-    '<p>O esqueleto inicial foi montado de memória e depois conferido por pesquisa em fontes primárias (diários, autobiografias, cartas, regras), biografias e obras de referência. Cada ligação recebeu um grau de confiança.</p>' +
+    '<p>O esqueleto inicial foi montado de memória e depois conferido, era por era, com fontes primárias (diários, autobiografias, cartas, regras), biografias clássicas e obras de referência. Cada ligação recebeu um grau de confiança.</p>' +
+    '<p>A pesquisa teve limites: muitas páginas da internet estavam bloqueadas e o número de buscas era restrito. Onde não foi possível conferir uma ligação, ela ficou como provável ou inferida, e as citações só aparecem quando o texto pôde ser confirmado.</p>' +
     (tot ? '<div class="cartao"><div class="numeros"><div><b>' + c.documentada + '</b><span>ligações documentadas</span></div><div><b>' + c.provavel + '</b><span>prováveis</span></div><div><b>' + c.inferida + '</b><span>inferidas</span></div><div><b>' + lig.pessoal + '</b><span>por convivência pessoal</span></div><div><b>' + (lig.leitura + lig.tradicao) + '</b><span>por leitura ou herança</span></div></div></div>' : '') +
     '<h2>O que esta árvore não é</h2>' +
     '<ul><li>Não é a única árvore possível. Toda pessoa teve muitas influências, e escolher uma principal é sempre uma decisão de interpretação. Onde a escolha é disputada, a ficha diz.</li>' +

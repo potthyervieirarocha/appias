@@ -1,0 +1,432 @@
+{
+ "grupo": "g6",
+ "pessoas": [
+  {
+   "id": "spurgeon",
+   "nome": "Charles Haddon Spurgeon",
+   "anos": "1834–1892",
+   "ano_ref": 1857,
+   "local": "Inglaterra (Essex, Cambridgeshire, Londres)",
+   "tradicao": "Batista calvinista (batistas particulares)",
+   "papel": "destaque",
+   "avivamento": "Pregação de massa em Londres e o Tabernáculo Metropolitano (1854–1892)",
+   "resumo": "O “príncipe dos pregadores”: pastor batista que, dos 19 anos até a morte, pregou em Londres a multidões de até mais de 20 mil pessoas, publicou milhares de sermões lidos no mundo inteiro e manteve viva a tradição puritana e calvinista no evangelicalismo vitoriano.",
+   "principal": {
+    "id": "whitefield",
+    "nome": "George Whitefield",
+    "como": "Spurgeon declarou que seu modelo, em devida subordinação ao Senhor, era George Whitefield, a quem seguia “com passos desiguais”; leu e releu a vida e os sermões de Whitefield e seguiu seu exemplo de pregar ao ar livre e a multidões. É o único nome que ele chamou explicitamente de modelo.",
+    "ligacao": "leitura",
+    "confianca": "documentada",
+    "fonte": "C. H. Spurgeon’s Autobiography (compilada por Susannah Spurgeon e J. W. Harrald, 1897–1900), vol. 1, cap. 24: https://cblibrary.org/biography/spurgeon/spurg_v1/spau1_ch24.htm; Spurgeon Center: https://www.spurgeon.org/resource-library/blog-entries/simeon-spurgeon-and-the-need-for-preaching-models"
+   },
+   "outras": [
+    {
+     "id": "bunyan",
+     "nome": "John Bunyan",
+     "como": "Encontrou O Peregrino ainda menino, na casa do avô em Stambourne, e dizia tê-lo lido cerca de cem vezes; Bunyan foi, cronologicamente, a primeira grande influência de sua imaginação espiritual e aparece em sua pregação do começo ao fim.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "Spurgeon, Autobiography, vol. 1; Spurgeon, Pictures from Pilgrim’s Progress (1903)"
+    },
+    {
+     "id": "baxter",
+     "nome": "Richard Baxter (e os puritanos)",
+     "como": "Na biblioteca do avô e na crise de consciência que antecedeu a conversão leu livros puritanos como o Chamado aos Inconversos, de Baxter, e o Alarme aos Inconversos, de Joseph Alleine; os puritanos foram sua leitura preferida por toda a vida e ele os reeditou e recomendou aos alunos.",
+     "ligacao": "leitura",
+     "confianca": "provavel",
+     "fonte": "Spurgeon, Autobiography, vol. 1; Iain H. Murray, The Forgotten Spurgeon (1966)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Kelvedon, Essex, em 19 de junho de 1834, filho e neto de pastores independentes. Passou parte da infância com o avô, James Spurgeon, em Stambourne, onde descobriu os puritanos e O Peregrino; em 1844 o missionário Richard Knill, de passagem, predisse que ele pregaria o evangelho a multidões. Aos 15 anos viveu meses de angústia de consciência.",
+     "Em 6 de janeiro de 1850, desviado por uma nevasca para uma pequena capela metodista primitiva em Colchester, ouviu um pregador leigo sobre Isaías 45.22 (“Olhai para mim e sede salvos”) e se converteu. Batizou-se por imersão em maio de 1850, começou a pregar no ano seguinte e aos 17 anos assumiu a capela batista de Waterbeach.",
+     "Em 1854, aos 19 anos, foi chamado para New Park Street, em Londres. As multidões o levaram ao Exeter Hall e ao Surrey Gardens Music Hall, onde, em 1856, um falso alarme de incêndio causou sete mortes e o abalou profundamente; em 1857 pregou no Crystal Palace para mais de 23 mil pessoas. Em 1861 inaugurou o Tabernáculo Metropolitano. Fundou o Pastors’ College (1856), o orfanato de Stockwell (1867), uma sociedade de colportores e a revista The Sword and the Trowel; seus sermões semanais impressos foram vendidos aos milhões.",
+     "Sofreu de gota, doença renal e crises de depressão. Na Controvérsia do Declínio (1887–1888) denunciou o avanço do liberalismo teológico e saiu da União Batista. Morreu em Menton, na França, em 31 de janeiro de 1892."
+    ],
+    "encontro": "Domingo, 6 de janeiro de 1850, em Colchester: o pregador leigo fixou os olhos no rapaz e o chamou a olhar para Cristo; Spurgeon conta na Autobiografia que naquele instante a nuvem se dissipou e ele olhou e viveu. Não buscou depois uma “segunda bênção” no sentido wesleyano, mas insistia, nos sermões e nas Lectures to My Students, que sem a unção do Espírito Santo a pregação é inútil.",
+    "frase": {
+     "texto": "Meu próprio modelo, se posso ter tal coisa em devida subordinação ao meu Senhor, é George Whitefield.",
+     "fonte": "C. H. Spurgeon’s Autobiography, vol. 1, cap. 24 (texto de 1879), tradução livre: https://cblibrary.org/biography/spurgeon/spurg_v1/spau1_ch24.htm"
+    },
+    "tracos": [
+     "Humor e franqueza populares",
+     "Memória e capacidade de trabalho prodigiosas",
+     "Convicção calvinista combativa",
+     "Compaixão prática por órfãos, viúvas e pastores pobres",
+     "Vulnerabilidade à depressão"
+    ],
+    "padroes": [
+     "Preparar o sermão do domingo de manhã no sábado à noite, a partir de um texto escolhido em oração",
+     "Pregar várias vezes por semana em Londres e no interior, sem deixar de escrever e editar",
+     "Criar instituições ligadas à igreja: colégio, orfanato, colportagem, casas para idosas"
+    ],
+    "habilidades": [
+     "Oratória de voz poderosa, sem amplificação, para dezenas de milhares",
+     "Escrita popular e devocional (Manhã e Noite; O Tesouro de Davi)",
+     "Formação de pastores no Pastors’ College"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Leitura dos puritanos",
+      "detalhe": "Lia constantemente os teólogos puritanos, que formavam grande parte de sua biblioteca de milhares de volumes, e os recomendava aos alunos."
+     },
+     {
+      "nome": "Reunião de oração",
+      "detalhe": "Fazia da reunião de oração de segunda-feira no Tabernáculo um culto central, com grande frequência, e atribuía a ela os frutos do ministério."
+     },
+     {
+      "nome": "Meditação nos Salmos",
+      "detalhe": "Comentou os Salmos versículo por versículo durante cerca de duas décadas em O Tesouro de Davi (publicado entre 1870 e 1885)."
+     },
+     {
+      "nome": "Leitura devocional diária",
+      "detalhe": "Escreveu Manhã e Noite, com uma meditação para cada manhã e cada noite do ano, prática que recomendava à congregação."
+     }
+    ],
+    "sombras": "Polêmico: o sermão contra a regeneração batismal (1864) o levou a deixar a Aliança Evangélica, e a Controvérsia do Declínio dividiu os batistas britânicos. Defendeu publicamente o hábito de fumar charutos (1874), o que escandalizou parte dos evangélicos. Seu tom contra o catolicismo e contra adversários podia ser áspero. Sofreu longas crises depressivas que o afastavam do púlpito.",
+    "legado": "Mais de 3.500 sermões publicados; centenas de pastores formados no Pastors’ College; Dwight L. Moody, que o ouviu em Londres e o tinha como referência; a redescoberta dos puritanos no século XX deve muito a ele."
+   },
+   "tags": [
+    "pregacao-itinerante",
+    "escritura",
+    "leitura-devocional",
+    "estudo",
+    "servico-pobres",
+    "mentoria",
+    "sofrimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "C. H. Spurgeon’s Autobiography, vol. 1, cap. 24",
+     "url": "https://cblibrary.org/biography/spurgeon/spurg_v1/spau1_ch24.htm"
+    },
+    {
+     "titulo": "Spurgeon Center, “Simeon, Spurgeon, and the Need for Preaching Models”",
+     "url": "https://www.spurgeon.org/resource-library/blog-entries/simeon-spurgeon-and-the-need-for-preaching-models"
+    },
+    {
+     "titulo": "Arnold Dallimore, Spurgeon: A New Biography (1985)",
+     "url": ""
+    },
+    {
+     "titulo": "Iain H. Murray, The Forgotten Spurgeon (1966)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "william-booth",
+   "nome": "William Booth",
+   "anos": "1829–1912",
+   "ano_ref": 1865,
+   "local": "Inglaterra (Nottingham, Londres) e o mundo",
+   "tradicao": "Metodista (wesleyano, depois Nova Conexão Metodista); fundador do Exército de Salvação",
+   "papel": "destaque",
+   "avivamento": "Missão Cristã e Exército de Salvação (1865–1912)",
+   "resumo": "Ex-aprendiz de penhorista que, com a esposa Catherine, fundou em 1865 a Missão Cristã do East End de Londres, transformada em 1878 no Exército de Salvação, movimento de evangelização e ação social presente em dezenas de países.",
+   "principal": {
+    "id": "john-wesley",
+    "nome": "John Wesley",
+    "como": "Convertido numa capela wesleyana de Nottingham e formado nas classes, nos hinos e na doutrina da santidade de Wesley, Booth fez do Exército um metodismo radicalizado: pregação aos excluídos, pregadores leigos, disciplina e busca da santificação plena. A ligação é de tradição, não pessoal.",
+    "ligacao": "tradicao",
+    "confianca": "documentada",
+    "fonte": "Harold Begbie, The Life of General William Booth (1920); Roy Hattersley, Blood and Fire (1999)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "James Caughey",
+     "como": "Em maio de 1846, aos 17 anos, ouviu em Nottingham a campanha do evangelista metodista americano, que em um mês registrou mais de mil conversões; Caughey o convenceu de que almas podiam ser ganhas pela pregação direta e por métodos de avivamento, e Booth passou a pregar nas ruas.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Christian History Institute, “The Booths’ American Mentors”: https://christianhistoryinstitute.org/magazine/article/booths-american-mentors; UK Wells: https://ukwells.org/wells/william-booths-awakening"
+    },
+    {
+     "id": "finney",
+     "nome": "Charles G. Finney",
+     "como": "Leu as Lectures on Revivals of Religion, que segundo ele mesmo lia enquanto caminhava para pregar; o Exército mais tarde publicou uma edição resumida das Lectures.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "Christian History Institute, “The Booths’ American Mentors”"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Sneinton, Nottingham, em 10 de abril de 1829. O pai, construtor, faliu, e aos 13 anos William foi trabalhar como aprendiz de penhorista, convivendo de perto com a miséria. Converteu-se em 1844, aos 15 anos, numa capela wesleyana, depois de devolver um objeto que obtivera de forma desonesta. A campanha de James Caughey, em 1846, o incendiou: com amigos, passou a pregar nas ruas e a levar pobres para a capela.",
+     "Mudou-se para Londres em 1849, ainda penhorista, ligou-se aos metodistas reformistas e conheceu Catherine Mumford, com quem se casou em 1855. Foi evangelista da Nova Conexão Metodista até 1861, quando a conferência quis prendê-lo a um circuito e ele saiu para ser evangelista independente com Catherine.",
+     "Em julho de 1865 começou reuniões numa tenda em Whitechapel: nascia a Missão Cristã. Em 1878 ela virou o Exército de Salvação, com uniformes, bandas, patentes e Booth como General. Apesar da violência de multidões e das críticas, espalhou-se por dezenas de países; em 1885 apoiou a campanha de W. T. Stead contra a prostituição infantil, que levou à elevação da idade de consentimento.",
+     "Viúvo em 1890, publicou no mesmo ano In Darkest England and the Way Out, plano de abrigos, colônias de trabalho e resgate social. Viajou pelo mundo até a velhice, ficou quase cego e morreu em Londres em 20 de agosto de 1912."
+    ],
+    "encontro": "Em 1844, numa reunião em Nottingham, sentiu que não teria paz sem reparar um pequeno ato desonesto (um porta-lápis de prata obtido numa troca desleal com colegas); ao devolvê-lo, entregou-se a Cristo e decidiu que Deus teria toda a sua vida. A segunda marca foi a doutrina wesleyana da santidade: Booth buscou e pregou a santificação plena como obra do Espírito Santo e instituiu reuniões semanais de santidade no Exército.",
+    "tracos": [
+     "Energia e autoridade de comandante",
+     "Compaixão indignada pelos pobres",
+     "Pragmatismo: adotava qualquer método que alcançasse os excluídos",
+     "Teimosia e tendência a centralizar"
+    ],
+    "padroes": [
+     "Pregar ao ar livre nos bairros mais pobres e pôr os convertidos para testemunhar logo em seguida",
+     "Usar música popular, bandas e linguagem militar para atrair o povo",
+     "Unir sempre evangelização e ajuda material"
+    ],
+    "habilidades": [
+     "Organização de um movimento internacional",
+     "Pregação popular e direta",
+     "Planejamento social (In Darkest England)"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Abstinência total",
+      "detalhe": "Exigia de soldados e oficiais a abstinência total de álcool, como parte do compromisso de membro."
+     },
+     {
+      "nome": "Semana de Renúncia",
+      "detalhe": "Instituiu em 1886 a Self-Denial Week, em que os membros cortavam gastos pessoais para dar à obra."
+     },
+     {
+      "nome": "Reuniões de santidade",
+      "detalhe": "Promovia reuniões semanais de santidade, com apelo à consagração total e à fé na purificação do coração."
+     }
+    ],
+    "sombras": "Liderança autocrática: o Exército não tinha conferência nem votação, e o General nomeava o sucessor. Três filhos romperam com ele (Ballington em 1896, Kate e Herbert em 1902). Thomas Huxley atacou In Darkest England como projeto de poder pessoal sem prestação de contas, e houve críticas à gestão financeira. O abandono dos sacramentos (1883) e os métodos teatrais escandalizaram as igrejas.",
+    "legado": "Bramwell e Evangeline Booth e o Exército de Salvação em todo o mundo; o modelo de evangelismo com ação social; Samuel Logan Brengle e a teologia de santidade do Exército; Seth Joshua, convertido por meio do Exército em Gales; Smith Wigglesworth, cuja esposa Polly foi oficial do Exército."
+   },
+   "tags": [
+    "pregacao-itinerante",
+    "servico-pobres",
+    "santidade",
+    "comunidade",
+    "arrependimento",
+    "obediencia"
+   ],
+   "fontes": [
+    {
+     "titulo": "Christian History Institute, “The Booths’ American Mentors”",
+     "url": "https://christianhistoryinstitute.org/magazine/article/booths-american-mentors"
+    },
+    {
+     "titulo": "UK Wells, “William Booth’s Awakening (1846)”",
+     "url": "https://ukwells.org/wells/william-booths-awakening"
+    },
+    {
+     "titulo": "Harold Begbie, The Life of General William Booth (1920)",
+     "url": ""
+    },
+    {
+     "titulo": "Roy Hattersley, Blood and Fire: William and Catherine Booth and Their Salvation Army (1999)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "catherine-booth",
+   "nome": "Catherine Booth",
+   "anos": "1829–1890",
+   "ano_ref": 1866,
+   "local": "Inglaterra (Ashbourne, Boston, Londres)",
+   "tradicao": "Metodista (wesleyana, depois reformista); cofundadora do Exército de Salvação",
+   "papel": "destaque",
+   "avivamento": "Missão Cristã e Exército de Salvação",
+   "resumo": "A “mãe do Exército de Salvação”: teóloga autodidata e pregadora que defendeu o direito das mulheres de pregar, levou a mensagem de santidade às classes altas de Londres e moldou a doutrina e as práticas do Exército.",
+   "principal": {
+    "id": "palmer",
+    "nome": "Phoebe Palmer",
+    "como": "Ouviu Phoebe Palmer pregar em Newcastle em 1859 e, quando um pastor de Sunderland atacou a pregação dela, escreveu Female Ministry (dezembro de 1859), defesa bíblica do ministério feminino apoiada no exemplo de Palmer e próxima dos argumentos de The Promise of the Father (1859). A teologia da santidade “pelo altar”, de Palmer, também marcou sua experiência de santificação.",
+    "ligacao": "pessoal",
+    "confianca": "documentada",
+    "fonte": "Christian History Institute, “I received my commission from Him, brother”: https://christianhistoryinstitute.org/magazine/article/i-received-my-commission-from-him-brother; CBE International: https://www.cbeinternational.org/?p=38829"
+   },
+   "outras": [
+    {
+     "id": "john-wesley",
+     "nome": "John Wesley (e o hino de Charles Wesley)",
+     "como": "Criada no metodismo wesleyano, recebeu a certeza da salvação em 1846 lendo um hino de Charles Wesley; a doutrina da perfeição cristã de John Wesley foi o eixo de sua pregação de santidade.",
+     "ligacao": "tradicao",
+     "confianca": "documentada",
+     "fonte": "F. de L. Booth-Tucker, The Life of Catherine Booth (1892); Roger J. Green, Catherine Booth (1996)"
+    },
+    {
+     "id": "finney",
+     "nome": "Charles G. Finney",
+     "como": "Leu os sermões e as Lectures on Revivals de Finney, cujo exemplar ficou gasto de tanto uso; adotou a ênfase dele na responsabilidade humana e nos métodos de avivamento, e Finney também defendia mulheres orando e falando em público.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "Christian History Institute, “The Booths’ American Mentors”: https://christianhistoryinstitute.org/magazine/article/booths-american-mentors"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Ashbourne, Derbyshire, em 17 de janeiro de 1829, filha de John Mumford, construtor de carruagens e pregador leigo metodista que depois caiu no alcoolismo, e de Sarah, mãe rigorosa. Doente da coluna na adolescência, passou longos períodos em casa lendo; segundo seus biógrafos, aos 12 anos já tinha lido a Bíblia inteira oito vezes, e leu também Wesley, Finney e teologia.",
+     "Em 1846, depois de meses de dúvida sobre a própria salvação, encontrou certeza lendo um hino de Charles Wesley. Excluída da classe wesleyana por simpatizar com os reformistas, conheceu William Booth em 1852; casaram-se em 1855 e tiveram oito filhos. Em 1859 escreveu Female Ministry e, no domingo de Pentecostes de 1860, em Gateshead, levantou-se na capela do marido e pediu a palavra: foi o início de seu ministério público.",
+     "Pregou em campanhas próprias, sobretudo para as classes médias e altas de Londres e de cidades de veraneio, cujas ofertas ajudavam a sustentar a missão do East End. Participou de todas as decisões da Missão Cristã e do Exército, defendeu a igualdade das mulheres oficiais, ajudou a desenhar a bandeira e publicou sermões como Aggressive Christianity e Godliness.",
+     "Em 1885 apoiou a campanha contra a prostituição infantil e escreveu à rainha Vitória. Diagnosticada com câncer em 1888, morreu em Clacton-on-Sea em 4 de outubro de 1890; milhares de pessoas passaram diante de seu caixão em Londres."
+    ],
+    "encontro": "Duas experiências. Em 1846, aos 17 anos, depois de meses de angústia, leu o hino de Charles Wesley que começa com “Meu Deus, eu sou teu” e recebeu a certeza da salvação. Por volta de 1861, buscando a santidade, entendeu pela leitura e pelo exemplo de Palmer que devia pôr tudo “sobre o altar” e crer que Deus a santificava naquele momento; dali em diante pregou a santificação plena como obra presente do Espírito.",
+    "tracos": [
+     "Inteligência teológica rigorosa e autodidata",
+     "Firmeza moral inflexível",
+     "Coragem de desafiar as normas sobre o lugar das mulheres",
+     "Ternura intensa como mãe e esposa"
+    ],
+    "padroes": [
+     "Argumentar a partir da Bíblia em livros, cartas e debates",
+     "Pregar às classes altas para financiar o trabalho entre os pobres",
+     "Aconselhar William em todas as decisões estratégicas"
+    ],
+    "habilidades": [
+     "Pregação expositiva e apologética",
+     "Escrita teológica popular",
+     "Defesa pública de causas (ministério feminino, pureza, temperança)"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Leitura bíblica intensa",
+      "detalhe": "Segundo F. Booth-Tucker, aos 12 anos já lera a Bíblia oito vezes; manteve leitura sistemática e estudo teológico durante toda a vida."
+     },
+     {
+      "nome": "Consagração “sobre o altar”",
+      "detalhe": "Seguindo Palmer, renovava a entrega total a Deus como sacrifício vivo e cria na santificação como dom a ser recebido pela fé no presente."
+     },
+     {
+      "nome": "Temperança",
+      "detalhe": "Abstinente total desde menina, militou na causa da temperança desde a adolescência."
+     }
+    ],
+    "sombras": "Severa com opositores e exigente com os filhos; sua rigidez moral (contra o teatro, os romances e o álcool) marcou a cultura do Exército, e ela participou da decisão de 1883 de abandonar os sacramentos, criticada pelas igrejas. Biógrafos veem no controle exercido pelos pais uma das causas das rupturas posteriores de alguns filhos com o Exército.",
+    "legado": "O ministério feminino no Exército de Salvação e no movimento de santidade; os filhos Bramwell, Evangeline, Catherine (a “Maréchale”) e Emma, todos líderes; gerações de mulheres pregadoras que citaram Female Ministry."
+   },
+   "tags": [
+    "santidade",
+    "escritura",
+    "estudo",
+    "servico-pobres",
+    "pregacao-itinerante",
+    "sofrimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "Christian History Institute, “I received my commission from Him, brother”",
+     "url": "https://christianhistoryinstitute.org/magazine/article/i-received-my-commission-from-him-brother"
+    },
+    {
+     "titulo": "CBE International, “The Aggressive Christianity of Catherine Mumford Booth”",
+     "url": "https://www.cbeinternational.org/?p=38829"
+    },
+    {
+     "titulo": "Roger J. Green, Catherine Booth: A Biography of the Cofounder of The Salvation Army (1996)",
+     "url": ""
+    },
+    {
+     "titulo": "F. de L. Booth-Tucker, The Life of Catherine Booth (1892)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "blumhardt",
+   "nome": "Johann Christoph Blumhardt",
+   "anos": "1805–1880",
+   "ano_ref": 1843,
+   "local": "Württemberg (Stuttgart, Möttlingen, Bad Boll) e Basileia",
+   "tradicao": "Luterano (pietismo de Württemberg)",
+   "papel": "destaque",
+   "avivamento": "Movimento de arrependimento de Möttlingen (1843–1846)",
+   "resumo": "Pastor luterano de aldeia cuja luta em oração por uma jovem atormentada terminou, em 1843, com o grito “Jesus é vencedor!” e desencadeou em Möttlingen um avivamento de confissão e cura; em Bad Boll tornou-se pioneiro da cura pela oração e da esperança do Reino, com influência que vai do movimento de cura divina a Karl Barth.",
+   "principal": {
+    "id": "spener",
+    "nome": "Philipp Jakob Spener (pietismo de Württemberg)",
+    "como": "Blumhardt nasceu e se formou no pietismo de Württemberg, herdeiro de Spener e moldado por Bengel e Oetinger: conventículos domésticos, leitura bíblica intensa, missões e expectativa do Reino. Não há relação pessoal nem leitura específica documentada; a ligação é de tradição.",
+    "ligacao": "tradicao",
+    "confianca": "inferida",
+    "fonte": "Friedrich Zündel, Pfarrer Johann Christoph Blumhardt (1880); Dieter Ising, Johann Christoph Blumhardt: Life and Work (trad. ingl. 2009)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Christian Gottlieb Blumhardt",
+     "como": "Parente (muitas biografias dizem tio) e primeiro inspetor da Missão de Basileia; na casa da missão dirigida por ele, Johann Christoph ensinou de 1830 a 1837, em contato com o mundo missionário e o despertamento suíço-alemão. O parentesco exato não foi confirmado nas fontes consultadas.",
+     "ligacao": "pessoal",
+     "confianca": "provavel",
+     "fonte": "Deutsche Biographie, Blumhardt, Christian Gottlieb: https://www.deutsche-biographie.de/sfz4824.html"
+    },
+    {
+     "id": null,
+     "nome": "Johann Albrecht Bengel",
+     "como": "A escatologia de Bengel, patriarca do pietismo de Württemberg, é apontada como fonte da expectativa de Blumhardt de um novo derramamento do Espírito antes da volta de Cristo; não encontrei declaração direta dele sobre essa leitura.",
+     "ligacao": "tradicao",
+     "confianca": "inferida",
+     "fonte": "Dieter Ising, Johann Christoph Blumhardt: Life and Work (2009)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Stuttgart em 16 de julho de 1805, numa família modesta e piedosa do pietismo de Württemberg. Estudou no seminário de Schöntal e no Stift de Tübingen (1824–1829) e, de 1830 a 1837, foi professor na casa da Missão de Basileia, dirigida por seu parente Christian Gottlieb Blumhardt.",
+     "Depois de um vicariato em Iptingen, assumiu em 1838 a paróquia de Möttlingen, na borda da Floresta Negra, sucedendo o escritor pietista Christian Gottlob Barth, e casou-se com Doris Köllner. A partir de 1841–1842 envolveu-se no caso de Gottliebin Dittus, jovem da aldeia atormentada por fenômenos que ele interpretou como possessão demoníaca. Recusando magia e sensacionalismo, enfrentou o caso só com oração e a Palavra; a luta terminou no fim de dezembro de 1843, quando a irmã dela, Katharina, gritou “Jesus é vencedor!”.",
+     "Em janeiro de 1844 começou um movimento de arrependimento: aldeões vinham confessar pecados, e Blumhardt lhes dava a absolvição com imposição de mãos; seguiram-se reconciliações e curas, e gente de toda a região acorreu. As autoridades eclesiásticas restringiram sua atuação a partir de 1846.",
+     "Em 1852, com ajuda de amigos, comprou o antigo balneário de Bad Boll e o transformou numa casa de acolhida espiritual, onde recebia hóspedes de toda a Europa, orava pelos doentes e escrevia milhares de cartas de aconselhamento. Morreu em Bad Boll em 25 de fevereiro de 1880; o filho Christoph Friedrich continuou a obra."
+    ],
+    "encontro": "O encontro decisivo foi a própria luta de 1842–1843: diante da impotência, decidiu ver o que Jesus podia fazer e orou durante quase dois anos até a libertação de Gottliebin, no fim de dezembro de 1843. A vitória o convenceu de que Jesus continua vencendo os poderes das trevas e de que a Igreja precisava de um novo derramamento do Espírito, como no Pentecostes; até o fim da vida orou e esperou por ele.",
+    "tracos": [
+     "Coragem espiritual sem sensacionalismo",
+     "Calor pastoral e bom humor",
+     "Esperança escatológica ardente",
+     "Sobriedade: não se apresentava como curador"
+    ],
+    "padroes": [
+     "Ouvir confissões e pronunciar a absolvição com imposição de mãos",
+     "Orar pelos doentes sem desprezar a medicina",
+     "Responder pessoalmente a milhares de cartas"
+    ],
+    "habilidades": [
+     "Aconselhamento pastoral",
+     "Composição de hinos (como “Jesus ist der Siegesheld”)",
+     "Pregação e ensino bíblico"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Oração perseverante",
+      "detalhe": "Orou com persistência por quase dois anos durante o caso Dittus, rejeitando qualquer prática mágica; depois manteve intercessão diária pelos hóspedes e pelos que lhe escreviam."
+     },
+     {
+      "nome": "Confissão e absolvição",
+      "detalhe": "Fez da confissão individual de pecados, seguida de absolvição, o centro do movimento de Möttlingen."
+     },
+     {
+      "nome": "Culto doméstico diário",
+      "detalhe": "Em Bad Boll conduzia devocionais diárias com a família e os hóspedes, com leitura bíblica, canto e oração."
+     }
+    ],
+    "sombras": "Racionalistas e muitos pietistas desconfiaram do caso Dittus, que psiquiatras e historiadores posteriores leram como histeria ou dissociação; a Igreja de Württemberg proibiu-o de tratar a cura como parte do ministério paroquial. Sua expectativa de um derramamento iminente do Espírito não se cumpriu como ele esperava.",
+    "legado": "O filho Christoph Friedrich Blumhardt e, por meio dele, o socialismo religioso suíço e a teologia de Karl Barth e Eduard Thurneysen; o movimento de cura divina, que o citou como exemplo (A. J. Gordon, The Ministry of Healing, 1882); o lema “Jesus é vencedor”."
+   },
+   "tags": [
+    "intercessao",
+    "cura-milagres",
+    "arrependimento",
+    "comunidade",
+    "sofrimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "Plough, “The Case of Gottliebin Dittus”",
+     "url": "https://www.plough.com/articles/the-case-of-gottliebin-dittus"
+    },
+    {
+     "titulo": "Christian History Institute, “Seeing what Jesus can do”",
+     "url": "https://christianhistoryinstitute.org/magazine/article/seeing-what-jesus-can-do"
+    },
+    {
+     "titulo": "Friedrich Zündel, Pfarrer Johann Christoph Blumhardt (1880)",
+     "url": ""
+    },
+    {
+     "titulo": "Deutsche Biographie, Blumhardt, Christian Gottlieb",
+     "url": "https://www.deutsche-biographie.de/sfz4824.html"
+    }
+   ]
+  }
+ ],
+ "avivamentos": [],
+ "ajustes": "Parte 3 de 4 (Spurgeon, William Booth, Catherine Booth, Blumhardt). MUDANÇAS: (1) spurgeon: confirmado whitefield como principal: é o único nome que Spurgeon chama explicitamente de “meu modelo” (Autobiography, texto de 1879; frase registrada). Cronologicamente, porém, os primeiros que aparecem na vida dele são Bunyan (O Peregrino, lido na infância em Stambourne) e os puritanos da biblioteca do avô; por isso bunyan ficou como primeira “outra” e baxter (representando os puritanos lidos na crise de conversão) como segunda, rebaixado a provável porque não reconferi a passagem. (2) william-booth: confirmado john-wesley (tradição, documentada); Caughey (ouvido em Nottingham, maio de 1846) e Finney (Lectures on Revivals) documentados. (3) catherine-booth: mantido palmer como principal e elevado a documentado: ela ouviu Palmer pregar em Newcastle e escreveu Female Ministry (1859) em defesa dela; john-wesley (tradição; certeza de salvação por um hino de Charles Wesley) e finney (leitura) como outras. (4) blumhardt: mantido spener, mas como tradição inferida (pietismo de Württemberg); nenhuma fonte encontrada liga Blumhardt pessoalmente a Spener ou a Bengel. Outras: Christian Gottlieb Blumhardt, inspetor da Missão de Basileia onde ele ensinou em 1830–1837 (o parentesco de “tio” não foi confirmado), e J. A. Bengel (inferida). Não acrescentei Bengel como pessoa porque os dois acréscimos permitidos foram usados em Wilberforce e Newton."
+}

@@ -1,0 +1,366 @@
+{
+  "grupo": "g3",
+  "pessoas": [
+    {
+      "id": "arndt",
+      "nome": "Johann Arndt",
+      "anos": "1555–1621",
+      "ano_ref": 1606,
+      "local": "Anhalt, Quedlinburg, Braunschweig, Eisleben e Celle (Alemanha)",
+      "tradicao": "Luterana",
+      "papel": "destaque",
+      "avivamento": "Renovação da piedade luterana (Quatro Livros do Verdadeiro Cristianismo, 1605–1610)",
+      "resumo": "Pastor luterano que, contra uma ortodoxia que reduzia a fé a doutrina correta, pediu arrependimento, vida nova e união interior com Cristo. Seu Verdadeiro Cristianismo foi o livro devocional mais lido do luteranismo e é a fonte direta do pietismo.",
+      "principal": {
+        "id": "tauler",
+        "nome": "João Tauler (e a Theologia Deutsch)",
+        "como": "Arndt reeditou a Theologia Deutsch com prefácio próprio (1597) e construiu o Verdadeiro Cristianismo, em grande parte, com textos de Tauler, da Theologia Deutsch, de Angela de Foligno e de Tomás de Kempis, muitas vezes sem citar a origem. A linguagem do “homem interior”, da morte ao eu e da união com Cristo vem dessa mística medieval.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Neue Deutsche Biographie, Arndt, Johann: https://www.deutsche-biographie.de/118504134.html; https://www.britannica.com/biography/Johann-Arndt; https://en.wikipedia.org/wiki/Johann_Arndt"
+      },
+      "outras": [
+        {
+          "id": "lutero",
+          "nome": "Martinho Lutero",
+          "como": "Arndt viveu e morreu pastor e superintendente luterano, defendeu-se das acusações de heresia invocando Lutero e apresentou a mística medieval como recomendada pelo próprio Lutero, que publicara a Theologia Deutsch.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Johannes Wallmann, Der Pietismus (2005); NDB (Arndt)."
+        },
+        {
+          "id": "kempis",
+          "nome": "Tomás de Kempis",
+          "como": "Arndt editou a Imitação de Cristo e usou trechos dela no Verdadeiro Cristianismo, cujo primeiro livro abre com o tema da imitação de Cristo.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "https://www.britannica.com/biography/Johann-Arndt; https://www.deutsche-biographie.de/sfz69366.html"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 27 de dezembro de 1555 em Edderitz, Anhalt, filho de um pastor que morreu quando ele tinha dez anos. Estudou em Helmstedt, Wittenberg, Estrasburgo e Basileia; segundo os biógrafos, trocou a medicina pela teologia depois de uma doença grave.",
+          "Pastor em Badeborn (Anhalt) a partir de 1583, foi deposto em 1590 por recusar-se, sob um príncipe que calvinizava a igreja, a retirar as imagens e o exorcismo do batismo. Serviu depois em Quedlinburg (1590–99), em Braunschweig (1599–1608) e em Eisleben (1608–11).",
+          "Em Braunschweig publicou o primeiro livro do Verdadeiro Cristianismo (1605), ampliado para quatro livros até 1610, e depois o livro de orações Jardinzinho do Paraíso (1612). A obra provocou acusações de misticismo heterodoxo, weigelianismo e entusiasmo, e defesas igualmente fortes.",
+          "De 1611 até a morte foi superintendente-geral do ducado de Lüneburg, em Celle, organizando visitas pastorais e a disciplina das igrejas. Morreu em Celle em 11 de maio de 1621. O Verdadeiro Cristianismo teve centenas de edições e traduções e foi lido por Spener, Francke e gerações de luteranos e reformados."
+        ],
+        "encontro": "Não há relato de uma conversão datada. O centro de sua espiritualidade é o que chamou de verdadeiro cristianismo: arrependimento sincero, fé viva que se mostra em frutos e Cristo nascido e vivendo no interior do crente. Para Arndt, é o Espírito Santo que renova o homem interior à imagem de Deus, e a fé sem essa renovação é só doutrina morta.",
+        "tracos": [
+          "Seriedade moral e indignação contra a religião só de fachada",
+          "Firmeza de consciência (aceitou a deposição em 1590)",
+          "Temperamento contemplativo e conciliador",
+          "Zelo de pastor e administrador eclesiástico"
+        ],
+        "padroes": [
+          "Compilar e adaptar a mística medieval para leigos luteranos",
+          "Defender-se das acusações apelando a Lutero e à Escritura",
+          "Ligar doutrina a vida: cada verdade com sua aplicação prática"
+        ],
+        "habilidades": [
+          "Escritor devocional de alcance popular",
+          "Pregador e superintendente",
+          "Editor de clássicos espirituais"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Arrependimento diário",
+            "detalhe": "O primeiro livro do Verdadeiro Cristianismo trata do arrependimento contínuo e da morte diária ao velho homem."
+          },
+          {
+            "nome": "Oração",
+            "detalhe": "Compôs o Jardinzinho do Paraíso (1612), coleção de orações para todas as necessidades, usada em lares luteranos por gerações."
+          },
+          {
+            "nome": "Meditação na criação",
+            "detalhe": "O quarto livro (Liber Naturae) ensina a contemplar Deus nas obras da criação, dia após dia."
+          },
+          {
+            "nome": "Leitura de clássicos espirituais",
+            "detalhe": "Lia e editava Tauler, a Theologia Deutsch e Kempis como alimento da piedade."
+          }
+        ],
+        "sombras": "Incorporou longos trechos de outros autores sem crédito, inclusive do espiritualista Valentin Weigel e de ideias paracelsianas, o que gerou acusações de heterodoxia (de Lucas Osiander e outros). Críticos luteranos viam nele risco de diluir a justificação pela fé numa ética de santificação.",
+        "legado": "Spener pregou sobre o Verdadeiro Cristianismo e escreveu a Pia Desideria como prefácio a uma obra de Arndt; Francke, Zinzendorf, Hauge e o pietismo escandinavo e russo o tiveram como livro de cabeceira."
+      },
+      "tags": [
+        "arrependimento",
+        "santidade",
+        "leitura-devocional",
+        "estudo",
+        "sofrimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "Johann Arndt, Vier Bücher vom wahren Christentum (1605–1610)",
+          "url": ""
+        },
+        {
+          "titulo": "Arndt, Johann, Neue Deutsche Biographie",
+          "url": "https://www.deutsche-biographie.de/118504134.html"
+        },
+        {
+          "titulo": "Johann Arndt, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/biography/Johann-Arndt"
+        },
+        {
+          "titulo": "Johannes Wallmann, Der Pietismus (UTB, 2005)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "spener",
+      "nome": "Philipp Jakob Spener",
+      "anos": "1635–1705",
+      "ano_ref": 1675,
+      "local": "Alsácia, Frankfurt am Main, Dresden e Berlim",
+      "tradicao": "Luterana (pietismo)",
+      "papel": "destaque",
+      "avivamento": "Pietismo de Frankfurt (1670–1686)",
+      "resumo": "Pastor-chefe de Frankfurt, criador dos collegia pietatis e autor da Pia Desideria (1675), o programa do pietismo. Pai do movimento que levou a Halle, a Herrnhut e, por meio dos morávios, a John Wesley.",
+      "principal": {
+        "id": "arndt",
+        "nome": "Johann Arndt",
+        "como": "Spener leu o Verdadeiro Cristianismo desde a infância na Alsácia, pregou séries sobre ele e escreveu a Pia Desideria em 1675 como prefácio a uma nova edição das postilas (sermões sobre os Evangelhos) de Arndt; via-se como continuador de Arndt.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Pia Desideria (1675); NDB (Arndt): https://www.deutsche-biographie.de/118504134.html; https://en.wikipedia.org/wiki/Philipp_Spener"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Jean de Labadie",
+          "como": "Em Genebra (1660–61) Spener ouviu o pregador reformado Labadie, então no auge de seu zelo por reforma e por reuniões de edificação; traduziu um de seus tratados de piedade (1667). As reuniões de Labadie anteciparam os collegia pietatis.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://www.britannica.com/topic/Protestantism/Pietism-in-the-17th-century; https://ccel.org/ccel/schaff/encyc/encyc09/htm/ii.lxxxiii.htm"
+        },
+        {
+          "id": "lutero",
+          "nome": "Martinho Lutero",
+          "como": "A Pia Desideria sustenta suas propostas com Lutero: o sacerdócio de todos os crentes e a ideia de reunir os cristãos sérios para ler a Escritura, que Lutero esboçara no prefácio da Missa Alemã (1526).",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Spener, Pia Desideria (1675), segunda parte das propostas."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 23 de janeiro de 1635 em Rappoltsweiler (Ribeauvillé), na Alsácia, e cresceu lendo Arndt e livros puritanos ingleses traduzidos, como A Prática da Piedade de Lewis Bayly. Estudou em Estrasburgo (1651–59) com o teólogo ortodoxo J. C. Dannhauer e viajou por Basileia, Genebra e Tübingen, onde conheceu a piedade reformada.",
+          "Pregador em Estrasburgo e doutor (1664), foi chamado em 1666 a ser sênior (pastor-chefe) dos luteranos de Frankfurt. Em 1670, a pedido do advogado Johann Jakob Schütz e de outros, começou em sua casa o collegium pietatis: reuniões para repetir sermões, ler a Bíblia e livros devocionais e conversar sobre a vida cristã. Em 1675 publicou a Pia Desideria, com seis propostas de reforma.",
+          "Pregador da corte em Dresden (1686–91), indispôs-se com o eleitor e com a faculdade de Leipzig; acolheu e protegeu August Hermann Francke. Em 1691 tornou-se preboste de São Nicolau, em Berlim, ajudou a fundar a Universidade de Halle (1694) e colocou ali Francke e outros pietistas.",
+          "Enfrentou a acusação de centenas de erros pela faculdade de teologia de Wittenberg (1695), respondeu por escrito sem romper com a igreja luterana e morreu em Berlim em 5 de fevereiro de 1705."
+        ],
+        "encontro": "Spener não relata uma conversão súbita: falava de um crescimento desde a infância, numa casa piedosa e com Arndt nas mãos. A Pia Desideria situa a renovação na obra do Espírito no “homem interior”: o novo nascimento, que ele tornou tema central de sua pregação (sermões sobre a regeneração, 1696), é obra do Espírito pela Palavra e se mostra em amor prático.",
+        "tracos": [
+          "Mansidão e paciência, avesso a polêmicas",
+          "Prudência eclesiástica: reformar por dentro, sem separatismo",
+          "Esperança de “tempos melhores” para a Igreja",
+          "Diligência pastoral e epistolar"
+        ],
+        "padroes": [
+          "Reunir pequenos grupos de leigos para estudo bíblico e edificação",
+          "Escrever pareceres e cartas a pastores e nobres de toda a Alemanha",
+          "Promover jovens pastores piedosos a postos-chave"
+        ],
+        "habilidades": [
+          "Organizador de reforma eclesiástica",
+          "Catequista (promoveu a confirmação e o catecismo)",
+          "Conselheiro e articulador de redes"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Collegium pietatis",
+            "detalhe": "A partir de 1670, reuniões regulares em sua casa (depois transferidas para a igreja) para leitura bíblica, repetição do sermão e conversa espiritual entre leigos."
+          },
+          {
+            "nome": "Leitura da Escritura inteira",
+            "detalhe": "A primeira proposta da Pia Desideria é a leitura de toda a Bíblia, em casa e em grupos, não só das perícopes de domingo."
+          },
+          {
+            "nome": "Catequese",
+            "detalhe": "Dedicava-se pessoalmente ao ensino do catecismo e defendeu a confirmação dos jovens."
+          },
+          {
+            "nome": "Leitura devocional",
+            "detalhe": "Arndt, Bayly e outros livros práticos eram base das reuniões."
+          }
+        ],
+        "sombras": "Os collegia de Frankfurt acabaram gerando separatismo (Schütz e o grupo do Saalhof abandonaram a igreja), o que deu argumentos aos críticos. Sua esperança de tempos melhores foi acusada de quiliasmo, e a ortodoxia luterana o acusou de subjetivismo e de desvalorizar a doutrina e os sacramentos.",
+        "legado": "August Hermann Francke e Halle; Zinzendorf (seu afilhado) e Herrnhut; por meio dos morávios, John Wesley; o modelo de pequenos grupos e de piedade leiga em todo o protestantismo."
+      },
+      "tags": [
+        "comunidade",
+        "escritura",
+        "leitura-devocional",
+        "mentoria",
+        "estudo",
+        "santidade"
+      ],
+      "fontes": [
+        {
+          "titulo": "Philipp Jakob Spener, Pia Desideria (1675; trad. T. G. Tappert, 1964)",
+          "url": ""
+        },
+        {
+          "titulo": "Pietism in the 17th century, Encyclopaedia Britannica",
+          "url": "https://www.britannica.com/topic/Protestantism/Pietism-in-the-17th-century"
+        },
+        {
+          "titulo": "Philipp Jakob Spener, Christianity Today",
+          "url": "https://www.christianitytoday.com/2019/04/philipp-jakob-spener/"
+        },
+        {
+          "titulo": "Johannes Wallmann, Philipp Jakob Spener und die Anfänge des Pietismus (1970)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "francke",
+      "nome": "August Hermann Francke",
+      "anos": "1663–1727",
+      "ano_ref": 1695,
+      "local": "Lübeck, Gotha, Leipzig, Lüneburg e Halle (Alemanha)",
+      "tradicao": "Luterana (pietismo de Halle)",
+      "papel": "destaque",
+      "avivamento": "Pietismo de Halle (1695–1727)",
+      "resumo": "Professor e pastor que, depois de uma conversão dramática em 1687, fez de Halle o centro do pietismo: orfanato, escolas, impressão de Bíblias e a primeira missão protestante na Índia, tudo sustentado pela fé e pela oração.",
+      "principal": {
+        "id": "spener",
+        "nome": "Philipp Jakob Spener",
+        "como": "Depois da conversão, Francke passou cerca de dois meses com Spener em Dresden (1688–89); Spener tornou-se seu pai espiritual e protetor, defendeu-o nas crises de Leipzig e Erfurt e conseguiu-lhe em 1691–92 a paróquia de Glaucha e a cátedra na nova universidade de Halle.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Francke, Lebenslauf (1690–91); ADB, Francke, August Hermann: https://de.wikisource.org/wiki/ADB:Francke,_August_Hermann; Wallmann, Der Pietismus (2005)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Miguel de Molinos (Guia Espiritual)",
+          "como": "Em 1687, pouco antes da conversão, traduziu para o latim o Guia Espiritual do místico espanhol, condenado como quietista no mesmo ano; a interioridade e o abandono de Molinos marcaram sua piedade.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Herbert Stahl, August Hermann Francke: Der Einfluß Luthers und Molinos' auf ihn (1939)."
+        },
+        {
+          "id": "lutero",
+          "nome": "Martinho Lutero",
+          "como": "A conversão de Francke foi lida por ele à luz da definição de fé de Lutero (fé viva, obra de Deus em nós), e Lutero é a outra fonte principal identificada pelos estudiosos de sua piedade.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Stahl (1939); Francke, Lebenslauf."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Lübeck em 22 de março de 1663 e cresceu em Gotha, onde o pai servia ao duque Ernesto, o Piedoso, e onde a reforma escolar luterana marcou sua infância. Estudou em Erfurt, Kiel (morando com Christian Kortholt), Hamburgo e Leipzig; em 1686 fundou com Paul Anton o Collegium Philobiblicum, grupo de estudo bíblico nas línguas originais.",
+          "Em outubro de 1687 foi para Lüneburg aprofundar-se em exegese com o superintendente Kaspar Hermann Sandhagen. Ali, ao preparar um sermão sobre João 20.31, caiu em dúvida sobre a existência de Deus e viveu a conversão que narraria no Lebenslauf (1690–91). Depois de lecionar em Hamburgo e passar por Dresden com Spener, voltou a Leipzig (1689): suas aulas bíblicas provocaram um despertamento entre estudantes e cidadãos, chamado com desprezo de “pietismo”, e ele foi proibido de lecionar.",
+          "Expulso também de Erfurt (1691), tornou-se pastor de Glaucha, subúrbio pobre de Halle, e professor na nova universidade. Em 1695, ao encontrar uma doação na caixa de esmolas, abriu uma escola para crianças pobres; em 1698 lançou a pedra do grande orfanato. Surgiram escolas, um Pädagogium, farmácia, livraria, gráfica e o Instituto Bíblico de Canstein (1710).",
+          "Halle formou os missionários da Missão Dano-Halense em Tranquebar (1706) e mandou pastores à América e à Rússia. Francke morreu em Halle em 8 de junho de 1727."
+        ],
+        "encontro": "Em Lüneburg, no fim de 1687 (a data exata é discutida: 18 ou 25 de dezembro), angustiado por não ter a fé de que ia pregar, ajoelhou-se à noite e clamou ao Deus em quem não conseguia crer. Conta que, de repente, Deus o ouviu: as dúvidas sumiram como se vira uma mão, recebeu certeza da graça e foi inundado como que por uma torrente de alegria. Tornou o “combate de penitência” e o rompimento (Durchbruch) a marca do pietismo de Halle.",
+        "tracos": [
+          "Energia empreendedora sem descanso",
+          "Confiança na providência para sustento das obras",
+          "Disciplina e rigor pedagógico",
+          "Visão global de missão e reforma"
+        ],
+        "padroes": [
+          "Começar obras grandes com recursos mínimos, registrando as provisões",
+          "Unir piedade, educação e ciência prática",
+          "Enviar discípulos formados em Halle a postos estratégicos"
+        ],
+        "habilidades": [
+          "Educador e fundador de instituições",
+          "Professor de línguas bíblicas e exegese",
+          "Administrador e articulador de redes internacionais"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração e fé para o sustento",
+            "detalhe": "Publicou em Os Passos Abençoados (Segensvolle Fußstapfen, 1701 e seguintes) os relatos de como as necessidades do orfanato eram supridas em resposta à oração."
+          },
+          {
+            "nome": "Leitura bíblica nas línguas originais",
+            "detalhe": "Desde o Collegium Philobiblicum, estudo e leitura diária da Bíblia em hebraico e grego, com aplicação devocional."
+          },
+          {
+            "nome": "Combate de penitência",
+            "detalhe": "Ensinava o exame profundo do coração até o rompimento para a certeza da graça, como ele mesmo viveu."
+          },
+          {
+            "nome": "Horas de oração nas escolas",
+            "detalhe": "As escolas de Halle tinham momentos regulares de oração, leitura bíblica e catequese no horário diário."
+          },
+          {
+            "nome": "Serviço aos pobres",
+            "detalhe": "Catequizava pessoalmente os mendigos e as crianças pobres que vinham regularmente à casa paroquial de Glaucha buscar esmolas; daí nasceu a escola de 1695."
+          }
+        ],
+        "frase": {
+          "texto": "Fui inundado como que por uma torrente de alegria.",
+          "fonte": "Francke, Lebenslauf (1690–91), relato da conversão de Lüneburg; em inglês “overwhelmed as with a stream of joy”: https://www.christianitytoday.com/1986/04/overwhelmed-as-with-stream-of-joy-autobiography"
+        },
+        "sombras": "A exigência de uma conversão com “combate de penitência” tornou-se método e foi criticada como legalismo e fábrica de ansiedade. As escolas de Halle eram de disciplina rígida, e seus alunos se queixavam de vigilância excessiva. Francke contribuiu para expulsar de Halle o filósofo Christian Wolff (1723), episódio visto como intolerância.",
+        "legado": "Zinzendorf (aluno do Pädagogium), Ziegenbalg e a missão de Tranquebar, Henry Melchior Mühlenberg (luteranos americanos); George Müller leu seus relatos e fundou os orfanatos de Bristol pela fé; Griffith Jones e a SPCK tomaram Halle como modelo."
+      },
+      "tags": [
+        "fe-provisao",
+        "servico-pobres",
+        "missoes",
+        "escritura",
+        "arrependimento",
+        "oracao-prolongada",
+        "estudo",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "August Hermann Francke, Lebenslauf (1690–91) e Segensvolle Fußstapfen (1701–09)",
+          "url": ""
+        },
+        {
+          "titulo": "Overwhelmed as with a Stream of Joy (autobiografia, Christianity Today)",
+          "url": "https://www.christianitytoday.com/1986/04/overwhelmed-as-with-stream-of-joy-autobiography"
+        },
+        {
+          "titulo": "ADB, Francke, August Hermann",
+          "url": "https://de.wikisource.org/wiki/ADB:Francke,_August_Hermann"
+        },
+        {
+          "titulo": "Fundações Francke, estudo sobre a conversão de Lüneburg",
+          "url": "https://digital.francke-halle.de/download/pdf/368396.pdf"
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "frankfurt-1675",
+      "nome": "Pietismo de Frankfurt (collegia pietatis e Pia Desideria)",
+      "ano_inicio": 1670,
+      "ano_fim": 1686,
+      "local": "Frankfurt am Main",
+      "descricao": "Em 1670 Spener começou em casa o collegium pietatis, reuniões de leigos para ler a Bíblia, repetir sermões e conversar sobre a vida cristã; em 1675 a Pia Desideria transformou a experiência em programa de reforma (Escritura para todos, sacerdócio dos crentes, cristianismo prático, pregação edificante, reforma da formação pastoral). Collegia surgiram em outras cidades luteranas e o movimento ganhou o nome de pietismo; em Frankfurt mesmo, parte do grupo terminou em separatismo.",
+      "pessoas": [
+        "spener"
+      ],
+      "fonte": "Britannica, Pietism in the 17th century: https://www.britannica.com/topic/Protestantism/Pietism-in-the-17th-century; Wallmann, Der Pietismus (2005)."
+    },
+    {
+      "id": "halle-1695",
+      "nome": "Pietismo de Halle (Fundações Francke)",
+      "ano_inicio": 1689,
+      "ano_fim": 1727,
+      "local": "Leipzig e Halle, Saxônia-Anhalt",
+      "descricao": "Começou com o despertamento estudantil das aulas bíblicas de Francke em Leipzig (1689–90) e ganhou corpo em Halle a partir de 1695: escola para pobres, orfanato, Pädagogium, gráfica e Instituto Bíblico de Canstein, sustentados por doações registradas como respostas à oração. Halle formou pastores e missionários (Tranquebar, 1706) e espalhou o pietismo pela Alemanha, Escandinávia, Rússia e América, influenciando Zinzendorf e, mais tarde, George Müller.",
+      "pessoas": [
+        "francke",
+        "spener"
+      ],
+      "fonte": "ADB (Francke): https://de.wikisource.org/wiki/ADB:Francke,_August_Hermann; Francke, Segensvolle Fußstapfen; Britannica, Pietism."
+    }
+  ],
+  "ajustes": "Parte 6 de 6 do g3 (Arndt, Spener, Francke). MUDANÇAS: (1) arndt: principal trocado de lutero para tauler (leitura, documentada). As fontes (NDB, Britannica) apontam como matrizes do Verdadeiro Cristianismo a Theologia Deutsch, Tauler, Angela de Foligno, Kempis e Bernardo, e Arndt reeditou a Theologia Deutsch (1597); Lutero ficou como referência de tradição (documentada) e Kempis como leitura (documentada). Isso põe Arndt sob a linha mística (Eckhart → Tauler) e não sob Lutero; se o coordenador preferir manter a linha confessional, lutero também é defensável. (2) spener: arndt confirmado (documentada). Outras: Labadie (pessoal, documentada) e Lutero (leitura, documentada); Bayly e Dannhauer aparecem na trajetória. Sem frase verificada para Spener. (3) francke: spener confirmado (pessoal, documentada). Molinos confirmado (tradução latina de 1687; estudo de Stahl); Arndt saiu das outras por falta de fonte que mostre influência direta e entrou Lutero (provável), que os estudiosos apontam ao lado de Molinos. A data da conversão em Lüneburg é discutida (18 ou 25 de dezembro de 1687). O despertamento de Leipzig (1689–90) foi incluído no avivamento de Halle para não multiplicar entradas."
+}

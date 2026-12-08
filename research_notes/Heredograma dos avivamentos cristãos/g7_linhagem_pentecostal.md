@@ -1,0 +1,33 @@
+# g7: a linhagem pentecostal (1900–1947)
+
+Dados em `g7_dados_1.json` a `g7_dados_5.json`: 17 pessoas (as 15 do roteiro e 2 pontes acrescentadas) e 10 avivamentos, todos na parte 1. Usei as 15 buscas permitidas. Várias páginas foram bloqueadas pela rede (revival-library.org, encyclopediaofarkansas.net, ksreligion.omeka.net), então trabalhei com os resumos das buscas e com as obras clássicas (Goff, Robeck, Bartleman, Blumhofer, Frodsham, Wakefield). Não registrei nenhuma `frase` porque nenhuma citação pôde ser conferida.
+
+## Ligações alteradas
+
+- **Parham**: o principal passou de Dowie para **Frank Sandford**, acrescentado como ponte (`sandford`, 1896, ligado a `simpson` por tradição, confiança inferida). Em 1900 Parham passou cerca de seis semanas em Shiloh. Dali vieram o modelo de Topeka: escola sem mensalidade, torre de oração em turnos e a expectativa de línguas estrangeiras para a missão. Confiança provável. Irwin ficou entre as "outras" (a terceira bênção; uma cronologia que cita Goff, p. 54, o aponta como a influência mais forte sobre a doutrina do batismo). Dowie também ficou entre as "outras" (cura divina, visita de 1900, documentada).
+- **Seymour**: `parham` confirmado como principal. Entre as "outras": Lucy Farrow (documentada) e os Santos da Luz da Tarde, com Martin Wells Knapp no mesmo item (provável).
+- **Bartleman**: `evan-roberts` confirmado, mas como ligação de leitura (as cartas de 1905). Entre as "outras": Joseph Smale e Seymour.
+- **Mason**: sem mudança (`seymour`, documentada). Entre as "outras": C. P. Jones e Amanda Smith, cuja autobiografia o levou à santificação; a data de 1893 não foi confirmada. Nasceu em 1864 ou em 1866, conforme a fonte.
+- **Durham**: `seymour` confirmado (batismo em 2 de março de 1907). Há só uma outra referência (herança batista e de Keswick, inferida), porque não achei um mestre pessoal anterior a Azusa.
+- **Barratt**: `seymour` foi mantido, mas rebaixado para ligação de leitura e correspondência, confiança provável. Ele nunca esteve em Azusa. As datas de Nova York, 7 de outubro e 15 de novembro de 1906, vêm de fontes diferentes. Não confirmei o papel de Lucy Leatherman.
+- **Boddy**: `barratt` confirmado (visita a Kristiania em março de 1907). Mary Boddy entrou entre as "outras".
+- **Pethrus**: `barratt` confirmado (Kristiania, 1907). Há só uma outra referência (a tradição batista sueca).
+- **Wigglesworth**: `boddy` foi mantido, porque o batismo de 28 de outubro de 1907 na casa paroquial, com a imposição de mãos de Mary Boddy, é documentado. A maior influência humana dele, porém, foi **Polly**, que ficou em primeiro lugar entre as "outras". William Booth entrou como tradição.
+- **George Jeffreys**: `evan-roberts` foi mantido como tradição (converteu-se no Avivamento Galês). Myerscough (Preston, 1912) é provável. Boddy foi rebaixado para inferida. A data do batismo no Espírito é incerta: 1910–1911 nas fontes, e a Elim sugere uma data anterior.
+- **Lake**: `dowie` confirmado. Thomas Hezmalhalch **substitui Seymour** entre as "outras", porque não há prova de contato direto de Lake com Seymour. Não achei os "problemas legais" citados no roteiro. A controvérsia documentada é Barry Morton (2012), que acusa Lake de fraude e exagero na África do Sul.
+- **Bosworth**: `dowie` foi mantido, rebaixado para provável. A cura física dele veio pela oração da metodista Mattie Perry. Entre as "outras": Parham (batismo em Zion em 1906) e Woodworth-Etter (Dallas, 1912).
+- **Aimee**: o principal passou de Durham para **Robert Semple**, acrescentado como ponte (`robert-semple`, 1910, com principal `durham`). Entre as "outras": Durham e Minnie Kennedy com o Exército de Salvação. Woodworth-Etter saiu porque não encontrei ligação pessoal documentada.
+- **Price**: `aimee` confirmada (San Jose, 1921). Há só uma outra referência (a missão metodista livre de Spokane).
+- **Kenyon**: `simpson` foi mantido como tradição Higher Life e cura pela fé, provável. A. J. Gordon é provavelmente a influência pessoal mais concreta, segundo McIntyre; não o acrescentei porque as duas vagas de pessoas novas já tinham sido usadas, então ele está com id null. Se Gordon entrar no g5, deve virar o principal de Kenyon. Müller ficou como inferida. O debate sobre o Novo Pensamento está registrado em `sombras`.
+
+## Padrões observados neste grupo
+
+- **Reuniões de espera** ("tarrying"): grupos que oravam por dias até alguém receber o batismo no Espírito. Aparecem em Topeka (Parham), na Bonnie Brae e na sala de cima de Azusa (Seymour), em Kristiania (Barratt), na casa paroquial de Sunderland (Boddy, Wigglesworth), na North Avenue (Durham) e com Aimee em 1908.
+- **Oração contínua em turnos**: a torre de oração de Shiloh (Sandford) foi copiada na Bethel de Topeka (Parham). Uma prática parecida aparece na sala de oração do Angelus Temple (Aimee).
+- **Avivamento por correspondência e imprensa**: cartas e periódicos espalharam a experiência sem contato pessoal. Bartleman e Evan Roberts trocaram cartas; Barratt escreveu a Azusa; houve The Apostolic Faith (Seymour), Confidence (Boddy), Pentecostal Testimony (Durham), Bridal Call (Aimee) e Golden Grain (Price).
+- **Cura divina sem remédios**, herdada de Dowie (Lake, Bosworth, Parham). Ela gerou centros fixos (os lares de cura de Parham, as salas de cura de Lake) e o hábito de ensinar antes de orar pelos doentes (Bosworth, Price, Kenyon). Também gerou a sombra comum do grupo: números de curas inflados ou não verificados (Lake, Bosworth, Price, Jeffreys, Wigglesworth) e a recusa de médicos para si mesmo (Wigglesworth).
+- **Vida de fé**, sem salário nem cobrança: Sandford, Parham (Bethel sem mensalidade), Bartleman, Lake (foi para a África sem sustento) e Kenyon (Bethel Bible Institute).
+- **Leitura quase exclusiva da Bíblia e confissão da Palavra**: Wigglesworth, Bosworth (Christ the Healer) e Kenyon, que formam o tronco que leva a Hagin e à Palavra da Fé.
+- **Mulheres decisivas na transmissão**: Lucy Farrow (para Seymour), Mary Boddy (para Wigglesworth), Polly Wigglesworth, Minnie Kennedy e Aimee, além de Agnes Ozman em Topeka.
+- **Ruptura com a denominação de origem**: Parham e Barratt saíram do metodismo, Pethrus dos batistas suecos, Mason foi expulso dos batistas, Bosworth deixou as Assembleias de Deus em 1918 e Jeffreys deixou a Elim em 1940. A exceção é Boddy, que ficou anglicano.
+- **A questão racial como teste**: Seymour e Mason buscaram igrejas interraciais. Bosworth foi espancado por pregar a negros. Do outro lado ficam o racismo de Parham, a separação racial na missão de Lake na África do Sul e a saída dos pastores brancos da COGIC para formar as Assembleias de Deus.

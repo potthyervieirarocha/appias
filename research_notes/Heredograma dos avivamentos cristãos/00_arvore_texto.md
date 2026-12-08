@@ -1,0 +1,246 @@
+# A árvore inteira, em texto
+
+Cada pessoa aparece debaixo da referência principal. Recuo = geração espiritual. Entre colchetes: tipo de ligação (pessoal, leitura, tradição) e confiança. Depois do "também": as outras duas referências. (P) = ponte.
+
+- Pentecostes: o Espírito derramado (Atos 2) (c. 30) — também: João Batista; O profeta Joel
+  - Apóstolo Pedro (†c. 64–67) [pessoal, documentada] — também: André (irmão); João Batista
+  - Apóstolo João (†c. 100) [pessoal, documentada] — também: João Batista; Apóstolo Pedro
+    - Policarpo de Esmirna (c. 69–155/156) [pessoal, documentada] — também: Inácio de Antioquia; Apóstolo Paulo
+      - Ireneu de Lião (c. 130/140–c. 202) [pessoal, documentada] — também: Potino de Lião; Justino Mártir
+  - Apóstolo Paulo (c. 5–c. 64/67) [pessoal, documentada] — também: Ananias de Damasco; Barnabé
+    - João Crisóstomo (c. 347–407) [leitura, documentada] — também: Diodoro de Tarso; Melécio de Antioquia
+      - João Cassiano (c. 360–c. 435) [pessoal, documentada] — também: Evágrio Pôntico; Abba Moisés e os abades de Scetis
+        - Bento de Núrsia (c. 480–547) [leitura, documentada] — também: Regra do Mestre (autor anônimo, Itália, início do séc. VI); Basílio de Cesareia
+          - Gregório Magno (c. 540–604) [leitura, documentada] — também: Agostinho de Hipona; João Cassiano
+          - Bernardo de Claraval (1090–1153) [tradicao, documentada] — também: Estêvão Harding; Agostinho de Hipona
+    - Patrício da Irlanda (c. 385/390–c. 461 (datas discutidas)) [leitura, provavel] — também: Germano de Auxerre; Martinho de Tours
+      - Columba de Iona (Colum Cille) (521–597) [tradicao, inferida] — também: Finiano (Finnio ou Uinniau), bispo; Cruithnechán, presbítero e pai adotivo
+        - Columbano (Columbanus) (c. 543–615) [tradicao, inferida] — também: Comgall de Bangor; Sinell de Cleenish
+  - Antão do Egito (c. 251–356) [leitura, documentada] — também: Ancião asceta da aldeia vizinha; Paulo de Tebas
+    - Atanásio de Alexandria (c. 296–373) [pessoal, provavel] — também: Alexandre de Alexandria; Orígenes
+  - Macrina, a Jovem (c. 327–379/380) (P) [leitura, provavel] — também: Emélia (mãe); Macrina, a Velha (avó)
+    - Basílio de Cesareia (Basílio Magno) (c. 330–379) [pessoal, provavel] — também: Eustácio de Sebaste; Antão e os monges do Egito
+      - Ambrósio de Milão (c. 339–397) [leitura, provavel] — também: Simpliciano; Orígenes
+        - Agostinho de Hipona (354–430) [pessoal, documentada] — também: Mônica (mãe); Antão do Egito (Vida de Antão)
+          - Domingos de Gusmão (c. 1170–1221) [tradicao, documentada] — também: Diego de Acebes (Diego de Osma); João Cassiano
+            - Mestre Eckhart (c. 1260–1328) (P) [tradicao, documentada] — também: Agostinho de Hipona; Alberto Magno (escola dominicana de Colônia)
+              - João Tauler (c. 1300–1361) [pessoal, provavel] — também: Henrique de Nördlingen e os Amigos de Deus; Agostinho de Hipona
+                - Johann Arndt (1555–1621) [leitura, documentada] — também: Martinho Lutero; Tomás de Kempis
+                  - Philipp Jakob Spener (1635–1705) [leitura, documentada] — também: Jean de Labadie; Martinho Lutero
+                    - August Hermann Francke (1663–1727) [pessoal, documentada] — também: Miguel de Molinos (Guia Espiritual); Martinho Lutero
+                      - Nikolaus Ludwig von Zinzendorf (1700–1760) [pessoal, documentada] — também: Philipp Jakob Spener; Jan Hus (a antiga Unidade dos Irmãos, via Christian David e Comênio)
+                        - Peter Böhler (1712–1775) [pessoal, documentada] — também: August Gottlieb Spangenberg
+                          - Charles Wesley (1707–1788) [pessoal, documentada] — também: Martinho Lutero; John Wesley
+                            - George Whitefield (1714–1770) [pessoal, documentada] — também: Henry Scougal; August Hermann Francke
+                              - John Newton (1725–1807) (P) [pessoal, provavel] — também: Tomás de Kempis; Alexander Clunie
+                                - William Wilberforce (1759–1833) (P) [pessoal, documentada] — também: Isaac Milner; Philip Doddridge
+                                  - Thomas Chalmers (1780–1847) [leitura, documentada] — também: Jonathan Edwards
+                                    - Edward Irving (1792–1834) [pessoal, documentada] — também: Samuel Taylor Coleridge; James Hatley Frere (e, por meio dele, Manuel Lacunza)
+                                    - Robert Murray M’Cheyne (1813–1843) [pessoal, documentada] — também: David M’Cheyne (irmão); David Brainerd
+                                      - William Chalmers Burns (1815–1868) [pessoal, provavel] — também: William Hamilton Burns (pai); James Robe e o avivamento de Kilsyth de 1742
+                                        - Andrew Murray (1828–1917) [pessoal, provavel] — também: Andrew Murray Sr. (pai); William Law
+                                          - Margaret E. Barber (1866–1930) (P) [leitura, inferida] — também: D. M. Panton; Jessie Penn-Lewis
+                                            - Watchman Nee (Ni Tuosheng) (1903–1972) [pessoal, documentada] — também: Dora Yu (Yu Cidu); Jessie Penn-Lewis
+                                        - James Hudson Taylor (1832–1905) [pessoal, documentada] — também: George Müller; Karl Gützlaff
+                                      - Duncan Campbell (1898–1972) [leitura, provavel] — também: John George Govan e a Faith Mission; Peggy e Christine Smith
+                                    - Robert Reid Kalley (1809–1888) [tradicao, inferida] — também: Paciente anônima de Kilmarnock; João Calvino
+                              - John McMillan (1752–1833) (P) [tradicao, inferida] — também: Robert Smith; John Witherspoon
+                                - James McGready (c. 1763–1817) [pessoal, documentada] — também: Joseph Smith (pastor presbiteriano); Jonathan Edwards
+                                  - Barton W. Stone (1772–1844) [pessoal, documentada] — também: William Hodge; David Caldwell
+                              - Charles Haddon Spurgeon (1834–1892) [leitura, documentada] — também: John Bunyan; Richard Baxter (e os puritanos)
+                                - Dwight L. Moody (1837–1899) [pessoal, provavel] — também: Henry Moorhouse; Edward Kimball
+                                  - Samuel A. Moffett (1864–1939) (P) [tradicao, inferida] — também: John L. Nevius
+                                    - Kil Sun-ju (Gil Seon-ju) (1869–1935) [pessoal, provavel] — também: Graham Lee; Robert A. Hardie
+                                      - Choi Ja-shil (1915–1989) (P) [tradicao, inferida] — também: Escola bíblica do Evangelho Pleno (Assembleias de Deus, Seul); David Yonggi Cho
+                                        - David Yonggi Cho (1936–2021) [pessoal, documentada] — também: Oral Roberts; John Hurston
+                                  - R. A. Torrey (1856–1928) [pessoal, documentada] — também: George Müller; Charles G. Finney
+                                    - Rosalee Mills Appleby (1895–1991) [leitura, inferida] — também: Andrew Murray
+                                      - Enéas Tognini (1914–2015) [pessoal, provavel] — também: José Rego do Nascimento
+                                      - José Rego do Nascimento (séc. XX) [pessoal, provavel] — também: Enéas Tognini
+                                        - Márcio Valadão (c. 1949–) [tradicao, provavel] — também: Enéas Tognini
+                                          - Ana Paula Valadão (1976–) [pessoal, documentada] — também: Gordon Lindsay (Christ for the Nations)
+                                  - John “Praying” Hyde (John Nelson Hyde) (1865–1912) [tradicao, inferida] — também: Smith Harris Hyde (pai); Pastor amigo do pai (não nomeado nas biografias)
+                                  - J. Wilbur Chapman (1859–1918) (P) [pessoal, documentada] — também: F. B. Meyer
+                                    - Billy Sunday (1862–1935) [pessoal, documentada] — também: Harry Monroe e a Pacific Garden Mission; Helen “Nell” Thompson Sunday (esposa)
+                                  - Billy Graham (1918–2018) [tradicao, inferida] — também: Mordecai Ham; Stephen Olford
+                          - John Wesley (1703–1791) [pessoal, documentada] — também: Susanna Wesley; William Law
+                            - John Fletcher (Jean Guillaume de la Fléchère) (1729–1785) [pessoal, documentada] — também: Charles Wesley; Selina Hastings, condessa de Huntingdon
+                            - Francis Asbury (1745–1816) [pessoal, documentada] — também: Elizabeth Asbury (mãe); A sociedade metodista de Wednesbury e West Bromwich
+                              - Peter Cartwright (1785–1872) [pessoal, provavel] — também: William McKendree; A mãe (metodista)
+                            - Phoebe Palmer (1807–1874) [leitura, documentada] — também: Sarah Worrall Lankford (irmã); John Fletcher
+                              - Catherine Booth (1829–1890) [pessoal, documentada] — também: John Wesley (e o hino de Charles Wesley); Charles G. Finney
+                              - John S. Inskip (1816–1884) (P) [pessoal, provavel] — também: Martha Jane Foster Inskip (esposa); John Wesley
+                                - Amanda Berry Smith (1837–1915) [pessoal, documentada] — também: Phoebe Palmer; A mãe e a avó
+                            - William Booth (1829–1912) [tradicao, documentada] — também: James Caughey; Charles G. Finney
+                              - Seth Joshua (1858–1925) [tradicao, provavel] — também: Frank Joshua (irmão); John Pugh
+                                - Evan Roberts (1878–1951) [pessoal, documentada] — também: Evan Phillips; Joseph Jenkins
+                                  - Frank Bartleman (1871–1936) [leitura, documentada] — também: Joseph Smale; William J. Seymour
+                                  - Rees Howells (1879–1950) [tradicao, provavel] — também: Maurice Reuben; George Müller
+                                  - George Jeffreys (1889–1962) [tradicao, documentada] — também: Thomas Myerscough; Alexander A. Boddy
+                                    - Reinhard Bonnke (1940–2019) [pessoal, documentada] — também: Hermann Bonnke (pai); Rees Howells
+                                      - Daniel Kolenda (1981–) [pessoal, documentada] — também: Família de pregadores (cinco gerações); Steve Hill
+                            - E. M. Bounds (1835–1913) [tradicao, documentada] — também: David Brainerd; John Fletcher
+                            - Robert A. Hardie (1865–1949) [tradicao, inferida] — também: Mary Culler White; Fredrik Franson
+                            - Samuel Chadwick (1860–1932) (P) [tradicao, provavel] — também: Thomas Cook (evangelista wesleyano, 1859–1912)
+                              - Leonard Ravenhill (1907–1994) [pessoal, documentada] — também: E. M. Bounds; Charles G. Finney
+                                - David Wilkerson (1931–2011) [pessoal, provavel] — também: Kenneth e Jay Wilkerson (pai e avô); Kathryn Kuhlman
+                                  - Pe. Haroldo (Harold Joseph) Rahm, SJ (1919–2019) [tradicao, inferida] — também: Pe. Eduardo Dougherty, SJ; Inácio de Loyola
+                                    - Pe. Eduardo (Edward) Dougherty, SJ (n. 1941 (não conferido)) (P) [pessoal, provavel] — também: Inácio de Loyola
+                                    - Mons. Jonas Abib (1936–2022) [pessoal, provavel] — também: Papa Paulo VI (Evangelii Nuntiandi, 1975); São João Bosco (tradição salesiana)
+                                - Steve Hill (1954–2014) [pessoal, documentada] — também: David Wilkerson; Carlos Annacondia
+                            - William Wadé Harris (c. 1860–1929) [tradicao, provavel] — também: Jesse Lowrie
+                        - Pete Greig (1968–) [leitura, documentada] — também: Samie Greig (esposa)
+                      - Griffith Jones de Llanddowror (1683/1684–1761) [tradicao, inferida] — também: Sir John Philipps de Picton Castle
+                        - Daniel Rowland (1713–1790) [pessoal, documentada] — também: Howell Harris; Philip Pugh
+                        - Howell Harris (1714–1773) [pessoal, provavel] — também: Pryce Davies, vigário de Talgarth; George Whitefield
+                      - George Müller (1805–1898) [leitura, documentada] — também: Anthony Norris Groves; Henry Craik
+                        - Charles Cullis (1833–1892) [leitura, provavel] — também: Dorothea Trudel; Phoebe Palmer
+                          - A. B. Simpson (1843–1919) [pessoal, provavel] — também: William E. Boardman; Walter Marshall
+                            - Frank W. Sandford (1862–1948) (P) [tradicao, inferida] — também: Movimento Higher Life e premilenarismo
+                              - Charles F. Parham (1873–1929) [pessoal, provavel] — também: Benjamin H. Irwin; John Alexander Dowie
+                                - William J. Seymour (1870–1922) [pessoal, documentada] — também: Lucy Farrow; Santos da Luz da Tarde (Igreja de Deus de Anderson, de Daniel S. Warner)
+                                  - Charles H. Mason (1864 (ou 1866)–1961) [pessoal, documentada] — também: Charles Price Jones; Amanda Berry Smith
+                                  - Thomas Ball Barratt (1862–1940) [leitura, provavel] — também: John Wesley (metodismo); Evan Roberts (Avivamento Galês)
+                                    - Alexander A. Boddy (1854–1930) [pessoal, documentada] — também: Evan Roberts (Avivamento Galês); Mary Boddy (esposa)
+                                      - Smith Wigglesworth (1859–1947) [pessoal, documentada] — também: Polly Wigglesworth (Mary Jane Featherstone, esposa); William Booth (Exército de Salvação)
+                                        - David du Plessis (1905–1987) [pessoal, documentada] — também: John G. Lake; P. L. le Roux
+                                        - Lester Sumrall (1913–1996) [pessoal, provavel] — também: Howard Carter; Betty Sumrall (mãe)
+                                          - Robert (Walter Robert) McAlister (1931–1993) [tradicao, inferida] — também: Família McAlister e as Assembleias Pentecostais do Canadá (R. E. McAlister)
+                                    - Lewi Pethrus (1884–1974) [pessoal, documentada] — também: Batistas suecos (seminário Betel, Estocolmo)
+                                  - William H. Durham (1873–1912) [pessoal, documentada] — também: Herança batista e espiritualidade de Keswick
+                                    - Luigi (Louis) Francescon (1866–1964) [pessoal, documentada] — também: Pedro Valdo (tradição valdense); Pietro Ottolini
+                                    - Robert Semple (1881–1910) (P) [pessoal, provavel] — também: William J. Seymour (difusão de Azusa)
+                                      - Aimee Semple McPherson (1890–1944) [pessoal, documentada] — também: William H. Durham; Minnie Kennedy (mãe) e o Exército de Salvação
+                                        - Charles S. Price (1887–1947) [pessoal, documentada] — também: Missão metodista livre de Spokane
+                                          - Kathryn Kuhlman (1907–1976) [pessoal, provavel] — também: Everett e Myrtle Parrott; Aimee Semple McPherson
+                                            - Lonnie Frisbee (1949–1993) [pessoal, provavel] — também: Chuck Smith; Ted Wise e a comunidade The Living Room
+                                              - John Wimber (1934–1997) [pessoal, documentada] — também: George Eldon Ladd; C. Peter Wagner
+                                                - Nicky Gumbel (1955–) [pessoal, provavel] — também: Sandy Millar; Charles Marnham
+                                                - Randy Clark (1952–) [pessoal, documentada] — também: Rodney Howard-Browne; Blaine Cook
+                                                  - Heidi Baker (1959–) [pessoal, documentada] — também: Rolland Baker (marido); H. A. Baker (avô de Rolland)
+                                                - Bill Johnson (1951–) [pessoal, documentada] — também: Earl Johnson (pai); John Arnott
+                                            - Benny Hinn (1952–) [pessoal, documentada] — também: Oral Roberts; Jim Poynter
+                                              - Claudio Freidzon (1955–) [pessoal, documentada] — também: Werner Kniesel; Carlos Annacondia
+                                            - John Arnott (1940–) [pessoal, documentada] — também: Benny Hinn; Claudio Freidzon
+                                          - Demos Shakarian (1913–1993) [pessoal, documentada] — também: Oral Roberts; Isaac Shakarian e a tradição pentecostal armênia de Kara Kala
+                                        - John Sung (Song Shangjie) (1901–1944) [tradicao, inferida] — também: Uldine Utley; Song Xuelian (pai)
+                                        - Harold Williams (1913–2002) (P) [tradicao, provavel] — também: Raymond Boatright
+                                          - Manoel de Mello (1929–1990) [pessoal, provavel] — também: Raymond Boatright; Gunnar Vingren (Assembleia de Deus)
+                                            - David Martins Miranda (1936–2015) [tradicao, inferida] — também: Harold Williams (Cruzada Nacional de Evangelização)
+                                        - Chuck Smith (1927–2013) [tradicao, documentada] — também: Lonnie Frisbee; Maude Smith (mãe)
+                                    - Gunnar Vingren (1879–1933) [tradicao, inferida] — também: Lewi Pethrus; Adolf Ulldin
+                                      - Daniel Berg (1884–1963) [pessoal, documentada] — também: Lewi Pethrus; Adolf Ulldin
+                            - E. W. Kenyon (1867–1948) [tradicao, provavel] — também: A. J. Gordon; George Müller
+                              - Kenneth E. Hagin (1917–2003) [leitura, documentada] — também: Smith Wigglesworth; Gordon Lindsay
+                                - Rodney Howard-Browne (1961–) [tradicao, provavel] — também: Ray McCauley; Pais (família pentecostal)
+                            - A. W. Tozer (1897–1963) [tradicao, documentada] — também: François Fénelon; Irmão Lourenço da Ressurreição
+                        - Pandita Ramabai (1858–1922) [leitura, provavel] — também: Nehemiah Goreh; William Haslam (From Death unto Life)
+                    - Theodorus Jacobus Frelinghuysen (1691–c. 1747) [tradicao, inferida] — também: Pietistas reformados holandeses (Nadere Reformatie) e puritanos ingleses; O pai, pastor reformado na região de Lingen
+                      - Gilbert Tennent (1703–1764) [pessoal, documentada] — também: William Tennent (pai); George Whitefield
+                    - Johann Christoph Blumhardt (1805–1880) [tradicao, inferida] — também: Christian Gottlieb Blumhardt; Johann Albrecht Bengel
+                  - Hans Nielsen Hauge (1771–1824) [leitura, provavel] — também: Martinho Lutero; Erik Pontoppidan
+            - Catarina de Siena (1347–1380) [tradicao, documentada] — também: Raimundo de Cápua; Tommaso della Fonte
+            - Vicente Ferrer (1350–1419) [tradicao, documentada] — também: Francisco de Assis; Pedro de Luna (Bento XIII de Avignon)
+            - Girolamo Savonarola (1452–1498) [tradicao, documentada] — também: Tomás de Aquino; Pregador agostiniano anônimo de Faenza
+          - João de Ruusbroec (1293–1381) (P) [tradicao, provavel] — também: Jan Hinckaert, tio e cônego de Santa Gúdula; Bernardo de Claraval
+            - Geert Groote (Gerardo Magno) (1340–1384) [pessoal, provavel] — também: Henrique Egher de Kalkar, prior cartuxo de Monnikhuizen; Bernardo de Claraval
+              - Tomás de Kempis (c. 1380–1471) [tradicao, documentada] — também: Florens Radewijns; Bernardo de Claraval
+                - Inácio de Loyola (1491–1556) [leitura, documentada] — também: Ludolfo da Saxônia (Vita Christi); Francisco de Assis (e Domingos)
+                  - Francisco de Sales (1567–1622) (P) [tradicao, provavel] — também: Teresa de Ávila; Lorenzo Scupoli (O Combate Espiritual)
+                    - Madame Guyon (Jeanne-Marie Bouvier de La Motte) (1648–1717) [leitura, documentada] — também: Archange Enguerrand; Jacques Bertot
+                      - François Fénelon (1651–1715) [pessoal, documentada] — também: Francisco de Sales; Louis Tronson
+          - John Wycliffe (c. 1328–1384) [leitura, documentada] — também: Ricardo FitzRalph, arcebispo de Armagh; Thomas Bradwardine
+            - Jan Hus (c. 1370–1415) [leitura, documentada] — também: Jan Milíč de Kroměříž; Matěj de Janov
+          - Johann von Staupitz (c. 1460–1524) (P) [tradicao, provavel] — também: Bernardo de Claraval; João Tauler
+            - Martinho Lutero (1483–1546) [pessoal, documentada] — também: Agostinho de Hipona; João Tauler (e a Theologia Germanica)
+              - Menno Simons (1496–1561) [leitura, documentada] — também: Obbe Philips; Sicke Freerks Snijder (martírio)
+              - João Calvino (1509–1564) [leitura, provavel] — também: Martin Bucer; Agostinho de Hipona
+                - John Knox (c. 1514–1572) [pessoal, documentada] — também: George Wishart; Thomas Guillaume
+                  - Robert Bruce de Kinnaird (c. 1554–1631) (P) [tradicao, inferida] — também: Andrew Melville; João Calvino
+                    - John Livingstone (1603–1672) [pessoal, provavel] — também: William Livingstone (pai); Elizabeth Melville, Lady Culross
+                - William Perkins (1558–1602) (P) [tradicao, provavel] — também: Laurence Chaderton; Teodoro de Beza
+                  - Paul Baynes (c. 1573–1617) (P) [pessoal, provavel] — também: João Calvino
+                    - Richard Sibbes (1577–1635) (P) [pessoal, documentada] — também: William Perkins; Bernardo de Claraval
+                      - Richard Baxter (1615–1691) [leitura, documentada] — também: Robert Parsons e Edmund Bunny (Book of Resolution); William Perkins
+                - Solomon Stoddard (1643–1729) (P) [tradicao, inferida] — também: Thomas Hooker e Thomas Shepard (puritanismo da primeira geração)
+                  - Jonathan Edwards (1703–1758) [pessoal, documentada] — também: Timothy Edwards (pai); Thomas Shepard
+                    - Timothy Dwight (1752–1817) [tradicao, documentada] — também: Mary Edwards Dwight (mãe); Isaac Watts
+                    - Asahel Nettleton (1783–1844) [leitura, provavel] — também: Timothy Dwight; Josiah B. Andrews
+                    - Charles G. Finney (1792–1875) [leitura, provavel] — também: Daniel Nash (“Father Nash”); George W. Gale
+                      - Jeremiah Lanphier (1809–1898) [tradicao, inferida] — também: Pastores do consistório da Igreja Reformada Holandesa Colegiada (como Talbot W. Chambers)
+                      - Jonathan Goforth (1859–1936) [leitura, documentada] — também: James Hudson Taylor; Robert Murray M’Cheyne
+                  - David Brainerd (1718–1747) [leitura, documentada] — também: Jonathan Edwards; Gilbert Tennent (e o despertamento em Yale)
+                    - William Carey (1761–1834) [leitura, provavel] — também: Andrew Fuller; Jonathan Edwards (An Humble Attempt)
+                      - Simon Kimbangu (c. 1887–1951) [tradicao, inferida] — também: Missionários batistas da BMS em Ngombe Lutete
+              - John Bunyan (1628–1688) [leitura, documentada] — também: John Gifford; Arthur Dent e Lewis Bayly (livros)
+          - Teresa de Ávila (Teresa de Jesus) (1515–1582) [leitura, documentada] — também: Francisco de Osuna (Terceiro Abecedário); Pedro de Alcântara
+            - João da Cruz (1542–1591) [pessoal, documentada] — também: Pseudo-Dionísio, o Areopagita; João Tauler
+            - Irmão Lourenço da Ressurreição (c. 1614–1691) [tradicao, provavel] — também: João da Cruz
+      - Simeão, o Estudita (Simeão Eulabes, “o Piedoso”) (séc. X (†c. 986/987)) (P) [tradicao, inferida] — também: Teodoro Estudita; Marcos, o Eremita
+        - Simeão, o Novo Teólogo (949–1022) [pessoal, documentada] — também: Marcos, o Eremita; Pseudo-Macário (Homilias espirituais)
+  - Hilário de Poitiers (c. 310–367) (P) [leitura, documentada] — também: Atanásio de Alexandria; Orígenes
+    - Martinho de Tours (c. 316 (ou 336)–397) [pessoal, documentada] — também: Antão do Egito (o modelo do deserto)
+  - Pedro Valdo (Valdès) (c. 1140–c. 1205/1218) [leitura, documentada] — também: Lenda de Santo Aleixo (cantada por um jogral); Mestre em teologia anônimo de Lyon
+  - Francisco de Assis (1181/1182–1226) [leitura, documentada] — também: Guido II, bispo de Assis; Clara de Assis (e frei Silvestre)
+    - Antônio de Lisboa (de Pádua) (c. 1195–1231) [pessoal, documentada] — também: Mártires franciscanos de Marrocos (Berardo e companheiros); Agostinho de Hipona (cônegos regulares)
+  - George Fox (1624–1691) [leitura, documentada] — também: Elizabeth Hooton; Os Buscadores (Seekers) do norte
+  - Maria Woodworth-Etter (1844–1924) [leitura, documentada] — também: John Winebrenner (Igrejas de Deus, Conferência Geral); Barton W. Stone
+  - John Alexander Dowie (1847–1907) [leitura, provavel] — também: George Milner Stephen; Edward Irving
+    - John G. Lake (1870–1935) [pessoal, documentada] — também: Charles F. Parham; Thomas Hezmalhalch
+      - Gordon Lindsay (1906–1973) [pessoal, documentada] — também: Charles F. Parham; William Branham
+        - Tommy Hicks (1909–1973) [pessoal, provavel] — também: Aimee Semple McPherson; Demos Shakarian
+          - Carlos Annacondia (1944–) [tradicao, inferida] — também: Manuel A. Ruiz; Jorge Gomelsky
+        - Benson Idahosa (1938–1998) [pessoal, provavel] — também: S. G. Elton (“Pa” Elton); T. L. Osborn
+    - F. F. Bosworth (1877–1958) [pessoal, provavel] — também: Charles F. Parham; Maria Woodworth-Etter
+      - William Branham (1909–1965) [pessoal, provavel] — também: Roy E. Davis; Gordon Lindsay
+        - Oral Roberts (1918–2009) [pessoal, provavel] — também: Ellis e Claudius Roberts (pais); George W. Moncey
+          - A. A. Allen (1911–1970) (P) [pessoal, provavel] — também: Gordon Lindsay; William Branham
+        - T. L. Osborn (1923–2013) [pessoal, documentada] — também: F. F. Bosworth; E. W. Kenyon
+  - Sadhu Sundar Singh (1889–c. 1929) [leitura, documentada] — também: Mãe de Sundar Singh (sikh; nome não registrado nas fontes consultadas); Samuel Evans Stokes
+  - Simeoni Nsibambi (1897–1978) (P) [leitura, provavel] — também: Joe Church
+    - Joe Church (John Edward Church) (1899–1989) [pessoal, documentada] — também: William Nagenda; Blasio Kigozi
+      - Festo Kivengere (c. 1919–1988) [pessoal, provavel] — também: William Nagenda; Billy Graham
+  - Joseph Ayo Babalola (1904–1959) [leitura, provavel] — também: David O. Odubanjo; Evan Roberts
+  - Josiah Akindayomi (1909–1980) (P) [leitura, provavel] — também: Igreja Querubins e Serafins (Moses Orimolade)
+    - Enoch Adeboye (1942–) [pessoal, documentada] — também: Kenneth E. Hagin
+
+## Quem tem mais descendentes espirituais na árvore
+
+- Pentecostes: o Espírito derramado (Atos 2): 200 descendentes, 15 diretos
+- Macrina, a Jovem: 159 descendentes, 1 diretos
+- Basílio de Cesareia (Basílio Magno): 158 descendentes, 2 diretos
+- Ambrósio de Milão: 155 descendentes, 1 diretos
+- Agostinho de Hipona: 154 descendentes, 5 diretos
+- Domingos de Gusmão: 119 descendentes, 4 diretos
+- Mestre Eckhart: 115 descendentes, 1 diretos
+- João Tauler: 114 descendentes, 1 diretos
+- Johann Arndt: 113 descendentes, 2 diretos
+- Philipp Jakob Spener: 111 descendentes, 3 diretos
+- August Hermann Francke: 107 descendentes, 3 diretos
+- Nikolaus Ludwig von Zinzendorf: 61 descendentes, 2 diretos
+- Peter Böhler: 59 descendentes, 2 diretos
+- George Müller: 41 descendentes, 2 diretos
+- Charles Cullis: 39 descendentes, 1 diretos
+- A. B. Simpson: 38 descendentes, 3 diretos
+- Frank W. Sandford: 33 descendentes, 1 diretos
+- Charles Wesley: 32 descendentes, 1 diretos
+- Charles F. Parham: 32 descendentes, 1 diretos
+- George Whitefield: 31 descendentes, 3 diretos
+
+## Mais citados como uma das "outras duas" referências
+
+- Agostinho de Hipona: 7
+- Bernardo de Claraval: 5
+- Martinho Lutero: 5
+- John Wesley: 4
+- Jonathan Edwards: 4
+- George Müller: 4
+- Charles G. Finney: 4
+- Gordon Lindsay: 4
+- Antão do Egito: 3
+- João Tauler: 3
+- João Calvino: 3
+- Evan Roberts: 3
+- Charles F. Parham: 3
+- Oral Roberts: 3
+- João Cassiano: 2

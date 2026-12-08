@@ -1,0 +1,303 @@
+{
+  "grupo": "g10",
+  "pessoas": [
+    {
+      "id": "idahosa",
+      "nome": "Benson Idahosa",
+      "anos": "1938–1998",
+      "ano_ref": 1972,
+      "local": "Nigéria (Benin City); cruzadas pela África e pelo mundo",
+      "tradicao": "Pentecostal independente (Church of God Mission International)",
+      "papel": "destaque",
+      "avivamento": "Avivamento pentecostal nigeriano dos anos 1970",
+      "resumo": "Pioneiro do pentecostalismo independente nigeriano, fundador da Church of God Mission International em Benin City e evangelista de massa, considerado o pai espiritual de toda uma geração de pastores nigerianos.",
+      "principal": {
+        "id": "lindsay",
+        "nome": "Gordon Lindsay",
+        "como": "Lindsay, com S. G. Elton, ordenou-o ao ministério (29 de março de 1970, segundo uma fonte; 1971, segundo outra), e as biografias dizem que estudou por pouco tempo no Christ for the Nations Institute, de Lindsay, em Dallas; o ministério de Lindsay também apoiou igrejas nascentes na África. A referência pessoal mais próxima, Elton, não está no roteiro.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Wikipedia (en), Benson Idahosa: https://en.wikipedia.org/wiki/Benson_Idahosa; Deji Okegbile, 20 years after we remember him: https://dejiokegbile.com/20-years-after-we-remember-him-papa-benson-idahosa-africas-greatest-ambassador-of-faith-to-the-world/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "S. G. Elton (“Pa” Elton)",
+          "como": "Missionário britânico da Igreja Apostólica radicado em Ilesa, chamado pelas fontes de seu primeiro pai espiritual pentecostal na Nigéria; aconselhou-o, ordenou-o com Lindsay e o pôs em contato com pentecostais americanos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Deji Okegbile, 20 years after we remember him; Wikipedia (en), Benson Idahosa"
+        },
+        {
+          "id": "osborn",
+          "nome": "T. L. Osborn",
+          "como": "Amigo e referência para o estilo de cruzadas de cura em massa; Osborn chamou-o de maior embaixador africano da fé apostólica. Algumas fontes, menos sólidas, o chamam de mentor.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Deji Okegbile, 20 years after we remember him"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 11 de setembro de 1938, em Benin City, numa família não cristã e pobre; segundo seu próprio relato, foi rejeitado ainda bebê, por ser doente, e salvo pela mãe. Converteu-se no fim dos anos 1950 e, enquanto trabalhava como funcionário da fábrica de calçados Bata, passou a pregar nas aldeias em volta de Benin City.",
+          "Ligou-se ao missionário S. G. Elton, que o orientou, e de reuniões de oração e evangelismo nasceu a Church of God Mission International, registrada no início dos anos 1970. Ordenado por Elton e Gordon Lindsay, estudou por pouco tempo em Dallas e voltou para pregar, contando que não podia esperar enquanto almas se perdiam.",
+          "Construiu em Benin City o Miracle Centre, fundou um instituto bíblico que formou centenas de pastores e realizou cruzadas de cura em estádios na Nigéria, em Gana e em outros países africanos, além de pregar nos Estados Unidos e na Europa. Tornou-se arcebispo de sua igreja e foi uma das vozes mais influentes do pentecostalismo nigeriano. Morreu em 12 de março de 1998; a esposa, Margaret Idahosa, assumiu a liderança, e a Benson Idahosa University leva seu nome."
+        ],
+        "encontro": "As fontes consultadas não registram uma experiência datada. Ele mesmo apresentava o início do ministério como evangelismo de aldeia, com curas que confirmaram sua fé, e o convívio com Elton como a escola que o preparou.",
+        "tracos": [
+          "Ousadia e fé expansiva",
+          "Carisma de líder e organizador",
+          "Humor e frases de efeito",
+          "Visão continental"
+        ],
+        "padroes": [
+          "Organizava cruzadas de cura em estádios",
+          "Formava e enviava jovens pregadores pelo seu instituto bíblico",
+          "Pregava a fé como caminho de saída da pobreza"
+        ],
+        "habilidades": [
+          "Pregação de massa",
+          "Fundação de igrejas e escolas",
+          "Relações com pentecostais americanos"
+        ],
+        "disciplinas": [
+          { "nome": "Evangelismo pessoal", "detalhe": "Pregação nas aldeias aos fins de semana enquanto ainda trabalhava na fábrica de calçados." },
+          { "nome": "Oração pelos enfermos", "detalhe": "Oração com imposição de mãos em cruzadas de cura, no estilo de Osborn." },
+          { "nome": "Escritura e ensino", "detalhe": "Ensino bíblico sistemático no instituto que fundou para formar pastores." }
+        ],
+        "sombras": "É apontado por estudiosos do pentecostalismo africano, como Paul Gifford e Ruth Marshall, como um dos introdutores do evangelho da prosperidade na Nigéria, com ostentação de líderes e ênfase em riqueza; críticos também questionaram a verificação dos milagres anunciados e o estilo episcopal centralizado da igreja.",
+        "legado": "A Church of God Mission International, liderada depois pela esposa e pelo filho; a Benson Idahosa University; uma geração de pastores pentecostais nigerianos formados ou ordenados por ele."
+      },
+      "tags": ["pregacao-itinerante", "cura-milagres", "missoes", "mentoria", "fe-provisao"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Benson Idahosa", "url": "https://en.wikipedia.org/wiki/Benson_Idahosa" },
+        { "titulo": "DACB: Idahosa, Benson Andrew", "url": "https://dacb.org/stories/nigeria/idahosa-bensona/" },
+        { "titulo": "Benson Idahosa University: Our Founder", "url": "https://biu.edu.ng/?p=2955" },
+        { "titulo": "Ruth Marshall, Political Spiritualities: The Pentecostal Revolution in Nigeria (2009)", "url": "" }
+      ]
+    },
+    {
+      "id": "akindayomi",
+      "nome": "Josiah Akindayomi",
+      "anos": "1909–1980",
+      "ano_ref": 1952,
+      "local": "Nigéria (Ondo, Lagos)",
+      "tradicao": "Aladura (Querubins e Serafins); fundador da Igreja Cristã Redimida de Deus (RCCG)",
+      "papel": "ponte",
+      "avivamento": "Origens da Redeemed Christian Church of God (1947–1952)",
+      "resumo": "Pregador iorubá que fundou em Lagos a Redeemed Christian Church of God e escolheu Enoch Adeboye como sucessor.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes: retorno direto ao Evangelho",
+        "como": "Pouco letrado, atribuía o chamado, o nome da igreja e sua leitura da Bíblia iorubá a revelações diretas; não há mestre humano identificado, e ele deixou os Querubins e Serafins por querer uma prática mais estritamente bíblica.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "DACB, Akindayomi, Josiah: https://dacb.org/stories/nigeria/akindayomi-josiah/; RCCG, Our History: https://www.rccg.org/?p=3284"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Igreja Querubins e Serafins (Moses Orimolade)",
+          "como": "Movimento aladura em que serviu de 1931 a 1947 e onde aprendeu a ênfase em oração, visões e santidade que levou para a RCCG.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "DACB, Akindayomi, Josiah"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1909 na região de Ondo, sudoeste da Nigéria, foi batizado na Igreja Anglicana e, em 1931, entrou na Igreja Querubins e Serafins, onde serviu até 1947. Insatisfeito com práticas que considerava não bíblicas, saiu e formou em Lagos um grupo de oração, a Glory of God Fellowship, que em 1952 se tornou a Redeemed Christian Church of God. Pregava em iorubá; em 1973 converteu-se em suas reuniões o professor de matemática Enoch Adeboye, que virou seu intérprete para o inglês e foi ordenado por ele em 1975. Morreu em 1980, deixando Adeboye como sucessor designado. As datas de sua vida vêm sobretudo de fontes da própria igreja."
+        ],
+        "encontro": "A tradição da RCCG narra que ele se sentia chamado desde jovem e que recebeu em visão o nome da igreja.",
+        "tracos": ["Simplicidade e austeridade", "Rigor quanto à santidade"],
+        "padroes": ["Conduzia a igreja como comunidade de oração"],
+        "habilidades": ["Liderança de comunidade de oração"],
+        "disciplinas": [
+          { "nome": "Oração", "detalhe": "A igreja nasceu como grupo de oração (Glory of God Fellowship, 1947)." },
+          { "nome": "Santidade", "detalhe": "Normas estritas de conduta para os membros, mantidas pela RCCG." }
+        ],
+        "sombras": "Quase tudo o que se sabe dele vem de fontes da própria RCCG, com forte tom hagiográfico.",
+        "legado": "Enoch Adeboye e a Redeemed Christian Church of God."
+      },
+      "tags": ["santidade", "oracao-prolongada", "mentoria"],
+      "fontes": [
+        { "titulo": "DACB: Akindayomi, Josiah", "url": "https://dacb.org/stories/nigeria/akindayomi-josiah/" },
+        { "titulo": "RCCG: Our History", "url": "https://www.rccg.org/?p=3284" }
+      ]
+    },
+    {
+      "id": "adeboye",
+      "nome": "Enoch Adeboye",
+      "anos": "1942–",
+      "ano_ref": 1981,
+      "local": "Nigéria (Lagos, Redemption Camp) e mundo",
+      "tradicao": "Pentecostal (Redeemed Christian Church of God)",
+      "papel": "destaque",
+      "avivamento": "Holy Ghost Service e Holy Ghost Congress da RCCG (meados dos anos 1980–)",
+      "resumo": "Professor de matemática que se converteu em 1973 e, como supervisor geral desde 1981, transformou a pequena Redeemed Christian Church of God numa das maiores igrejas pentecostais do mundo, com reuniões de oração que reúnem multidões.",
+      "principal": {
+        "id": "akindayomi",
+        "nome": "Josiah Akindayomi",
+        "como": "Converteu-se em 29 de julho de 1973 por meio do ministério de Akindayomi, tornou-se um dos intérpretes de seus sermões do iorubá para o inglês, foi ordenado por ele em 1975 e o sucedeu em 1981, conforme a indicação do fundador.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Site oficial de E. A. Adeboye: https://eaadeboye.com/about/; TheCable, Why Adeboye was ordained pastor in 2 years: https://thecable.ng/why-adeboye-was-ordained-pastor-in-2-years"
+      },
+      "outras": [
+        {
+          "id": "hagin",
+          "nome": "Kenneth E. Hagin",
+          "como": "Ligação apenas de ambiente: a ênfase em fé, milagres e prosperidade da RCCG nos anos 1980 e 1990 aproxima-a do movimento da fé de Hagin, que circulava amplamente na Nigéria. Não encontrei nenhuma declaração de Adeboye sobre Hagin.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Nenhuma fonte direta; ver Asonzeh Ukah, A New Paradigm of Pentecostal Power (tese, Bayreuth): https://epub.uni-bayreuth.de/968/1/Ukah.pdf"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 2 de março de 1942 em Ifewara, no atual estado de Osun, numa família pobre, e só começou a escola aos 11 anos. Formou-se em matemática e doutorou-se em matemática aplicada pela Universidade de Lagos, onde lecionou, e depois na Universidade de Ilorin.",
+          "Converteu-se em 29 de julho de 1973 na Redeemed Christian Church of God, então uma igreja pequena, de cultos em iorubá. Tornou-se intérprete de Josiah Akindayomi, foi ordenado pastor em 1975 e, depois da morte do fundador, em 1980, assumiu em 1981 como supervisor geral, deixando pouco depois a carreira universitária.",
+          "Sob sua liderança, a RCCG abriu paróquias modelo para profissionais urbanos, multiplicou igrejas na Nigéria e no exterior e chegou, segundo a própria igreja, a quase duzentos países. Em meados dos anos 1980 criou o Holy Ghost Service, vigília mensal de oração, e a partir de 1998 o Holy Ghost Congress anual de dezembro, no Redemption Camp, na via expressa Lagos–Ibadan, com públicos que a igreja estima em milhões. Em 2008 a revista Newsweek o incluiu entre as cinquenta pessoas mais poderosas do mundo."
+        ],
+        "encontro": "Seu site oficial data a entrega a Cristo em 29 de julho de 1973, nas reuniões de Akindayomi. Desde então, apresenta-se como discípulo que une a fé simples e a santidade do fundador à formação acadêmica.",
+        "tracos": [
+          "Humildade pública e humor",
+          "Autoridade paternal (é chamado de “Daddy G.O.”)",
+          "Disciplina e capacidade administrativa",
+          "Persistência na expansão missionária"
+        ],
+        "padroes": [
+          "Convoca vigílias mensais e jejuns coletivos para toda a igreja",
+          "Expande a igreja com paróquias urbanas e plantação no exterior",
+          "Ensina santidade rigorosa e fé em milagres"
+        ],
+        "habilidades": [
+          "Organização de uma igreja global",
+          "Ensino de fé e santidade em linguagem simples",
+          "Mobilização de multidões para a oração"
+        ],
+        "disciplinas": [
+          { "nome": "Vigília", "detalhe": "O Holy Ghost Service é uma reunião mensal de oração e louvor que entra pela madrugada." },
+          { "nome": "Jejum", "detalhe": "Períodos anuais de jejum e oração convocados para toda a igreja." },
+          { "nome": "Santidade", "detalhe": "Manteve as normas de conduta herdadas de Akindayomi como marca da RCCG." }
+        ],
+        "sombras": "Estudiosos como Asonzeh Ukah analisam a RCCG sob Adeboye como um empreendimento religioso de grande porte, com ênfase em prosperidade, enorme patrimônio no Redemption Camp e proximidade com políticos. Em janeiro de 2017 ele deixou a liderança da RCCG na Nigéria, citando um código de governança que limitava mandatos de líderes de entidades sem fins lucrativos, num episódio de grande repercussão pública; continuou como supervisor geral mundial.",
+        "legado": "A RCCG e sua rede internacional; o Holy Ghost Congress e o Redemption Camp; a Redeemer's University; milhares de pastores formados na igreja."
+      },
+      "tags": ["jejum", "madrugada", "santidade", "cura-milagres", "missoes", "oracao-prolongada"],
+      "fontes": [
+        { "titulo": "E. A. Adeboye, site oficial: About", "url": "https://eaadeboye.com/about/" },
+        { "titulo": "Wikipedia (en): Enoch Adeboye", "url": "https://en.wikipedia.org/wiki/Enoch_Adeboye" },
+        { "titulo": "Asonzeh Ukah, A New Paradigm of Pentecostal Power: A Study of the Redeemed Christian Church of God in Nigeria (Bayreuth)", "url": "https://epub.uni-bayreuth.de/968/1/Ukah.pdf" },
+        { "titulo": "Legit.ng: How Adeboye took over from RCCG founder Josiah Akindayomi", "url": "https://www.legit.ng/people/1733418-how-ddaddy-adeboye-rccg-founder-reverend-josiah-akindayomi/" }
+      ]
+    },
+    {
+      "id": "kolenda",
+      "nome": "Daniel Kolenda",
+      "anos": "1981–",
+      "ano_ref": 2009,
+      "local": "Estados Unidos (Orlando); cruzadas na África e em outros continentes",
+      "tradicao": "Pentecostal (Christ for all Nations)",
+      "papel": "destaque",
+      "avivamento": "Cruzadas de Christ for all Nations (1974–)",
+      "resumo": "Evangelista americano escolhido por Reinhard Bonnke como sucessor à frente de Christ for all Nations, que continua as grandes campanhas evangelísticas ao ar livre na África.",
+      "principal": {
+        "id": "bonnke",
+        "nome": "Reinhard Bonnke",
+        "como": "Entrou na Christ for all Nations e foi escolhido por Bonnke, que disse ter ouvido do Senhor que Kolenda estava designado e ungido para sucedê-lo; assumiu a direção em 2009 e trabalhou ao lado dele até a morte do fundador, em 2019.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "CBN News, From Mail Room to Missionary Evangelist: https://www2.cbn.com/news/world/mail-room-missionary-evangelist-meet-reinhard-bonnkes-successor; Wikipedia (en), Daniel Kolenda: https://en.wikipedia.org/wiki/Daniel_Kolenda"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Família de pregadores (cinco gerações)",
+          "como": "Kolenda é pregador de quinta geração, segundo a Assembleia de Deus americana; cresceu num lar de ministério que o encaminhou cedo à pregação.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "AG News, The Last Crusade (2017): https://news.ag.org/en/articles/news/2017/11/the-last-crusade"
+        },
+        {
+          "id": "steve-hill",
+          "nome": "Steve Hill",
+          "como": "Kolenda estudou na Brownsville Revival School of Ministry, escola nascida do avivamento de Brownsville, em que Steve Hill era o pregador; não encontrei registro de contato pessoal.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Wikipedia (en), Daniel Kolenda"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1981 nos Estados Unidos, numa família com cinco gerações de pregadores. Estudou na Brownsville Revival School of Ministry, em Pensacola, e na Southeastern University, em Lakeland, na Flórida, e começou a pregar ainda jovem.",
+          "Entrou para a Christ for all Nations, em Orlando, começando por funções de bastidores, como lembra a reportagem que o descreve indo da sala de correspondência ao púlpito. Bonnke o escolheu como sucessor; a Wikipedia data a sucessão de 2009, e a passagem pública definitiva aconteceu na cruzada de despedida de Bonnke em Lagos, em novembro de 2017. Trabalhou ao lado do fundador até a morte dele, em dezembro de 2019.",
+          "Como presidente da CfaN, dirige campanhas ao ar livre em países africanos e em outros continentes, com oração em massa por cura e registro de decisões em cartões, e programas de formação de evangelistas. Escreveu livros como Live Before You Die e Unlocking the Miraculous e aparece com frequência em mídias cristãs. Para a CfaN, ele representa a continuidade da visão de Bonnke de uma África “lavada pelo sangue de Jesus”, expressão que o fundador usava em suas campanhas."
+        ],
+        "encontro": "As fontes consultadas não detalham uma experiência datada. Ele apresenta o chamado como algo vivido desde a juventude numa família de pregadores e confirmado pela escolha de Bonnke.",
+        "tracos": [
+          "Ousadia evangelística",
+          "Comunicação jovem e direta",
+          "Lealdade ao mentor"
+        ],
+        "padroes": [
+          "Prega em campanhas ao ar livre com oração em massa pelos enfermos",
+          "Registra e divulga números de decisões",
+          "Forma e mobiliza evangelistas"
+        ],
+        "habilidades": [
+          "Pregação de massa e uso de mídia",
+          "Liderança de organização missionária",
+          "Escrita"
+        ],
+        "disciplinas": [
+          { "nome": "Evangelismo", "detalhe": "Campanhas evangelísticas sucessivas, com equipes locais de acompanhamento dos convertidos." },
+          { "nome": "Oração pelos enfermos", "detalhe": "Oração coletiva por cura em cada noite de campanha, no modelo de Bonnke." },
+          { "nome": "Escritura", "detalhe": "Pregação bíblica simples centrada na cruz e no poder do Espírito." }
+        ],
+        "sombras": "Como nas cruzadas de Bonnke, críticos questionam as estatísticas de decisões e os relatos de cura, sem acompanhamento independente. Não encontrei controvérsias pessoais documentadas.",
+        "legado": "A continuidade da Christ for all Nations depois de Bonnke e a formação de evangelistas; a obra ainda está em curso."
+      },
+      "tags": ["pregacao-itinerante", "cura-milagres", "missoes", "mentoria"],
+      "fontes": [
+        { "titulo": "CBN News: From Mail Room to Missionary Evangelist, Meet Reinhard Bonnke's Successor", "url": "https://www2.cbn.com/news/world/mail-room-missionary-evangelist-meet-reinhard-bonnkes-successor" },
+        { "titulo": "AG News (2017): The Last Crusade", "url": "https://news.ag.org/en/articles/news/2017/11/the-last-crusade" },
+        { "titulo": "Wikipedia (en): Daniel Kolenda", "url": "https://en.wikipedia.org/wiki/Daniel_Kolenda" },
+        { "titulo": "Christianity Today (2019): Reinhard Bonnke died", "url": "https://www.christianitytoday.com/2019/12/reinhard-bonnke-died-evangelist-christ-for-all-nations-afri/" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "nigeria-pentecostal-1970",
+      "nome": "Avivamento pentecostal nigeriano dos anos 1970",
+      "ano_inicio": 1970,
+      "ano_fim": 1990,
+      "local": "Nigéria (universidades, Benin City, Lagos e sudoeste iorubá)",
+      "descricao": "Depois da guerra civil (1967–1970), grupos estudantis e de oração nas universidades e escolas viveram um despertamento pentecostal que deu origem a novas igrejas e renovou outras: a Church of God Mission de Benson Idahosa, a Deeper Life Bible Church e a RCCG renovada sob Enoch Adeboye. O movimento mudou o rosto do cristianismo nigeriano, com ênfase em santidade, cura e, depois, prosperidade.",
+      "pessoas": ["idahosa", "adeboye"],
+      "fonte": "Pew Research Center, Historical Overview of Pentecostalism in Nigeria (2006): https://www.pewresearch.org/religion/2006/10/05/historical-overview-of-pentecostalism-in-nigeria/; Ruth Marshall, Political Spiritualities (2009)"
+    },
+    {
+      "id": "rccg-holy-ghost-1986",
+      "nome": "Holy Ghost Service e Holy Ghost Congress (RCCG)",
+      "ano_inicio": 1986,
+      "ano_fim": 2026,
+      "local": "Lagos e Redemption Camp (via expressa Lagos–Ibadan), Nigéria",
+      "descricao": "O Holy Ghost Service, vigília mensal de oração, começou em meados dos anos 1980 (o ano inicial é aproximado) e, a partir de 1998, ganhou a versão anual de dezembro, o Holy Ghost Congress, com públicos que a igreja estima em milhões. É o principal motor de crescimento e de oração da RCCG sob Enoch Adeboye. Ainda em curso.",
+      "pessoas": ["adeboye"],
+      "fonte": "Sun News, RCCG's Congress of Signs and Wonders: https://www.sunnewsonline.com/rccgs-congress-of-signs-and-wonders/; Asonzeh Ukah, tese de Bayreuth"
+    },
+    {
+      "id": "cfan-cruzadas-1974",
+      "nome": "Cruzadas de Christ for all Nations",
+      "ano_inicio": 1974,
+      "ano_fim": 2026,
+      "local": "África (do sul ao oeste do continente) e outros países",
+      "descricao": "Fundada por Reinhard Bonnke em 1974, a Christ for all Nations passou de uma tenda gigante a campanhas ao ar livre com multidões, sobretudo na Nigéria; a organização afirma ter reunido 1,6 milhão de pessoas numa só noite em Lagos, em 2000, e registrado dezenas de milhões de decisões. Daniel Kolenda assumiu a direção em 2009 e mantém as campanhas. Ainda em curso; os números são da própria organização.",
+      "pessoas": ["bonnke", "kolenda"],
+      "fonte": "Christianity Today (2019), Reinhard Bonnke died: https://www.christianitytoday.com/2019/12/reinhard-bonnke-died-evangelist-christ-for-all-nations-afri/; AG News (2017), The Last Crusade"
+    }
+  ],
+  "ajustes": "Parte 3 de 3, última do g10 (Idahosa, Akindayomi, Adeboye e Kolenda). MUDANÇAS: (1) idahosa: troquei o principal de osborn para lindsay (provável): Lindsay o ordenou com S. G. Elton, e as biografias falam do Christ for the Nations Institute (este ponto a busca não reconferiu). A referência mais próxima, Elton, fica em outras por falta de vaga para nova ponte; Osborn segue como outra, provável. (2) akindayomi: pessoa ACRESCENTADA como ponte, porque é a referência principal documentada de Adeboye e fundador da RCCG; principal pentecostes (provável), já que não há mestre humano identificado. (3) adeboye: troquei o principal de hagin para akindayomi (documentado: conversão em 29 de julho de 1973, intérprete, ordenação em 1975, sucessão em 1981). Não achei nenhuma fonte que ligue Adeboye a Hagin; deixei Hagin só como outra, inferida e declarada sem evidência; não há segunda referência sustentada. (4) kolenda: principal bonnke confirmado; outras: a família de cinco gerações de pregadores e steve-hill (tradição, inferida, pela Brownsville Revival School of Ministry). Data da sucessão: 2009 (Wikipedia), com passagem pública em Lagos em 2017."
+}

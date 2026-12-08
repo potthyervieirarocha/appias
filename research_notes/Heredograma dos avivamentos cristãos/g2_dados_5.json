@@ -1,0 +1,273 @@
+{
+  "grupo": "g2",
+  "pessoas": [
+    {
+      "id": "vicente-ferrer",
+      "nome": "Vicente Ferrer",
+      "anos": "1350–1419",
+      "ano_ref": 1400,
+      "local": "Valência (Aragão); Avignon; Provença, Itália do norte, Suíça, Castela, França e Bretanha",
+      "tradicao": "Dominicano",
+      "papel": "destaque",
+      "avivamento": "Pregações penitenciais de Vicente Ferrer (1399–1419)",
+      "resumo": "Frade dominicano valenciano que, depois de uma doença e de uma visão em Avignon, passou vinte anos pregando penitência e juízo pela Europa ocidental, seguido por companhias de penitentes. Foi o maior pregador de massas do fim da Idade Média e ajudou a encerrar o Grande Cisma.",
+      "principal": {
+        "id": "domingos",
+        "nome": "Domingos de Gusmão (Ordem dos Pregadores)",
+        "como": "Entrou nos dominicanos de Valência em 1367 e entendeu sua missão como a do pregador itinerante e pobre que Domingos fundou. Na visão de 1398 que lançou sua missão, segundo os relatos, Cristo aparece acompanhado de Domingos e de Francisco, ordenando-lhe pregar penitência como eles tinham feito.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Catholic Encyclopedia, St. Vincent Ferrer: https://www.newadvent.org/cathen/15437a.htm; P. Daileader, Saint Vincent Ferrer, His World and Life (2016)"
+      },
+      "outras": [
+        {
+          "id": "francisco",
+          "nome": "Francisco de Assis",
+          "como": "Francisco aparece com Domingos na visão de Avignon (1398) como modelo da pregação itinerante de penitência. A visão vem da tradição hagiográfica (Vida de Ranzano, 1455, e processos de canonização); não encontrei confirmação de que o próprio Vicente a tenha narrado.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "https://www.newadvent.org/cathen/15437a.htm; https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/vincent-ferrer-st"
+        },
+        {
+          "id": null,
+          "nome": "Pedro de Luna (Bento XIII de Avignon)",
+          "como": "Protetor e figura dominante da sua vida até 1416: Vicente defendeu sua legitimidade, foi seu confessor e penitenciário em Avignon (1394–1399) e recebeu dele a autorização para pregar como legado. Em 1416, em Perpignan, retirou-lhe publicamente a obediência, passo decisivo para o fim do Cisma.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://www.catholic.com/magazine/online-edition/vincent-ferrer-and-the-musical-chairs-of-st-peter; Daileader, Saint Vincent Ferrer"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Valência, tradicionalmente em 23 de janeiro de 1350 (há quem proponha datas posteriores), filho de um notário. Entrou nos dominicanos em 1367, estudou lógica, filosofia e teologia em Barcelona, Lérida e Toulouse e ensinou lógica. Ordenado em 1379, defendeu no Grande Cisma a obediência de Avignon (Tratado do cisma moderno, 1380).",
+          "Quando o cardeal aragonês Pedro de Luna se tornou o papa de Avignon Bento XIII (1394), Vicente foi seu confessor. Em 1398, doente e abalado pelas disputas da corte, teve segundo a tradição uma visão de Cristo com Domingos e Francisco que o enviava a pregar penitência; curado, deixou Avignon em novembro de 1399 com a missão de pregador.",
+          "Durante vinte anos percorreu Provença, Piemonte, Lombardia, Suíça, Lyon, Castela, Aragão, França e Bretanha, pregando todos os dias ao ar livre a multidões. Era seguido por uma companhia de padres, notários e penitentes, alguns flagelantes, que faziam procissões. Seu tema era o juízo próximo (Ap 14.7, “temei a Deus e dai-lhe glória, porque é chegada a hora do seu juízo”). Em 1412 foi um dos juízes do Compromisso de Caspe, que deu a coroa de Aragão a Fernando de Antequera.",
+          "Em 6 de janeiro de 1416, em Perpignan, anunciou que Aragão retirava a obediência a Bento XIII, abrindo caminho para o Concílio de Constança encerrar o Cisma. Continuou pregando na França e morreu em Vannes, na Bretanha, em 5 de abril de 1419. Foi canonizado em 1455."
+        ],
+        "encontro": "A virada da sua vida, segundo a tradição hagiográfica, foi a doença de 1398 em Avignon: no terceiro dia, Cristo lhe apareceu com Domingos e Francisco, tocou-o, curou-o e mandou-o pregar penitência pelo mundo. Os relatos dependem da Vida escrita por Pietro Ranzano (1455) e dos processos de canonização. Não há descrição de uma experiência do Espírito nos sermões que conhecemos; o que aparece é a convicção de ser enviado como mensageiro do juízo, a ponto de se apresentar como o anjo do Apocalipse 14.",
+        "tracos": [
+          "Eloquência dramática, com gestos e encenação",
+          "Senso apocalíptico urgente",
+          "Ascetismo pessoal rigoroso",
+          "Habilidade política e coragem de romper com o antigo protetor"
+        ],
+        "padroes": [
+          "Celebrar missa cantada e pregar em seguida, todos os dias, por longas horas",
+          "Organizar companhias de penitentes que o seguiam de cidade em cidade",
+          "Reconciliar facções e famílias inimigas nas cidades",
+          "Pregar a judeus e muçulmanos visando à conversão"
+        ],
+        "habilidades": [
+          "Pregação de massas ao ar livre, com imagens, diálogos e exemplos",
+          "Lógica e teologia escolásticas",
+          "Mediação política e eclesiástica",
+          "Logística de uma missão itinerante de grande porte"
+        ],
+        "disciplinas": [
+          { "nome": "Jejum", "detalhe": "Testemunhas dos processos dizem que jejuava quase todos os dias e não comia carne." },
+          { "nome": "Missa e confissão diárias", "detalhe": "Confessava-se e celebrava todos os dias antes de pregar." },
+          { "nome": "Preparação do sermão", "detalhe": "Estudo e oração antes de cada pregação; segundo a tradição, recomendava buscar primeiro a Deus e só depois o livro." },
+          { "nome": "Penitência corporal e pobreza", "detalhe": "Disciplina corporal, sono breve e deslocamentos a pé; no fim da vida, por causa de uma ferida na perna, montado num burro." }
+        ],
+        "sombras": "Sua pregação coincidiu com uma onda de conversões de judeus sob forte pressão em Castela e Aragão (1411–1416) e apoiou leis de segregação, como as de Valladolid (1412); historiadores discutem até que ponto ele as inspirou. Anunciou que o Anticristo já tinha nascido e que o fim estava próximo, o que não se cumpriu. Defendeu por décadas o papa de Avignon. As companhias de flagelantes que o seguiam foram criticadas por Jean Gerson em carta enviada a ele durante o Concílio de Constança (1417). Muitos milagres atribuídos a ele vêm de hagiografia tardia.",
+        "legado": "Os sermões anotados por ouvintes (reportationes) em catalão e latim; o modelo de missão popular itinerante; a cultura religiosa valenciana. Contemporâneos como Bernardino de Siena levaram adiante a pregação de massa penitencial no século XV."
+      },
+      "tags": ["pregacao-itinerante", "arrependimento", "jejum", "simplicidade", "comunidade", "cura-milagres"],
+      "fontes": [
+        { "titulo": "Catholic Encyclopedia, St. Vincent Ferrer", "url": "https://www.newadvent.org/cathen/15437a.htm" },
+        { "titulo": "Encyclopedia.com, Vincent Ferrer, St.", "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/vincent-ferrer-st" },
+        { "titulo": "Philip Daileader, Saint Vincent Ferrer, His World and Life (2016)", "url": "" },
+        { "titulo": "Pietro Ranzano, Vita S. Vincentii Ferrerii (1455)", "url": "" }
+      ]
+    },
+    {
+      "id": "wycliffe",
+      "nome": "John Wycliffe",
+      "anos": "c. 1328–1384",
+      "ano_ref": 1378,
+      "local": "Inglaterra (Yorkshire; Oxford; Lutterworth)",
+      "tradicao": "Escolástica de Oxford; precursor da Reforma (lolardos)",
+      "papel": "destaque",
+      "avivamento": "Lolardos (a partir de c. 1382)",
+      "resumo": "Teólogo de Oxford que proclamou a Escritura lei suprema de Cristo, atacou riquezas e poder do clero e inspirou a primeira tradução completa da Bíblia para o inglês. Seus pregadores pobres e suas ideias geraram os lolardos e alimentaram Jan Hus.",
+      "principal": {
+        "id": "agostinho",
+        "nome": "Agostinho de Hipona",
+        "como": "Wycliffe reconheceu em Agostinho sua maior dívida: dele tirou a doutrina da graça, a Igreja como comunidade dos predestinados e, da Cidade de Deus, a relação entre propriedade, justiça e autoridade divina.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "https://christianhistoryinstitute.org/magazine/article/john-wycliffe-and-the-dawn-of-the-reformation; Stanford Encyclopedia of Philosophy, John Wyclif's Political Philosophy: https://plato.stanford.edu/archives/win2013/entries/wyclif-political/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Ricardo FitzRalph, arcebispo de Armagh",
+          "como": "Em Sobre a pobreza do Salvador, FitzRalph ensinou que o domínio legítimo se funda na graça; Wycliffe desenvolveu essa tese em Sobre o domínio civil (1375–1376), base dos ataques às posses do clero.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/wyclif-john; https://plato.stanford.edu/archives/win2013/entries/wyclif-political/"
+        },
+        {
+          "id": null,
+          "nome": "Thomas Bradwardine",
+          "como": "Sobre a causa de Deus contra os pelagianos, de Bradwardine, recuperou a doutrina paulino-agostiniana da graça e marcou o jovem Wycliffe, que depois rejeitou seu predestinacionismo extremo para preservar alguma liberdade humana.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "https://christianhistoryinstitute.org/magazine/article/john-wycliffe-and-the-dawn-of-the-reformation; https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/wyclif-john"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Yorkshire por volta de 1328 e fez toda a carreira em Oxford: fellow de Merton, mestre de Balliol (c. 1360), doutor em teologia (1372). Filósofo realista, opôs-se aos nominalistas. Em 1374 recebeu a paróquia de Lutterworth e entrou no serviço da coroa, numa embaixada a Bruges para negociar com enviados do papa, sob a proteção de João de Gaunt.",
+          "Em Sobre o domínio civil (1375–1376) sustentou que só quem está em graça exerce autoridade legítima e que o poder civil pode tirar bens do clero corrupto. Gregório XI condenou 18 proposições em 1377. O Grande Cisma (1378) o radicalizou: escreveu sobre a verdade da Sagrada Escritura, lei suprema de Cristo, sobre a Igreja como corpo dos predestinados e chamou o papado de Anticristo.",
+          "Entre 1379 e 1381 atacou a transubstanciação, perdeu o apoio de Gaunt e foi condenado em Oxford. A Revolta dos Camponeses (1381) foi atribuída a suas ideias, sem prova. O sínodo de Blackfriars (1382) condenou 24 proposições, e seus seguidores em Oxford foram obrigados a se retratar. Retirado em Lutterworth, escreveu sem parar, inspirou a tradução da Bíblia para o inglês, feita por colaboradores como Nicholas Hereford, e apoiou “pregadores pobres” que levavam a Escritura ao povo.",
+          "Sofreu um derrame durante a missa e morreu em 31 de dezembro de 1384. O Concílio de Constança o declarou herege em 1415; em 1428 seus ossos foram exumados, queimados e as cinzas jogadas no rio Swift."
+        ],
+        "encontro": "Não há relato de conversão nem de experiência mística. A mudança de Wycliffe foi intelectual e espiritual ao mesmo tempo: do filósofo escolástico ao “doutor evangélico” que submetia tudo à Escritura, lida como lei de Cristo suficiente para a Igreja. As fontes não registram ênfase especial na obra sentida do Espírito Santo.",
+        "tracos": [
+          "Coragem intelectual e polêmica cortante",
+          "Rigor lógico",
+          "Austeridade pessoal",
+          "Indignação contra a riqueza e a corrupção do clero"
+        ],
+        "padroes": [
+          "Escrever tratados latinos e panfletos em inglês contra abusos",
+          "Pregar em Oxford, Londres e Lutterworth",
+          "Enviar pregadores leigos e clérigos com a Escritura",
+          "Apoiar-se em protetores políticos"
+        ],
+        "habilidades": [
+          "Lógica e metafísica realistas",
+          "Exegese: comentou a Bíblia inteira (Postilla)",
+          "Mobilização de discípulos e tradutores"
+        ],
+        "disciplinas": [
+          { "nome": "Estudo bíblico sistemático", "detalhe": "Comentário a toda a Bíblia nos anos 1370 e defesa da Escritura como autoridade suprema." },
+          { "nome": "Pregação", "detalhe": "Sermões em latim e em inglês até o fim da vida, em Lutterworth." },
+          { "nome": "Simplicidade de vida", "detalhe": "Defendia a pobreza apostólica do clero; até adversários reconheciam sua vida sóbria." }
+        ],
+        "sombras": "Atacou o acúmulo de benefícios, mas manteve uma prebenda (Aust, em Westbury-on-Trym) enquanto vivia em Oxford. Dependeu da proteção de João de Gaunt e de interesses de nobres que queriam os bens da Igreja. Seu predestinacionismo e a linguagem do papa como Anticristo foram virulentos. A negação da transubstanciação dividiu os próprios apoiadores. A tradução da Bíblia foi obra de discípulos; sua participação pessoal é incerta.",
+        "legado": "Os lolardos (Nicholas Hereford, John Purvey, John Oldcastle); cerca de 250 manuscritos da Bíblia wycliffita; Jan Hus e a reforma boêmia, que receberam seus livros; William Tyndale e a Reforma inglesa, cuja historiografia protestante passou a chamá-lo de “estrela da manhã da Reforma”."
+      },
+      "tags": ["escritura", "estudo", "pregacao-itinerante", "mentoria", "sofrimento"],
+      "fontes": [
+        { "titulo": "Christian History Institute, John Wycliffe and the Dawn of the Reformation", "url": "https://christianhistoryinstitute.org/magazine/article/john-wycliffe-and-the-dawn-of-the-reformation" },
+        { "titulo": "Stanford Encyclopedia of Philosophy, John Wyclif's Political Philosophy", "url": "https://plato.stanford.edu/archives/win2013/entries/wyclif-political/" },
+        { "titulo": "Encyclopedia.com, Wyclif, John", "url": "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/wyclif-john" },
+        { "titulo": "Anne Hudson, The Premature Reformation: Wycliffite Texts and Lollard History (1988)", "url": "" }
+      ]
+    },
+    {
+      "id": "hus",
+      "nome": "Jan Hus",
+      "anos": "c. 1370–1415",
+      "ano_ref": 1410,
+      "local": "Boêmia (Husinec, Praga, sul da Boêmia); Constança",
+      "tradicao": "Reforma boêmia (hussitas)",
+      "papel": "destaque",
+      "avivamento": "Movimento hussita (1402–1436)",
+      "resumo": "Pregador da Capela de Belém em Praga e reitor da universidade, que uniu a reforma moral tcheca às ideias de Wycliffe. Queimado em Constança por não se retratar, tornou-se símbolo da fidelidade à verdade e pai da Reforma boêmia.",
+      "principal": {
+        "id": "wycliffe",
+        "nome": "John Wycliffe",
+        "como": "Os escritos filosóficos de Wycliffe circulavam em Praga nos anos 1390, e Hus copiou vários deles; as obras teológicas chegaram por volta de 1401, trazidas de Oxford por Jerônimo de Praga. Hus defendeu os livros de Wycliffe contra a queima de 1410, e seu tratado Sobre a Igreja (1413) segue de perto o de Wycliffe. Não adotou tudo: manteve a transubstanciação.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "https://www.britannica.com/biography/Jan-Hus; https://www.worldhistory.org/Bohemian_Reformation; M. Spinka, John Hus: A Biography (1968)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Jan Milíč de Kroměříž",
+          "como": "Pregador da conversão em Praga (†1374), que fundou uma casa para prostitutas convertidas e pregava em tcheco. Seus discípulos fundaram em 1391 a Capela de Belém para pregação em língua tcheca, no espírito dele; Hus foi seu pregador a partir de 1402. Hus nasceu pouco antes da morte de Milíč: a ligação é de tradição.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "https://www.worldhistory.org/Bohemian_Reformation; https://christianhistoryinstitute.org/magazine/article/hus-reformation-connection"
+        },
+        {
+          "id": null,
+          "nome": "Matěj de Janov",
+          "como": "Discípulo de Milíč e mestre em Praga (†1393), autor das Regras do Antigo e do Novo Testamento, que defendiam a comunhão frequente e opunham a verdadeira e a falsa Igreja. Os estudiosos não sabem quanto Hus o leu diretamente.",
+          "ligacao": "leitura",
+          "confianca": "inferida",
+          "fonte": "https://www.worldhistory.org/Bohemian_Reformation"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Husinec, no sul da Boêmia, por volta de 1370, em família pobre. Estudou na Universidade de Praga (bacharel em 1393, mestre em 1396) e foi ordenado sacerdote em 1400. Ele mesmo confessou mais tarde que buscara o sacerdócio por uma vida confortável e respeitada, até que a Escritura o mudou.",
+          "Em 1402 tornou-se pregador da Capela de Belém, onde pregava em tcheco a multidões, e foi confessor da rainha Sofia. Leu Wycliffe com entusiasmo, enquanto a universidade se dividia: em 1403 os mestres alemães condenaram 45 artigos wycliffitas. O decreto de Kutná Hora (1409) deu maioria aos tchecos, e Hus foi eleito reitor. Em 1410 o arcebispo Zbyněk queimou os livros de Wycliffe e excomungou Hus.",
+          "Em 1412 Hus atacou as indulgências vendidas para a cruzada de João XXIII contra Nápoles; Praga foi posta sob interdito e ele saiu da cidade. No sul da Boêmia pregou ao ar livre e escreveu Sobre a Igreja (1413), uma Postila em tcheco e tratados contra a simonia; atribui-se a ele uma reforma da ortografia tcheca.",
+          "Em 1414 foi ao Concílio de Constança com salvo-conduto do rei Sigismundo, mas foi preso em novembro. Recusou-se a abjurar proposições que dizia nunca ter ensinado e foi queimado em 6 de julho de 1415; as cinzas foram lançadas no Reno. As cartas da prisão mostram serenidade e preocupação pastoral até o fim."
+        ],
+        "encontro": "Não há experiência mística narrada. A virada de Hus foi moral e bíblica: do clérigo que buscava status ao pregador que se sentia obrigado pela verdade das Escrituras, reforçada pela leitura de Wycliffe e pela tradição de pregação de Milíč. As fontes não falam de uma experiência específica do Espírito Santo; a marca de Hus é a obediência à consciência e a Cristo como juiz supremo, a quem apelou em 1412.",
+        "tracos": [
+          "Coragem moral e fidelidade à consciência",
+          "Calor pastoral com o povo simples",
+          "Ardor polêmico contra a simonia",
+          "Certa ingenuidade política (confiou no salvo-conduto)"
+        ],
+        "padroes": [
+          "Pregar em tcheco na Capela de Belém com grande frequência, nos domingos e dias santos",
+          "Denunciar publicamente os vícios do clero e o comércio de indulgências",
+          "Escrever cartas aos fiéis para sustentá-los na perseguição",
+          "Apelar a Cristo acima das autoridades eclesiásticas"
+        ],
+        "habilidades": [
+          "Pregação popular em vernáculo",
+          "Liderança universitária e debate teológico",
+          "Escrita em tcheco e cuidado com a língua",
+          "Canto e hinos (hinos tchecos atribuídos a ele)"
+        ],
+        "disciplinas": [
+          { "nome": "Pregação e estudo bíblico", "detalhe": "Preparação constante de sermões a partir das leituras do ano litúrgico, base das Postilas." },
+          { "nome": "Canto congregacional", "detalhe": "A Capela de Belém cultivava o canto de hinos em tcheco, coisa rara no seu tempo." },
+          { "nome": "Oração e Escritura na prisão", "detalhe": "As cartas de Constança mostram oração, leitura bíblica e preparação para a morte." }
+        ],
+        "frase": { "texto": "Busca a verdade, ouve a verdade, aprende a verdade, ama a verdade, fala a verdade, guarda a verdade, defende a verdade até a morte.", "fonte": "Jan Hus, Exposição da fé (Výklad víry, 1412)" },
+        "sombras": "Envolveu-se na política universitária e no nacionalismo tcheco contra os mestres alemães (decreto de Kutná Hora). Desobedeceu a excomunhões e interditos. As guerras hussitas (1419–1434), com violência de ambos os lados, vieram depois de sua morte, mas em seu nome. Adotou ideias de Wycliffe às vezes sem as fontes completas, o que alimentou mal-entendidos no processo.",
+        "legado": "Jerônimo de Praga, queimado em 1416; os hussitas (utraquistas e taboritas); a Unidade dos Irmãos (1457), de onde vieram Comênio e, mais tarde, os morávios de Zinzendorf. Lutero, ao ler Hus em 1520, escreveu que “somos todos hussitas sem saber”."
+      },
+      "tags": ["escritura", "sofrimento", "pregacao-itinerante", "estudo", "adoracao", "santidade"],
+      "fontes": [
+        { "titulo": "Britannica, Jan Hus", "url": "https://www.britannica.com/biography/Jan-Hus" },
+        { "titulo": "World History Encyclopedia, Bohemian Reformation", "url": "https://www.worldhistory.org/Bohemian_Reformation" },
+        { "titulo": "Matthew Spinka (trad.), The Letters of John Hus (1972); Pedro de Mladoňovice, Relato do processo e da morte de Hus", "url": "" },
+        { "titulo": "Christian History Institute, The Reformation Connection", "url": "https://christianhistoryinstitute.org/magazine/article/hus-reformation-connection" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "lolardos-1382",
+      "nome": "Lolardos",
+      "ano_inicio": 1382,
+      "ano_fim": 1530,
+      "local": "Inglaterra (Oxford, Leicester, Londres e regiões rurais)",
+      "descricao": "Seguidores de Wycliffe que levavam a Bíblia em inglês a grupos de leitura em casas, com pregadores itinerantes. Perseguidos a partir de 1401 (estatuto contra hereges) e da revolta de John Oldcastle (1414), sobreviveram em pequenos núcleos até se fundirem com a Reforma inglesa no século XVI.",
+      "pessoas": ["wycliffe"],
+      "fonte": "Anne Hudson, The Premature Reformation (1988); https://christianhistoryinstitute.org/magazine/article/john-wycliffe-and-the-dawn-of-the-reformation"
+    },
+    {
+      "id": "vicente-ferrer-1399",
+      "nome": "Pregações penitenciais de Vicente Ferrer",
+      "ano_inicio": 1399,
+      "ano_fim": 1419,
+      "local": "Provença, Piemonte e Lombardia, Suíça, Castela, Aragão, França e Bretanha",
+      "descricao": "Durante vinte anos Vicente Ferrer pregou diariamente penitência e juízo para multidões ao ar livre, seguido por companhias de penitentes. As fontes falam de reconciliações de facções, conversões e restituições; ao mesmo tempo, sua pregação coincidiu com conversões forçadas de judeus e leis de segregação na Península Ibérica.",
+      "pessoas": ["vicente-ferrer"],
+      "fonte": "https://www.newadvent.org/cathen/15437a.htm; P. Daileader, Saint Vincent Ferrer, His World and Life (2016)"
+    },
+    {
+      "id": "hussitas-1402",
+      "nome": "Reforma boêmia e movimento hussita",
+      "ano_inicio": 1402,
+      "ano_fim": 1436,
+      "local": "Praga e Boêmia",
+      "descricao": "Da pregação de Hus na Capela de Belém (1402), herdeira de Milíč e Matěj de Janov, nasceu um movimento de reforma com pregação em tcheco, cânticos populares e comunhão nas duas espécies. Depois da execução de Hus (1415), a Boêmia rompeu com Roma e resistiu a cinco cruzadas (1420–1431) até os Compactos de Basileia (1436). Do ramo pacifista nasceu a Unidade dos Irmãos (1457).",
+      "pessoas": ["hus"],
+      "fonte": "https://www.worldhistory.org/Bohemian_Reformation; https://www.britannica.com/biography/Jan-Hus"
+    }
+  ],
+  "ajustes": "Parte 5 de 6 do grupo g2 (Vicente Ferrer, Wycliffe, Hus). MUDANÇAS: (1) vicente-ferrer: principal domingos mantido, como tradição documentada (frade dominicano desde 1367). Preenchi as outras com francisco (presente na visão de Avignon de 1398, provável, pois depende da hagiografia) e Pedro de Luna/Bento XIII (pessoal, documentada), que foi a figura dominante da sua vida até a ruptura de 1416, embora não seja modelo espiritual. (2) wycliffe: principal agostinho mantido e confirmado (o próprio Wycliffe declarou a dívida). Nas outras, troquei Grosseteste por Ricardo FitzRalph (fonte direta da teoria do domínio pela graça); Bradwardine mantido. Grosseteste foi autoridade muito citada por Wycliffe, mas as fontes apontam FitzRalph e Bradwardine como dependências mais diretas. (3) hus: principal wycliffe mantido (documentada). Milíč e Matěj de Janov ficaram em outras, mas com confiança rebaixada: Milíč como tradição provável (a Capela de Belém foi fundada por seus discípulos) e Janov como inferida (não há prova de leitura direta). Jerônimo de Praga levou a Praga as obras teológicas de Wycliffe por volta de 1401; a data de 1391 dada por uma das fontes parece confundir a fundação da Capela de Belém."
+}

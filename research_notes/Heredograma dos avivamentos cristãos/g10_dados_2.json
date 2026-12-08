@@ -1,0 +1,251 @@
+{
+  "grupo": "g10",
+  "pessoas": [
+    {
+      "id": "heidi-baker",
+      "nome": "Heidi Baker",
+      "anos": "1959–",
+      "ano_ref": 1998,
+      "local": "Estados Unidos; Ásia e Inglaterra; Moçambique (Maputo, Pemba)",
+      "tradicao": "Pentecostal-carismática (Iris Global; renovação de Toronto)",
+      "papel": "destaque",
+      "avivamento": "Movimento de Iris em Moçambique (1995–)",
+      "resumo": "Missionária americana e doutora em teologia que, com o marido Rolland Baker, fundou Iris Ministries; depois de sua experiência na renovação de Toronto, viu em Moçambique uma rede de milhares de igrejas e um amplo trabalho com órfãos e pobres.",
+      "principal": {
+        "id": "randy-clark",
+        "nome": "Randy Clark",
+        "como": "Numa conferência em Toronto com Randy Clark (janeiro de 1998, segundo uma das fontes), ele orou por ela e perguntou se ela queria a nação de Moçambique; ela gritou que sim e passou dias sob forte experiência do Espírito. Heidi diz que tudo o que lhe aconteceu quando Randy orou por ela aconteceu com os moçambicanos quando ela orou por eles.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Charisma, How Heidi Baker's Supernatural Encounter with Holy Spirit Is Changing Nations: https://mycharisma.com/culture/how-heidi-baker-s-supernatural-encounter-with-holy-spirit-is-changing-nations/; Global Awakening, Touched by God: https://globalawakening.com/touched-by-god-the-story-of-rolland-and-heidi-baker/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Rolland Baker (marido)",
+          "como": "Cofundador de Iris Ministries (1980) e parceiro de todo o ministério; com ele Heidi trabalhou na Ásia, em Londres e em Moçambique, e as primeiras idas a Toronto partiram dele.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Global Awakening, Touched by God; Rolland e Heidi Baker, There Is Always Enough (2003)"
+        },
+        {
+          "id": null,
+          "nome": "H. A. Baker (avô de Rolland)",
+          "como": "Missionário pentecostal na China e fundador do orfanato Adullam, em Yunnan, cujas crianças relataram visões narradas em Visions Beyond the Veil; o casal tomou esse orfanato e sua dependência de Deus como modelo para Iris.",
+          "ligacao": "tradicao",
+          "confianca": "provavel",
+          "fonte": "Rolland e Heidi Baker, There Is Always Enough (2003); a busca desta rodada não reconferiu o livro de H. A. Baker"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1959 na Califórnia. Aos 16 anos, numa temporada numa reserva indígena choctaw, no Mississippi, converteu-se ouvindo um pregador nativo-americano e, pouco depois, relatou um chamado para ser missionária na Ásia, na Inglaterra e na África.",
+          "Casou-se em 1980 com Rolland Baker e fundou com ele Iris Ministries. O casal trabalhou por anos entre os pobres da Ásia, sobretudo em Hong Kong, e depois em Londres, onde Heidi concluiu um doutorado em teologia sistemática no King's College (1995).",
+          "Em 1995 mudaram-se para Moçambique, recém-saído da guerra civil, e assumiram um orfanato estatal em ruínas perto de Maputo; depois de perderem o local, continuaram a receber as crianças. As idas a Toronto entre 1995 e 1998 e a oração de Randy Clark marcaram o começo de uma fase de expansão: depois das enchentes de 2000, igrejas se multiplicaram no interior, sobretudo no norte, e a base principal passou para Pemba, em Cabo Delgado.",
+          "Iris, hoje Iris Global, mantém centros de acolhimento de crianças, escolas, uma escola de missões e uma rede de igrejas que o ministério conta em milhares. Desde 2017 a insurgência armada em Cabo Delgado atinge regiões onde Iris trabalha. Heidi resume sua missão como amar a pessoa que está diante dela, uma de cada vez, e prega esse tema em conferências no mundo inteiro."
+        ],
+        "encontro": "Numa das idas a Toronto, depois de Randy Clark orar por ela e perguntar se queria Moçambique, ela relata ter ficado dias prostrada sob a presença de Deus, sem conseguir cuidar de si. Conta também uma visão em que Jesus, cercado de uma multidão de crianças, lhe disse que sempre haveria o bastante, porque ele havia morrido, frase que deu título ao livro There Is Always Enough.",
+        "tracos": [
+          "Compaixão pelos pobres e órfãos",
+          "Ousadia na fé",
+          "Ternura e atenção à pessoa diante dela",
+          "Resistência física e emocional"
+        ],
+        "padroes": [
+          "Senta-se no chão com crianças e pobres e insiste em parar por cada pessoa",
+          "Ora por cegos e surdos nas aldeias do interior",
+          "Leva equipes a aldeias remotas para evangelismo e plantação de igrejas"
+        ],
+        "habilidades": [
+          "Plantação de igrejas em áreas rurais",
+          "Ensino teológico (doutora em teologia)",
+          "Ministério de cura e de compaixão"
+        ],
+        "disciplinas": [
+          { "nome": "Oração e adoração", "detalhe": "Longos tempos de adoração e de oração que ela chama de intimidade com Jesus, tema central de seu ensino." },
+          { "nome": "Fé para o sustento", "detalhe": "Dependência de doações para alimentar milhares de crianças; There Is Always Enough relata episódios de provisão." },
+          { "nome": "Serviço aos pobres", "detalhe": "Acolhimento diário de órfãos, crianças de rua e famílias pobres nos centros de Iris." }
+        ],
+        "frase": {
+          "texto": "Tudo o que aconteceu comigo quando Randy orou por mim em Toronto aconteceu com eles quando orei por eles em Moçambique.",
+          "fonte": "Heidi Baker, citada pela revista Charisma (tradução)"
+        },
+        "sombras": "Os relatos de curas de cegos e surdos, e até de ressurreições, vêm sobretudo de fontes do próprio ministério. Um estudo publicado no Southern Medical Journal (2010), conduzido por Candy Gunther Brown e colegas, registrou melhoras de audição e visão após oração em Moçambique, mas sua metodologia é discutida. O ministério também herda as críticas feitas às manifestações da renovação de Toronto. Não encontrei escândalo pessoal documentado.",
+        "legado": "Iris Global e sua rede de igrejas e centros de crianças; milhares de missionários formados na escola de missões de Pemba; influência sobre a renovação carismática ligada a Toronto e à Global Awakening."
+      },
+      "tags": ["servico-pobres", "cura-milagres", "missoes", "fe-provisao", "adoracao", "busca-espirito", "simplicidade"],
+      "fontes": [
+        { "titulo": "Charisma: How Heidi Baker's Supernatural Encounter with Holy Spirit Is Changing Nations", "url": "https://mycharisma.com/culture/how-heidi-baker-s-supernatural-encounter-with-holy-spirit-is-changing-nations/" },
+        { "titulo": "Christianity Today (2012): Miracles in Mozambique", "url": "https://christianitytoday.com/ct/2012/may/miracles-in-mozambique.html" },
+        { "titulo": "Global Awakening: Touched by God, the Story of Rolland and Heidi Baker", "url": "https://globalawakening.com/touched-by-god-the-story-of-rolland-and-heidi-baker/" },
+        { "titulo": "Rolland e Heidi Baker, There Is Always Enough (2003)", "url": "" }
+      ]
+    },
+    {
+      "id": "pete-greig",
+      "nome": "Pete Greig",
+      "anos": "1968–",
+      "ano_ref": 1999,
+      "local": "Inglaterra (Chichester, Guildford)",
+      "tradicao": "Evangélico carismático britânico",
+      "papel": "destaque",
+      "avivamento": "Movimento de oração 24-7 (1999–)",
+      "resumo": "Fundador do 24-7 Prayer, que começou em 1999 com uma sala de oração contínua em Chichester, inspirada nos morávios de Herrnhut, e se espalhou para milhares de salas de oração em mais da metade dos países do mundo.",
+      "principal": {
+        "id": "zinzendorf",
+        "nome": "Nikolaus von Zinzendorf",
+        "como": "Greig diz que o 24-7 foi inspirado pelos morávios de Herrnhut, que, sob Zinzendorf, mantiveram oração contínua por cem anos a partir de 1727; o raciocínio inicial foi: se eles oraram cem anos sem parar, nós podemos tentar um mês. Ele escreveu sobre Zinzendorf e os morávios em seus livros.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Premier Christianity, Pete Greig: the bewildered founder of 24/7 Prayer: https://www.premierchristianity.com/interviews/pete-greig-the-bewildered-founder-of-24/7-prayer/719.article; Pete Greig e Dave Roberts, Red Moon Rising (2003)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Samie Greig (esposa)",
+          "como": "Parceira na fundação do 24-7; a doença dela, um tumor cerebral com epilepsia, nos primeiros anos do movimento, levou Greig a escrever God on Mute, sobre orações não respondidas, e marcou sua maneira honesta de falar de oração.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Pete Greig, God on Mute (2007); Church Times, Interview: Pete Greig (2016): https://www.churchtimes.co.uk/articles/2016/21-october/features/interviews/interview-pete-greig-founder-of-24-7"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1968 na Inglaterra e cresceu no meio das igrejas carismáticas britânicas, trabalhando com jovens e missão. Em setembro de 1999, com um grupo de estudantes em Chichester, no sul da Inglaterra, abriu numa sala alugada uma sala de oração contínua para tentar orar 24 horas por dia durante um mês; a oração continuou por meses e passou a outras igrejas, universidades e países.",
+          "O movimento foi lançado oficialmente em 2000 e cresceu para mais de 10 mil salas de oração em mais da metade dos países do mundo, segundo o próprio 24-7. Ao lado da oração vieram comunidades de oração, missão e justiça chamadas Boiler Rooms, trabalhos de missão na vida noturna (como em Ibiza) e, mais tarde, o devocional diário Lectio 365.",
+          "Greig foi por alguns anos diretor de oração da Holy Trinity Brompton e do Alpha, fundou e pastoreou a Emmaus Rd Church, em Guildford, e escreveu, entre outros, Red Moon Rising (2003, com Dave Roberts), God on Mute (2007), Dirty Glory (2016) e How to Pray (2019). Seus livros falam com franqueza da doença da esposa e de orações não respondidas. Com o Alpha, produziu o curso em vídeo The Prayer Course, usado por igrejas de várias tradições para ensinar a orar."
+        ],
+        "encontro": "Greig conta o começo como resposta a uma visão recebida em 1999 e à história de Herrnhut: o encontro decisivo foi coletivo, na sala de oração de Chichester, onde, segundo ele, a oração não parou quando terminou o mês planejado e jovens que não tinham experiência de oração passaram noites inteiras orando.",
+        "tracos": [
+          "Honestidade sobre dúvida e oração não respondida",
+          "Humor e informalidade",
+          "Criatividade",
+          "Humildade de fundador que se diz perplexo com o que aconteceu"
+        ],
+        "padroes": [
+          "Abre salas de oração 24 horas que unem oração, arte e escrita nas paredes",
+          "Une oração, missão e justiça nas comunidades Boiler Room",
+          "Escreve a partir das próprias crises"
+        ],
+        "habilidades": [
+          "Mobilização de jovens para a oração",
+          "Escrita acessível sobre oração",
+          "Formação de comunidades e redes"
+        ],
+        "disciplinas": [
+          { "nome": "Intercessão contínua", "detalhe": "Turnos de uma hora em salas de oração 24 horas, mantidas por semanas ou meses." },
+          { "nome": "Lectio divina", "detalhe": "Lectio 365, devocional diário do 24-7 que conduz a oração a partir de um texto bíblico." },
+          { "nome": "Comunidade", "detalhe": "Ritmos comuns de oração, missão e justiça nas Boiler Rooms, inspirados em comunidades monásticas." },
+          { "nome": "Diário", "detalhe": "Paredes e cadernos de oração nas salas, onde os participantes escrevem pedidos e respostas." }
+        ],
+        "sombras": "Não encontrei controvérsias públicas bem documentadas sobre ele. O próprio Greig escreve sobre fracassos, cansaço e orações não respondidas.",
+        "legado": "O 24-7 Prayer International; a difusão de salas de oração contínua em igrejas e universidades; o Lectio 365; influência no ressurgimento das casas de oração no Reino Unido e no mundo."
+      },
+      "tags": ["intercessao", "oracao-prolongada", "comunidade", "diario", "missoes", "adoracao"],
+      "fontes": [
+        { "titulo": "Premier Christianity: Pete Greig, the bewildered founder of 24/7 Prayer", "url": "https://www.premierchristianity.com/interviews/pete-greig-the-bewildered-founder-of-24/7-prayer/719.article" },
+        { "titulo": "Church Times (2016): Interview: Pete Greig, founder of 24-7", "url": "https://www.churchtimes.co.uk/articles/2016/21-october/features/interviews/interview-pete-greig-founder-of-24-7" },
+        { "titulo": "24-7 Prayer: Pete Greig", "url": "https://www.24-7prayer.com/team/pete-greig/" },
+        { "titulo": "Pete Greig e Dave Roberts, Red Moon Rising (2003)", "url": "" }
+      ]
+    },
+    {
+      "id": "gumbel",
+      "nome": "Nicky Gumbel",
+      "anos": "1955–",
+      "ano_ref": 1993,
+      "local": "Inglaterra (Londres, Holy Trinity Brompton)",
+      "tradicao": "Anglicana evangélica e carismática",
+      "papel": "destaque",
+      "avivamento": "Renovação na Holy Trinity Brompton e Curso Alpha (1990–)",
+      "resumo": "Ex-advogado e pastor anglicano que transformou o Curso Alpha, da Holy Trinity Brompton, numa introdução ao cristianismo usada por igrejas de quase todas as tradições no mundo inteiro.",
+      "principal": {
+        "id": "wimber",
+        "nome": "John Wimber",
+        "como": "Wimber visitou a Holy Trinity Brompton a partir de 1982 e várias vezes nos anos 1980 e 1990; estudos sobre o Alpha apontam seu ministério como a maior influência do curso, sobretudo no fim de semana sobre o Espírito Santo e na oração pela vinda do Espírito. Gumbel começou a se preparar para a ordenação nesse mesmo ano de 1982.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Wikipedia (en), Alpha course: https://en.wikipedia.org/wiki/Alpha_course; Wikipedia (en), Nicky Gumbel: https://en.wikipedia.org/wiki/Nicky_Gumbel"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Sandy Millar",
+          "como": "Vigário da Holy Trinity Brompton, que recebeu Gumbel como cura em 1986 e, em 1990, o convidou a assumir o Curso Alpha; foi seu mentor e antecessor na paróquia.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en), Alpha course e Nicky Gumbel"
+        },
+        {
+          "id": null,
+          "nome": "Charles Marnham",
+          "como": "Cura da Holy Trinity Brompton que criou o Alpha em 1977; Gumbel herdou e reformulou o curso.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en), Alpha course"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nicholas Gumbel nasceu em Londres em 28 de abril de 1955, filho de um pai judeu alemão secular e de mãe advogada. Estudou em Eton e direito no Trinity College, em Cambridge. Agnóstico, converteu-se em fevereiro de 1974, em Cambridge, depois de ler o Novo Testamento para examinar o cristianismo.",
+          "Advogado (barrister) desde 1977, decidiu em 1982 deixar a advocacia para se preparar para a ordenação; estudou em Wycliffe Hall, Oxford, foi ordenado diácono em 1986 e voltou à sua igreja, a Holy Trinity Brompton, como cura sob Sandy Millar. Em 1990 assumiu o Curso Alpha, criado em 1977 por Charles Marnham, e o reformulou como introdução ao cristianismo para quem não frequenta igreja.",
+          "O Alpha, com refeição, palestra, conversa em grupo e um fim de semana sobre o Espírito Santo, espalhou-se a partir de 1993 por igrejas anglicanas, católicas, evangélicas e pentecostais de muitos países; a organização fala em dezenas de milhões de participantes. Ganhou versões para prisões, jovens, universidades e locais de trabalho. Gumbel foi vigário da Holy Trinity Brompton de 2005 a 2022, quando passou a paróquia a Archie Coates, e seguiu à frente do Alpha. Escreveu Questions of Life (1993) e, com a esposa Pippa, o devocional Bible in One Year."
+        ],
+        "encontro": "Converteu-se em 1974 ao ler os Evangelhos para examinar a fé cristã. A dimensão carismática de sua espiritualidade e do Alpha vem da renovação que Wimber trouxe à Holy Trinity Brompton a partir de 1982 e, depois, da renovação de 1994, quando a igreja acolheu a experiência de Toronto.",
+        "tracos": [
+          "Clareza e simplicidade didática",
+          "Cordialidade e humor",
+          "Persistência institucional",
+          "Lealdade à Igreja da Inglaterra e abertura ecumênica"
+        ],
+        "padroes": [
+          "Ensina em formato de refeição, palestra e conversa em grupo",
+          "Ora pela vinda do Espírito Santo nos fins de semana do Alpha",
+          "Escreve e mantém um devocional diário de leitura bíblica anual"
+        ],
+        "habilidades": [
+          "Apologética acessível",
+          "Formação e multiplicação de líderes e igrejas",
+          "Comunicação ecumênica"
+        ],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Leitura diária da Bíblia em plano anual, base do devocional Bible in One Year." },
+          { "nome": "Comunidade", "detalhe": "Pequenos grupos de conversa como núcleo do Alpha e da vida da paróquia." },
+          { "nome": "Oração no Espírito", "detalhe": "Oração com imposição de mãos pedindo o enchimento do Espírito, no modelo aprendido com Wimber." }
+        ],
+        "sombras": "O Alpha foi criticado por evangélicos reformados e por apologistas pela ênfase carismática e pela forma como apresenta o Espírito Santo, e por outros por simplificar a fé. A Holy Trinity Brompton também recebeu críticas por seu modelo de plantação de igrejas e pela proximidade com elites londrinas.",
+        "legado": "O Alpha em mais de cem países e em igrejas de quase todas as tradições; a rede de plantação de igrejas da Holy Trinity Brompton; Archie Coates e uma geração de líderes anglicanos formados no curso."
+      },
+      "tags": ["comunidade", "escritura", "busca-espirito", "mentoria", "missoes"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Nicky Gumbel", "url": "https://en.wikipedia.org/wiki/Nicky_Gumbel" },
+        { "titulo": "Wikipedia (en): Alpha course", "url": "https://en.wikipedia.org/wiki/Alpha_course" },
+        { "titulo": "Christian Research Institute: Alpha Course, Evaluating Alpha", "url": "https://www.equip.org/articles/alpha-course-evaluating-alpha/" },
+        { "titulo": "Durham University, tese DThM sobre a rede HTB (2023)", "url": "https://etheses.durham.ac.uk/id/eprint/15288/1/DThM_HTB_Network_Dec_2023.pdf" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "iris-mocambique-1995",
+      "nome": "Movimento de Iris em Moçambique",
+      "ano_inicio": 1995,
+      "ano_fim": 2026,
+      "local": "Moçambique (Maputo, depois Pemba e o norte do país) e outros países africanos",
+      "descricao": "Iniciado com a chegada de Rolland e Heidi Baker em 1995 e acolhimento de órfãos em Maputo, cresceu depois das enchentes de 2000 numa rede de igrejas rurais que o ministério conta em milhares, com relatos de curas e forte trabalho com crianças e pobres. Ainda em curso; a data final indica apenas o ano desta pesquisa.",
+      "pessoas": ["heidi-baker", "randy-clark"],
+      "fonte": "Christianity Today (2012), Miracles in Mozambique: https://christianitytoday.com/ct/2012/may/miracles-in-mozambique.html; Charisma"
+    },
+    {
+      "id": "oracao-24-7-1999",
+      "nome": "Movimento de oração 24-7",
+      "ano_inicio": 1999,
+      "ano_fim": 2026,
+      "local": "Chichester (Inglaterra) e mais da metade dos países do mundo",
+      "descricao": "Uma sala de oração contínua aberta por estudantes em Chichester em setembro de 1999, inspirada na vigília de cem anos dos morávios de Herrnhut, espalhou-se para mais de 10 mil salas de oração em igrejas, universidades e até em contextos de missão urbana, gerando comunidades de oração, missão e justiça. Ainda em curso.",
+      "pessoas": ["pete-greig", "zinzendorf"],
+      "fonte": "24-7 Prayer, linha do tempo: https://www.24-7prayer.com/?p=2206; Premier Christianity"
+    }
+  ],
+  "ajustes": "Parte 2 de 3 do g10 (Heidi Baker, Pete Greig e Nicky Gumbel). Nesta rodada as páginas (WebFetch) estavam bloqueadas e foram feitas 6 buscas para o g10 (15 no total com o g8). MUDANÇAS: (1) heidi-baker: principal randy-clark confirmado (documentado; as fontes divergem entre 1997 e janeiro de 1998); outras: Rolland Baker e H. A. Baker (provável: a busca não reconferiu o livro Visions Beyond the Veil). (2) pete-greig: principal zinzendorf confirmado como leitura documentada; só uma outra referência sustentada (Samie Greig); não achei fonte que nomeie um mentor humano. (3) gumbel: mantido wimber como principal, provável (a influência de Wimber sobre a Holy Trinity Brompton e o Alpha está documentada, mas não achei o relato do próprio Gumbel sobre uma experiência pessoal com Wimber); Sandy Millar e Charles Marnham em outras. ATENÇÃO: o g10_dados_1.json cita o id 'sandy-millar' nos avivamentos terceira-onda-vineyard e htb-sunderland-1994, mas nenhuma parte define essa pessoa. Não a acrescentei porque o limite de 2 pessoas novas foi usado em Nsibambi (g8) e Akindayomi (g10); o coordenador deve criar a ponte 'sandy-millar' (principal wimber) ou tirar o id desses avivamentos."
+}

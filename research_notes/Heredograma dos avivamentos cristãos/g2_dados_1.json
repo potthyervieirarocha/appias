@@ -1,0 +1,357 @@
+{
+  "grupo": "g2",
+  "pessoas": [
+    {
+      "id": "bento",
+      "nome": "Bento de Núrsia",
+      "anos": "c. 480–547",
+      "ano_ref": 530,
+      "local": "Itália (Núrsia, Roma, Subiaco, Monte Cassino)",
+      "tradicao": "Monaquismo latino (Igreja indivisa)",
+      "papel": "destaque",
+      "avivamento": "Monaquismo beneditino (a partir de c. 529)",
+      "resumo": "Monge italiano do século VI, conhecido quase só pelo livro II dos Diálogos de Gregório Magno. Sua Regra, moderada e prática, tornou-se a base do monaquismo ocidental e o ponto de partida de todas as grandes reformas monásticas medievais, de Cluny a Cister.",
+      "principal": {
+        "id": "cassiano",
+        "nome": "João Cassiano",
+        "como": "Bento manda ler, antes das Completas, as Conferências (Collationes) ou as Vidas dos Padres (RB 42) e, no capítulo final, indica a quem busca a perfeição as Conferências e as Instituições de Cassiano, as Vidas dos Padres e a Regra de Basílio (RB 73). Cassiano é o canal pelo qual a experiência dos padres do deserto egípcio chega à Regra.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Regra de São Bento, caps. 42 e 73 (ed. RB 1980, Liturgical Press); https://pressbooks.palni.org/ruleofbenedict/front-matter/introduction/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Regra do Mestre (autor anônimo, Itália, início do séc. VI)",
+          "como": "É a maior fonte textual da Regra: Bento abreviou e reescreveu esse texto longo e minucioso, e o Prólogo e os capítulos sobre obediência, silêncio e os doze graus da humildade (RB 5–7) o seguem de perto. A prioridade da Regra do Mestre (Genestout, 1940; Vogüé) é a posição majoritária, mas ainda é discutida.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Encyclopedia.com, Benedictine Rule: https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benedictine-rule; A. de Vogüé, La Règle de saint Benoît (1971–1977)"
+        },
+        {
+          "id": "basilio",
+          "nome": "Basílio de Cesareia",
+          "como": "A Regra chama Basílio de “nosso santo pai” e recomenda sua regra (RB 73), conhecida no Ocidente pela tradução latina de Rufino. Dele vem o ideal da vida comum sob obediência, com oração e trabalho, preferida à vida eremítica.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Regra de São Bento, cap. 73; https://www.ebsco.com/research-starters/literature-and-writing/rule-st-benedict-saint-benedict-nursia"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Quase tudo o que se sabe de Bento vem do livro II dos Diálogos de Gregório Magno (c. 593–594), escrito meio século depois a partir do relato de quatro discípulos dele. É hagiografia, cheia de milagres, e as datas (c. 480–547) são tradicionais. Nascido em Núrsia, na Úmbria, de família abastada, foi mandado a Roma para estudar, mas, desgostoso com a vida da cidade, abandonou os estudos ainda jovem.",
+          "Retirou-se primeiro a Enfide (Affile) e depois, sozinho, a uma gruta em Subiaco, onde viveu cerca de três anos; o monge Romano lhe deu o hábito e lhe descia pão por uma corda. A fama atraiu seguidores: os monges de Vicovaro o elegeram abade e, segundo Gregório, tentaram envenená-lo quando ele quis impor disciplina. De volta a Subiaco, organizou doze pequenos mosteiros de doze monges e recebeu filhos da nobreza romana, como Mauro e Plácido.",
+          "Por volta de 529, acossado pela inveja de um padre local, mudou-se para Monte Cassino, onde destruiu um santuário de Apolo, ergueu oratórios a São Martinho e a São João Batista e escreveu a Regra. Gregório narra o último encontro com a irmã Escolástica, a visão do mundo inteiro reunido num raio de luz e a morte de Bento de pé no oratório, amparado pelos discípulos, depois de comungar.",
+          "Monte Cassino foi saqueado pelos lombardos no fim do século VI, e a Regra se espalhou devagar, muitas vezes combinada com outras, como a de Columbano. Só no século IX, com Bento de Aniane e os sínodos de Aachen (816–817), tornou-se a norma dos mosteiros do Império Carolíngio. Em 1964, Paulo VI o proclamou padroeiro da Europa."
+        ],
+        "encontro": "Não há relato de conversão súbita. O decisivo, segundo Gregório, foram os anos de solidão na gruta de Subiaco, onde Bento “habitou consigo mesmo sob o olhar do Espectador do alto” (Diálogos II,3). Gregório descreve uma vida de oração com dons proféticos e, perto do fim, a visão noturna em que “o mundo inteiro, como que reunido sob um único raio de sol”, foi posto diante dos seus olhos (II,35). São relatos hagiográficos, não testemunho do próprio Bento.",
+        "tracos": [
+          "Discrição e moderação: a Regra chama a discrição de “mãe das virtudes” (RB 64) e adapta as exigências aos fracos",
+          "Autoridade paterna: o abade faz as vezes de Cristo, mas deve procurar “ser mais amado que temido” (RB 64)",
+          "Realismo humano: concede vinho, mais comida e descanso a doentes, idosos e crianças",
+          "Amor à estabilidade e à ordem comunitária"
+        ],
+        "padroes": [
+          "Retirar-se para a solidão antes de assumir liderança",
+          "Organizar a vida em pequenas comunidades estáveis, sob um abade e uma regra escrita",
+          "Dividir o dia entre oração comum, leitura e trabalho manual",
+          "Corrigir em etapas: advertência em particular, repreensão pública e só depois sanção (RB 23–30)"
+        ],
+        "habilidades": [
+          "Legislação monástica: transformou uma regra longa e minuciosa num texto curto e flexível",
+          "Discernimento de temperamentos: pede ao abade que se adapte “a muitos caracteres” (RB 2)",
+          "Formação de discípulos jovens",
+          "Administração de uma comunidade autossuficiente, com oficinas, cozinha e hospedaria"
+        ],
+        "disciplinas": [
+          { "nome": "Ofício Divino", "detalhe": "Sete horas de oração comum durante o dia e as Vigílias da noite (RB 16), com os 150 salmos rezados por inteiro a cada semana (RB 18). “Nada se anteponha à Obra de Deus” (RB 43)." },
+          { "nome": "Lectio divina", "detalhe": "Horas fixas de leitura todos os dias, variando com a estação (RB 48); na Quaresma, cada monge recebe um livro da biblioteca para ler do começo ao fim." },
+          { "nome": "Trabalho manual", "detalhe": "“A ociosidade é inimiga da alma” (RB 48): trabalho nos campos e nas oficinas em horários definidos." },
+          { "nome": "Silêncio", "detalhe": "Fala comedida durante o dia e silêncio absoluto depois das Completas (RB 6 e 42)." },
+          { "nome": "Quaresma e oração breve", "detalhe": "Na Quaresma, oração com lágrimas, leitura, abstinência adicional e ofertas pessoais aprovadas pelo abade (RB 49); a oração comum deve ser “breve e pura” (RB 20)." },
+          { "nome": "Humildade", "detalhe": "Os doze graus da humildade (RB 7), herdados da Regra do Mestre e de Cassiano, como escada de crescimento interior." }
+        ],
+        "frase": { "texto": "Nada antepor ao amor de Cristo.", "fonte": "Regra de São Bento, 4,21" },
+        "sombras": "Como pessoa histórica, Bento é quase só uma figura literária: a única fonte é a hagiografia de Gregório, e o historiador Francis Clark (1987) chegou a negar que os Diálogos sejam de Gregório, tese que a maioria dos especialistas rejeita. A Regra reflete práticas duras do seu tempo: oblação de crianças pelos pais (RB 59) e castigo corporal de meninos e de monges obstinados (RB 23–30). A destruição do santuário de Cassino mostra o triunfalismo da época. O lema “ora et labora” não está na Regra; é formulação posterior.",
+        "legado": "Gregório Magno difundiu sua fama; Bento de Aniane impôs a Regra no Império Carolíngio; Cluny (910) e Cister (1098), com Bernardo de Claraval, foram tentativas de voltar a ela com mais fidelidade. A Regra moldou durante séculos a oração das horas, a lectio divina e a hospitalidade cristã (“todos os hóspedes sejam recebidos como Cristo”, RB 53)."
+      },
+      "tags": ["comunidade", "escritura", "madrugada", "adoracao", "solitude", "simplicidade", "mentoria"],
+      "fontes": [
+        { "titulo": "Gregório Magno, Diálogos, livro II (c. 593–594)", "url": "" },
+        { "titulo": "Regra de São Bento (RB 1980, ed. Timothy Fry, Liturgical Press); introdução on-line", "url": "https://pressbooks.palni.org/ruleofbenedict/front-matter/introduction/" },
+        { "titulo": "Encyclopedia.com, Benedictine Rule", "url": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benedictine-rule" }
+      ]
+    },
+    {
+      "id": "columba",
+      "nome": "Columba de Iona (Colum Cille)",
+      "anos": "521–597",
+      "ano_ref": 563,
+      "local": "Irlanda (Donegal); Iona e Escócia (Dál Riata e terra dos pictos)",
+      "tradicao": "Monaquismo irlandês (cristianismo céltico)",
+      "papel": "destaque",
+      "avivamento": "Missões celtas (Iona, a partir de 563)",
+      "resumo": "Monge de linhagem real irlandesa que em 563 partiu como “peregrino por Cristo” e fundou o mosteiro de Iona. De Iona saiu a evangelização dos pictos e, depois, da Nortúmbria, com Aidan e Lindisfarne.",
+      "principal": {
+        "id": "patricio",
+        "nome": "Patrício da Irlanda",
+        "como": "Não há ligação pessoal: Patrício morreu antes do nascimento de Columba. Columba é fruto da igreja irlandesa que a tradição atribui a Patrício, e Adomnán abre a Vida com a profecia de Mochta, apresentado como discípulo de Patrício, sobre o nascimento do santo.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Adomnán, Vida de Columba (c. 697–700), segundo prefácio; https://sourcebooks.web.fordham.edu/basis/columba-e.asp"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Finiano (Finnio ou Uinniau), bispo",
+          "como": "Adomnán chama o bispo Finnio de mestre de Columba e conta que, servindo-o como diácono, Columba transformou água em vinho para a missa (Vida II,1). A identificação mais provável é com Finiano de Moville; a formação em Clonard, com Finiano de Clonard, vem de vidas irlandesas bem posteriores.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Adomnán, Vida de Columba II,1; resumo do projeto Cult of Saints (Oxford): https://portal.sds.ox.ac.uk/articles/online_resource/E06056_Adomn_n_s_Life_of_Columba_abbot_of_Iona_ob_597_S02167_is_set_in_Britain_and_Ireland_and_records_in_three_books_the_saint_s_prophecies_miracles_angelic_encounters_and_death_Written_in_Latin_at_Iona_696_704_Overview_entry/13878260"
+        },
+        {
+          "id": null,
+          "nome": "Cruithnechán, presbítero e pai adotivo",
+          "como": "Segundo o costume irlandês de fosterage, o menino foi criado e instruído pelo presbítero Cruithnechán, que, conta Adomnán, viu uma bola de fogo sobre a cabeça da criança adormecida (Vida III,2). Depois Columba estudou também com Gemman, velho bardo de Leinster (II,25).",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Adomnán, Vida de Columba III,2 e II,25 (ed. William Reeves, 1874): https://archive.org/stream/lifeofsaintcolum00adamuoft/lifeofsaintcolum00adamuoft_djvu.txt"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Gartan, no Donegal, provavelmente em 521, no clã real dos Cenél Conaill (Uí Néill). Criado pelo presbítero Cruithnechán, estudou com o bispo Finnio e com o bardo Gemman e tornou-se monge e sacerdote. A tradição lhe atribui as fundações de Derry e Durrow, esta última mencionada por Adomnán.",
+          "Em 561 travou-se a batalha de Cúl Dreimne, que Adomnán usa só como marco de data. Lendas posteriores fazem de Columba o causador da batalha e explicam o exílio como penitência; Adomnán registra apenas que um sínodo irlandês o excomungou por motivos “leves e desculpáveis”, sentença logo revogada. Em 563, aos 42 anos, partiu com doze companheiros, “querendo ser peregrino por Cristo”, e recebeu a ilha de Iona do reino irlandês de Dál Riata.",
+          "De Iona governou uma rede de mosteiros na Escócia e na Irlanda, visitou o rei picto Bridei perto do rio Ness, ordenou rei Áedán mac Gabráin e participou da convenção de Druim Cett (c. 575). A Vida escrita por Adomnán, nono abade, cerca de cem anos depois, organiza sua memória em profecias, milagres e visões; é hagiografia, mas preserva nomes, lugares e costumes do mosteiro.",
+          "Morreu em Iona em 9 de junho de 597. Na véspera, copiava o Salmo 33 (34) e parou no versículo “os que buscam o Senhor não terão falta de bem algum”, deixando o resto para o sucessor Baithéne; à meia-noite foi à igreja e morreu diante do altar, cercado pelos monges."
+        ],
+        "encontro": "Não há conversão narrada: Columba cresceu dentro da igreja. O momento mais próximo de uma experiência do Espírito é o relato de Adomnán (Vida III,18): na ilha de Hinba, durante três dias e três noites, “a graça do Espírito Santo foi derramada sobre ele em abundância”; ele não comia nem deixava ninguém entrar na casa, de onde saíam raios de luz, e depois contou que lhe tinham sido revelados segredos e passagens obscuras das Escrituras. Outros monges relatam tê-lo visto envolto em luz enquanto orava de noite (III,19). São relatos hagiográficos, colhidos cerca de um século depois.",
+        "tracos": [
+          "Temperamento forte de aristocrata guerreiro, capaz de ira e de ternura",
+          "Autoridade profética reconhecida por reis e monges",
+          "Amor aos livros e à cópia das Escrituras",
+          "Compaixão por penitentes, pobres e até animais, segundo as histórias de Adomnán"
+        ],
+        "padroes": [
+          "Retirar-se para ilhas menores, como Hinba, para orar sozinho",
+          "Negociar diretamente com reis e intervir na política dos clãs",
+          "Copiar livros todos os dias, até a véspera da morte",
+          "Mandar monges fundar novas casas a partir de Iona"
+        ],
+        "habilidades": [
+          "Copista: a tradição lhe atribui o saltério chamado Cathach, cuja letra é compatível com o fim do século VI",
+          "Diplomacia entre reinos irlandeses, escotos e pictos",
+          "Fundação e governo de uma rede de mosteiros",
+          "Poesia em latim e irlandês, segundo a tradição (a autoria dos poemas é incerta)"
+        ],
+        "disciplinas": [
+          { "nome": "Trabalho contínuo", "detalhe": "Adomnán diz que ele não passava uma hora sem se dedicar à oração, à leitura, à escrita ou a algum trabalho (segundo prefácio)." },
+          { "nome": "Jejum e vigílias", "detalhe": "O mesmo prefácio fala de jejuns e vigílias de dia e de noite, sem interrupção; o abade dormia sobre a rocha nua, com uma pedra por travesseiro (III,23)." },
+          { "nome": "Cópia das Escrituras", "detalhe": "Copiar salmos e evangelhos era parte do seu dia; morreu no meio da cópia de um saltério." },
+          { "nome": "Retiro solitário", "detalhe": "Períodos de oração isolado em Hinba e em lugares afastados de Iona." },
+          { "nome": "Salmodia comum", "detalhe": "Ofício noturno na igreja do mosteiro; a morte o encontrou indo à oração da meia-noite." }
+        ],
+        "sombras": "A ligação com a batalha de Cúl Dreimne (561) e com a política dos Uí Néill é um ponto sombrio: Adomnán a minimiza, e a tradição posterior o acusa de ter provocado milhares de mortes, o que também não é verificável. A excomunhão sinodal mostra que sua autoridade era contestada. A Vida de Adomnán é hagiografia, com milagres como o da criatura do rio Ness, e não deve ser lida como crônica. O apego de Iona ao cálculo irlandês da Páscoa, mantido até 716, gerou atrito com Roma (Sínodo de Whitby, 664).",
+        "legado": "Baithéne e os abades de Iona, entre eles Adomnán; Aidan, enviado de Iona a Lindisfarne em 635, que evangelizou a Nortúmbria, e depois Cuthbert. O Livro de Kells provavelmente começou a ser feito em Iona por volta de 800. Columba tornou-se, com Patrício e Brígida, um dos três padroeiros da Irlanda."
+      },
+      "tags": ["missoes", "jejum", "madrugada", "escritura", "solitude", "comunidade"],
+      "fontes": [
+        { "titulo": "Adomnán de Iona, Vida de Columba (c. 697–700), trad. inglesa no Medieval Sourcebook", "url": "https://sourcebooks.web.fordham.edu/basis/columba-e.asp" },
+        { "titulo": "William Reeves (ed.), Life of Saint Columba, Founder of Hy (1874)", "url": "https://archive.org/stream/lifeofsaintcolum00adamuoft/lifeofsaintcolum00adamuoft_djvu.txt" },
+        { "titulo": "Richard Sharpe (trad. e notas), Adomnán of Iona: Life of St Columba (Penguin, 1995)", "url": "" }
+      ]
+    },
+    {
+      "id": "columbano",
+      "nome": "Columbano (Columbanus)",
+      "anos": "c. 543–615",
+      "ano_ref": 590,
+      "local": "Irlanda (Leinster, Cleenish, Bangor); Gália (Annegray, Luxeuil); Alamânia (Bregenz); Itália (Bobbio)",
+      "tradicao": "Monaquismo irlandês (cristianismo céltico)",
+      "papel": "destaque",
+      "avivamento": "Missões celtas no continente (c. 590–c. 700)",
+      "resumo": "Monge de Bangor que por volta de 590 levou o monaquismo irlandês à Gália, fundou Luxeuil e Bobbio e espalhou pela Europa a confissão privada e repetível. Enfrentou reis e bispos e deixou dezenas de mosteiros ligados à sua regra.",
+      "principal": {
+        "id": "columba",
+        "nome": "Columba de Iona",
+        "como": "Não há registro de contato entre os dois, e Columbano nunca esteve em Iona. A ligação é de tradição: Columbano saiu da mesma cultura monástica irlandesa de “peregrinação por Cristo” que Columba inaugurou em 563, e seu mestre Comgall era amigo de Columba (Adomnán registra Comgall visitando Columba em Hinba, Vida III,17).",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Adomnán, Vida de Columba III,17; Jonas de Bobbio, Vida de Columbano (c. 640), livro I"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Comgall de Bangor",
+          "como": "Fundador e abade de Bangor (c. 558). Columbano viveu sob ele por muitos anos (as fontes falam em vinte a trinta), foi mestre da escola do mosteiro e só partiu para o continente, por volta de 590, com a permissão de Comgall. É, na prática, a referência que mais o formou; fica aqui porque não está no roteiro.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Jonas de Bobbio, Vida de Columbano I,4; https://www.britannica.com/biography/Saint-Columban"
+        },
+        {
+          "id": null,
+          "nome": "Sinell de Cleenish",
+          "como": "Primeiro mestre, no mosteiro de Cluain Inis, no lago Erne, onde Columbano estudou as Escrituras e, segundo Jonas, compôs um comentário aos Salmos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Jonas de Bobbio, Vida de Columbano I,3; https://www.worldhistory.org/Saint_Columbanus/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Leinster por volta de 543 (a data é incerta; há quem a ponha nos anos 550 ou 560). Segundo Jonas de Bobbio, que escreveu sua Vida cerca de 25 anos depois da morte dele, era um jovem culto e assediado por tentações; uma mulher que vivia reclusa o aconselhou a fugir do mundo, e ele saiu de casa passando por cima da mãe, que se deitara na soleira para impedi-lo. Estudou com Sinell em Cleenish e depois viveu longos anos em Bangor, sob Comgall.",
+          "Por volta de 590, com doze companheiros, entre eles Galo, partiu para a Gália. Acolhido por um rei merovíngio, fundou Annegray, Luxeuil e Fontaine, nos Vosges, com uma regra e um penitencial severos. Entrou em choque com os bispos francos por manter o cálculo irlandês da Páscoa e escreveu a respeito ao papa Gregório Magno (c. 600) e a um sínodo em Chalon (603).",
+          "Repreendeu o rei Teodorico II por viver com concubinas e se recusou a abençoar os filhos ilegítimos dele, incorrendo na ira da avó, Brunilda; em 610 foi expulso e levado a Nantes para ser deportado, mas o navio não partiu. Seguiu então pelo Reno até o lago de Constança, pregou aos alamanos em Bregenz, onde, segundo Jonas, destruiu uma oferenda pagã a Wodan, e ali deixou Galo, origem de São Galo.",
+          "Em 612 cruzou os Alpes até a corte lombarda de Agilulfo, em Milão, escreveu contra o arianismo e uma carta franca ao papa Bonifácio IV (613). Fundou Bobbio em 614 e ali morreu em 23 de novembro de 615."
+        ],
+        "encontro": "O ponto de virada, segundo Jonas (Vida I,3), foi a conversa com a reclusa: ela lhe disse que saíra de casa havia anos para fugir do pecado e o exortou a fugir também. Columbano deixou família e pátria. Em Bangor, já maduro, sentiu o chamado à peregrinação lembrando a ordem dada a Abraão, “sai da tua terra” (Vida I,4). Nos seus Sermões (Instructiones), a vida cristã é sede de Cristo, “fonte da vida”, e caminho para a pátria, nunca morada definitiva. As fontes não descrevem uma experiência específica do Espírito Santo.",
+        "tracos": [
+          "Zelo intransigente e coragem diante de reis",
+          "Cultura latina refinada (cartas, poemas, sermões)",
+          "Severidade ascética, temperada por afeto pelos companheiros",
+          "Inquietude de peregrino: nunca se fixava por muito tempo"
+        ],
+        "padroes": [
+          "Fundar mosteiros em lugares ermos, longe das cidades",
+          "Retirar-se sozinho a uma gruta para orar, sobretudo antes das festas",
+          "Confrontar por escrito e de viva voz quem considerava em erro, de reis a papas",
+          "Recomeçar em outro lugar quando expulso"
+        ],
+        "habilidades": [
+          "Legislação monástica (Regula monachorum, Regula coenobialis, Penitencial)",
+          "Escrita latina: cartas, sermões e poemas",
+          "Implantação de mosteiros-escola em terra estrangeira"
+        ],
+        "disciplinas": [
+          { "nome": "Jejum diário", "detalhe": "A Regra prescreve uma refeição por dia, à tarde, com alimentos simples (legumes, farinha, pão) e em quantidade só suficiente." },
+          { "nome": "Salmodia longa", "detalhe": "Ofício com grande número de salmos, sobretudo nas vigílias das noites de inverno e dos fins de semana." },
+          { "nome": "Confissão frequente", "detalhe": "Abertura regular das faltas ao abade e penitências proporcionais, segundo o Penitencial." },
+          { "nome": "Solidão", "detalhe": "Retiros na gruta perto de Annegray e, no fim da vida, numa gruta perto de Bobbio." },
+          { "nome": "Obediência e silêncio", "detalhe": "A Regra abre com a obediência e impõe silêncio à mesa e no trabalho." }
+        ],
+        "frase": { "texto": "Nós, irlandeses, habitantes dos confins do mundo, somos discípulos de São Pedro e São Paulo.", "fonte": "Carta 5, ao papa Bonifácio IV (613), em G. S. M. Walker (ed.), Sancti Columbani Opera (1957); tradução livre e resumida" },
+        "sombras": "Seu rigor era extremo: a Regra cenobítica prescreve golpes de vara para faltas pequenas. A insistência no cálculo irlandês da Páscoa e o tom áspero com bispos e papas criaram conflitos que poderiam ter sido evitados. A Vida escrita por Jonas é hagiografia com interesse institucional (defender Bobbio e Luxeuil) e não registra derrotas sem moldura milagrosa.",
+        "legado": "Eustácio de Luxeuil, Galo, Jonas de Bobbio e a rede de mosteiros “columbanianos” na Gália, na Suíça e na Itália, que depois adotaram uma regra mista com a de Bento. Espalhou no continente a penitência privada e repetível, base da confissão medieval."
+      },
+      "tags": ["missoes", "jejum", "solitude", "comunidade", "arrependimento", "pregacao-itinerante", "sofrimento"],
+      "fontes": [
+        { "titulo": "Jonas de Bobbio, Vida de Columbano e seus discípulos (c. 640)", "url": "" },
+        { "titulo": "Britannica, Saint Columban", "url": "https://www.britannica.com/biography/Saint-Columban" },
+        { "titulo": "World History Encyclopedia, Saint Columbanus", "url": "https://www.worldhistory.org/Saint_Columbanus/" },
+        { "titulo": "G. S. M. Walker (ed.), Sancti Columbani Opera (Dublin, 1957)", "url": "" }
+      ]
+    },
+    {
+      "id": "gregorio-magno",
+      "nome": "Gregório Magno",
+      "anos": "c. 540–604",
+      "ano_ref": 592,
+      "local": "Roma; Constantinopla",
+      "tradicao": "Igreja latina (monge e papa)",
+      "papel": "destaque",
+      "avivamento": "Missão gregoriana à Inglaterra (597)",
+      "resumo": "Monge romano que se tornou papa (590–604) e, entre a peste, a fome e os lombardos, uniu contemplação e serviço pastoral. Biógrafo de Bento, autor da Regra Pastoral e organizador da missão que levou o Evangelho aos anglo-saxões.",
+      "principal": {
+        "id": "bento",
+        "nome": "Bento de Núrsia",
+        "como": "Gregório dedicou a Bento todo o livro II dos Diálogos, reunindo os relatos de quatro discípulos dele, e elogiou sua Regra como “notável pela discrição e clara na linguagem” (Diálogos II,36). Fez de Bento o modelo do homem de Deus que une solidão e governo de comunidade. Se o mosteiro de Santo André, fundado por Gregório, seguia a Regra de Bento é discutido.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Gregório Magno, Diálogos, livro II (c. 593–594), esp. II,36"
+      },
+      "outras": [
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona",
+          "como": "A teologia de Gregório é agostiniana do começo ao fim (graça, pecado, cidade de Deus). Numa carta a Inocêncio, prefeito da África, aconselhou-o a ler Agostinho em vez de seus próprios escritos, comparando a obra dele à flor de farinha e a sua ao farelo.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Gregório Magno, Registro das cartas, livro X (carta a Inocêncio); R. A. Markus, Gregory the Great and his World (1997)"
+        },
+        {
+          "id": "cassiano",
+          "nome": "João Cassiano",
+          "como": "Gregório herdou de Cassiano a análise dos vícios: nos Moralia (XXXI,45) reorganiza os oito vícios de Cassiano em sete, com a soberba como raiz, a lista que se tornou a dos “sete pecados capitais”. A doutrina da compunção e da contemplação também deve muito a ele.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Gregório Magno, Moralia in Iob XXXI,45; Markus, Gregory the Great and his World"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Roma por volta de 540, numa família senatorial cristã; a mãe, Sílvia, e duas tias viviam como ascetas. Foi prefeito da cidade em 573. Pouco depois, com a morte do pai, transformou o palácio da família no monte Célio no mosteiro de Santo André, fundou outros seis na Sicília e se fez monge, anos que depois lembraria como os mais felizes da vida.",
+          "O papa Pelágio II o ordenou diácono e o enviou como representante a Constantinopla (c. 579–586). Lá, com monges que o acompanhavam, comentou o livro de Jó, origem dos Moralia. Voltou a Santo André e, quando Pelágio morreu de peste em 590, foi eleito papa contra a própria vontade; abriu o pontificado com procissões penitenciais pela cidade.",
+          "Governou em tempo de fome, peste e invasão lombarda: alimentou Roma com os bens da Igreja, negociou com o rei Agilulfo e chamou a si mesmo “servo dos servos de Deus”. Escreveu a Regra Pastoral (591), homilias sobre os Evangelhos e Ezequiel, os Diálogos (c. 593–594) e cerca de 850 cartas. Em 596 enviou Agostinho, prior de Santo André, com cerca de quarenta monges, a Kent; o rei Etelberto foi batizado pouco depois, e Gregório orientou a missão por cartas, como a de 601 sobre adaptar templos pagãos ao culto cristão.",
+          "Doente durante anos, com problemas de estômago e gota que atribuía em parte aos jejuns de monge, morreu em 12 de março de 604. Foi contado entre os quatro grandes doutores da Igreja latina; a atribuição do canto “gregoriano” a ele é lenda posterior."
+        ],
+        "encontro": "Gregório não narra uma conversão súbita, mas uma longa resistência: no prefácio dos Moralia, escrito a Leandro de Sevilha, confessa que adiou por muito tempo “a graça da conversão” e que finalmente fugiu para o mosteiro como para um porto depois do naufrágio. Já papa, lamenta no início dos Diálogos a perda da quietude contemplativa do mosteiro. Sua experiência de Deus é a da compunção (as lágrimas de arrependimento e de desejo do céu) e de breves momentos de contemplação no meio da atividade, que ele descreve como uma luz entrevista por uma fresta.",
+        "tracos": [
+          "Humildade e autodepreciação sinceras (“servo dos servos de Deus”)",
+          "Senso pastoral prático, atento à diferença entre as pessoas",
+          "Saudade permanente da contemplação",
+          "Energia administrativa e firmeza diplomática",
+          "Sentimento agudo da proximidade do fim do mundo"
+        ],
+        "padroes": [
+          "Ler e comentar a Bíblia em grupo com monges, transformando as conversas em livros",
+          "Escrever cartas minuciosas a bispos, reis e administradores",
+          "Pregar ao povo em homilias simples",
+          "Enviar missionários e acompanhá-los à distância"
+        ],
+        "habilidades": [
+          "Exegese moral e alegórica da Escritura",
+          "Administração do patrimônio da Igreja e da assistência aos pobres",
+          "Teologia pastoral: a Regra Pastoral ensina a adaptar a palavra a dezenas de tipos de ouvintes",
+          "Diplomacia com lombardos, bizantinos e francos"
+        ],
+        "disciplinas": [
+          { "nome": "Leitura meditada das Escrituras", "detalhe": "Lectio em comunidade, da qual nasceram os Moralia e as homilias sobre Ezequiel; ensinava que a Escritura “cresce com quem a lê”." },
+          { "nome": "Compunção", "detalhe": "Oração com lágrimas, de temor e de desejo, que ele descreve como centro da vida espiritual." },
+          { "nome": "Jejum", "detalhe": "Ascese monástica rigorosa nos anos de Santo André; os biógrafos ligam a ela sua saúde frágil." },
+          { "nome": "Esmola organizada", "detalhe": "Distribuições regulares de alimento aos pobres de Roma a partir das propriedades da Igreja, segundo João Diácono." }
+        ],
+        "sombras": "Aceitou o uso da coerção contra hereges e pagãos (cartas aprovando pressão sobre donatistas e camponeses pagãos da Sardenha), e a Igreja que governava possuía escravos; numa carta (c. 595) encomenda a compra de meninos ingleses para educá-los em mosteiros. Na homilia 33 (591) identificou Maria Madalena com a pecadora de Lucas 7, confusão que durou séculos. Os Diálogos acolhem milagres e visões com credulidade e deram impulso à doutrina do purgatório.",
+        "legado": "Agostinho de Cantuária e a igreja inglesa; Beda, que o chamou de “apóstolo dos ingleses”; a fama de Bento, difundida pelos Diálogos. A Regra Pastoral (traduzida por Alfredo, o Grande) e os Moralia foram leitura obrigatória de bispos e monges da Idade Média, de Columbano (que lhe escreveu) a Bernardo de Claraval."
+      },
+      "tags": ["escritura", "estudo", "missoes", "servico-pobres", "jejum", "sofrimento", "comunidade"],
+      "fontes": [
+        { "titulo": "Gregório Magno, Diálogos; Moralia in Iob; Regra Pastoral; Registro das cartas", "url": "" },
+        { "titulo": "R. A. Markus, Gregory the Great and his World (Cambridge, 1997)", "url": "" },
+        { "titulo": "Britannica, Saint Gregory the Great", "url": "https://www.britannica.com/biography/Saint-Gregory-the-Great" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "monaquismo-beneditino-529",
+      "nome": "Monaquismo beneditino",
+      "ano_inicio": 529,
+      "ano_fim": 817,
+      "local": "Subiaco e Monte Cassino; depois Roma, Gália e Império Carolíngio",
+      "descricao": "A partir de Monte Cassino (c. 529), a Regra de Bento ofereceu uma vida comum estável de oração das horas, leitura e trabalho. Difundida por Gregório Magno e misturada a outras regras, tornou-se a norma do monaquismo ocidental com Bento de Aniane e os sínodos de Aachen (816–817). Os mosteiros beneditinos foram os centros de oração, cópia das Escrituras e evangelização rural da Alta Idade Média.",
+      "pessoas": ["bento", "gregorio-magno"],
+      "fonte": "Regra de São Bento; Gregório Magno, Diálogos II; https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/benedictine-rule"
+    },
+    {
+      "id": "missoes-celtas-563",
+      "nome": "Missões celtas (peregrinatio irlandesa)",
+      "ano_inicio": 563,
+      "ano_fim": 700,
+      "local": "Iona e Escócia; Nortúmbria (Lindisfarne); Gália, Alamânia e norte da Itália (Luxeuil, São Galo, Bobbio)",
+      "descricao": "Monges irlandeses deixaram a pátria como “peregrinos por Cristo”: Columba fundou Iona (563) e evangelizou os pictos; de Iona, Aidan levou a fé à Nortúmbria (635). Columbano partiu de Bangor (c. 590), fundou Luxeuil e Bobbio e reavivou a vida cristã na Gália merovíngia com ascese rigorosa e confissão frequente. A rede de mosteiros resultante reevangelizou grande parte da Europa do norte.",
+      "pessoas": ["columba", "columbano"],
+      "fonte": "Adomnán, Vida de Columba; Jonas de Bobbio, Vida de Columbano; https://www.britannica.com/biography/Saint-Columban"
+    },
+    {
+      "id": "missao-gregoriana-597",
+      "nome": "Missão gregoriana à Inglaterra",
+      "ano_inicio": 597,
+      "ano_fim": 664,
+      "local": "Kent (Cantuária) e reinos anglo-saxões",
+      "descricao": "Gregório Magno enviou Agostinho e cerca de quarenta monges de Santo André a Kent; o rei Etelberto foi batizado e Cantuária tornou-se sé primaz. Gregório orientou por cartas a adaptação de costumes pagãos ao culto cristão. A missão romana encontrou-se com a missão irlandesa de Iona e Lindisfarne, e o Sínodo de Whitby (664) unificou as práticas.",
+      "pessoas": ["gregorio-magno"],
+      "fonte": "Beda, História eclesiástica do povo inglês, livros I–III; Markus, Gregory the Great and his World"
+    }
+  ],
+  "ajustes": "Parte 1 de 6 do grupo g2 (Bento, Columba, Columbano, Gregório Magno). LIMITES: usei 14 das 15 buscas permitidas para o grupo todo; páginas como Wikipédia e MDPI estavam bloqueadas, então trabalhei com os resumos das buscas e com fontes primárias bem conhecidas (Regra, Diálogos, Adomnán, Jonas). MUDANÇAS: (1) bento: principal cassiano mantido e confirmado (RB 42 e 73 recomendam as Conferências e as Instituições). Nas outras referências, troquei agostinho pela Regra do Mestre, que é a maior fonte textual da Regra (provável, porque a prioridade do Mestre ainda é debatida); basílio mantido (RB 73). A influência do Praeceptum de Agostinho existe, mas é menor; ficou só no texto. (2) columba: patricio mantido como principal, mas rebaixado a ligação de tradição e confiança inferida (não há mestre comum; Adomnán liga Columba a Patrício só pela profecia de Mochta). Os dois Finianos do roteiro foram reunidos num só (o bispo Finnio/Uinniau de Adomnán, provavelmente Finiano de Moville; Clonard é tradição tardia) e acrescentei Cruithnechán, pai adotivo e primeiro mestre. (3) columbano: principal columba mantido apenas como tradição, com confiança inferida: não há contato documentado. A formação real é de Comgall de Bangor e Sinell de Cleenish (documentados por Jonas de Bobbio), que ficaram em outras com id null. Se o coordenador quiser uma árvore mais fiel, Comgall pode entrar como ponte (principal: patricio, por tradição) e virar o principal de Columbano. (4) gregorio-magno: principal bento mantido (documentado como leitura: Gregório escreveu a vida de Bento e elogiou a Regra); outras agostinho (documentada) e cassiano (provável)."
+}

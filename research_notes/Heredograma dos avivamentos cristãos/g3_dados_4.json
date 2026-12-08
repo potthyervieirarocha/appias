@@ -1,0 +1,378 @@
+{
+  "grupo": "g3",
+  "pessoas": [
+    {
+      "id": "robert-bruce",
+      "nome": "Robert Bruce de Kinnaird",
+      "anos": "c. 1554–1631",
+      "ano_ref": 1590,
+      "local": "Escócia (Edimburgo, Inverness, Kinnaird)",
+      "tradicao": "Reformada (presbiteriana escocesa)",
+      "papel": "ponte",
+      "avivamento": "Segunda geração da Reforma Escocesa (anos 1590–1620)",
+      "resumo": "Fidalgo formado em direito que se converteu numa noite de terror espiritual em 1581 e se tornou o pregador mais poderoso de Edimburgo. Exilado por Jaime VI, pregou no norte e na Escócia central, onde a geração de John Livingstone o ouviu.",
+      "principal": {
+        "id": "knox",
+        "nome": "John Knox",
+        "como": "Bruce herdou de Knox a igreja, o púlpito e o modo de pregar: tornou-se em 1587 ministro de St Giles, a igreja de Knox em Edimburgo, e defendeu como ele a independência da Igreja diante do rei. Não houve convívio: Knox morreu quando Bruce estudava no exterior.",
+        "ligacao": "tradicao",
+        "confianca": "inferida",
+        "fonte": "Inferência pela sucessão em St Giles e pela tradição presbiteriana; https://ukwells.org/revivalists/robert-bruce"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Andrew Melville",
+          "como": "Depois da conversão, Bruce estudou teologia em St Andrews (St Mary's College) sob Melville, líder do presbiterianismo escocês, que o formou e o lançou ao ministério.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.com/wiki/Robert_Bruce_(moderator); https://www.christianstudylibrary.org/node/1374"
+        },
+        {
+          "id": "calvino",
+          "nome": "João Calvino",
+          "como": "Seus Sermões sobre o Sacramento (1589–90), pregados em St Giles, expõem a doutrina calvinista da presença espiritual de Cristo na Ceia.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "Robert Bruce, Sermons upon the Sacrament of the Lord's Supper (1590; ed. T. F. Torrance, The Mystery of the Lord's Supper, 1958)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Segundo filho de Sir Alexander Bruce de Airth, nasceu provavelmente no castelo de Airth (Stirlingshire) por volta de 1554. Estudou em St Andrews e direito em Paris, destinado pelo pai a juiz da Corte de Sessão. Em agosto de 1581 viveu uma noite de terror do juízo e de entrega a Cristo que o levou, contra a vontade da família, a estudar teologia com Andrew Melville. Em 1587 a Assembleia Geral o escolheu ministro de St Giles, em Edimburgo, e em 1588 e 1592 foi moderador. Próximo de Jaime VI, ungiu a rainha Ana em 1590; caiu em desgraça em 1600 ao recusar-se a confirmar no púlpito a versão real da conspiração de Gowrie. Banido de Edimburgo, passou anos confinado em Inverness, onde pregava com grande fruto, e terminou os dias em sua propriedade de Kinnaird, morrendo em 1631."
+        ],
+        "encontro": "Na noite de 31 de agosto de 1581 (a data varia entre as fontes), segundo os relatos de seus biógrafos, sentiu-se citado diante do tribunal de Deus, com a consciência acusando seus pecados, até encontrar paz no perdão em Cristo; daí resolveu deixar o direito pelo ministério.",
+        "tracos": [
+          "Autoridade e gravidade no púlpito",
+          "Coragem diante do rei"
+        ],
+        "padroes": [
+          "Pregação com forte apelo à consciência e longos tempos de oração antes de pregar (tradição recolhida por Livingstone e Fleming)"
+        ],
+        "habilidades": [
+          "Pregador e teólogo sacramental",
+          "Liderança na Assembleia Geral"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração antes de pregar",
+            "detalhe": "Contemporâneos o lembravam como homem de oração demorada e de luta com Deus antes de subir ao púlpito; os detalhes vêm de relatos posteriores."
+          },
+          {
+            "nome": "Pregação sacramental",
+            "detalhe": "Preparava a congregação para a Ceia com séries de sermões, prática que marcaria as comunhões escocesas."
+          }
+        ],
+        "sombras": "Sua rigidez com o rei e o envolvimento nas disputas políticas da Igreja custaram-lhe o ministério em Edimburgo; relatos de milagres e profecias em torno dele vêm sobretudo de hagiografias tardias (Scots Worthies).",
+        "legado": "John Livingstone e a geração dos avivamentos de Shotts e Ulster; seus sermões sobre a Ceia continuam lidos na tradição reformada."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "arrependimento",
+        "sofrimento",
+        "escritura"
+      ],
+      "fontes": [
+        {
+          "titulo": "Robert Bruce (1554–1631), UK Wells",
+          "url": "https://ukwells.org/revivalists/robert-bruce"
+        },
+        {
+          "titulo": "Robert Bruce (moderator), verbete",
+          "url": "https://en.wikipedia.com/wiki/Robert_Bruce_(moderator)"
+        },
+        {
+          "titulo": "D. C. MacNicol, Robert Bruce, Minister in the Kirk of Edinburgh (1907)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "livingstone",
+      "nome": "John Livingstone",
+      "anos": "1603–1672",
+      "ano_ref": 1630,
+      "local": "Escócia (Kilsyth, Shotts, Stranraer, Ancrum), Ulster e Roterdã",
+      "tradicao": "Reformada (presbiteriana escocesa, pactuante)",
+      "papel": "destaque",
+      "avivamento": "Kirk o' Shotts (1630) e avivamento de Ulster (1625–1636)",
+      "resumo": "Jovem pregador escocês cujo sermão na segunda-feira depois da comunhão de Shotts, em 21 de junho de 1630, ficou como o exemplo clássico de avivamento presbiteriano. Depois serviu no avivamento de Ulster, tentou emigrar para a Nova Inglaterra e morreu exilado na Holanda.",
+      "principal": {
+        "id": "robert-bruce",
+        "nome": "Robert Bruce de Kinnaird",
+        "como": "Criado em Kilsyth, perto de Kinnaird, Livingstone pertencia à geração que ouviu Bruce pregar no exílio interno e, em suas Memorable Characteristics, o pôs entre os ministros de maior poder espiritual de seu tempo, como modelo de pregador.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "John Livingstone, Memorable Characteristics and Remarkable Passages of Divine Providence (publicado em Select Biographies, Wodrow Society, 1845–47); https://archive.org/download/selectbiographi01twee/selectbiographi01twee_bw.pdf. Não pude conferir a passagem."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William Livingstone (pai)",
+          "como": "Ministro de Kilsyth e depois de Lanark, ele mesmo perseguido pela oposição aos bispos; deu ao filho a formação e o exemplo de pastor presbiteriano.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone (autobiografia)."
+        },
+        {
+          "id": null,
+          "nome": "Elizabeth Melville, Lady Culross",
+          "como": "Poeta e “mãe em Israel” da rede piedosa escocesa, foi amiga e correspondente de Livingstone e esteve na comunhão de Shotts, onde participou das noites de oração.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://stephen-steele-xkpe.squarespace.com/news/2021/8/10/livingstone-lady-culross-amp-the-kirk-of-shotts-revival; Livingstone, Memorable Characteristics."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 21 de junho de 1603 em Kilsyth (Monyabroch), filho do pastor William Livingstone. Formou-se em Glasgow (1621) e, recusando a ordenação por bispos, pregou como licenciado e capelão da condessa de Wigtown em Cumbernauld.",
+          "Na comunhão de Shotts, em junho de 1630, passou a noite de domingo em oração com outros cristãos e, na segunda-feira, pregou sobre Ezequiel 36.25–26; relatos posteriores falam em cerca de quinhentas conversões nesse dia. No mesmo ano foi para Killinchy, condado de Down, em Ulster, onde se juntou a Robert Blair e aos pastores do avivamento de Six Mile Water. Deposto pelos bispos irlandeses, embarcou em 1636 no Eagle Wing para a Nova Inglaterra, mas tempestades fizeram o navio voltar.",
+          "Pastor em Stranraer (1638–48) e Ancrum (1648–62), participou da revolução pactuante e foi comissário junto a Carlos II em Breda (1650). Com a Restauração, recusou o juramento que reconhecia a supremacia do rei sobre a Igreja e foi banido em 1662.",
+          "Em Roterdã ministrou aos exilados escoceses e trabalhou numa tradução latina do Antigo Testamento. Morreu ali em 9 de agosto de 1672."
+        ],
+        "encontro": "Livingstone não narra uma conversão súbita; cresceu na piedade presbiteriana. O momento decisivo foi Shotts: segundo o relato de sua autobiografia (que não pude reconferir), na manhã de 21 de junho, sozinho nos campos, sentiu-se tão indigno que pensou em fugir, mas foi constrangido a voltar e pregar; no fim do sermão houve um movimento extraordinário de choro e quebrantamento que ele atribuiu ao Espírito, não à sua força.",
+        "tracos": [
+          "Humildade e senso de indignidade",
+          "Mansidão pessoal combinada com firmeza pactuante",
+          "Erudição (hebraico e línguas)",
+          "Coragem para o exílio"
+        ],
+        "padroes": [
+          "Preparar comunhões com dias de jejum, oração e pregação",
+          "Pregar itinerante em comunhões de outras paróquias",
+          "Registrar a obra de Deus e o caráter de cristãos que conheceu"
+        ],
+        "habilidades": [
+          "Pregador de avivamento",
+          "Pastor de congregações rurais e exiladas",
+          "Biógrafo e cronista (Memorable Characteristics)"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Vigília de oração",
+            "detalhe": "Na noite anterior ao sermão de Shotts, passou a noite em oração e conversa espiritual com outros cristãos."
+          },
+          {
+            "nome": "Jejum e preparação para a Ceia",
+            "detalhe": "As comunhões escocesas e de Ulster das quais participou eram precedidas de dias de jejum, exame e pregação."
+          },
+          {
+            "nome": "Encontros mensais",
+            "detalhe": "Em Ulster participava das reuniões mensais de Antrim, com pregação e oração, iniciadas em torno do avivamento."
+          },
+          {
+            "nome": "Estudo bíblico nas línguas originais",
+            "detalhe": "No exílio, dedicou-se ao hebraico e à tradução latina do Antigo Testamento."
+          }
+        ],
+        "sombras": "Como pactuante, apoiou a imposição do Pacto e a política religiosa armada dos anos 1640, e esteve no lado intransigente (protestador) nas divisões de 1650; a cifra de quinhentas conversões em Shotts vem de relatos posteriores e é estimativa.",
+        "legado": "Shotts tornou-se paradigma das comunhões de avivamento escocesas e de seus herdeiros em Ulster e na América (holy fairs, Cambuslang 1742, Cane Ridge 1801); suas Memorable Characteristics preservaram a memória da piedade escocesa."
+      },
+      "tags": [
+        "oracao-prolongada",
+        "madrugada",
+        "jejum",
+        "pregacao-itinerante",
+        "sofrimento",
+        "comunidade",
+        "arrependimento"
+      ],
+      "fontes": [
+        {
+          "titulo": "John Livingstone, A Brief Historical Relation of the Life of Mr John Livingstone e Memorable Characteristics (Select Biographies, Wodrow Society, 1845)",
+          "url": "https://archive.org/download/selectbiographi01twee/selectbiographi01twee_bw.pdf"
+        },
+        {
+          "titulo": "Revival at Shotts, 20th June, 1630 (Revival Library)",
+          "url": "https://revival-library.org/?p=3226"
+        },
+        {
+          "titulo": "John Livingstone (minister), verbete",
+          "url": "https://en.wikipedia.com/wiki/John_Livingstone_(minister)"
+        },
+        {
+          "titulo": "Robert Fleming, The Fulfilling of the Scripture (1669)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "perkins",
+      "nome": "William Perkins",
+      "anos": "1558–1602",
+      "ano_ref": 1590,
+      "local": "Cambridge, Inglaterra",
+      "tradicao": "Puritana (anglicana reformada)",
+      "papel": "ponte",
+      "avivamento": "Puritanismo de Cambridge e a “divindade prática” (anos 1580–1600)",
+      "resumo": "Pregador e professor em Cambridge, considerado o pai do puritanismo experimental: ensinou a examinar sinais da graça, a resolver “casos de consciência” e a pregar de forma simples. Seus livros formaram Baynes, Ames, Sibbes (indiretamente) e Baxter.",
+      "principal": {
+        "id": "calvino",
+        "nome": "João Calvino (via Beza)",
+        "como": "Perkins sistematizou para leitores ingleses a teologia reformada de Calvino e Teodoro de Beza; sua Golden Chaine (1590) segue o esquema de predestinação da Tabula de Beza.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Perkins, A Golden Chaine (1590); Richard A. Muller, “Perkins' A Golden Chaine: Predestinarian System or Schematized Ordo Salutis?”, Sixteenth Century Journal 9 (1978)."
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Laurence Chaderton",
+          "como": "Fellow de Christ's College e líder puritano de Cambridge, é apontado pelos biógrafos como mentor de Perkins depois de sua conversão.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Biografias de Perkins (Samuel Clarke; Joel Beeke, introdução às Works of William Perkins, 2014)."
+        },
+        {
+          "id": null,
+          "nome": "Teodoro de Beza",
+          "como": "Modelo direto da Golden Chaine e do método escolástico reformado de Perkins.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Muller (1978); prefácio da Golden Chaine."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Marston Jabbett, Warwickshire, em 1558, e entrou em Christ's College, Cambridge, em 1577. Biógrafos do século XVII contam uma juventude desregrada e uma conversão por volta de 1581–84 (a anedota da mulher que ameaçava o filho com o “bêbado Perkins” é tradição). Fellow do colégio (1584–95) e pregador em Great St Andrew's até a morte, começou pregando aos presos da cadeia de Cambridge. Escreveu A Golden Chaine (1590), Um caso de consciência (1592), A Arte de Profetizar (sobre a pregação) e tratados sobre a morte e o arrependimento, traduzidos para o holandês e o alemão. Morreu de cálculos renais em 1602, aos 44 anos."
+        ],
+        "encontro": "Não deixou relato próprio de conversão; os biógrafos a situam nos anos de Cambridge, ligada à convicção de pecado e à influência do círculo de Chaderton. Sua obra gira em torno da obra interior do Espírito: como reconhecer a fé verdadeira, a regeneração e a certeza da salvação.",
+        "tracos": [
+          "Clareza pedagógica e simplicidade intencional na pregação",
+          "Sensibilidade pastoral às consciências atormentadas"
+        ],
+        "padroes": [
+          "Pregar a públicos simples (presos, estudantes, artesãos)",
+          "Responder a casos de consciência concretos"
+        ],
+        "habilidades": [
+          "Professor de pregação e de teologia prática",
+          "Escritor de grande circulação"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Autoexame",
+            "detalhe": "Ensinou a examinar a consciência e buscar sinais da graça, base da piedade puritana do diário."
+          },
+          {
+            "nome": "Pregação simples",
+            "detalhe": "Na Arte de Profetizar orienta a ler o texto, explicá-lo, extrair doutrinas e aplicá-las à vida, em linguagem simples."
+          }
+        ],
+        "sombras": "Sua teologia da predestinação dupla e do exame de sinais da graça foi acusada de gerar ansiedade e introspecção excessivas em leitores puritanos.",
+        "legado": "Paul Baynes, William Ames, John Robinson e, por meio de Baynes, Richard Sibbes; Baxter leu-o na juventude; o puritanismo da Nova Inglaterra e a Reforma Posterior holandesa (Nadere Reformatie)."
+      },
+      "tags": [
+        "estudo",
+        "diario",
+        "arrependimento",
+        "mentoria"
+      ],
+      "fontes": [
+        {
+          "titulo": "Joel R. Beeke e Derek W. H. Thomas (eds.), The Works of William Perkins (Reformation Heritage, 2014–)",
+          "url": ""
+        },
+        {
+          "titulo": "Richard A. Muller, Perkins' A Golden Chaine, Sixteenth Century Journal 9 (1978)",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "baynes",
+      "nome": "Paul Baynes",
+      "anos": "c. 1573–1617",
+      "ano_ref": 1602,
+      "local": "Cambridge, Inglaterra",
+      "tradicao": "Puritana",
+      "papel": "ponte",
+      "avivamento": "Puritanismo de Cambridge (1602–1608)",
+      "resumo": "Sucessor de Perkins no púlpito de Great St Andrew's, em Cambridge, e pregador sob cuja palavra Richard Sibbes se converteu. Silenciado por não conformidade, morreu pobre, mas deixou discípulos decisivos.",
+      "principal": {
+        "id": "perkins",
+        "nome": "William Perkins",
+        "como": "Estudante e depois fellow de Christ's College no tempo de Perkins, foi seu seguidor e o sucedeu como pregador em Great St Andrew's em 1602.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "https://en.wikipedia.org/wiki/Paul_Baynes; Samuel Clarke, A Generall Martyrologie (1651), vida de Baynes."
+      },
+      "outras": [
+        {
+          "id": "calvino",
+          "nome": "João Calvino",
+          "como": "Seu comentário a Efésios e seus tratados contra o episcopado seguem a teologia e a eclesiologia reformadas.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Baynes, Commentary upon the First Chapter of the Epistle to the Ephesians (1618)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nascido em Londres por volta de 1573, estudou em Christ's College, Cambridge, onde, segundo Samuel Clarke, teve uma juventude desregrada antes de se converter. Tornou-se fellow e, em 1602, sucedeu Perkins como pregador em Great St Andrew's. Por volta de 1603, sob sua pregação, Richard Sibbes se converteu e passou a chamá-lo de “pai no evangelho”. Em cerca de 1608 foi silenciado por recusar-se a subscrever as cerimônias, viveu depois em pobreza, aconselhando estudantes, e morreu em 1617. Seu comentário a Efésios foi publicado postumamente."
+        ],
+        "encontro": "Não há relato próprio; Clarke conta que se converteu em Cambridge depois de anos de desordem.",
+        "tracos": [
+          "Pregação afetuosa e penetrante",
+          "Firmeza de consciência, ao custo da carreira"
+        ],
+        "padroes": [
+          "Aconselhar estudantes em particular depois de silenciado"
+        ],
+        "habilidades": [
+          "Pregador e comentarista bíblico"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Aconselhamento espiritual",
+            "detalhe": "Silenciado, continuou recebendo e orientando estudantes e consciências aflitas."
+          }
+        ],
+        "sombras": "A não conformidade lhe custou o púlpito; sua obra é conhecida sobretudo por discípulos e publicações póstumas.",
+        "legado": "Richard Sibbes, seu filho na fé, e por meio dele John Cotton e Richard Baxter."
+      },
+      "tags": [
+        "mentoria",
+        "sofrimento",
+        "escritura"
+      ],
+      "fontes": [
+        {
+          "titulo": "Paul Baynes, verbete",
+          "url": "https://en.wikipedia.org/wiki/Paul_Baynes"
+        },
+        {
+          "titulo": "Samuel Clarke, A Generall Martyrologie (1651)",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "six-mile-water-1625",
+      "nome": "Avivamento de Six Mile Water (Ulster)",
+      "ano_inicio": 1625,
+      "ano_fim": 1636,
+      "local": "Vale do Six Mile Water, condados de Antrim e Down (Irlanda do Norte)",
+      "descricao": "Começou com a pregação de James Glendinning em Oldstone, perto de Antrim, que levou ouvintes a profunda convicção de pecado; Josias Welsh (neto de Knox), Robert Blair, James Hamilton, John Ridge e, a partir de 1630, John Livingstone sustentaram a obra com reuniões mensais de pregação e oração em Antrim. Espalhou-se pelos condados de Antrim e Down por quase dez anos, até a repressão dos bispos (1636).",
+      "pessoas": [
+        "livingstone"
+      ],
+      "fonte": "Revival Library: https://revival-library.org/histories/1625-six-mile-water-revival/; https://en.wikipedia.org/wiki/Six_Mile_Water; relato de Robert Blair (Life of Mr Robert Blair). Algumas fontes datam o início de 1626."
+    },
+    {
+      "id": "kirk-o-shotts-1630",
+      "nome": "Avivamento de Kirk o' Shotts",
+      "ano_inicio": 1630,
+      "ano_fim": 1630,
+      "local": "Shotts, Lanarkshire, Escócia",
+      "descricao": "Depois de uma comunhão concorrida no domingo, 20 de junho de 1630, e de uma noite de oração, o jovem John Livingstone pregou na segunda-feira, 21, sobre Ezequiel 36.25–26; houve choro e quebrantamento em massa e relatos posteriores (Robert Fleming) falam em cerca de quinhentas conversões. Ligado ao despertamento de Stewarton (1625–30) sob David Dickson, tornou-se modelo das comunhões de avivamento escocesas.",
+      "pessoas": [
+        "livingstone"
+      ],
+      "fonte": "Revival Library: https://revival-library.org/?p=3226; Livingstone, autobiografia; Robert Fleming, The Fulfilling of the Scripture (1669)."
+    }
+  ],
+  "ajustes": "Parte 4 de 6 do g3 (Robert Bruce, Livingstone e duas pontes novas: William Perkins e Paul Baynes). MUDANÇAS: (1) robert-bruce: mantido knox como principal, mas rebaixado para tradição e inferida (não houve convívio; Bruce sucedeu ao púlpito e à causa); Andrew Melville (pessoal, documentado) e Calvino (leitura, provável) são as outras. (2) livingstone: mantido robert-bruce como principal, mas como provável, porque não pude conferir a passagem das Memorable Characteristics; outras: o pai, William Livingstone (documentado), e Lady Culross (provável). Datas de Shotts confirmadas: comunhão no domingo 20 e sermão na segunda 21 de junho de 1630, sobre Ez 36.25–26; as quinhentas conversões são estimativa posterior. (3) PESSOAS ACRESCENTADAS (as duas extras permitidas): perkins (ponte, principal calvino por tradição) e baynes (ponte, principal perkins). Motivo: a conversão de Sibbes está documentada sob a pregação de Paul Baynes, a quem chamou de pai no evangelho, e Baynes foi sucessor e seguidor de Perkins; Perkins também é leitura documentada de Baxter. Assim a linha puritana fica Calvino → Perkins → Baynes → Sibbes → Baxter, com ligações reais. Baynes tem só uma outra referência (Calvino, inferida), porque as fontes não sustentam uma segunda."
+}

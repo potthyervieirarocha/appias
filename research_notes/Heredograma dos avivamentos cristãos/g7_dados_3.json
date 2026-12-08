@@ -1,0 +1,341 @@
+{
+  "grupo": "g7",
+  "pessoas": [
+    {
+      "id": "pethrus",
+      "nome": "Lewi Pethrus",
+      "anos": "1884–1974",
+      "ano_ref": 1913,
+      "local": "Suécia (Lidköping, Estocolmo); Noruega",
+      "tradicao": "Batista, depois pentecostal (Igreja Filadelfia de Estocolmo)",
+      "papel": "destaque",
+      "avivamento": "Movimento pentecostal sueco (1907–1913 em diante)",
+      "resumo": "Pastor batista sueco que recebeu o batismo no Espírito com Barratt em Kristiania (1907) e fez da Igreja Filadelfia de Estocolmo, expulsa da União Batista em 1913, a maior igreja livre da Europa e o centro de um movimento missionário que alcançou o Brasil. Criou jornal, editora, rádio missionária e inspirou um partido político.",
+      "principal": {
+        "id": "barratt",
+        "nome": "Thomas Ball Barratt",
+        "como": "Atraído por notícias de jornal sobre o avivamento de Kristiania, Pethrus foi à cidade em 1907, conheceu Barratt e recebeu o batismo no Espírito; os dois foram aliados por décadas, defendendo igrejas locais autônomas contra estruturas denominacionais.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "https://en.wikipedia.org/wiki/Lewi_Pethrus; Store norske leksikon: https://snl.no/Lewi_Pethrus"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Batistas suecos (seminário Betel, Estocolmo)",
+          "como": "Formado como pregador e pastor batista, Pethrus manteve a eclesiologia batista (batismo de crentes, autonomia da igreja local) como moldura do pentecostalismo sueco. Não encontrei outra pessoa identificada como mestre.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "https://en.wikipedia.org/wiki/Lewi_Pethrus; Svensk Teologisk Kvartalskrift: https://journals.lub.lu.se/STK/article/download/16502/14949/42252"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 11 de março de 1884 em Västra Tunhem, no oeste da Suécia, em família pobre e piedosa, e trabalhou desde menino. Converteu-se na adolescência, foi batizado numa igreja batista e, ainda jovem, pregou entre batistas no sul da Noruega. Estudou no seminário batista Betel, em Estocolmo, e em 1906 assumiu a igreja batista de Lidköping.",
+          "Em 1907 foi a Kristiania ver o avivamento de Barratt e recebeu o batismo no Espírito. Em 1910 tornou-se pastor de uma igreja batista de Estocolmo e, em 1911, da Igreja Filadelfia, recém-formada; em 1913 a congregação foi expulsa da União Batista, oficialmente por divergências sobre a ceia e, no fundo, pelo pentecostalismo e pela autonomia da igreja local.",
+          "Sob sua liderança a Filadelfia cresceu até se tornar a maior igreja livre da Europa e mãe de muitas congregações suecas autônomas. Pethrus criou a editora Filadelfia, o diário Dagen (1945) e a rádio missionária IBRA (1955), e em 1964 inspirou o partido Kristen Demokratisk Samling; apoiou os missionários suecos no Brasil, entre eles Gunnar Vingren.",
+          "Deixou o pastorado da Filadelfia no fim da década de 1950, continuou a escrever e a influenciar o movimento e morreu em Estocolmo em 4 de setembro de 1974."
+        ],
+        "encontro": "O momento decisivo foi a visita a Kristiania em 1907: nas reuniões de Barratt, Pethrus recebeu o batismo no Espírito e falou em línguas. Desde então entendeu o batismo como poder para a missão e para a vida da igreja local, e pôs esse poder a serviço de uma eclesiologia batista.",
+        "tracos": [
+          "Estrategista e construtor de instituições",
+          "Defensor intransigente da autonomia da igreja local",
+          "Pragmático, com visão social e política",
+          "Liderança forte, por vezes autoritária"
+        ],
+        "padroes": [
+          "Cercava a igreja de instituições de mídia, ensino e serviço social",
+          "Enviava e sustentava missionários a partir da igreja local, sem junta denominacional",
+          "Resolvia conflitos de liderança com o afastamento dos opositores"
+        ],
+        "habilidades": [
+          "Pregação e escrita de livros e hinos",
+          "Comunicação de massa (jornal, editora, rádio)",
+          "Liderança missionária internacional"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Busca do batismo",
+            "detalhe": "Viajou a Kristiania em 1907 especificamente para buscar a experiência nas reuniões de Barratt."
+          },
+          {
+            "nome": "Oração congregacional",
+            "detalhe": "Fez das reuniões de oração da Filadelfia o centro da vida da igreja e do envio de missionários; não encontrei descrição de seus hábitos pessoais de oração."
+          },
+          {
+            "nome": "Escrita",
+            "detalhe": "Escreveu muitos livros, artigos e hinos ao longo de seis décadas, usados no ensino do movimento sueco."
+          }
+        ],
+        "sombras": "Governo personalista: afastou opositores, como o escritor e pregador Sven Lidman, excluído da Filadelfia em 1948 depois de longa disputa. A relação com Gunnar e Frida Vingren foi tensa; na convenção de Natal (1930), de que participou, prevaleceu nas Assembleias de Deus no Brasil a restrição à pregação das mulheres defendida por missionários suecos.",
+        "legado": "A Filadelfia de Estocolmo tornou-se modelo de igreja local pentecostal autônoma e base do envio missionário sueco, que gerou as Assembleias de Deus no Brasil; Dagen e IBRA continuam ativos, e o partido que inspirou deu origem aos Democratas Cristãos suecos."
+      },
+      "tags": ["busca-espirito", "missoes", "comunidade", "estudo", "adoracao"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): Lewi Pethrus", "url": "https://en.wikipedia.org/wiki/Lewi_Pethrus" },
+        { "titulo": "Store norske leksikon: Lewi Pethrus", "url": "https://snl.no/Lewi_Pethrus" },
+        { "titulo": "Svensk Teologisk Kvartalskrift: artigo sobre a exclusão da Filadelfia da União Batista", "url": "https://journals.lub.lu.se/STK/article/download/16502/14949/42252" }
+      ]
+    },
+    {
+      "id": "wigglesworth",
+      "nome": "Smith Wigglesworth",
+      "anos": "1859–1947",
+      "ano_ref": 1914,
+      "local": "Bradford, Inglaterra; viagens por todos os continentes",
+      "tradicao": "Metodista e Exército de Salvação; pentecostal (Assembleias de Deus da Grã-Bretanha)",
+      "papel": "destaque",
+      "avivamento": "Avivamento de Sunderland (1907) e campanhas internacionais de cura (1914–1947)",
+      "resumo": "Encanador de Bradford, quase analfabeto até adulto, que depois do batismo no Espírito em Sunderland (1907) se tornou o mais conhecido evangelista de cura pentecostal do mundo de língua inglesa, chamado de “apóstolo da fé”. Ensinava fé radical na Palavra e lia quase só a Bíblia.",
+      "principal": {
+        "id": "boddy",
+        "nome": "Alexander e Mary Boddy",
+        "como": "Em outubro de 1907 Wigglesworth foi às reuniões de Sunderland e, depois de dias de busca, recebeu o batismo no Espírito na casa paroquial de Alexander Boddy, quando Mary Boddy lhe impôs as mãos (28 de outubro). Depois pregou nas convenções de Boddy e teve testemunhos publicados em Confidence. A pessoa decisiva no momento foi Mary Boddy; o casal entra aqui junto.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "https://en.wikipedia.org/wiki/Alexander_Boddy; Stanley H. Frodsham, Smith Wigglesworth: Apostle of Faith (1948)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Polly Wigglesworth (Mary Jane Featherstone, esposa)",
+          "como": "Oficial do Exército de Salvação, casou-se com ele em 1882, ensinou-o a ler, era a pregadora da missão do casal em Bradford e o chamou de volta quando ele esfriou espiritualmente; os biógrafos a tratam como sua maior influência humana.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Frodsham (1948); Julian Wilson, Wigglesworth: The Complete Story (2002)"
+        },
+        {
+          "id": "william-booth",
+          "nome": "William Booth (Exército de Salvação)",
+          "como": "No Exército de Salvação, onde conheceu Polly, aprendeu o evangelismo de rua, a oração fervorosa em grupo e o cuidado com os pobres que marcaram a Missão da Bowland Street.",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Frodsham (1948); https://en.wikipedia.org/wiki/Smith_Wigglesworth"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Menston, Yorkshire, em 8 de junho de 1859, em família muito pobre; menino ainda, trabalhava no campo e numa tecelagem, sem frequentar a escola. Converteu-se criança numa reunião metodista wesleyana, levado pela avó. Aprendeu o ofício de encanador e conviveu com os Irmãos de Plymouth, com quem valorizou a Bíblia e o batismo por imersão.",
+          "Em Bradford, no ambiente do Exército de Salvação, conheceu Polly Featherstone, com quem se casou em 1882; ela o ensinou a ler e era a pregadora da Missão da Bowland Street, aberta pelo casal, enquanto ele fazia os apelos. Depois de um período de frieza espiritual, absorvido pelo trabalho, voltou ao fervor. Levando doentes a um lar de cura divina em Leeds, passou a orar por eles, foi ele mesmo curado e abandonou os remédios.",
+          "Em outubro de 1907 recebeu o batismo no Espírito em Sunderland. Polly morreu em 1º de janeiro de 1913; a partir de 1914 ele viajou aos Estados Unidos e depois a quase todos os continentes, com campanhas de cura na Escandinávia, na Suíça, na Austrália, na Nova Zelândia e na África do Sul. Seus sermões foram reunidos em Ever Increasing Faith (1924).",
+          "Em 1936, em Johannesburgo, profetizou a David du Plessis um derramamento do Espírito sobre as igrejas históricas. Morreu em 12 de março de 1947, na Inglaterra, durante o funeral de um amigo."
+        ],
+        "encontro": "Wigglesworth chegou a Sunderland em outubro de 1907 julgando já ter o batismo por experiências anteriores de santificação. Depois de dias de busca sem resultado, foi à casa paroquial despedir-se; Mary Boddy impôs-lhe as mãos e, segundo seu relato, ele viu a cruz e Cristo exaltado, foi tomado pelo poder de Deus e falou em línguas, em 28 de outubro de 1907.",
+        "tracos": [
+          "Fé direta e combativa, que tratava a doença como inimiga",
+          "Modos rudes e coração terno, segundo quem o conheceu",
+          "Humildade de quem se via como encanador sem estudo",
+          "Perseverança no luto e na dor física"
+        ],
+        "padroes": [
+          "Desafiava o doente a agir com fé na hora (levantar-se, andar)",
+          "Repreendia a doença e os demônios em voz alta, às vezes golpeando ou empurrando o doente",
+          "Recusava remédios para si mesmo, mesmo sofrendo anos de cálculos renais"
+        ],
+        "habilidades": [
+          "Pregação simples, cheia de testemunhos",
+          "Ministério de cura em grandes reuniões",
+          "Evangelismo pessoal no dia a dia"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Leitura da Bíblia",
+            "detalhe": "Dizia ler praticamente só a Bíblia e levava sempre um Novo Testamento no bolso; segundo os biógrafos, não admitia jornais em casa."
+          },
+          {
+            "nome": "Oração ao longo do dia",
+            "detalhe": "Mais do que longos períodos fixos, cultivava a oração frequente durante o dia, segundo relatos de quem conviveu com ele; a frase célebre sobre isso não foi verificada aqui."
+          },
+          {
+            "nome": "Busca do batismo",
+            "detalhe": "Dias de espera e oração nas reuniões de Sunderland, em outubro de 1907."
+          },
+          {
+            "nome": "Evangelismo pessoal",
+            "detalhe": "Falava de Cristo a pessoas com quem cruzava no dia a dia, em trens e ruas, segundo os biógrafos."
+          }
+        ],
+        "sombras": "Seus métodos de cura eram rudes: golpeava ou empurrava doentes ao “repreender” a doença, o que chocou observadores. Ensinava que recorrer a médicos era falta de fé e suportou anos de cálculos renais sem tratamento. Teve atritos com autoridades na Suécia e na Suíça por suas reuniões de cura. Os números de curas e as ressurreições atribuídas a ele vêm de testemunhos não verificados.",
+        "legado": "Influenciou David du Plessis (profecia de 1936), Lester Sumrall, que conviveu com ele, e gerações de pregadores de fé e cura, como Kenneth Hagin, por meio de seus livros. Ever Increasing Faith segue em circulação."
+      },
+      "tags": ["escritura", "cura-milagres", "pregacao-itinerante", "busca-espirito", "sofrimento", "obediencia"],
+      "fontes": [
+        { "titulo": "Stanley H. Frodsham, Smith Wigglesworth: Apostle of Faith (1948)", "url": null },
+        { "titulo": "Desmond Cartwright, The Real Smith Wigglesworth (2000)", "url": null },
+        { "titulo": "Julian Wilson, Wigglesworth: The Complete Story (2002)", "url": null },
+        { "titulo": "Wikipedia (en): Smith Wigglesworth", "url": "https://en.wikipedia.org/wiki/Smith_Wigglesworth" }
+      ]
+    },
+    {
+      "id": "george-jeffreys",
+      "nome": "George Jeffreys",
+      "anos": "1889–1962",
+      "ano_ref": 1925,
+      "local": "País de Gales; Irlanda; Inglaterra",
+      "tradicao": "Congregacional galês; pentecostal (Elim; depois Bible-Pattern Church Fellowship)",
+      "papel": "destaque",
+      "avivamento": "Campanhas de George Jeffreys e da Elim na Grã-Bretanha (1925–1935)",
+      "resumo": "Galês convertido no Avivamento de 1904, fundou em 1915, na Irlanda, a Elim Evangelistic Band, origem da Igreja Pentecostal Elim, e foi o maior evangelista pentecostal britânico do entreguerras, enchendo o Royal Albert Hall com reuniões de cura e batismo.",
+      "principal": {
+        "id": "evan-roberts",
+        "nome": "Evan Roberts (Avivamento Galês)",
+        "como": "Jeffreys converteu-se em 1904, aos 15 anos, numa capela congregacional de Maesteg, no auge do Avivamento Galês; o avivamento marcou seu estilo de pregação e sua expectativa de derramamentos. A ligação é com o movimento: não há registro de convivência pessoal com Roberts.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Elim Pentecostal Church: https://elim.org.uk/georgejeffreys; https://en.wikipedia.org/wiki/George_Jeffreys_(pastor)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Thomas Myerscough",
+          "como": "Dirigente da escola de treinamento da Pentecostal Missionary Union em Preston, onde Jeffreys estudou algumas semanas em 1912, antes de se candidatar à missão e de ir para a Irlanda.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "https://en.wikipedia.org/wiki/George_Jeffreys_(pastor); tese sobre a Elim em https://core.ac.uk/download/156850204.pdf"
+        },
+        {
+          "id": "boddy",
+          "nome": "Alexander A. Boddy",
+          "como": "As convenções de Sunderland e a revista Confidence eram o circuito onde se formavam os pregadores pentecostais britânicos antes de 1914; Jeffreys entrou nesse meio, mas não conferi o ano nem a forma de sua participação.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Desmond Cartwright, The Great Evangelists (1986)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Nantyffyllon, perto de Maesteg, em 28 de fevereiro de 1889, filho de mineiro; o pai morreu cedo e George, de saúde frágil, trabalhou numa loja cooperativa. Converteu-se em 1904, no Avivamento Galês, junto com o irmão mais velho Stephen, depois também evangelista.",
+          "Recebeu o batismo no Espírito por volta de 1910–1911 (as fontes divergem, e a própria Elim sugere data anterior), associado à cura de uma paralisia facial que ameaçava seu futuro de pregador. Estudou em 1912 na escola da Pentecostal Missionary Union em Preston e, depois de campanhas no País de Gales, foi convidado à Irlanda, onde em 1915, em Monaghan, formou a Elim Evangelistic Band.",
+          "Nas décadas de 1920 e 1930 suas campanhas fundaram igrejas em muitas cidades britânicas, com relatos de curas e batismos em massa; a Elim tornou-se a maior denominação pentecostal da Grã-Bretanha, e suas reuniões de Páscoa lotavam o Royal Albert Hall. Expôs sua mensagem em livros como Healing Rays (1932).",
+          "Divergências sobre o governo da igreja, que ele queria descentralizado, e sobre suas ideias anglo-israelitas levaram-no a deixar a Elim em 1940 e a fundar a Bible-Pattern Church Fellowship. Morreu em Londres em 26 de janeiro de 1962."
+        ],
+        "encontro": "A conversão veio no Avivamento Galês de 1904. O batismo no Espírito, por volta de 1910–1911, veio, segundo seu testemunho, acompanhado da cura de uma paralisia facial; ele o entendeu como capacitação para pregar, e a partir daí deixou o emprego para evangelizar.",
+        "tracos": [
+          "Pregador eloquente e sereno, sem histrionismo",
+          "Organizador nato de equipes evangelísticas",
+          "Convicção de que a cura divina faz parte do evangelho",
+          "Rigidez em questões de governo eclesiástico, que levou à ruptura de 1940"
+        ],
+        "padroes": [
+          "Abria campanhas em grandes salões de uma cidade e deixava ali uma igreja organizada",
+          "Usava grandes eventos anuais (Páscoa no Royal Albert Hall) para unir o movimento",
+          "Trabalhava com uma equipe fixa de evangelistas e músicos"
+        ],
+        "habilidades": [
+          "Evangelismo de massa e plantação de igrejas",
+          "Pregação clara do “evangelho quadrangular” (Jesus salvador, batizador no Espírito, curador e rei que vem)",
+          "Formação de obreiros"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração pelos doentes",
+            "detalhe": "Ao fim dos cultos de campanha orava pelos doentes com imposição de mãos, depois da pregação evangelística."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Pregação expositiva e defesa bíblica da cura divina e do batismo no Espírito em livros como Healing Rays (1932)."
+          },
+          {
+            "nome": "Busca do batismo",
+            "detalhe": "Período de busca da experiência pentecostal em Maesteg, com o irmão Stephen, antes de deixar o emprego."
+          }
+        ],
+        "sombras": "Aderiu ao anglo-israelismo, que dividiu a liderança; o conflito com E. J. Phillips e o conselho da Elim sobre a propriedade dos templos e o governo central terminou com sua saída amarga em 1940 e uma divisão que marcou seus últimos anos. Os números de curas e conversões vêm do próprio movimento.",
+        "legado": "A Igreja Pentecostal Elim, hoje presente em vários países, e a Bible-Pattern Church Fellowship. Reinhard Bonnke contava ter visitado Jeffreys em Londres quando jovem, episódio que o liga à tradição de Jeffreys."
+      },
+      "tags": ["pregacao-itinerante", "cura-milagres", "busca-espirito", "escritura", "comunidade"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): George Jeffreys (pastor)", "url": "https://en.wikipedia.org/wiki/George_Jeffreys_(pastor)" },
+        { "titulo": "Elim Pentecostal Church: George Jeffreys", "url": "https://elim.org.uk/georgejeffreys" },
+        { "titulo": "Desmond Cartwright, The Great Evangelists: The Lives of George and Stephen Jeffreys (1986)", "url": null },
+        { "titulo": "Christian History Institute: George Jeffreys", "url": "https://christianhistoryinstitute.org/dailystory/permalink/george-jeffrey-thousands-saved-healed-in-holy-spirit-outpouring" }
+      ]
+    },
+    {
+      "id": "lake",
+      "nome": "John G. Lake",
+      "anos": "1870–1935",
+      "ano_ref": 1908,
+      "local": "Ontário (Canadá) e Michigan; Zion City (Illinois); África do Sul; Spokane e Portland, Estados Unidos",
+      "tradicao": "Metodista; Igreja Católica Cristã de Dowie (Zion); pentecostal (Fé Apostólica)",
+      "papel": "destaque",
+      "avivamento": "Avivamento da Missão da Fé Apostólica na África do Sul (1908–1913) e salas de cura de Spokane (1915–1920)",
+      "resumo": "Empresário metodista que aderiu à cura divina de Dowie, recebeu o batismo no Espírito em 1907 e liderou o avivamento pentecostal na África do Sul, origem da Apostolic Faith Mission. Depois abriu em Spokane as salas de cura, modelo ainda imitado; partes de sua biografia são contestadas por historiadores.",
+      "principal": {
+        "id": "dowie",
+        "nome": "John Alexander Dowie",
+        "como": "Em 1898, depois de anos de doenças e mortes na família, Lake viu a esposa Jennie, desenganada, ser curada no ministério de Dowie; tornou-se seguidor dele, presbítero da Igreja Católica Cristã e morador de Zion City, onde aprendeu a cura divina sem remédios e a visão de uma comunidade cristã organizada.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Verbete Lake no New International Dictionary of Pentecostal and Charismatic Movements (2002); Gordon Lindsay (org.), John G. Lake: Apostle to Africa (1972)"
+      },
+      "outras": [
+        {
+          "id": "parham",
+          "nome": "Charles F. Parham",
+          "como": "As reuniões de Parham em Zion City, no fim de 1906, apresentaram a Lake e a muitos seguidores desiludidos de Dowie o batismo com línguas; Lake passou meses buscando a experiência.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Goff, Fields White unto Harvest (1988); verbete Lake, NIDPCM (2002)"
+        },
+        {
+          "id": null,
+          "nome": "Thomas Hezmalhalch",
+          "como": "Obreiro vindo de Azusa, estava com Lake quando ele recebeu o batismo, em 1907, e foi seu parceiro na viagem à África do Sul em 1908; por meio dele a linha de Lake toca Azusa e Seymour.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Lindsay (1972); Allan Anderson, Spreading Fires (2007)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 18 de março de 1870 em St. Marys, Ontário, Canadá, numa família numerosa que se mudou para o Michigan e perdeu vários filhos para doenças. Converteu-se no metodismo, mas seguiu carreira nos negócios: jornalismo, imóveis e seguros em Chicago. Casou-se com Jennie Stevens em 1893.",
+          "Em 1898 Jennie foi curada no ministério de Dowie; Lake tornou-se seguidor dele e, em 1901, mudou-se para Zion City. Depois da queda de Dowie e das reuniões de Parham em Zion (1906), buscou o batismo no Espírito e o recebeu em 1907; deixou os negócios e passou a pregar com Thomas Hezmalhalch.",
+          "Em abril de 1908 partiu com a família e Hezmalhalch para a África do Sul, sem sustento garantido, e as reuniões em Johannesburgo deram origem à Apostolic Faith Mission; pregou a negros e brancos e formou pregadores africanos como Elias Letwaba. Jennie morreu em dezembro de 1908. Lake liderou a missão até 1913, voltou aos Estados Unidos e casou-se com Florence Switzer.",
+          "Em Spokane abriu as salas de cura (1915–1920), com equipes que oravam diariamente pelos doentes; depois atuou em Portland, Oregon, e voltou a Spokane, onde morreu em 16 de setembro de 1935."
+        ],
+        "encontro": "Lake buscou o batismo por meses depois das reuniões de Parham em Zion. Segundo seu relato, em 1907, quando acompanhava Thomas Hezmalhalch para orar por uma mulher inválida, sentiu correntes de poder percorrendo o corpo, como descargas elétricas, e falou em línguas; a mulher, disse ele, foi curada. Passou a descrever a vida cristã como união consciente com Deus, em que o Espírito flui pelo corpo do crente.",
+        "tracos": [
+          "Empreendedor e organizador, que usava linguagem de negócios e de ciência",
+          "Ousadia missionária",
+          "Autopromoção e tendência ao exagero, apontadas por historiadores"
+        ],
+        "padroes": [
+          "Treinava leigos como “técnicos de cura” para orar pelos doentes",
+          "Usava testemunhos e estatísticas de curas como propaganda",
+          "Abria centros fixos de cura em vez de só fazer campanhas itinerantes"
+        ],
+        "habilidades": [
+          "Organização de ministério de cura e treinamento de equipes",
+          "Pregação sobre união com Deus e cura divina",
+          "Liderança missionária transcultural"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Busca prolongada",
+            "detalhe": "Meses de oração e busca do batismo no Espírito entre o fim de 1906 e 1907."
+          },
+          {
+            "nome": "Salas de cura",
+            "detalhe": "Em Spokane, equipes recebiam os doentes diariamente e oravam com imposição de mãos, repetindo a oração em visitas sucessivas, segundo o próprio Lake."
+          },
+          {
+            "nome": "Cura sem remédios",
+            "detalhe": "Ensino e prática da cura divina sem recurso a médicos, herdados de Dowie."
+          }
+        ],
+        "sombras": "O historiador Barry Morton (2012) acusou Lake de falsificar dados da própria biografia, como a fortuna que dizia ter abandonado, de inflar números de curas e conversões e de irregularidades na África do Sul, onde a missão logo separou negros e brancos. As afirmações de mais de cem mil curas em Spokane vêm do próprio ministério. Não encontrei nesta pesquisa registro de processos judiciais contra Lake: os “problemas legais” citados no roteiro ficam sem confirmação.",
+        "legado": "A Apostolic Faith Mission da África do Sul, de onde mais tarde saiu David du Plessis, e, entre os africanos, a corrente das igrejas sionistas. Gordon Lindsay, que trabalhou com ele nos anos 1920, compilou e divulgou seus sermões; as salas de cura foram reabertas em Spokane em 1999 e se espalharam pelo mundo."
+      },
+      "tags": ["cura-milagres", "busca-espirito", "missoes", "oracao-prolongada", "fe-provisao"],
+      "fontes": [
+        { "titulo": "Gordon Lindsay (org.), John G. Lake: Apostle to Africa (1972)", "url": null },
+        { "titulo": "Barry Morton, “The Devil Who Heals”: Fraud and Falsification in the Evangelical Career of John G. Lake, African Historical Review (2012)", "url": null },
+        { "titulo": "CBN: Reopening the Wells, Legacy of Lake's Healing Rooms", "url": "https://www2.cbn.com/news/us/reopening-wells-legacy-lakes-healing-rooms" },
+        { "titulo": "Allan Anderson, Spreading Fires: The Missionary Nature of Early Pentecostalism (2007)", "url": null }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 3 de 5 do g7 (Pethrus, Wigglesworth, George Jeffreys, Lake). (1) pethrus: barratt confirmado (documentada, Kristiania 1907). O roteiro não tinha outras referências; só encontrei a tradição batista sueca, registrada como única outra. (2) wigglesworth: mantive boddy como principal (o batismo de 28 de outubro de 1907 na casa paroquial de Sunderland é documentado, com Mary Boddy impondo as mãos), mas a maior influência humana de sua vida foi Polly, sua esposa, que ficou em primeiro lugar nas outras; não a acrescentei como pessoa porque as duas vagas de pessoas novas foram usadas em Sandford e Robert Semple. william-booth confirmado como tradição (Exército de Salvação). (3) george-jeffreys: evan-roberts mantido, como tradição (conversão no Avivamento Galês, documentada; sem convívio pessoal). Outras: Thomas Myerscough (Preston, 1912, provável) e boddy (rebaixado a inferida, sem prova de participação em Sunderland). Data do batismo no Espírito incerta (1910–1911 nas fontes; a Elim sugere antes). (4) lake: dowie confirmado (documentada). Outras: parham (provável) e Thomas Hezmalhalch, que substitui seymour, porque não há prova de contato direto de Lake com Seymour; a linha passa por Hezmalhalch. As acusações de fraude e exagero vêm de Barry Morton (2012); processos judiciais contra Lake não foram encontrados."
+}

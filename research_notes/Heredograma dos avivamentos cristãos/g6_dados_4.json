@@ -1,0 +1,420 @@
+{
+ "grupo": "g6",
+ "pessoas": [
+  {
+   "id": "andrew-murray",
+   "nome": "Andrew Murray",
+   "anos": "1828–1917",
+   "ano_ref": 1860,
+   "local": "África do Sul (Graaff-Reinet, Bloemfontein, Worcester, Cidade do Cabo, Wellington); estudos em Aberdeen e Utrecht",
+   "tradicao": "Reformado (Igreja Reformada Holandesa da África do Sul)",
+   "papel": "destaque",
+   "avivamento": "Avivamento de 1860 na Colônia do Cabo; movimento de Keswick",
+   "resumo": "Pastor reformado sul-africano, figura central do avivamento de 1860 e autor de mais de 200 livros devocionais (Permanecei em Cristo, Com Cristo na Escola da Oração, Humildade) que o tornaram uma das vozes mais lidas sobre oração, santidade e o Espírito Santo.",
+   "principal": {
+    "id": "wc-burns",
+    "nome": "William Chalmers Burns",
+    "como": "Estudando em Aberdeen (1838–1845) com o irmão John, viveu o despertamento escocês de 1839–1840 e ouviu William C. Burns; o biógrafo J. du Plessis registra que os irmãos foram marcados pelas reuniões de avivamento e por Burns, M’Cheyne e Horatius Bonar. Desse ambiente vem o modelo de pregação de avivamento e de oração que levou para o Cabo. A ligação é sólida como contexto; o peso de Burns em relação ao pai é interpretação.",
+    "ligacao": "pessoal",
+    "confianca": "provavel",
+    "fonte": "J. du Plessis, The Life of Andrew Murray of South Africa (1919), cap. 3: https://electricscotland.com/History/africa/murray/chapter03.htm"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Andrew Murray Sr. (pai)",
+     "como": "Pastor escocês em Graaff-Reinet, transmitiu ao filho a disciplina da oração e o interesse pela história dos avivamentos, e orava por um derramamento do Espírito na África do Sul.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "J. du Plessis, The Life of Andrew Murray (1919); Boston University, History of Missiology: https://www.bu.edu/missiology/missionary-biography/l-m/murray-andrew-jr-1828-1917/"
+    },
+    {
+     "id": null,
+     "nome": "William Law",
+     "como": "Nos anos 1890 Murray publicou antologias comentadas de Law, como Wholly for God (1893) e The Power of the Spirit (1895), e incorporou sua ênfase na humildade, na oração e na vida interior; foi influência tardia, mas assumida.",
+     "ligacao": "leitura",
+     "confianca": "documentada",
+     "fonte": "Andrew Murray (org.), Wholly for God: Selections from the Writings of William Law (1893)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Graaff-Reinet, na Colônia do Cabo, em 9 de maio de 1828, filho do pastor escocês Andrew Murray e de Maria Stegmann. Aos 10 anos foi enviado com o irmão John para Aberdeen, onde viveram com um tio pastor, estudaram no Marischal College e presenciaram o despertamento de 1839–1840. De 1845 a 1848 estudaram teologia em Utrecht, onde participaram de uma sociedade estudantil ligada ao Réveil holandês; ali Andrew escreveu aos pais que havia encontrado paz em Cristo.",
+     "Ordenado em 1848, foi por cerca de dez anos pastor de uma vasta região além do rio Orange, com sede em Bloemfontein, viajando a cavalo entre os bôeres. Em 1856 casou-se com Emma Rutherfoord. Em 1860 assumiu a congregação de Worcester, onde o avivamento irrompeu entre os jovens.",
+     "Pastor na Cidade do Cabo (1864–1871) e em Wellington (1871–1906), fundou o Huguenot Seminary para moças (1874), inspirado em Mount Holyoke, e um instituto missionário; foi várias vezes moderador do sínodo e combateu nos tribunais o liberalismo teológico. Uma doença na garganta o afastou do púlpito por cerca de dois anos; em 1882, em Londres, na casa de cura Bethshan, recuperou-se e passou a ensinar a cura divina.",
+     "Falou em Keswick e em Northfield em 1895, liderou campanhas evangelísticas por toda a África do Sul e escreveu sem parar até a velhice. Pediu paz durante a Guerra Anglo-Bôer. Morreu em Wellington em 18 de janeiro de 1917."
+    ],
+    "encontro": "Três momentos. Em Utrecht, em 1845, depois de anos de formação religiosa, encontrou paz em Cristo e o comunicou aos pais. Em 1860, em Worcester, descobriu que a oração simultânea dos jovens, que tentara impedir, era obra do Espírito, e aprendeu a não controlar o avivamento. Nos anos seguintes, segundo testemunho que deu nos anos 1890, passou por um longo período de insatisfação com a própria vida espiritual até aprender a depender continuamente do Espírito que habita no crente, tema de Permanecei em Cristo (1882) e de O Espírito de Cristo (1888).",
+    "tracos": [
+     "Humildade e mansidão cultivadas como virtudes centrais",
+     "Energia incansável apesar da saúde frágil",
+     "Firmeza doutrinária reformada combinada com abertura à experiência",
+     "Visão educacional e missionária"
+    ],
+    "padroes": [
+     "Transformar a mensagem pregada em livros curtos de meditação diária (31 dias)",
+     "Promover semanas de oração, convenções e uniões de oração de pastores",
+     "Fundar escolas e institutos de formação"
+    ],
+    "habilidades": [
+     "Escrita devocional acessível",
+     "Pregação evangelística em holandês e em inglês",
+     "Liderança sinodal e educacional"
+    ],
+    "disciplinas": [
+     {
+      "nome": "O quarto interior",
+      "detalhe": "Praticava e ensinava o tempo diário a sós com Deus (o “quarto interior”); The Prayer Life (1912) nasceu de uma conferência de pastores sobre a falta de oração, que ele tratou como pecado a ser confessado."
+     },
+     {
+      "nome": "Leitura devocional",
+      "detalhe": "Lia e editava William Law e autores místicos, cuja ênfase na humildade e na morte do eu incorporou a seus livros."
+     },
+     {
+      "nome": "Intercessão pelas missões",
+      "detalhe": "Liderou a oração por avivamento e pelas missões na Igreja Reformada; The Ministry of Intercession (1897) nasceu dessa prática."
+     }
+    ],
+    "sombras": "No início tentou conter as manifestações do avivamento de 1860. Seu ensino sobre cura divina (Divine Healing, 1884) gerou polêmica, e a influência de Law e de místicos levou críticos reformados a acusá-lo de tendências quietistas. Como a maioria dos líderes brancos de sua igreja, conviveu com a separação racial que a Igreja Reformada Holandesa passou a institucionalizar no século XIX.",
+    "legado": "Leitores e ministros do mundo inteiro, sobretudo no movimento de vida mais profunda e de Keswick; na África do Sul, as missões, escolas e vocações da Igreja Reformada Holandesa. Seus livros sobre oração e sobre o Espírito continuam entre os clássicos devocionais evangélicos."
+   },
+   "tags": [
+    "intercessao",
+    "santidade",
+    "busca-espirito",
+    "escritura",
+    "leitura-devocional",
+    "cura-milagres",
+    "pregacao-itinerante"
+   ],
+   "fontes": [
+    {
+     "titulo": "J. du Plessis, The Life of Andrew Murray of South Africa (1919), cap. 3",
+     "url": "https://electricscotland.com/History/africa/murray/chapter03.htm"
+    },
+    {
+     "titulo": "Boston University, History of Missiology: Murray, Andrew, Jr.",
+     "url": "https://www.bu.edu/missiology/missionary-biography/l-m/murray-andrew-jr-1828-1917/"
+    },
+    {
+     "titulo": "Revival Library, “1860 Andrew Murray Revivals”",
+     "url": "https://revival-library.org/histories/1860-andrew-murray-revivals/"
+    }
+   ]
+  },
+  {
+   "id": "ramabai",
+   "nome": "Pandita Ramabai",
+   "anos": "1858–1922",
+   "ano_ref": 1905,
+   "local": "Índia (Pune, Kedgaon); Inglaterra e Estados Unidos",
+   "tradicao": "Evangélica independente (batizada na Igreja Anglicana; espiritualidade de Keswick)",
+   "papel": "destaque",
+   "avivamento": "Avivamento de Mukti (1905–1907)",
+   "resumo": "Erudita brâmane em sânscrito, reformadora social e cristã convertida que fundou a Missão Mukti para viúvas e órfãs; o avivamento de 1905 em sua comunidade foi um dos elos entre o Avivamento Galês e o pentecostalismo mundial.",
+   "principal": {
+    "id": "muller",
+    "nome": "George Müller",
+    "como": "Segundo uma biografia missionária baseada no testemunho dela, Ramabai leu as vidas de George Müller e de Hudson Taylor e decidiu viver pela fé como eles; Mukti passou a funcionar sem garantia de recursos, confiando na oração. Não conferi a passagem diretamente em A Testimony (1907), por isso a confiança é provável.",
+    "ligacao": "leitura",
+    "confianca": "provavel",
+    "fonte": "Gospel Fellowship Association, “Pandita Ramabai”: https://gfamissions.org/ramabai/; Pandita Ramabai, A Testimony of Our Inexhaustible Treasure (1907)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Nehemiah Goreh",
+     "como": "Brâmane convertido e padre anglicano, conversou com ela na Índia e na Inglaterra e respondeu a suas objeções; é lembrado pelos biógrafos como uma das influências pessoais em seu caminho até o batismo (1883).",
+     "ligacao": "pessoal",
+     "confianca": "provavel",
+     "fonte": "Helen S. Dyer, Pandita Ramabai: The Story of Her Life (1900): https://archive.org/stream/panditaramabaist00dyer/panditaramabaist00dyer_djvu.txt"
+    },
+    {
+     "id": null,
+     "nome": "William Haslam (From Death unto Life)",
+     "como": "Em 1891, já batizada havia oito anos, a leitura do livro do clérigo anglicano William Haslam convenceu-a de que tinha encontrado a religião cristã, mas não a Cristo, e levou-a a uma conversão evangélica pessoal. O título é dado pelos biógrafos; não o conferi diretamente no testemunho dela.",
+     "ligacao": "leitura",
+     "confianca": "provavel",
+     "fonte": "Pandita Ramabai, A Testimony (1907); Boston University, History of Missiology: https://www.bu.edu/missiology/ramabai-dongre-medhavi"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em 23 de abril de 1858, filha do erudito brâmane Anant Shastri Dongre, que contrariou o costume ensinando sânscrito à esposa e à filha. A família viveu como peregrina, recitando os textos sagrados; na fome de 1876–1877 morreram os pais e uma irmã, e Ramabai percorreu a Índia a pé com o irmão. Em Calcutá (1878) os eruditos lhe deram os títulos de Pandita e Sarasvati. Casou-se em 1880 com um advogado bengali de casta inferior, que morreu em 1882, deixando-a com a filha Manorama.",
+     "Em Pune fundou a Arya Mahila Samaj, pela educação das mulheres, e em 1883 foi à Inglaterra, onde, acolhida pelas irmãs anglicanas de Wantage, foi batizada com a filha. Ensinou sânscrito em Cheltenham, viveu nos Estados Unidos (1886–1888), escreveu The High-Caste Hindu Woman (1887) e, de volta, abriu em 1889 o Sharada Sadan, lar-escola para viúvas jovens, em Bombaim e depois em Pune.",
+     "Em 1891 viveu uma conversão evangélica pessoal. Criticada por reformadores hindus por levar alunas ao cristianismo, transferiu o trabalho para uma fazenda em Kedgaon, onde, durante as fomes de 1896–1897 e 1900, recolheu centenas de meninas e viúvas: nasceu a Missão Mukti, que passou a abrigar mais de mil pessoas. Em 1898 esteve na Convenção de Keswick.",
+     "Em 1905, depois de meses de oração por avivamento, Mukti viveu um despertamento que se espalhou pela Índia. Nos últimos anos traduziu a Bíblia para o marati a partir do hebraico e do grego. A filha Manorama morreu em 1921, e Ramabai em 5 de abril de 1922, logo depois de concluir a tradução."
+    ],
+    "encontro": "Por oito anos depois do batismo sentiu ter abraçado a religião cristã sem conhecer Cristo pessoalmente; em 1891, lendo um livro evangélico, entendeu a salvação pela graça e se entregou a Cristo. A segunda experiência foi o avivamento de 1905: em janeiro contou às alunas as notícias do avivamento galês e pediu voluntárias para orar; em 30 de junho de 1905 o Espírito desceu sobre a comunidade, com confissão em massa, choro e ardor de oração, e Ramabai passou a ensinar a busca do batismo no Espírito Santo.",
+    "tracos": [
+     "Erudição e domínio de várias línguas",
+     "Independência de pensamento diante de missionários e de hindus",
+     "Compaixão radical por viúvas, órfãs e marginalizadas",
+     "Firmeza sob críticas de todos os lados"
+    ],
+    "padroes": [
+     "Recolher pessoalmente vítimas da fome e do abandono",
+     "Depender de Deus pelo sustento sem garantias",
+     "Organizar círculos de oração e enviar equipes às aldeias"
+    ],
+    "habilidades": [
+     "Tradução bíblica para o marati a partir das línguas originais",
+     "Educação e administração de uma grande comunidade",
+     "Escrita e oratória em várias línguas"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Estudo bíblico nas línguas originais",
+      "detalhe": "Aprendeu hebraico e grego para traduzir a Bíblia para o marati, trabalho que ocupou seus últimos anos."
+     },
+     {
+      "nome": "Círculos de oração",
+      "detalhe": "A partir de janeiro de 1905 reuniu cerca de 550 mulheres e meninas que oravam duas vezes por dia por avivamento na Índia; depois enviou grupos de oração e evangelismo às aldeias."
+     },
+     {
+      "nome": "Vida de fé",
+      "detalhe": "Mukti funcionava sem renda garantida, contando com a oração e com doadores espontâneos, à maneira de Müller e Taylor, embora tivesse também apoio de associações de amigos no exterior."
+     }
+    ],
+    "sombras": "Viveu tensões com as irmãs anglicanas de Wantage por recusar doutrinas e práticas que julgava sem base bíblica; reformadores e nacionalistas hindus, como B. G. Tilak, acusaram-na de usar a escola para converter. Os fenômenos do avivamento de 1905–1907, incluindo línguas, foram criticados por missionários como excesso emocional.",
+    "legado": "A Missão Mukti continua ativa; o avivamento de 1905 foi ponte para o pentecostalismo na Índia e fora dela (o livro de Minnie Abrams chegou ao Chile e influenciou o avivamento metodista de 1909); na Índia é lembrada como pioneira da educação e dos direitos das mulheres."
+   },
+   "tags": [
+    "intercessao",
+    "escritura",
+    "fe-provisao",
+    "servico-pobres",
+    "busca-espirito",
+    "estudo",
+    "sofrimento"
+   ],
+   "fontes": [
+    {
+     "titulo": "Boston University, History of Missiology: Ramabai, Dongre Medhavi",
+     "url": "https://www.bu.edu/missiology/ramabai-dongre-medhavi"
+    },
+    {
+     "titulo": "Revival Library, “1905 The Mukti Revival”",
+     "url": "https://revival-library.org/histories/1905-the-mukti-revival/"
+    },
+    {
+     "titulo": "Christian History Institute, “Setting the Captives Free”",
+     "url": "https://christianhistoryinstitute.org/magazine/article/setting-the-captives-free"
+    },
+    {
+     "titulo": "Pandita Ramabai, A Testimony of Our Inexhaustible Treasure (1907)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "seth-joshua",
+   "nome": "Seth Joshua",
+   "anos": "1858–1925",
+   "ano_ref": 1903,
+   "local": "País de Gales (Pontypool, Neath, Cardiff)",
+   "tradicao": "Metodista calvinista galês (presbiteriano), Forward Movement",
+   "papel": "destaque",
+   "avivamento": "Avivamento Galês (1904–1905)",
+   "resumo": "Evangelista galês do Forward Movement dos metodistas calvinistas, convertido por meio do Exército de Salvação; foi em sua reunião em Blaenannerch, em setembro de 1904, que Evan Roberts viveu a experiência que desencadeou o Avivamento Galês.",
+   "principal": {
+    "id": "william-booth",
+    "nome": "William Booth (Exército de Salvação)",
+    "como": "Seth e o irmão Frank se converteram numa reunião do Exército de Salvação perto de Pontypool, segundo o biógrafo T. Mardy Rees e a Banner of Truth; os métodos do movimento de Booth (pregação de rua, reuniões populares, tendas) marcaram seu estilo de evangelista. O Dictionary of Welsh Biography não menciona o episódio e não há registro de contato pessoal com Booth: a ligação é com o movimento.",
+    "ligacao": "tradicao",
+    "confianca": "provavel",
+    "fonte": "Banner of Truth, “Seth Joshua and Bold Evangelism”: https://banneroftruth.org/uk/resources/articles/2004/seth-joshua-and-bold-evangelism; T. Mardy Rees, Seth Joshua and Frank Joshua, the Renowned Evangelists (1926); resumo em https://www.sermonindex.net/sermons/lUSejeXUpQJ4F1vg"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Frank Joshua (irmão)",
+     "como": "Convertido com ele, foi seu companheiro de ministério; juntos fundaram a missão de Neath, que Frank pastoreou.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Dictionary of Welsh Biography: https://biography.wales/article/s3-JOSH-SET-1858"
+    },
+    {
+     "id": null,
+     "nome": "John Pugh",
+     "como": "Pastor metodista calvinista com quem fez as campanhas em tenda em Cardiff que deram origem ao Forward Movement; por meio dele Seth foi integrado ao trabalho missionário da denominação.",
+     "ligacao": "pessoal",
+     "confianca": "documentada",
+     "fonte": "Christian Focus, amostra de livro sobre o Forward Movement: https://christianfocus.com/assets/product_downloads/3126/9781857925005_Sample.pdf"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em Trosnant Uchaf, Pontypool, em 1858 (o Dictionary of Welsh Biography dá 1858; uma fonte de época dá 1859), em família modesta. Trabalhou desde cedo e, com o irmão Frank, converteu-se por meio do Exército de Salvação, segundo o biógrafo T. Mardy Rees.",
+     "Os dois irmãos tornaram-se evangelistas populares e fundaram em Neath uma missão (Mission Hall) que cresceu entre trabalhadores. Por volta de 1891, numa campanha em tenda em Cardiff com o pastor John Pugh, Seth ajudou a lançar o que se tornou o Forward Movement, a missão urbana dos metodistas calvinistas galeses; foi integrado à denominação e viveu como evangelista itinerante, pregando em Gales, na Inglaterra e nos Estados Unidos. O Forward Movement abriu salões missionários nos bairros operários das cidades galesas, longe das capelas tradicionais, e Seth foi um de seus pregadores mais conhecidos.",
+     "Em setembro de 1904 dirigiu missões em New Quay e Newcastle Emlyn, onde já havia despertamento entre os jovens desde o início do ano. Em 29 de setembro, numa reunião matinal em Blaenannerch, orou “Curva-nos, ó Senhor” (em galês, Plyg ni, O Arglwydd); o jovem Evan Roberts, presente, foi tomado pela oração e entregou-se com o clamor “Curva-me”.",
+     "Continuou como evangelista durante e depois do avivamento, apoiando-o sem liderá-lo. Seu diário das missões é citado pelos historiadores do avivamento. Morreu em 1925."
+    ],
+    "encontro": "O primeiro marco é a conversão por meio do Exército de Salvação. O mais conhecido é a oração de Blaenannerch, em 29 de setembro de 1904: ao pedir que Deus “curvasse” os presentes, viu um dos jovens, Evan Roberts, ser quebrantado ali mesmo. Segundo relato muito difundido por historiadores do avivamento, Joshua vinha orando para que Deus levantasse um rapaz da mina ou do campo, como Eliseu tirado do arado, para reavivar a obra, e viu em Roberts a resposta; trate-se esse detalhe com cautela.",
+    "tracos": [
+     "Ousadia de evangelista de rua",
+     "Humor e linguagem popular",
+     "Humildade diante de um avivamento que não liderou"
+    ],
+    "padroes": [
+     "Pregar em tendas, ruas e salões, longe das capelas tradicionais",
+     "Registrar no diário o andamento espiritual de cada missão",
+     "Ir atrás de operários, mineiros e marginalizados"
+    ],
+    "habilidades": [
+     "Evangelismo popular em galês e em inglês",
+     "Abertura de missões urbanas",
+     "Oração pública de grande impacto"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Oração por avivamento",
+      "detalhe": "Orava em público e em particular por um derramamento do Espírito em Gales, como mostram as orações e anotações de 1904."
+     },
+     {
+      "nome": "Diário",
+      "detalhe": "Manteve diário das missões; trechos sobre New Quay e Blaenannerch são citados pelos historiadores do avivamento."
+     },
+     {
+      "nome": "Pregação itinerante",
+      "detalhe": "Fazia missões sucessivas, de semanas, de cidade em cidade."
+     }
+    ],
+    "sombras": "As fontes divergem sobre datas de nascimento e morte e sobre detalhes da conversão. Seu estilo combativo e popular era visto com reserva por setores mais formais da denominação. Não encontrei controvérsias graves documentadas.",
+    "legado": "Evan Roberts e o Avivamento Galês; o Forward Movement e seus salões missionários nas cidades galesas."
+   },
+   "tags": [
+    "pregacao-itinerante",
+    "intercessao",
+    "diario",
+    "servico-pobres",
+    "mentoria"
+   ],
+   "fontes": [
+    {
+     "titulo": "Dictionary of Welsh Biography, Joshua, Seth (1858–1925)",
+     "url": "https://biography.wales/article/s3-JOSH-SET-1858"
+    },
+    {
+     "titulo": "Banner of Truth, “Seth Joshua and Bold Evangelism”",
+     "url": "https://banneroftruth.org/uk/resources/articles/2004/seth-joshua-and-bold-evangelism"
+    },
+    {
+     "titulo": "T. Mardy Rees, Seth Joshua and Frank Joshua, the Renowned Evangelists (1926)",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "evan-roberts",
+   "nome": "Evan Roberts",
+   "anos": "1878–1951",
+   "ano_ref": 1904,
+   "local": "País de Gales (Loughor, Newcastle Emlyn) e Leicester",
+   "tradicao": "Metodista calvinista galês",
+   "papel": "destaque",
+   "avivamento": "Avivamento Galês (1904–1905)",
+   "resumo": "Ex-mineiro e aprendiz de ferreiro que, depois de mais de uma década orando por avivamento, tornou-se o rosto do Avivamento Galês de 1904–1905, cujas notícias acenderam despertamentos e o pentecostalismo em vários continentes.",
+   "principal": {
+    "id": "seth-joshua",
+    "nome": "Seth Joshua",
+    "como": "Na reunião de Seth Joshua em Blaenannerch, em 29 de setembro de 1904, a oração “Curva-nos, ó Senhor” levou Roberts a uma agonia e a uma entrega (“Curva-me”) que ele considerou o seu batismo no Espírito e o ponto de partida do avivamento.",
+    "ligacao": "pessoal",
+    "confianca": "documentada",
+    "fonte": "Dictionary of Welsh Biography, Roberts, Evan John: https://biography.wales/article/s2-ROBE-JOH-1878; D. M. Phillips, Evan Roberts: The Great Welsh Revivalist and His Work (1906)"
+   },
+   "outras": [
+    {
+     "id": null,
+     "nome": "Evan Phillips",
+     "como": "Veterano do avivamento de 1859 e pastor metodista calvinista em Newcastle Emlyn, cujo filho dirigia a escola preparatória que Roberts frequentou em setembro de 1904; acolheu-o e aconselhou-o nas semanas decisivas e encarnava para ele a memória viva de 1859.",
+     "ligacao": "pessoal",
+     "confianca": "provavel",
+     "fonte": "D. M. Phillips, Evan Roberts (1906); Brynmor Pierce Jones, An Instrument of Revival (1995)"
+    },
+    {
+     "id": null,
+     "nome": "Joseph Jenkins",
+     "como": "Pastor em New Quay, onde em fevereiro de 1904 começou o despertamento entre os jovens, com o testemunho de Florrie Evans (“Eu amo Jesus de todo o coração”); as convenções desse círculo, como a de Blaenannerch, foram o ambiente em que Roberts foi quebrantado.",
+     "ligacao": "tradicao",
+     "confianca": "provavel",
+     "fonte": "Christian History Institute, “Lord, bend us”: https://christianhistoryinstitute.org/magazine/article/ch153-welsh-revival; Eifion Evans, The Welsh Revival of 1904 (1969)"
+    }
+   ],
+   "biografia": {
+    "trajetoria": [
+     "Nasceu em 8 de junho de 1878 em Bwlchymynydd, Loughor, filho de um mineiro. Ainda menino começou a trabalhar na mina, onde levava a Bíblia, e frequentava fielmente a capela metodista calvinista de Moriah. Um diácono, William Davies, o advertiu a não faltar às reuniões para não estar ausente, como Tomé, quando o Espírito descesse; Roberts contou que orou por avivamento por mais de dez anos.",
+     "Em 1902 tornou-se aprendiz de ferreiro. Na primavera de 1904 começou a viver noites de comunhão intensa com Deus e, em setembro, foi para a escola preparatória de Newcastle Emlyn estudar para o ministério. Ali, em 29 de setembro, na reunião de Seth Joshua em Blaenannerch, viveu a entrega que chamou de batismo do Espírito.",
+     "Em 31 de outubro voltou a Loughor e, numa reunião com 17 pessoas em Moriah, apresentou quatro pontos: confessar todo pecado conhecido, afastar tudo o que é duvidoso, obedecer prontamente ao Espírito e confessar Cristo publicamente. Em poucas semanas as reuniões se espalharam pelos vales do sul de Gales; viajou por meses com cantoras e jovens evangelistas, chegando ao norte do país e a Liverpool em 1905.",
+     "Esgotado física e emocionalmente, retirou-se em 1906 para a casa de Jessie Penn-Lewis em Leicester, com quem escreveu War on the Saints (1912), e viveu décadas em reclusão e intercessão. Voltou depois a viver em Gales, morreu em Cardiff em 29 de janeiro de 1951 e foi sepultado em Moriah."
+    ],
+    "encontro": "Na primavera de 1904, segundo relatou a D. M. Phillips, passou meses sendo despertado por volta da uma da manhã para horas de comunhão com Deus. Em 29 de setembro de 1904, em Blaenannerch, ao ouvir Seth Joshua orar “Curva-nos, ó Senhor”, sentiu o Espírito pressioná-lo e clamou “Curva-me!”; saiu dali com a certeza de que o avivamento viria e, segundo testemunhas, passou a falar em cem mil almas para Gales. Considerou esse o seu batismo no Espírito.",
+    "tracos": [
+     "Sensibilidade intensa às impressões do Espírito",
+     "Alegria e simplicidade no início do avivamento",
+     "Fragilidade emocional",
+     "Aversão à publicidade, que virou retraimento extremo"
+    ],
+    "padroes": [
+     "Deixar as reuniões correrem sem programa, intervindo pouco",
+     "Recusar convites ou calar quando sentia que o Espírito o impedia",
+     "Exigir confissão de pecado e reconciliação antes da bênção"
+    ],
+    "habilidades": [
+     "Condução de reuniões espontâneas",
+     "Oração intercessória",
+     "Escrita espiritual (com Jessie Penn-Lewis)"
+    ],
+    "disciplinas": [
+     {
+      "nome": "Oração de madrugada",
+      "detalhe": "Na primavera de 1904, por cerca de três meses, acordava por volta da uma hora e permanecia em comunhão com Deus por horas, segundo relatou a D. M. Phillips."
+     },
+     {
+      "nome": "Obediência imediata",
+      "detalhe": "Fez da obediência pronta ao Espírito um dos quatro pontos do avivamento e regulava viagens e silêncios por essa direção interior."
+     },
+     {
+      "nome": "Silêncio",
+      "detalhe": "Em 1905 passou uma semana de silêncio em Neath, sem falar com ninguém, por entender que essa era a ordem de Deus."
+     },
+     {
+      "nome": "Intercessão escondida",
+      "detalhe": "Depois de 1906 dedicou décadas a uma vida retirada de oração intercessória."
+     }
+    ],
+    "sombras": "Afirmava discernir o estado espiritual dos presentes e chegou a apontar publicamente pessoas como não convertidas, o que causou mal-estar; em janeiro de 1905 o pastor Peter Price, de Dowlais, chamou o movimento em torno dele de falso avivamento numa carta ao Western Mail. O colapso de 1906 e a longa reclusão sob a influência de Jessie Penn-Lewis foram criticados, e War on the Saints, com sua desconfiança dos fenômenos espirituais, foi usado contra o pentecostalismo nascente.",
+    "legado": "O Avivamento Galês e seus frutos: Rees Howells, D. P. Williams (Igreja Apostólica) e os irmãos Stephen e George Jeffreys, convertidos ou marcados pelo avivamento; Frank Bartleman, que se correspondeu com ele antes de Azusa; os avivamentos nas colinas Khasi, em Mukti e na Coreia, alimentados pelas notícias de Gales."
+   },
+   "tags": [
+    "oracao-prolongada",
+    "madrugada",
+    "obediencia",
+    "busca-espirito",
+    "arrependimento",
+    "intercessao",
+    "solitude"
+   ],
+   "fontes": [
+    {
+     "titulo": "Dictionary of Welsh Biography, Roberts, Evan John (1878–1951)",
+     "url": "https://biography.wales/article/s2-ROBE-JOH-1878"
+    },
+    {
+     "titulo": "Christian History Institute, “Lord, bend us”",
+     "url": "https://christianhistoryinstitute.org/magazine/article/ch153-welsh-revival"
+    },
+    {
+     "titulo": "D. M. Phillips, Evan Roberts: The Great Welsh Revivalist and His Work (1906)",
+     "url": ""
+    },
+    {
+     "titulo": "Brynmor Pierce Jones, An Instrument of Revival: The Complete Life of Evan Roberts (1995)",
+     "url": ""
+    }
+   ]
+  }
+ ],
+ "avivamentos": [],
+ "ajustes": "Parte 4 de 4 (Andrew Murray, Ramabai, Seth Joshua, Evan Roberts). MUDANÇAS: (1) andrew-murray: mantido wc-burns como principal, como provável (du Plessis registra a marca das reuniões de avivamento escocesas e de Burns, M’Cheyne e Bonar sobre os irmãos Murray em Aberdeen); outras: o pai, Andrew Murray Sr. (documentado), e William Law (leitura documentada pelas antologias de 1893 e 1895). (2) ramabai: mantido muller como principal, provável: uma fonte missionária diz que ela leu as vidas de Müller e de Hudson Taylor e decidiu viver pela fé como eles; hudson-taylor ficou citado nesse mesmo texto e não como “outra”, porque as duas influências pessoais mais pesadas são Nehemiah Goreh (antes do batismo de 1883) e o livro de William Haslam (conversão evangélica de 1891), ambos prováveis. As notícias do avivamento galês aparecem no “encontro” e no avivamento mukti-1905. (3) seth-joshua: a ligação com William Booth é documentada só de forma indireta: Banner of Truth e o biógrafo T. Mardy Rees dizem que ele e o irmão Frank se converteram numa reunião do Exército de Salvação perto de Pontypool; o Dictionary of Welsh Biography não menciona isso e não há contato pessoal com Booth. Mantive william-booth como principal, mas como tradição provável; outras: Frank Joshua e John Pugh (Forward Movement). (4) evan-roberts: confirmado seth-joshua (Blaenannerch, 29 set. 1904); outras: Evan Phillips (Newcastle Emlyn) e Joseph Jenkins (New Quay), ambos prováveis. O diácono William Davies, de Moriah, aparece na trajetória. Datas divergentes registradas: nascimento de Seth Joshua (1858 ou 1859); morte de Evan Roberts (29 de janeiro de 1951 na maioria das fontes; uma ficha escolar diz 29 de setembro)."
+}

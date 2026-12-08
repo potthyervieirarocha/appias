@@ -1,0 +1,384 @@
+{
+  "grupo": "g5",
+  "pessoas": [
+    {
+      "id": "cullis",
+      "nome": "Charles Cullis",
+      "anos": "1833–1892",
+      "ano_ref": 1873,
+      "local": "Boston, Massachusetts, e Old Orchard Beach, Maine, EUA",
+      "tradicao": "Episcopal (movimento de santidade e de cura pela fé)",
+      "papel": "destaque",
+      "avivamento": "Movimento de cura pela fé (desde 1872) e convenções de Old Orchard (desde 1881)",
+      "resumo": "Médico de Boston que fundou, sem pedir dinheiro, um lar para tuberculosos pobres e uma rede de obras de fé; a partir de 1870 orou pelos doentes segundo Tiago 5 e se tornou o pai do movimento americano de cura divina, que influenciou A. B. Simpson, A. J. Gordon e Carrie Judd.",
+      "principal": {
+        "id": "muller",
+        "nome": "George Müller",
+        "como": "O Lar dos Tuberculosos e as demais obras de Cullis seguiram o princípio dos orfanatos de Bristol: nenhum pedido de dinheiro a pessoas, apenas oração, com relatórios anuais das respostas recebidas. Historiadores apontam Müller como o modelo; não confirmei uma visita pessoal de Cullis a Bristol.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "W. H. Daniels (org.), Dr. Cullis and His Work (1885); Raymond J. Cunningham, “From Holiness to Healing: The Faith Cure in America, 1872–1892”, Church History 43 (1974): https://www.cambridge.org/core/journals/church-history/article/from-holiness-to-healing-the-faith-cure-in-america-18721892/813D9604B4DCE732948C0C4500A27FDE"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Dorothea Trudel",
+          "como": "Cullis disse ter aprendido com a obra de cura pela oração de Trudel em Männedorf, Suíça: publicou nos EUA o relato Dorothea Trudel; or, The Prayer of Faith (1872) e, no verão de 1873, visitou as casas de fé dela na Europa, voltando decidido a dedicar seu ministério à oração da fé pelos enfermos.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Dorothea Trudel; or, The Prayer of Faith (1872); artigo em Studia Historiae Ecclesiasticae 50 (scielo.org.za): https://scielo.org.za/pdf/she/v50n1/08.pdf"
+        },
+        {
+          "id": "palmer",
+          "nome": "Phoebe Palmer",
+          "como": "A cura pela fé de Cullis nasceu dentro do movimento de santidade: a mesma lógica de consagração e fé na promessa aplicada ao corpo. A ligação com Palmer é de tradição, sem contato pessoal documentado.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Cunningham, Church History 43 (1974)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 7 de março de 1833 em Boston. Formou-se em medicina e clinicou em Boston como médico homeopata. Segundo os biógrafos, a morte da primeira esposa, pouco depois do casamento, levou-o a uma consagração mais profunda e ao serviço dos pobres. Era membro da Igreja Episcopal.",
+          "Comovido pelos tuberculosos pobres que os hospitais recusavam, abriu em meados da década de 1860 o Lar dos Tuberculosos de Boston, sustentado só pela oração, e publicou relatórios anuais sob o título de Faith Work. Vieram depois casas para doentes de câncer, orfanatos, escolas, igrejas, a editora Willard Tract Repository e apoio a missões.",
+          "Por volta de 1870, depois de refletir sobre Tiago 5 e a obra de Dorothea Trudel, orou por Lucy Drake, paciente acamada com um tumor, que segundo relatos de simpatizantes foi curada. Em 1872 publicou o livro sobre Trudel e em 1873 visitou as casas de fé da Europa. Passou a orar pelos doentes, a ungi-los e a reunir testemunhos (Faith Cures, 1879; Other Faith Cures, 1885).",
+          "Das convenções de fé e santidade que promoveu, sobretudo em Old Orchard Beach, Maine, a partir de 1881, saíram os principais líderes do movimento de cura divina. Morreu em Boston em 18 de junho de 1892."
+        ],
+        "encontro": "Não encontrei relato de uma experiência mística datada. O ponto de virada foi uma sequência de atos de fé: a decisão de abrir o lar para tuberculosos sem pedir dinheiro e, por volta de 1870, a de aplicar literalmente Tiago 5.14–15 aos doentes, depois de perguntar por que tratava o corpo só com remédios quando a Bíblia prometia a oração da fé. A visita de 1873 à obra de Trudel confirmou esse caminho.",
+        "tracos": [
+          "Compaixão prática pelos doentes desenganados e pobres",
+          "Fé ousada combinada com competência profissional",
+          "Mansidão e discrição",
+          "Capacidade de criar e manter muitas obras ao mesmo tempo"
+        ],
+        "padroes": [
+          "Não pedia dinheiro a ninguém e publicava as respostas de oração",
+          "Orava pelos enfermos com unção, sem abandonar a prática médica",
+          "Reunia cristãos de várias igrejas em convenções de fé e santidade"
+        ],
+        "habilidades": [
+          "Medicina e administração hospitalar",
+          "Organização de obras de misericórdia",
+          "Edição e publicação de literatura devocional"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Vida de fé",
+            "detalhe": "Sustento das obras só por oração, com relatórios anuais (Faith Work) que registravam as entradas e as respostas."
+          },
+          {
+            "nome": "Oração da fé pelos enfermos",
+            "detalhe": "Oração com unção de óleo segundo Tiago 5, em casa, nos lares e nas convenções, registrada em Faith Cures (1879)."
+          },
+          {
+            "nome": "Convenções de santidade e cura",
+            "detalhe": "Encontros de vários dias, como os de Old Orchard Beach a partir de 1881, com ensino, testemunhos e oração pelos doentes."
+          }
+        ],
+        "sombras": "O próprio rótulo de “faith cure” e os relatos de cura foram atacados por médicos e por críticos como o editor metodista James M. Buckley; no movimento que Cullis ajudou a lançar houve mortes de doentes que recusaram tratamento, embora ele, médico, não proibisse remédios. As curas relatadas raramente tiveram verificação independente, e suas obras viviam no limite financeiro.",
+        "legado": "Pai do movimento americano de cura divina: influenciou A. B. Simpson, A. J. Gordon, Carrie Judd Montgomery e W. E. Boardman, cuja obra em Londres (Bethshan) levou a mensagem à Europa. As convenções de Old Orchard foram berço da Aliança Cristã e Missionária."
+      },
+      "tags": ["fe-provisao", "cura-milagres", "servico-pobres", "santidade", "intercessao"],
+      "fontes": [
+        { "titulo": "Raymond J. Cunningham, “From Holiness to Healing: The Faith Cure in America, 1872–1892”, Church History 43 (1974)", "url": "https://www.cambridge.org/core/journals/church-history/article/from-holiness-to-healing-the-faith-cure-in-america-18721892/813D9604B4DCE732948C0C4500A27FDE" },
+        { "titulo": "Charles Cullis, Faith Cures; or, Answers to Prayer in the Healing of the Sick (1879)", "url": "https://archive.org/download/faithcuresoransw00cull/faithcuresoransw00cull.pdf" },
+        { "titulo": "Christian History Institute: Charles Cullis, doctor to consumptives", "url": "https://christianhistoryinstitute.org/dailystory/permalink/charles-cullis-doctor-to-consumptives" }
+      ]
+    },
+    {
+      "id": "simpson",
+      "nome": "A. B. Simpson",
+      "anos": "1843–1919",
+      "ano_ref": 1887,
+      "local": "Canadá; Louisville e Nova York, EUA",
+      "tradicao": "Presbiteriano; fundador da Aliança Cristã e Missionária",
+      "papel": "destaque",
+      "avivamento": "Movimento de cura pela fé e fundação da Aliança Cristã e Missionária (1887)",
+      "resumo": "Pastor presbiteriano canadense que, depois de uma santificação em 1874 e de uma cura em 1881, deixou a denominação para pregar o “Evangelho Quádruplo” (Cristo Salvador, Santificador, Médico e Rei que vem) e fundar a Aliança Cristã e Missionária, uma das maiores agências missionárias evangélicas.",
+      "principal": {
+        "id": "cullis",
+        "nome": "Charles Cullis",
+        "como": "No verão de 1881, doente do coração e exausto, Simpson foi às convenções de Cullis em Old Orchard Beach, Maine, ouviu Cullis e os testemunhos de curados e, sozinho entre os pinheiros, recebeu Cristo como seu médico. A cura marcou o resto de sua vida e de seu ministério.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "A. E. Thompson, The Life of A. B. Simpson (1920); Christian and Missionary Alliance, “Third Fold Roots”: https://www.cmalliance.org/news/2019/03/12/third-fold-roots/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William E. Boardman",
+          "como": "A leitura de The Higher Christian Life (1858), de Boardman, levou Simpson, recém-chegado a Louisville em 1874, à experiência de santificação e plenitude do Espírito que ele considerou decisiva.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Thompson, Life of A. B. Simpson (1920); Ambrose University, Alliance Studies, Reading 7.2: https://online.ambrose.edu/alliancestudies/ahtreadings/ahtr_s72.html"
+        },
+        {
+          "id": null,
+          "nome": "Walter Marshall",
+          "como": "Na crise da adolescência, em 1858, The Gospel Mystery of Sanctification, do puritano Walter Marshall, mostrou a Simpson que bastava crer em Cristo, e ali ele se converteu.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Thompson, Life of A. B. Simpson (1920)."
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 15 de dezembro de 1843 em Bayview, Ilha do Príncipe Eduardo, Canadá, numa família presbiteriana escocesa de formação rígida, e cresceu perto de Chatham, Ontário. Depois de uma crise de saúde e de medo da morte, converteu-se em 1858 lendo Walter Marshall. Estudou no Knox College, em Toronto, e em 1865 assumiu a grande Knox Church de Hamilton e casou-se com Margaret Henry.",
+          "De 1874 a 1879 pastoreou a Chestnut Street Presbyterian Church em Louisville, onde, lendo Boardman, viveu a santificação, promoveu reuniões unidas com os evangelistas Whittle e Bliss e despertou para as missões. Em 1879 foi para a Thirteenth Street Presbyterian Church, em Nova York, onde quis alcançar os imigrantes pobres.",
+          "Com a saúde arruinada, foi em 1881 a Old Orchard e foi curado. No mesmo ano recebeu o batismo por imersão e deixou o pastorado presbiteriano para começar uma obra independente, o Gospel Tabernacle. Abriu uma escola de missionários (1882, origem do Nyack College), a casa de cura Berachah e revistas missionárias. Em 1887, em Old Orchard, fundou a Christian Alliance e a Evangelical Missionary Alliance, unidas em 1897 como Aliança Cristã e Missionária. Escreveu dezenas de livros e muitos hinos.",
+          "Entre 1906 e 1912 o pentecostalismo dividiu a Aliança; Simpson adotou a linha “não buscar, não proibir” as línguas. Morreu em Nyack, Nova York, em 29 de outubro de 1919."
+        ],
+        "encontro": "Duas crises marcaram Simpson. Em 1874, em Louisville, depois de ler Boardman, entregou-se completamente e recebeu Cristo como santificador e o Espírito como plenitude. Em 1881, em Old Orchard, depois de ouvir os testemunhos de cura nas reuniões de Cullis, foi sozinho para um bosque de pinheiros, ajoelhou-se e aceitou Cristo como vida do seu corpo, prometendo usar a saúde só para Ele; a Aliança cita suas palavras sobre voltar “sob aquele velho pinheiro, a sós com Ele”.",
+        "tracos": [
+          "Visão missionária mundial",
+          "Sensibilidade poética e mística centrada na pessoa de Cristo",
+          "Ousadia para romper com a segurança denominacional",
+          "Capacidade de agregar cristãos de várias igrejas"
+        ],
+        "padroes": [
+          "Resumia a fé em fórmulas memoráveis (o Evangelho Quádruplo)",
+          "Fundava instituições a partir de convenções e ofertas missionárias",
+          "Retirava-se para orar a sós nos momentos de crise"
+        ],
+        "habilidades": [
+          "Pregação e escrita devocional",
+          "Composição de hinos",
+          "Organização missionária"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração a sós",
+            "detalhe": "Retiros pessoais de oração, como no bosque de Old Orchard em 1881, e a prática de “esperar em Deus” que ensinava em livros como Himself."
+          },
+          {
+            "nome": "Oração pelos enfermos",
+            "detalhe": "Reuniões semanais de cura no Gospel Tabernacle e a casa Berachah, com ensino, unção e oração segundo Tiago 5."
+          },
+          {
+            "nome": "Hinologia",
+            "detalhe": "Compôs muitos hinos sobre Cristo como Salvador, Santificador, Médico e Rei, cantados nas convenções."
+          },
+          {
+            "nome": "Ofertas missionárias",
+            "detalhe": "Convenções anuais em que os participantes se comprometiam com ofertas para missões, base do sustento da Aliança."
+          }
+        ],
+        "sombras": "Recusou remédios para si e ensinou a cura sem meios médicos; houve mortes de seguidores que seguiram essa linha. A pressão por ofertas missionárias e a autoridade concentrada nele foram criticadas. Sua posição ambígua diante do pentecostalismo não evitou a perda de obreiros e igrejas para o novo movimento. Os presbiterianos viram sua saída como cisma.",
+        "legado": "A Aliança Cristã e Missionária, o Nyack College e uma ampla obra missionária; influenciou A. W. Tozer e, pela teologia da cura e da plenitude do Espírito, muitos dos primeiros pentecostais."
+      },
+      "tags": ["santidade", "cura-milagres", "missoes", "adoracao", "busca-espirito", "estudo"],
+      "fontes": [
+        { "titulo": "A. E. Thompson, The Life of A. B. Simpson (1920)", "url": null },
+        { "titulo": "Boston University, History of Missiology: Simpson, Albert Benjamin", "url": "https://www.bu.edu/missiology/?p=561" },
+        { "titulo": "Christian and Missionary Alliance: Third Fold Roots", "url": "https://www.cmalliance.org/news/2019/03/12/third-fold-roots/" }
+      ]
+    },
+    {
+      "id": "woodworth-etter",
+      "nome": "Maria Woodworth-Etter",
+      "anos": "1844–1924",
+      "ano_ref": 1885,
+      "local": "Ohio, Indiana e campanhas por todos os EUA",
+      "tradicao": "Discípulos de Cristo; Igrejas de Deus (Winebrenner); depois pentecostal",
+      "papel": "destaque",
+      "avivamento": "Avivamentos de Indiana (1885) e campanhas de cura (1885–1924)",
+      "resumo": "Dona de casa de Ohio que, depois de perder cinco filhos, começou a pregar em 1880 e realizou por quatro décadas reuniões de massa com transes, curas e conversões. Ligou o movimento de santidade e cura ao pentecostalismo, do qual é chamada “avó”.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes (Joel 2 e Atos 2)",
+        "como": "Sem mestre humano identificável, apoiou seu chamado diretamente na promessa de Joel 2.28 e de Atos 2 (“vossas filhas profetizarão”) e entendia os sinais de suas reuniões como repetição do Pentecostes. Foi nessa leitura que superou a proibição de mulheres pregarem na igreja em que se converteu.",
+        "ligacao": "leitura",
+        "confianca": "documentada",
+        "fonte": "Maria Woodworth-Etter, Signs and Wonders God Wrought in the Ministry for Forty Years (1916); Christian History Institute: https://christianhistoryinstitute.org/dailystory/permalink/etter-preached-with-joel-as-her-authority"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "John Winebrenner (Igrejas de Deus, Conferência Geral)",
+          "como": "De 1884 a 1904 pregou credenciada pelas Igrejas de Deus fundadas por Winebrenner, movimento avivalista que aceitava sua pregação; antes passou brevemente pelos Irmãos Unidos (ou Irmãos em Cristo, as fontes divergem).",
+          "ligacao": "tradicao",
+          "confianca": "documentada",
+          "fonte": "Wikipedia (en): Maria Woodworth-Etter, https://en.wikipedia.org/wiki/Maria_Woodworth-Etter; Wayne E. Warner, The Woman Evangelist (1986)."
+        },
+        {
+          "id": "barton-stone",
+          "nome": "Barton W. Stone",
+          "como": "Converteu-se aos 13 anos numa congregação dos Discípulos de Cristo, movimento que Stone ajudou a fundar; a ligação é institucional, e a igreja não permitia que ela pregasse.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Woodworth-Etter, Signs and Wonders (1916); https://www.cbeinternational.org/resource/maria-beulah-woodworth-etter-trance-evangelist/"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 22 de julho de 1844 perto de Lisbon, condado de Columbiana, Ohio. O pai morreu quando ela era menina (1855 ou 1857, as fontes divergem) e a família ficou pobre. Aos 13 anos converteu-se numa reunião dos Discípulos de Cristo e sentiu o chamado para pregar, mas a igreja não aceitava mulheres no púlpito.",
+          "Casou-se por volta de 1863 com Philo H. Woodworth, ex-soldado da Guerra Civil. Perdeu cinco dos seis filhos para doenças. Em meio ao luto, estudou o que a Bíblia dizia sobre mulheres no ministério e relatou visões de chamado. Em 1879, numa reunião de avivamento dos quacres, rendeu-se por fim ao chamado e, a partir de 1880, começou a pregar em Ohio.",
+          "Em 1884 ligou-se às Igrejas de Deus de Winebrenner. Em 1885, em Hartford City, Kokomo e Tipton, Indiana, suas reuniões atraíram milhares, com pessoas caindo em transe por horas, curas e conversões; a imprensa a chamou de “evangelista do transe”. Pregou em tendas por todo o país. Em 1890, em Oakland, uma profecia de terremoto ligada às suas reuniões não se cumpriu. Divorciou-se em 1891 e casou-se com Samuel Etter em 1902; as Igrejas de Deus retiraram suas credenciais em 1904.",
+          "Em 1912 fez em Dallas, com F. F. Bosworth, cinco meses de reuniões que a ligaram ao pentecostalismo; em 1913 pregou no acampamento de Arroyo Seco, em Los Angeles. Foi presa algumas vezes por exercício ilegal da medicina e absolvida. Em 1918 abriu um tabernáculo em Indianápolis, onde morreu em 16 de setembro de 1924."
+        ],
+        "encontro": "Depois da conversão aos 13 anos, os anos de luto a levaram a buscar a Deus e as Escrituras sobre o chamado das mulheres. Em seus livros relata visões em que era chamada a ceifar um grande campo e uma experiência, em oração, de receber o batismo do Espírito Santo com fogo e poder, que a habilitou a pregar. Em 1879, numa reunião quacre, deixou de resistir e decidiu obedecer.",
+        "tracos": [
+          "Ousadia de mulher pregadora num ambiente hostil",
+          "Persistência depois de perdas devastadoras",
+          "Expectativa constante de sinais",
+          "Serenidade diante de multidões e de críticas"
+        ],
+        "padroes": [
+          "Pregava e depois orava pelos doentes por horas, em tendas e tabernáculos",
+          "Deixava as manifestações seguirem sem interromper, inclusive transes prolongados",
+          "Voltava às cidades onde havia avivamento para consolidar o trabalho"
+        ],
+        "habilidades": [
+          "Pregação de avivamento para multidões",
+          "Oração por cura com imposição de mãos",
+          "Condução de campanhas itinerantes longas"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Estudo bíblico",
+            "detalhe": "Estudo das passagens sobre mulheres no ministério (Joel, Atos, Fibe, Priscila) para decidir o chamado; seus livros citam essas passagens repetidamente."
+          },
+          {
+            "nome": "Oração e espera pelo poder",
+            "detalhe": "Buscou em oração o batismo do Espírito antes de começar a pregar e mantinha cultos de oração no altar por longas horas."
+          },
+          {
+            "nome": "Oração pelos enfermos",
+            "detalhe": "Imposição de mãos sobre os doentes ao fim das reuniões, às vezes por dias seguidos."
+          },
+          {
+            "nome": "Itinerância em tendas",
+            "detalhe": "Quatro décadas de campanhas em tendas que chegaram a ter milhares de lugares."
+          }
+        ],
+        "sombras": "Médicos e jornais acusaram seus transes de hipnotismo ou histeria. A profecia de Oakland (1890), atribuída a ela ou a seguidores conforme a fonte, falhou e desacreditou a campanha. O divórcio de 1891 e as prisões por exercício ilegal da medicina geraram escândalo; as curas relatadas não tiveram verificação independente. O acampamento de Arroyo Seco (1913) foi o berço da controvérsia unicista, embora ela não a tenha liderado.",
+        "legado": "Ponte entre os avivamentos de santidade e cura do séc. XIX e o pentecostalismo; influenciou F. F. Bosworth, Aimee Semple McPherson e o avivamento de cura do séc. XX. Seu tabernáculo de Indianápolis continua como Lakeview Christian Center."
+      },
+      "tags": ["cura-milagres", "busca-espirito", "pregacao-itinerante", "sofrimento", "obediencia", "escritura"],
+      "fontes": [
+        { "titulo": "Maria Woodworth-Etter, Signs and Wonders God Wrought in the Ministry for Forty Years (1916)", "url": null },
+        { "titulo": "Wayne E. Warner, The Woman Evangelist: The Life and Times of Charismatic Evangelist Maria B. Woodworth-Etter (1986)", "url": null },
+        { "titulo": "CBE International: Maria Beulah Woodworth Etter, the Trance Evangelist", "url": "https://www.cbeinternational.org/resource/maria-beulah-woodworth-etter-trance-evangelist/" },
+        { "titulo": "Revival Library: 1879 Woodworth-Etter Revivals", "url": "https://revival-library.org/histories/1879-woodworth-etter-revivals/" }
+      ]
+    },
+    {
+      "id": "dowie",
+      "nome": "John Alexander Dowie",
+      "anos": "1847–1907",
+      "ano_ref": 1893,
+      "local": "Escócia; Austrália; Chicago e Zion, Illinois, EUA",
+      "tradicao": "Congregacional; depois Igreja Cristã Católica (Zion), independente",
+      "papel": "destaque",
+      "avivamento": "Campanhas de cura em Chicago (1893–1900) e Zion City (1901–1906)",
+      "resumo": "Pastor congregacional escocês-australiano que fez da cura divina o centro de seu ministério, atraiu multidões em Chicago, fundou a cidade teocrática de Zion, em Illinois, e se proclamou Elias, o Restaurador. Caiu em 1906, mas Zion gerou boa parte dos primeiros líderes pentecostais.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes e o modelo apostólico (Atos 10.38)",
+        "como": "Dowie atribuía sua doutrina diretamente à Escritura: segundo seus relatos, reproduzidos por Gordon Lindsay, durante a epidemia de 1876 em Newtown leu Atos 10.38 (Jesus curava os oprimidos pelo diabo) e concluiu que a doença é obra do diabo e que Cristo continua a curar. Dizia restaurar a igreja apostólica. Não encontrei mestre humano identificável em sua doutrina de cura.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Gordon Lindsay, John Alexander Dowie: A Life Story of Trials, Tragedies and Triumphs (1951); Atlas Obscura sobre a cura de 1876: https://atlasobscura.com/articles/john-alexander-dowie-zion"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "George Milner Stephen",
+          "como": "Ex-político e advogado australiano que realizava reuniões de cura; segundo a Wikipedia, Dowie se interessou pela cura pela fé no início dos anos 1880 depois de presenciar a agitação e as curas das reuniões de Stephen. Essa versão concorre com a de Dowie, que datava sua descoberta de 1876.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Wikipedia (en): John Alexander Dowie, https://en.wikipedia.org/wiki/John_Alexander_Dowie"
+        },
+        {
+          "id": "irving",
+          "nome": "Edward Irving",
+          "como": "Só um site devocional afirma que o pai de Dowie teve contato com o ensino de Irving em Edimburgo; nenhuma fonte acadêmica consultada confirma. A semelhança (restauração de apóstolos e dons, Igreja “Católica”) é de ideias, não de linhagem documentada.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "Healing and Revival (site devocional): https://www.healingandrevival.com/BioJADowie.htm"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 25 de maio de 1847 em Edimburgo, Escócia, numa família pobre e religiosa. Em 1860 emigrou com os pais para Adelaide, na Austrália, onde trabalhou no comércio de um tio. Voltou a Edimburgo para estudar na universidade por volta de 1869–1872 e foi ordenado pastor congregacional na Austrália do Sul em 1872, servindo em Alma, Manly e, a partir de 1875 ou 1876, Newtown, em Sydney.",
+          "Em 1876, durante uma epidemia que matou membros de sua igreja, convenceu-se de que Cristo cura hoje; segundo seus relatos, orou por uma menina moribunda (de difteria, em uma das versões) que se recuperou. Deixou a igreja congregacional em 1878, envolveu-se com a temperança e com a política, fundou um tabernáculo independente em Melbourne e uma Associação Internacional de Cura Divina. Em junho de 1888, depois de uma missão na Nova Zelândia, partiu para os EUA.",
+          "Depois de campanhas na Califórnia, fixou-se em Chicago (1890). Em 1893, junto à Exposição Mundial, ergueu um tabernáculo e atraiu multidões; abriu casas de cura, lançou o semanário Leaves of Healing (1894), foi preso várias vezes e em 1896 fundou a Igreja Cristã Católica. Em 1900–1901 criou Zion City, Illinois, cidade teocrática sem álcool, tabaco, carne de porco, médicos nem farmácias. Em 1901 proclamou-se Elias, o Restaurador, e em 1904 Primeiro Apóstolo; a campanha de 1903 em Nova York foi um fiasco.",
+          "Zion faliu, e em 1905 Dowie sofreu um derrame. Em abril de 1906, enquanto estava no México, Wilbur Glenn Voliva assumiu o controle e o depôs. Morreu em Zion em 9 de março de 1907."
+        ],
+        "encontro": "Em 1876, em Newtown, depois de enterrar muitos membros da comunidade na epidemia, Dowie, segundo seu próprio relato, ficou em seu escritório clamando a Deus e leu Atos 10.38. Concluiu que a doença vinha do diabo e que Jesus é o mesmo que curava na Galileia; logo depois foi chamado à casa de uma jovem moribunda, orou e ela se recuperou. Daí em diante tratou a cura divina como parte do evangelho. O relato é dele e de seus biógrafos simpatizantes; outras fontes datam seu interesse pela cura do início dos anos 1880.",
+        "tracos": [
+          "Oratória poderosa e combativa",
+          "Autoconfiança que se tornou megalomania",
+          "Capacidade de organização e de visão empresarial",
+          "Coragem diante de prisões e da imprensa hostil"
+        ],
+        "padroes": [
+          "Exigia arrependimento e instrução antes de orar pelos doentes",
+          "Publicava testemunhos de cura com nome e endereço",
+          "Atacava publicamente médicos, igrejas, imprensa e outros pregadores"
+        ],
+        "habilidades": [
+          "Pregação e ensino sobre cura divina",
+          "Organização de uma comunidade urbana inteira",
+          "Imprensa religiosa de massa"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração pelos enfermos",
+            "detalhe": "Imposição de mãos depois de dias de ensino e de confissão de pecados nas casas de cura de Chicago."
+          },
+          {
+            "nome": "Testemunho impresso",
+            "detalhe": "O semanário Leaves of Healing publicava relatos detalhados de curas como prova pública."
+          },
+          {
+            "nome": "Código de santidade",
+            "detalhe": "Abstinência obrigatória de álcool, tabaco e carne de porco e recusa de remédios e médicos, impostas como lei em Zion."
+          }
+        ],
+        "sombras": "Autoritário, proclamou-se Elias e Primeiro Apóstolo e governou Zion como teocracia pessoal. Sua rejeição de médicos e remédios levou a mortes de seguidores e a processos. Administrou mal as finanças de Zion e viveu com luxo; Voliva o acusou de desvio de recursos e de simpatia pela poligamia. Atacava com violência verbal igrejas, imprensa e outros líderes de cura. A ligação com Edward Irving, proposta no roteiro, não é documentada.",
+        "legado": "De Zion saíram John G. Lake, F. F. Bosworth e a família de Gordon Lindsay, que aderiram ao pentecostalismo depois das reuniões de Charles Parham em Zion (1906); missionários de Zion (Daniel Bryant e Pieter Le Roux) deram origem às igrejas sionistas da África do Sul. Sua ênfase na cura como parte do evangelho passou ao avivamento de cura do séc. XX."
+      },
+      "tags": ["cura-milagres", "comunidade", "santidade", "pregacao-itinerante", "missoes", "sofrimento"],
+      "fontes": [
+        { "titulo": "Australian Dictionary of Biography: Dowie, John Alexander", "url": "https://adb.anu.edu.au/biography/dowie-john-alexander-3434" },
+        { "titulo": "Gordon Lindsay, John Alexander Dowie: A Life Story of Trials, Tragedies and Triumphs (1951)", "url": null },
+        { "titulo": "Philip L. Cook, Zion City, Illinois: Twentieth-Century Utopia (1996)", "url": null },
+        { "titulo": "Christian History: Marching to Zion", "url": "https://christianhistoryinstitute.org/magazine/article/marching-to-zion-ch-142" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "cura-divina-1872",
+      "nome": "Movimento de cura pela fé (faith cure)",
+      "ano_inicio": 1872,
+      "ano_fim": 1892,
+      "local": "EUA (Boston, Old Orchard Beach, Nova York, Buffalo) e Grã-Bretanha",
+      "descricao": "Nascido do movimento de santidade, aplicou ao corpo a lógica da consagração e da fé: Charles Cullis publicou a história de Dorothea Trudel (1872), orou pelos doentes e reuniu convenções em Old Orchard a partir de 1881; seguiram-se A. B. Simpson, A. J. Gordon (The Ministry of Healing, 1882), Carrie Judd e as casas de cura, enquanto W. E. Boardman levou a mensagem a Londres. Médicos e críticos protestantes atacaram o movimento, que preparou a teologia de cura de Dowie e do pentecostalismo.",
+      "pessoas": ["cullis", "simpson", "dowie"],
+      "fonte": "Raymond J. Cunningham, “From Holiness to Healing: The Faith Cure in America, 1872–1892”, Church History 43 (1974): https://www.cambridge.org/core/journals/church-history/article/from-holiness-to-healing-the-faith-cure-in-america-18721892/813D9604B4DCE732948C0C4500A27FDE"
+    },
+    {
+      "id": "woodworth-etter-1885",
+      "nome": "Avivamentos de Woodworth-Etter em Indiana",
+      "ano_inicio": 1885,
+      "ano_fim": 1885,
+      "local": "Hartford City, Kokomo e Tipton, Indiana, EUA",
+      "descricao": "Reuniões de Maria Woodworth-Etter que atraíram milhares de pessoas, com transes prolongados, curas e conversões em massa; a imprensa a chamou de “evangelista do transe”. Abriram quatro décadas de campanhas em tendas que ligaram o avivalismo de santidade e cura do séc. XIX ao pentecostalismo.",
+      "pessoas": ["woodworth-etter"],
+      "fonte": "Woodworth-Etter, Signs and Wonders (1916); Wayne E. Warner, The Woman Evangelist (1986); https://revival-library.org/histories/1879-woodworth-etter-revivals/"
+    },
+    {
+      "id": "zion-1901",
+      "nome": "Zion City (movimento de Dowie)",
+      "ano_inicio": 1901,
+      "ano_fim": 1906,
+      "local": "Zion, Illinois, EUA",
+      "descricao": "Depois de anos de campanhas de cura em Chicago, John Alexander Dowie abriu em 1901 Zion City, cidade teocrática da Igreja Cristã Católica, com milhares de moradores, indústrias próprias e proibição de álcool, tabaco, médicos e farmácias. A cidade faliu, Dowie foi deposto em 1906, e as reuniões de Charles Parham em Zion naquele ano levaram muitos de seus membros ao pentecostalismo (John G. Lake, F. F. Bosworth e outros).",
+      "pessoas": ["dowie"],
+      "fonte": "Philip L. Cook, Zion City, Illinois (1996); Grant Wacker, “Marching to Zion”, Church History 54 (1985); https://christianhistoryinstitute.org/magazine/article/marching-to-zion-ch-142"
+    }
+  ],
+  "ajustes": "Parte 5 de 5 do g5 (Cullis, Simpson, Woodworth-Etter, Dowie). MUDANÇAS: (1) cullis: mantido muller como principal, rebaixado para provável (modelo das obras de fé; visita a Bristol não confirmada); Dorothea Trudel documentada (livro de 1872 e visita de 1873); [palmer] como tradição, inferida. (2) simpson: mantido cullis como principal (pessoal, provável: cura em Old Orchard, 1881); outras trocadas para W. E. Boardman (santificação de 1874, documentada) e Walter Marshall (conversão de 1858, documentada); A. J. Gordon fica no texto e no avivamento. (3) woodworth-etter: principal trocado de john-wesley para pentecostes (leitura, documentada): não há mestre humano identificável e suas raízes não são metodistas, mas Discípulos de Cristo, quacres (1879) e Igrejas de Deus de Winebrenner; outras: John Winebrenner (tradição) e [barton-stone] (tradição, inferida). (4) dowie: principal trocado de irving para pentecostes (leitura, provável): a ligação com Irving só aparece num site devocional, sem confirmação acadêmica, e fica como outra referência inferida; acrescentado George Milner Stephen (provável), cuja influência no início dos anos 1880 concorre com o relato de Dowie sobre 1876."
+}

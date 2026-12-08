@@ -1,0 +1,269 @@
+{
+  "grupo": "g2",
+  "pessoas": [
+    {
+      "id": "groote",
+      "nome": "Geert Groote (Gerardo Magno)",
+      "anos": "1340–1384",
+      "ano_ref": 1380,
+      "local": "Deventer; Paris; Monnikhuizen (Arnhem); dioceses de Utrecht (Países Baixos)",
+      "tradicao": "Devotio Moderna",
+      "papel": "destaque",
+      "avivamento": "Devotio Moderna (a partir de 1374–1379)",
+      "resumo": "Clérigo rico e erudito de Deventer que se converteu em 1374, deu a casa a mulheres pobres e, como diácono, pregou penitência pelas cidades holandesas. Fundou o movimento da Devotio Moderna, dos Irmãos e Irmãs da Vida Comum e de Windesheim, de onde saiu a Imitação de Cristo.",
+      "principal": {
+        "id": "ruusbroec",
+        "nome": "João de Ruusbroec",
+        "como": "Groote visitou Ruusbroec em Groenendaal, provavelmente mais de uma vez, por volta de 1377–1381; a visita despertou seu interesse pela vida de cônegos regulares, modelo que deu origem a Windesheim, e moldou seu ensino sobre a vida devota. Traduziu para o latim obras de Ruusbroec, embora achasse algumas passagens perigosas para leitores despreparados.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "https://reformation500.csl.edu/geert-groote; DBNL, The Modern Devotion: https://www.dbnl.org/tekst/post029mode01_01/post029mode01_01_0026.php; Tomás de Kempis, Vita Gerardi Magni"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Henrique Egher de Kalkar, prior cartuxo de Monnikhuizen",
+          "como": "Colega de estudos em Paris e amigo antigo, foi o instrumento da conversão de 1374: exortou-o a deixar a vida mundana, e Groote passou cerca de três anos como hóspede na cartuxa de Monnikhuizen, sob sua orientação.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Tomás de Kempis, Vita Gerardi Magni; https://reformation500.csl.edu/geert-groote; https://ccel.org/ccel/schaff/encyc05/htm/iii.v.liii.htm"
+        },
+        {
+          "id": "bernardo",
+          "nome": "Bernardo de Claraval",
+          "como": "Bernardo, ao lado de Agostinho, é um dos autores mais usados nos escritos de Groote e nas coletâneas devotas (rapiaria) do movimento, sobretudo na meditação da vida e paixão de Cristo.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "John Van Engen (trad.), Devotio Moderna: Basic Writings (1988), introdução"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Deventer em outubro de 1340, numa família patrícia rica; os pais morreram na peste de 1350. Estudou em Paris, onde se tornou mestre em artes aos 18 anos, e depois direito canônico, medicina, teologia e até astrologia e magia. Acumulou benefícios eclesiásticos em Utrecht e Aachen e viveu como clérigo mundano e influente.",
+          "Uma doença grave e a insistência do amigo Henrique de Kalkar o levaram à conversão em 1374. Queimou os livros de magia, renunciou aos benefícios e cedeu sua casa em Deventer a mulheres pobres que queriam viver em devoção, origem das Irmãs da Vida Comum. Passou cerca de três anos na cartuxa de Monnikhuizen, em oração e estudo.",
+          "Em 1379 foi ordenado diácono (recusou o sacerdócio por humildade) para obter licença de pregar e percorreu Deventer, Zwolle, Kampen, Leiden, Amsterdã, Haarlem e Utrecht, pregando em neerlandês contra a simonia, o concubinato do clero e a falsa mística. Multidões o ouviam. Em 1383 o bispo de Utrecht cassou as licenças dos diáconos, medida que o atingia; ele apelou ao papa e, enquanto esperava, traduziu para o neerlandês o Livro de Horas para os leigos.",
+          "Reuniu jovens clérigos em torno de Florens Radewijns, cuja casa se tornou o primeiro lar dos Irmãos da Vida Comum. Morreu em 20 de agosto de 1384, de peste contraída ao cuidar de um amigo doente. Seu plano de um mosteiro de cônegos regulares se realizou em Windesheim, em 1387."
+        ],
+        "encontro": "A conversão de 1374 é narrada por Tomás de Kempis: durante uma doença grave, Groote foi instado a renunciar à magia antes de receber os sacramentos, e o amigo Henrique de Kalkar o exortou a entregar a vida a Deus. Logo depois Groote escreveu as Conclusa et proposita, non vota, uma lista de resoluções: ordenar a vida para a glória de Deus e a salvação da alma, não buscar benefícios nem honras, estudar antes de tudo o Evangelho e a vida de Cristo. As fontes não descrevem uma experiência mística; a marca dele é a reforma prática e imediata da vida.",
+        "tracos": [
+          "Sinceridade cortante e zelo reformador",
+          "Humildade (recusou o sacerdócio)",
+          "Espírito prático e organizador",
+          "Amor aos livros, que colecionava e mandava copiar"
+        ],
+        "padroes": [
+          "Tomar resoluções por escrito e revisá-las",
+          "Pregar contra os vícios do clero sem poupar ninguém",
+          "Reunir pessoas em casas de vida comum sem votos",
+          "Consultar mestres espirituais (cartuxos, Ruusbroec) antes de decidir"
+        ],
+        "habilidades": [
+          "Pregação vernácula",
+          "Tradução de textos litúrgicos e místicos (Livro de Horas em neerlandês; Ruusbroec em latim)",
+          "Organização de comunidades",
+          "Formação de discípulos"
+        ],
+        "disciplinas": [
+          { "nome": "Resoluções escritas e exame de si", "detalhe": "As Conclusa et proposita fixaram por escrito regras de vida, estudo e renúncia, prática que se tornou típica da Devotio Moderna." },
+          { "nome": "Leitura do Evangelho", "detalhe": "Propôs que a raiz do estudo e o espelho da vida fossem primeiro o Evangelho de Cristo e a vida dos santos." },
+          { "nome": "Retiro cartuxo", "detalhe": "Cerca de três anos de silêncio, oração e leitura como hóspede em Monnikhuizen (1374–1377)." },
+          { "nome": "Cópia e coleta de textos devotos", "detalhe": "Fazia copiar livros e reunir trechos edificantes em cadernos (rapiaria), prática herdada por Kempis." },
+          { "nome": "Renúncia", "detalhe": "Abandono de benefícios, vida simples e cuidado dos pobres e doentes até a morte." }
+        ],
+        "sombras": "A pregação dura contra o clero provocou inimizades e a suspensão de 1383. Antes da conversão, viveu de benefícios e praticou magia e astrologia. Foi acusado de desconfiar do saber escolástico e da mística especulativa. Depois de sua morte, o movimento foi denunciado como forma irregular de vida religiosa (acusação de Matthäus Grabow no Concílio de Constança, 1418).",
+        "legado": "Florens Radewijns; os Irmãos e as Irmãs da Vida Comum; a congregação de Windesheim; Tomás de Kempis e a Imitação de Cristo; as escolas ligadas ao movimento, por onde passaram Erasmo e outros."
+      },
+      "tags": ["pregacao-itinerante", "comunidade", "simplicidade", "diario", "leitura-devocional", "arrependimento", "escritura"],
+      "fontes": [
+        { "titulo": "Tomás de Kempis, Vita Gerardi Magni", "url": "" },
+        { "titulo": "Reformation 500 (Concordia Seminary), Geert Groote", "url": "https://reformation500.csl.edu/geert-groote" },
+        { "titulo": "DBNL, The Modern Devotion", "url": "https://www.dbnl.org/tekst/post029mode01_01/post029mode01_01_0026.php" },
+        { "titulo": "John Van Engen, Sisters and Brothers of the Common Life (2008)", "url": "" }
+      ]
+    },
+    {
+      "id": "kempis",
+      "nome": "Tomás de Kempis",
+      "anos": "c. 1380–1471",
+      "ano_ref": 1420,
+      "local": "Kempen (Renânia); Deventer; Agnietenberg, perto de Zwolle (Países Baixos)",
+      "tradicao": "Devotio Moderna; cônego regular de Windesheim",
+      "papel": "destaque",
+      "avivamento": "Devotio Moderna",
+      "resumo": "Cônego regular que passou mais de setenta anos no mosteiro de Agnietenberg, copiando livros e formando noviços. A ele se atribui a Imitação de Cristo, o livro de devoção mais lido do cristianismo depois da Bíblia, que formou Inácio de Loyola, John Wesley e gerações de cristãos.",
+      "principal": {
+        "id": "groote",
+        "nome": "Geert Groote",
+        "como": "Tomás nunca conheceu Groote, morto em 1384, mas foi formado inteiramente no movimento que ele fundou, escreveu sua biografia (Vita Gerardi Magni) e o venerava como pai da Devotio Moderna. A Imitação reúne a espiritualidade do movimento.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Tomás de Kempis, Vita Gerardi Magni; https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/thomas-kempis"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Florens Radewijns",
+          "como": "Sucessor de Groote, vigário em Deventer. Tomás viveu sob seus cuidados e na casa dos Irmãos da Vida Comum durante os estudos (1392–1399) e escreveu sua biografia (Vita Florentii); é o mestre pessoal de Tomás.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Tomás de Kempis, Vita Florentii; https://www.britannica.com/biography/Florentius-Radewyns"
+        },
+        {
+          "id": "bernardo",
+          "nome": "Bernardo de Claraval",
+          "como": "Bernardo e Agostinho são os autores mais citados ou ecoados na Imitação, sobretudo na devoção afetiva à humanidade e à paixão de Cristo.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Tomás de Kempis, Imitação de Cristo (aparato de fontes das edições críticas)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Kempen, na Renânia, por volta de 1380, filho do artesão Jan Hemerken e de Gertrudes. O irmão mais velho, João, já seguia a Devotio Moderna. Em 1392 Tomás foi para a escola de Deventer e passou a viver junto aos Irmãos da Vida Comum, sob a orientação de Florens Radewijns.",
+          "Por volta de 1399 entrou no mosteiro de cônegos regulares de Agnietenberg (Monte Santa Inês), perto de Zwolle, ligado a Windesheim, onde o irmão João era prior. Fez os votos em 1408 e foi ordenado sacerdote em 1413. Ali ficou quase sem interrupção por mais de setenta anos, exceto no exílio da comunidade (1429–1432), durante um interdito ligado ao cisma de Utrecht.",
+          "Foi subprior, mestre de noviços e, por pouco tempo, ecônomo. Copiou manuscritos a vida inteira, entre eles uma Bíblia completa (1427–1439). Escreveu sermões aos noviços, tratados como o Solilóquio da alma, as vidas de Groote, de Radewijns e de outros irmãos e a Crônica do Monte Santa Inês. A Imitação de Cristo, em quatro livros, circulou anonimamente a partir dos anos 1420; o manuscrito autógrafo de 1441 está em Bruxelas. A autoria foi disputada (Gerson e outros), mas a maioria dos estudiosos a atribui a Tomás, como autor ou compilador.",
+          "Morreu em 1471 (as fontes divergem quanto ao dia), com cerca de noventa anos."
+        ],
+        "encontro": "Não há experiência dramática. A formação decisiva foi a vida em Deventer com Radewijns e os Irmãos, que Tomás descreve com gratidão: ali aprendeu a oração, o trabalho de cópia, a humildade e a leitura meditada. A Imitação (livro III) traduz essa vida interior em diálogos entre Cristo e o discípulo; a ênfase está na presença de Cristo na alma recolhida e na Eucaristia (livro IV), mais do que numa doutrina explícita do Espírito Santo.",
+        "tracos": [
+          "Humildade e amor à vida escondida",
+          "Paciência e constância por décadas",
+          "Ternura pastoral com noviços",
+          "Gosto pelo silêncio, pela cela e pelos livros"
+        ],
+        "padroes": [
+          "Copiar manuscritos todos os dias",
+          "Escrever vidas de irmãos como exemplo para os noviços",
+          "Reunir sentenças edificantes em coletâneas",
+          "Voltar sempre à cela e ao coro"
+        ],
+        "habilidades": [
+          "Caligrafia e cópia de livros",
+          "Escrita espiritual em latim ritmado e acessível",
+          "Formação de noviços",
+          "Crônica e biografia"
+        ],
+        "disciplinas": [
+          { "nome": "Cópia das Escrituras", "detalhe": "Copiou à mão uma Bíblia completa em quatro volumes ao longo de doze anos (1427–1439), além de missais e obras de Bernardo." },
+          { "nome": "Exame de consciência", "detalhe": "“De manhã, faze o propósito; à noite, examina teu comportamento” (Imitação I,19), prática diária da Devotio Moderna." },
+          { "nome": "Rapiarium", "detalhe": "Caderno pessoal de sentenças da Escritura e dos Padres para ruminar durante o dia." },
+          { "nome": "Cela e silêncio", "detalhe": "“A cela, quando frequentada, torna-se doce” (Imitação I,20): recolhimento como lugar do encontro com Deus." },
+          { "nome": "Eucaristia", "detalhe": "Preparação e ação de graças pela comunhão, tema de todo o livro IV da Imitação." }
+        ],
+        "frase": { "texto": "De que te serve discutir profundamente sobre a Trindade, se te falta a humildade, pela qual desagradas à Trindade?", "fonte": "Imitação de Cristo I,1" },
+        "sombras": "A Imitação foi criticada por um desprezo do mundo e do estudo que pode beirar o anti-intelectualismo (I,1–3) e por uma piedade individualista e monástica, pouco atenta à vida social e à missão. A autoria permanece debatida. Tomás foi um escritor e formador de vida discreta, sem atuação pública de reforma.",
+        "legado": "A Imitação de Cristo, com milhares de edições, foi o livro preferido de Inácio de Loyola; John Wesley a editou e traduziu (The Christian's Pattern, 1735); Johann Arndt a usou no Verdadeiro Cristianismo; Sundar Singh a lia constantemente. Suas biografias são a principal fonte sobre Groote e a primeira geração da Devotio Moderna."
+      },
+      "tags": ["leitura-devocional", "solitude", "diario", "comunidade", "escritura", "mentoria", "santidade", "simplicidade"],
+      "fontes": [
+        { "titulo": "Tomás de Kempis, Imitação de Cristo; Vita Gerardi Magni; Vita Florentii", "url": "" },
+        { "titulo": "Tomás de Kempis, Crônica dos Cônegos Regulares do Monte Santa Inês (Project Gutenberg)", "url": "https://www.gutenberg.org/ebooks/16759" },
+        { "titulo": "Catholic Encyclopedia, Thomas à Kempis", "url": "https://www.newadvent.org/advent/cathen/14661a.htm" },
+        { "titulo": "Encyclopedia.com, Thomas à Kempis", "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/thomas-kempis" }
+      ]
+    },
+    {
+      "id": "savonarola",
+      "nome": "Girolamo Savonarola",
+      "anos": "1452–1498",
+      "ano_ref": 1494,
+      "local": "Ferrara; Bolonha; Florença (São Marcos)",
+      "tradicao": "Dominicano observante",
+      "papel": "destaque",
+      "avivamento": "Florença de Savonarola (1494–1498)",
+      "resumo": "Frade dominicano de Ferrara que, em Florença, pregou penitência e juízo com força profética e, depois da queda dos Médici (1494), inspirou uma república cristã de reforma moral. Excomungado, foi enforcado e queimado em 1498; Lutero o viu como precursor.",
+      "principal": {
+        "id": "domingos",
+        "nome": "Domingos de Gusmão (Ordem dos Pregadores)",
+        "como": "Em 1475 fugiu de casa para entrar no convento de São Domingos, em Bolonha, onde está o túmulo do fundador. Como prior de São Marcos, convento da observância dominicana, quis devolver os frades à pobreza, ao estudo e à pregação da primeira geração da Ordem.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Catholic Encyclopedia, Girolamo Savonarola: https://www.newadvent.org/cathen/13490a.htm; D. Weinstein, Savonarola (2011)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Tomás de Aquino",
+          "como": "Sua formação no estúdio dominicano foi tomista; seus primeiros tratados filosóficos seguem Aristóteles e Tomás, e o Triunfo da Cruz (1497) é uma apologia de estrutura tomista.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "https://www.newadvent.org/cathen/13490a.htm"
+        },
+        {
+          "id": null,
+          "nome": "Pregador agostiniano anônimo de Faenza",
+          "como": "Em 1474, numa viagem a Faenza, ouviu um frade agostiniano pregar sobre a penitência e decidiu deixar o mundo; menos de um ano depois entrou para os dominicanos.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://www.newadvent.org/cathen/13490a.htm; https://catholic.com/encyclopedia/Girolamo-Savonarola"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Ferrara em 21 de setembro de 1452, numa família ligada à corte dos Este; o avô Michele, médico e homem piedoso, o educou. Estudou artes e medicina e escreveu poemas sobre a ruína do mundo e da Igreja. Depois de ouvir um sermão em Faenza (1474), saiu de casa em segredo em abril de 1475 e entrou nos dominicanos em Bolonha, explicando ao pai, por carta, que não suportava a maldade do mundo.",
+          "Em 1482 foi enviado a São Marcos, em Florença, como leitor; os primeiros sermões não agradaram. Em San Gimignano (1485–1486) começou a pregar que a Igreja seria castigada, depois renovada, e em breve. Voltou a Florença em 1490, a pedido de Lourenço de Médici, por sugestão de Pico della Mirandola; tornou-se prior de São Marcos em 1491 e separou o convento da congregação lombarda para reformá-lo.",
+          "Quando Carlos VIII da França invadiu a Itália e os Médici foram expulsos (novembro de 1494), Savonarola, que anunciara o castigo, tornou-se a voz moral da nova república: apoiou o Grande Conselho, a anistia e leis contra jogo e sodomia; Cristo foi proclamado rei de Florença; bandos de jovens recolhiam “vaidades” queimadas nas fogueiras do Carnaval de 1497 e 1498.",
+          "Em conflito com o papa Alexandre VI, foi proibido de pregar e excomungado (1497), mas voltou ao púlpito em 1498. Um desafio de prova pelo fogo proposto por franciscanos fracassou (7 de abril de 1498); no dia seguinte São Marcos foi atacado e ele, preso e torturado. Com dois companheiros foi enforcado e queimado na Piazza della Signoria em 23 de maio de 1498. Na prisão escreveu meditações sobre os Salmos 51 e 31."
+        ],
+        "encontro": "A vocação nasceu do sermão sobre a penitência em Faenza (1474). O próprio Savonarola, no Compêndio das revelações (1495), conta que em 1484, em São Jorge (Florença), recebeu de repente uma iluminação sobre os motivos do castigo e da renovação da Igreja, e que no Advento de 1492 viu uma mão no céu com uma espada e a inscrição “a espada do Senhor sobre a terra, depressa e logo”. Ele entendeu essas experiências como dom profético do Espírito; a autenticidade das revelações foi e continua sendo discutida.",
+        "tracos": [
+          "Zelo profético e coragem diante de príncipes e papas",
+          "Austeridade pessoal",
+          "Carisma popular e capacidade de mobilizar jovens",
+          "Intransigência e moralismo autoritário"
+        ],
+        "padroes": [
+          "Pregar séries inteiras sobre um livro bíblico (Gênesis, Ageu, Amós, Zacarias, Êxodo)",
+          "Anunciar castigo e renovação apoiado em visões",
+          "Reformar comunidades religiosas em direção à pobreza e ao estudo",
+          "Transformar a pregação em leis e instituições"
+        ],
+        "habilidades": [
+          "Pregação exegética de grande impacto",
+          "Escrita de tratados teológicos e políticos (Tratado sobre o governo de Florença, 1498)",
+          "Organização conventual",
+          "Liderança política informal"
+        ],
+        "disciplinas": [
+          { "nome": "Estudo bíblico", "detalhe": "Lia e anotava a Bíblia com notas minúsculas nas margens; algumas dessas Bíblias anotadas se conservam em Florença." },
+          { "nome": "Jejum e vida austera", "detalhe": "Alimentação mínima, hábitos pobres e celas simples, que impôs também aos frades de São Marcos." },
+          { "nome": "Oração e meditação dos Salmos", "detalhe": "Na prisão, depois da tortura, escreveu meditações sobre os Salmos 51 e 31, oração de arrependimento e confiança." },
+          { "nome": "Pobreza conventual", "detalhe": "Fez São Marcos vender propriedades e voltar à pobreza da observância." }
+        ],
+        "frase": { "texto": "Eis a espada do Senhor sobre a terra, depressa e logo.", "fonte": "Inscrição da visão do Advento de 1492, narrada no Compêndio das revelações (1495) e gravada em medalhas da época" },
+        "sombras": "Seu programa moral teve traços teocráticos: as fogueiras das vaidades destruíram obras de arte e livros, e grupos de jovens vigiavam os cidadãos. Apoiou leis duras contra a sodomia. Apresentou como revelação divina profecias políticas que nem sempre se cumpriram e aliou-se ao rei francês invasor. Desobedeceu à excomunhão papal. O fracasso da prova pelo fogo mostrou o risco de apostar a credibilidade em sinais.",
+        "legado": "Os piagnoni, seus seguidores florentinos; o pintor Fra Bartolomeo, que se fez dominicano; influência sobre Botticelli e Michelangelo, segundo as fontes da época. Lutero publicou sua meditação sobre o Salmo 51 em 1523; Filipe Néri e reformadores católicos o veneraram."
+      },
+      "tags": ["pregacao-itinerante", "arrependimento", "jejum", "escritura", "sofrimento", "santidade", "simplicidade"],
+      "fontes": [
+        { "titulo": "Catholic Encyclopedia, Girolamo Savonarola", "url": "https://www.newadvent.org/cathen/13490a.htm" },
+        { "titulo": "Girolamo Savonarola, Compendio di rivelazioni (1495); Sermões", "url": "" },
+        { "titulo": "Donald Weinstein, Savonarola: The Rise and Fall of a Renaissance Prophet (2011)", "url": "" },
+        { "titulo": "Lauro Martines, Fire in the City: Savonarola and the Struggle for Renaissance Florence (2006)", "url": "" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "devotio-moderna-1374",
+      "nome": "Devotio Moderna",
+      "ano_inicio": 1374,
+      "ano_fim": 1520,
+      "local": "Países Baixos (Deventer, Zwolle, Windesheim) e norte da Alemanha",
+      "descricao": "Movimento de renovação iniciado com a conversão de Geert Groote (1374): casas de Irmãos e Irmãs da Vida Comum, sem votos, vivendo do trabalho de cópia de livros, e a congregação de cônegos regulares de Windesheim (1387). Cultivou a leitura meditada, o exame de consciência, as resoluções escritas e a imitação da vida de Cristo, e produziu a Imitação de Cristo. Influenciou escolas, reformas monásticas e, indiretamente, Erasmo, Lutero e Inácio de Loyola.",
+      "pessoas": ["groote", "kempis"],
+      "fonte": "John Van Engen, Sisters and Brothers of the Common Life (2008); https://www.dbnl.org/tekst/post029mode01_01/post029mode01_01_0026.php"
+    },
+    {
+      "id": "florenca-savonarola-1494",
+      "nome": "Florença de Savonarola",
+      "ano_inicio": 1494,
+      "ano_fim": 1498,
+      "local": "Florença",
+      "descricao": "A pregação de Savonarola em São Marcos e na catedral levou a uma onda de arrependimento, reconciliações e reforma moral que, após a queda dos Médici (1494), se traduziu em instituições: o Grande Conselho, leis contra o jogo e a usura, procissões e as fogueiras das vaidades. A experiência terminou com a excomunhão, a prisão e a execução do frade em 1498, mas seus seguidores (piagnoni) mantiveram viva a memória.",
+      "pessoas": ["savonarola"],
+      "fonte": "https://www.newadvent.org/cathen/13490a.htm; D. Weinstein, Savonarola (2011)"
+    }
+  ],
+  "ajustes": "Parte 6 de 6 do grupo g2 (Groote, Kempis, Savonarola). MUDANÇAS: (1) groote: principal trocado de bernardo (palpite V) para ruusbroec (acrescentado como ponte na parte 4): visitas a Groenendaal, tradução de Ruusbroec para o latim e modelo de Windesheim; confiança provável, porque a data e o peso das visitas não são documentados com precisão. O instrumento direto da conversão foi Henrique de Kalkar, prior cartuxo (documentado), que ficou em outras com id null; bernardo passou para outras como leitura provável. (2) kempis: principal groote mantido, mas como tradição (Kempis nunca o conheceu; escreveu sua Vida). O mestre pessoal foi Florens Radewijns (documentado), que ficou em outras com id null; bernardo mantido como leitura. (3) savonarola: principal domingos mantido como tradição documentada. Outras: Tomás de Aquino (documentado) e o pregador agostiniano anônimo de Faenza (documentado). Não encontrei confirmação de Antonino de Florença ou de Catarina de Siena como modelos diretos; a ligação com Catarina é só institucional (reforma observante dominicana)."
+}

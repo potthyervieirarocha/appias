@@ -1,0 +1,170 @@
+{
+  "grupo": "g7",
+  "pessoas": [
+    {
+      "id": "price",
+      "nome": "Charles S. Price",
+      "anos": "1887–1947",
+      "ano_ref": 1924,
+      "local": "Inglaterra; Spokane e Lodi (Estados Unidos); oeste do Canadá",
+      "tradicao": "Metodista; congregacional de linha liberal; depois pentecostal independente",
+      "papel": "destaque",
+      "avivamento": "Campanhas de cura no oeste do Canadá e dos Estados Unidos (anos 1920)",
+      "resumo": "Inglês que se tornou pastor metodista e depois congregacional de linha liberal na Califórnia; em 1921, indo a uma campanha de Aimee Semple McPherson para desmascará-la, foi transformado e recebeu o batismo no Espírito, tornando-se um dos maiores evangelistas de cura dos anos 1920, sobretudo no Canadá. Seu livro The Real Faith (1940) marcou o movimento de cura posterior.",
+      "principal": {
+        "id": "aimee",
+        "nome": "Aimee Semple McPherson",
+        "como": "Em 1921, pastor da First Congregational Church de Lodi, Califórnia, Price foi à campanha de Aimee em San Jose, depois que membros da igreja voltaram falando de conversões e curas, com a intenção de expor uma fraude; sentou-se na plataforma com outros pastores, foi transformado e recebeu o batismo no Espírito, voltando a Lodi como pregador pentecostal.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Assemblies of God News, This Week in AG History (24 out. 1931): https://news.ag.org/Article-Repository/News/2018/10/This-Week-in-AG-History-Oct-24-1931; Charles S. Price, The Story of My Life (1935)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Missão metodista livre de Spokane",
+          "como": "Segundo sua autobiografia, recém-chegado aos Estados Unidos, Price converteu-se numa missão metodista livre em Spokane, Washington, e entrou no ministério metodista. Não encontrei outra pessoa identificada como influência decisiva antes de Aimee.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Price, The Story of My Life (1935); Healing and Revival: https://healingandrevival.com/BioCSPrice.htm"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu na Inglaterra em 1887 e, segundo sua autobiografia, estudou direito antes de emigrar para a América do Norte. Em Spokane converteu-se numa missão metodista livre e tornou-se pastor metodista; com o tempo, aderiu à teologia liberal e passou a pastorear a First Congregational Church de Lodi, Califórnia, onde pregava um cristianismo social e cético quanto aos milagres.",
+          "Em 1921 membros de sua igreja foram às reuniões de Aimee Semple McPherson em San Jose e voltaram falando de conversões e curas. Price foi verificar, sentou-se na plataforma com outros pastores e saiu transformado; recebeu o batismo no Espírito e fez da igreja de Lodi um centro de avivamento, o que lhe custou o vínculo com os congregacionais.",
+          "A partir de 1922 fez campanhas de cura em grandes arenas do oeste do Canadá e dos Estados Unidos, como as de Vancouver e Victoria, com milhares de pessoas e apoio de pastores de várias denominações, e fundou a revista Golden Grain. Viajou também à Europa e à Terra Santa, escreveu livros como The Real Faith (1940) e continuou pregando até morrer na Califórnia, em 1947."
+        ],
+        "encontro": "Price já era pastor havia anos, mas, segundo a autobiografia, tinha perdido a fé no sobrenatural. Na campanha de Aimee em San Jose, em 1921, a pregação o convenceu do próprio estado espiritual; ele foi à frente para orar e, naquele período, recebeu o batismo no Espírito. Passou a tratar a fé como dom concedido por Deus na comunhão com Cristo, e não como esforço mental do crente, tese de The Real Faith.",
+        "tracos": [
+          "Mente ordenada e argumentativa, de formação jurídica",
+          "Humildade de quem reconheceu publicamente ter sido cético",
+          "Calma no púlpito, longe do sensacionalismo"
+        ],
+        "padroes": [
+          "Ensinava sobre fé e cura antes de orar pelos doentes",
+          "Fazia campanhas longas em arenas com apoio de pastores de várias igrejas",
+          "Divulgava testemunhos e ensino na revista Golden Grain"
+        ],
+        "habilidades": [
+          "Pregação expositiva e lógica",
+          "Organização de campanhas interdenominacionais",
+          "Escrita devocional"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Oração e comunhão",
+            "detalhe": "Ensinava que a fé verdadeira nasce da comunhão com Cristo em oração, e não da força de vontade; é o argumento central de The Real Faith."
+          },
+          {
+            "nome": "Escritura",
+            "detalhe": "Exposição bíblica sistemática nas campanhas, publicada depois em livros e na Golden Grain."
+          },
+          {
+            "nome": "Oração pelos doentes",
+            "detalhe": "Imposição de mãos sobre longas filas de doentes ao fim das reuniões de campanha."
+          }
+        ],
+        "sombras": "Suas campanhas foram contestadas na época: em Vancouver (1923), segundo relatos de então, uma comissão de pastores e médicos acompanhou os casos anunciados e concluiu que poucas curas se confirmavam e que alguns doentes haviam morrido; não pude conferir os números. Como em outros evangelistas de cura, as estatísticas vêm do próprio ministério.",
+        "legado": "Influenciou Kathryn Kuhlman, que o tinha como referência, e a família de Demos Shakarian, marcada por suas campanhas na Califórnia; The Real Faith continua lido nos meios pentecostal e carismático como contraponto à ideia de fé como técnica."
+      },
+      "tags": ["cura-milagres", "busca-espirito", "pregacao-itinerante", "escritura", "estudo"],
+      "fontes": [
+        { "titulo": "Charles S. Price, The Story of My Life (1935)", "url": null },
+        { "titulo": "Assemblies of God News: This Week in AG History, Oct. 24, 1931", "url": "https://news.ag.org/Article-Repository/News/2018/10/This-Week-in-AG-History-Oct-24-1931" },
+        { "titulo": "Healing and Revival: Charles S. Price, “The Full Gospel”", "url": "https://healingandrevival.com/BioCSPrice.htm" }
+      ]
+    },
+    {
+      "id": "kenyon",
+      "nome": "E. W. Kenyon",
+      "anos": "1867–1948",
+      "ano_ref": 1925,
+      "local": "Nova York e Massachusetts; Califórnia; Seattle, Estados Unidos",
+      "tradicao": "Metodista, depois batista; evangélico independente de linha Higher Life",
+      "papel": "destaque",
+      "avivamento": "Ministério de ensino e rádio (Bethel Bible Institute, 1900–1923; Seattle, anos 1930 e 1940)",
+      "resumo": "Pregador, educador e escritor que fundou o Bethel Bible Institute e, por livros e rádio, ensinou a identidade do crente em Cristo, a autoridade do nome de Jesus e a confissão da Palavra. Nunca pertenceu ao pentecostalismo organizado, mas suas ideias, absorvidas por Bosworth e depois por Kenneth Hagin, tornaram-se a base do movimento da Palavra da Fé; a origem dessas ideias é debatida.",
+      "principal": {
+        "id": "simpson",
+        "nome": "A. B. Simpson (tradição Higher Life e cura pela fé)",
+        "como": "Kenyon se formou no ambiente evangélico de Boston e da Nova Inglaterra dos anos 1890, marcado pela vida mais profunda (Higher Life), pela cura divina pela fé e pelo zelo missionário, de que Simpson era a maior voz; pesquisadores como Joe McIntyre e Dale Simmons situam aí suas raízes. A ligação é de tradição, sem discipulado pessoal documentado.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Joe McIntyre, E. W. Kenyon and His Message of Faith: The True Story (1997); Dale H. Simmons, E. W. Kenyon and the Postbellum Pursuit of Peace, Power, and Plenty (1997); Pneuma Review: https://pneumareview.com/?p=21041"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "A. J. Gordon",
+          "como": "Pastor da Clarendon Street Baptist Church, em Boston, e autor de The Ministry of Healing e The Ministry of the Spirit; McIntyre afirma que Kenyon frequentou sua igreja e foi marcado por seu ensino sobre o Espírito, a cura e a obra de Cristo. É provavelmente a influência pessoal mais concreta, mas não a conferi em fonte primária.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "McIntyre (1997); Pneuma Review, que inclui Gordon entre as figuras Higher Life por trás de Kenyon: https://pneumareview.com/?p=21041"
+        },
+        {
+          "id": "muller",
+          "nome": "George Müller",
+          "como": "O Bethel Bible Institute funcionou sem mensalidades e sem apelos financeiros, segundo o princípio de fé popularizado por Müller nos orfanatos de Bristol; a ligação é de modelo, sem declaração direta de Kenyon que eu tenha conferido.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "https://en.wikipedia.org/wiki/E._W._Kenyon; McIntyre (1997)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 24 de abril de 1867 em Hadley, no estado de Nova York, e cresceu em Amsterdam, Nova York, em família pobre. Converteu-se adolescente na igreja metodista e começou a pregar ainda jovem, mas afastou-se da fé por alguns anos. Em 1892 estudou na Emerson College of Oratory, em Boston, escola em que também circulavam ideias do Novo Pensamento (New Thought).",
+          "Renovou a fé em Boston, no meio batista e de santidade, e foi pastor batista no norte de Nova York e em Massachusetts. Em 1900 fundou em Spencer, Massachusetts, o Bethel Bible Institute, mantido pela fé, sem mensalidades, que dirigiu até 1923.",
+          "Mudou-se então para a Califórnia, onde pregou em campanhas e igrejas, inclusive pentecostais, e em 1931 para Seattle, onde fundou a New Covenant Baptist Church e o programa de rádio Kenyon's Church of the Air. Escreveu livros como The Father and His Family (1916), The Wonderful Name of Jesus (1927), Jesus the Healer e In His Presence, e editou a revista Herald of Life. Morreu em Seattle em 19 de março de 1948; a filha Ruth continuou a publicar seus escritos."
+        ],
+        "encontro": "Kenyon converteu-se na adolescência num culto metodista e renovou a fé em Boston no início da década de 1890, depois de um período afastado. Não deixou relato de batismo pentecostal com línguas nem se identificou com o pentecostalismo organizado; o centro de sua experiência foi o que chamava de revelação da obra consumada de Cristo e da nova criação, alcançada pelo estudo das epístolas de Paulo.",
+        "tracos": [
+          "Pensador sistemático, de linguagem simples e afirmativa",
+          "Confiança ousada na suficiência da obra de Cristo",
+          "Independência em relação às denominações",
+          "Otimismo quanto à identidade e à autoridade do crente"
+        ],
+        "padroes": [
+          "Escrevia livros curtos com fórmulas fáceis de memorizar (identificação com Cristo, nome de Jesus, confissão)",
+          "Dirigia obras sem apelos financeiros, confiando na provisão",
+          "Usava rádio e correspondência para ensinar à distância"
+        ],
+        "habilidades": [
+          "Oratória, com formação na Emerson College",
+          "Escrita doutrinária popular",
+          "Direção de escola bíblica"
+        ],
+        "disciplinas": [
+          {
+            "nome": "Escritura",
+            "detalhe": "Estudo intenso das epístolas de Paulo, sobretudo das expressões “em Cristo” e “nele”, base de seus livros."
+          },
+          {
+            "nome": "Vida de fé",
+            "detalhe": "O Bethel Bible Institute não cobrava mensalidade e não pedia dinheiro, dependendo de oração para o sustento."
+          },
+          {
+            "nome": "Oração no nome de Jesus",
+            "detalhe": "Ensinava a oração com autoridade no nome de Jesus (The Wonderful Name of Jesus) e a comunhão com Deus (In His Presence)."
+          },
+          {
+            "nome": "Confissão da Palavra",
+            "detalhe": "Declarar em voz alta as promessas bíblicas como expressão de fé, prática que Bosworth e Hagin difundiram."
+          }
+        ],
+        "sombras": "D. R. McConnell (A Different Gospel, 1988) acusou Kenyon de ter absorvido o Novo Pensamento e a metafísica do ambiente da Emerson College; Dale Simmons viu nele uma mistura de Higher Life e Novo Pensamento, enquanto Joe McIntyre e Geir Lie o situam basicamente na tradição de santidade e Higher Life, e um artigo da Pneuma Review lembra que McConnell admitiu desconhecer essas ligações. Ideias suas, como a morte espiritual de Jesus e o poder da confissão, foram criticadas como heterodoxas e levadas mais longe pela teologia da prosperidade. Kenneth Hagin reproduziu trechos extensos de seus livros sem dar crédito.",
+        "legado": "Influenciou F. F. Bosworth, T. L. Osborn, Kenneth Hagin e, por meio de Hagin, todo o movimento da Palavra da Fé; seus livros continuam publicados pela Kenyon's Gospel Publishing Society."
+      },
+      "tags": ["escritura", "fe-provisao", "estudo", "cura-milagres"],
+      "fontes": [
+        { "titulo": "Wikipedia (en): E. W. Kenyon", "url": "https://en.wikipedia.org/wiki/E._W._Kenyon" },
+        { "titulo": "Pneuma Review: Theological Roots of the Word of Faith Movement, New Thought Metaphysics or Classic Faith Movements?", "url": "https://pneumareview.com/?p=21041" },
+        { "titulo": "Joe McIntyre, E. W. Kenyon and His Message of Faith: The True Story (1997)", "url": null },
+        { "titulo": "Dale H. Simmons, E. W. Kenyon and the Postbellum Pursuit of Peace, Power, and Plenty (1997)", "url": null },
+        { "titulo": "D. R. McConnell, A Different Gospel (1988)", "url": null }
+      ]
+    }
+  ],
+  "avivamentos": [],
+  "ajustes": "Parte 5 de 5 do g7 (Price, Kenyon); a última parte tem só duas pessoas porque o grupo soma 17 (15 do roteiro e 2 acrescentadas) e nenhuma parte podia passar de 4. (1) price: aimee confirmada como principal (documentada; San Jose, 1921). O roteiro não tinha outras; registrei só uma, a missão metodista livre de Spokane onde se converteu (provável, pela autobiografia). (2) kenyon: simpson mantido como principal, mas como ligação de tradição (ambiente Higher Life e de cura pela fé), provável. A. J. Gordon é provavelmente a influência pessoal mais concreta (segundo McIntyre), mas não está no roteiro e as duas vagas de pessoas novas já foram usadas; fica em primeiro lugar nas outras, com id null. Se o coordenador acrescentar Gordon como ponte (no g5, onde é opcional), ele deve virar o principal de Kenyon. muller ficou como tradição inferida (princípio de fé do Bethel). O debate sobre o Novo Pensamento (McConnell contra McIntyre, Simmons e Lie) está registrado em sombras."
+}

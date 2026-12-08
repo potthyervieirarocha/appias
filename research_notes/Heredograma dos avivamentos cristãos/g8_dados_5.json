@@ -1,0 +1,216 @@
+{
+  "grupo": "g8",
+  "pessoas": [
+    {
+      "id": "nsibambi",
+      "nome": "Simeoni Nsibambi",
+      "anos": "1897–1978",
+      "ano_ref": 1929,
+      "local": "Uganda (Kampala, monte Namirembe)",
+      "tradicao": "Anglicana (Igreja de Uganda, ligada à Church Missionary Society)",
+      "papel": "ponte",
+      "avivamento": "Avivamento da África Oriental (Balokole, 1929–)",
+      "resumo": "Leigo anglicano de Buganda que, com Joe Church, deu início em 1929 ao Avivamento da África Oriental; é considerado o patriarca espiritual dos balokole, “os salvos”.",
+      "principal": {
+        "id": "pentecostes",
+        "nome": "Pentecostes: retorno direto ao Evangelho",
+        "como": "Não há mestre humano identificado em sua conversão (1922); depois dela dedicou-se à Bíblia e à pregação de arrependimento nas ruas de Kampala antes de encontrar Joe Church.",
+        "ligacao": "leitura",
+        "confianca": "provavel",
+        "fonte": "Christian History 9, New Dawn in East Africa: https://www.christianitytoday.com/history/issues/issue-9/new-dawn-in-east-africa-east-african-revival.html"
+      },
+      "outras": [
+        {
+          "id": "joe-church",
+          "nome": "Joe Church",
+          "como": "Em 1929 os dois passaram dias estudando na Bíblia o que ela diz sobre o Espírito Santo e orando no monte Namirembe; o encontro renovou ambos e é tido como a faísca do avivamento.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Christian History 9, New Dawn in East Africa; DACB, Tukutendereza Yesu: https://dacb.org/histories/uganda-tukutendereza-yesu"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nascido em 1897 em Buganda, educado em escolas da missão anglicana, trabalhou como funcionário do serviço de saúde do governo. Converteu-se em 1922 e passou a buscar uma vida cristã de entrega total. Em 1929 recebeu Joe Church, missionário médico exausto em Gahini (Ruanda); juntos estudaram a Bíblia e oraram no monte Namirembe, e ambos saíram renovados. Nsibambi deixou o emprego, pregava nas ruas de Kampala chamando ao arrependimento e enviou seu irmão Blasio Kigozi a Gahini, onde o avivamento irrompeu a partir de 1933. Até a morte, em 1978, foi a referência espiritual dos balokole."
+        ],
+        "encontro": "Depois da conversão de 1922, o momento decisivo foi o estudo bíblico e a oração com Joe Church em 1929, que os dois descreveram como uma entrega nova e uma experiência do Espírito.",
+        "tracos": ["Ardor e franqueza no confronto pessoal", "Disposição a abrir mão da carreira"],
+        "padroes": ["Perguntava diretamente às pessoas, nas ruas, se eram salvas"],
+        "habilidades": ["Discipulado de jovens líderes africanos"],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Estudo bíblico sistemático sobre o Espírito Santo com Joe Church, em 1929." },
+          { "nome": "Oração", "detalhe": "Oração no monte Namirembe, em Kampala, com Church e depois com os primeiros balokole." }
+        ],
+        "sombras": "O estilo de confronto direto e a separação dos “salvos” em relação aos demais anglicanos foram criticados por parte do clero.",
+        "legado": "Joe Church, Blasio Kigozi e o movimento balokole em Uganda, Ruanda, Quênia e Tanzânia."
+      },
+      "tags": ["arrependimento", "escritura", "pregacao-itinerante", "mentoria"],
+      "fontes": [
+        { "titulo": "Christian History 9: New Dawn in East Africa", "url": "https://www.christianitytoday.com/history/issues/issue-9/new-dawn-in-east-africa-east-african-revival.html" },
+        { "titulo": "DACB: “Tukutendereza Yesu”: The Balokole Revival in Uganda", "url": "https://dacb.org/histories/uganda-tukutendereza-yesu" }
+      ]
+    },
+    {
+      "id": "joe-church",
+      "nome": "Joe Church (John Edward Church)",
+      "anos": "1899–1989",
+      "ano_ref": 1933,
+      "local": "Inglaterra; Ruanda (Gahini); Uganda e África Oriental",
+      "tradicao": "Anglicana evangélica (Church Missionary Society, Ruanda Mission)",
+      "papel": "destaque",
+      "avivamento": "Avivamento da África Oriental (1929–)",
+      "resumo": "Médico missionário inglês em Ruanda que, com Simeoni Nsibambi, iniciou o Avivamento da África Oriental e passou décadas viajando em equipes com líderes africanos, levando sua mensagem de quebrantamento e de “andar na luz” a vários continentes.",
+      "principal": {
+        "id": "nsibambi",
+        "nome": "Simeoni Nsibambi",
+        "como": "Exausto e desanimado depois de dois anos em Gahini, Church procurou Nsibambi em Kampala em 1929; os dias de estudo bíblico e oração no monte Namirembe o devolveram a Gahini, segundo as fontes, “no poder de Pentecostes”. Ele mesmo trata o encontro como o início do avivamento.",
+        "ligacao": "pessoal",
+        "confianca": "documentada",
+        "fonte": "Joe Church, Quest for the Highest (1981); Boston University, History of Missiology: Church, John Edward: https://www.bu.edu/missiology/?p=186"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William Nagenda",
+          "como": "Revivalista ugandense e seu parceiro de equipe por quase duas décadas de viagens pela Europa, Américas e Índia; com ele Church formulou a mensagem do quebrantamento que marcou o movimento.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "DACB, Nagenda, William: https://dacb.org/stories/uganda/nagenda-william/"
+        },
+        {
+          "id": null,
+          "nome": "Blasio Kigozi",
+          "como": "Irmão de Nsibambi, enviado a Gahini para dirigir as escolas; sua pregação de arrependimento acendeu o avivamento em Gahini a partir de 1933, e sua morte em 1936 foi sentida como selo do movimento.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Christian History 9, New Dawn in East Africa"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu na Inglaterra em 1899 e estudou medicina em Cambridge, onde se converteu em 1920 no ambiente da união cristã universitária. Em 1927 partiu como médico da Ruanda Mission, da Church Missionary Society, para Gahini, no leste de Ruanda, e chegou a tempo de enfrentar a grande fome de 1928.",
+          "Esgotado e espiritualmente seco, procurou Simeoni Nsibambi em Kampala em 1929. De volta a Gahini, formou equipes de evangelistas africanos; a convenção de Gahini de 1933, com confissões públicas e reconciliações, marcou o início do avivamento em Ruanda, e a convenção de Kabale, em 1935, levou-o ao sudoeste de Uganda e depois ao Quênia e a Tanganica.",
+          "Com William Nagenda, Yosiya Kinuka e outros, viajou por décadas em equipes mistas pela África, Europa, Américas e Índia. Na Inglaterra, a mensagem dessas equipes influenciou Roy Hession, autor de The Calvary Road (1950). Escreveu materiais de estudo bíblico, como Every Man a Bible Student, e o relato Quest for the Highest (1981). Morreu em 1989."
+        ],
+        "encontro": "Em 1929, no monte Namirembe, depois de dias de estudo bíblico sobre o Espírito com Nsibambi, Church relatou uma entrega pessoal e um enchimento do Espírito. Daí em diante, a prática de “andar na luz”, a confissão aberta e contínua do pecado dentro da comunhão, tornou-se para ele o centro da vida cristã.",
+        "tracos": [
+          "Disposição de aprender com africanos, rara entre missionários da época",
+          "Energia organizadora",
+          "Humildade diante da correção dos irmãos",
+          "Tenacidade"
+        ],
+        "padroes": [
+          "Reunia equipes de africanos e europeus para viagens de pregação",
+          "Promovia convenções com dias de testemunho e confissão",
+          "Documentava o avivamento em diários e fotografias"
+        ],
+        "habilidades": [
+          "Medicina missionária",
+          "Organização de convenções e equipes",
+          "Preparação de material de estudo bíblico"
+        ],
+        "disciplinas": [
+          { "nome": "Escritura", "detalhe": "Estudo bíblico por temas e referências cruzadas, ensinado em Every Man a Bible Student." },
+          { "nome": "Comunhão e confissão", "detalhe": "“Andar na luz”: confissão mútua e reconciliação nas reuniões de comunhão dos balokole." },
+          { "nome": "Oração", "detalhe": "Oração em equipe antes das convenções e viagens." }
+        ],
+        "sombras": "O movimento que ajudou a iniciar foi acusado de legalismo, separatismo e confissões públicas excessivas; houve choques com a liderança da CMS e expulsões de revivalistas, como no colégio teológico de Mukono em 1941. Alguns historiadores apontam também o papel de controle dos missionários, embora a liderança tenha se tornado cada vez mais africana.",
+        "legado": "William Nagenda, Festo Kivengere, Yosiya Kinuka e as igrejas anglicanas de Uganda, Ruanda, Quênia e Tanzânia moldadas pelo avivamento; Roy Hession e a difusão da mensagem do Calvário no mundo de língua inglesa."
+      },
+      "tags": ["arrependimento", "comunidade", "escritura", "missoes", "mentoria", "pregacao-itinerante"],
+      "fontes": [
+        { "titulo": "Joe Church, Quest for the Highest: An Autobiographical Account of the East African Revival (1981)", "url": "" },
+        { "titulo": "Boston University, History of Missiology: Church, John Edward (1899–1989)", "url": "https://www.bu.edu/missiology/?p=186" },
+        { "titulo": "Christian History 9: New Dawn in East Africa", "url": "https://www.christianitytoday.com/history/issues/issue-9/new-dawn-in-east-africa-east-african-revival.html" },
+        { "titulo": "DACB: Church, John Edward", "url": "https://dacb.org/stories/rwanda/church-johne/" }
+      ]
+    },
+    {
+      "id": "kivengere",
+      "nome": "Festo Kivengere",
+      "anos": "c. 1919–1988",
+      "ano_ref": 1962,
+      "local": "Uganda (Kigezi); Tanzânia; pregação internacional",
+      "tradicao": "Anglicana (Igreja de Uganda); Avivamento da África Oriental",
+      "papel": "destaque",
+      "avivamento": "Avivamento da África Oriental e African Evangelistic Enterprise",
+      "resumo": "Professor ugandense convertido no Avivamento da África Oriental, tornou-se o evangelista africano mais conhecido de sua geração, bispo de Kigezi e símbolo do perdão diante da perseguição de Idi Amin.",
+      "principal": {
+        "id": "joe-church",
+        "nome": "Joe Church",
+        "como": "Converteu-se em 1941 no movimento que Church e Nsibambi iniciaram e, nas décadas seguintes, pregou nas equipes do avivamento que Church organizava com William Nagenda; herdou deles a mensagem do quebrantamento e do Calvário.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Anne Coomes, Festo Kivengere: A Biography (1990); Christian History 9, New Dawn in East Africa"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "William Nagenda",
+          "como": "Seu companheiro mais próximo de equipe, com quem percorreu a região dos Grandes Lagos e outros continentes pregando o avivamento.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "DACB, Nagenda, William: https://dacb.org/stories/uganda/nagenda-william/"
+        },
+        {
+          "id": "billy-graham",
+          "nome": "Billy Graham",
+          "como": "Foi intérprete e depois colaborador de Billy Graham, com quem ganhou projeção internacional; participou de grandes congressos evangelísticos ligados a Graham.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Anne Coomes, Festo Kivengere (1990)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu por volta de 1919 em Kigezi, sudoeste de Uganda, e estudou em escolas da Church Missionary Society. Tornou-se professor e afastou-se da fé até converter-se em 1941, no ambiente do avivamento. Casou-se com Mera e ensinou por muitos anos em Tanganica, enquanto pregava com as equipes do avivamento.",
+          "Estudou teologia em Londres e no Pittsburgh Theological Seminary e foi ordenado no fim dos anos 1960. Pregador de inglês fluente e cheio de histórias, ganhou projeção internacional como intérprete de Billy Graham e conferencista. Em 1971 passou a liderar na África Oriental a African Evangelistic Enterprise, fundada por Michael Cassidy, e em 1972 foi sagrado bispo de Kigezi.",
+          "Depois do assassinato do arcebispo Janani Luwum, por ordem de Idi Amin, em fevereiro de 1977, fugiu para o exílio. No mesmo ano publicou I Love Idi Amin, defesa do perdão ao inimigo que circulou pelo mundo. Voltou a Uganda após a queda de Amin, em 1979, retomou a diocese e seguiu pregando reconciliação até morrer de leucemia, em Nairóbi, em 18 de maio de 1988."
+        ],
+        "encontro": "Em 1941, depois de anos de afastamento e de zombar dos balokole, foi alcançado pelo testemunho de pessoas do avivamento e se converteu. A experiência do amor de Cristo na cruz, que ele chamava de amor revolucionário, tornou-se o centro de toda a sua pregação.",
+        "tracos": [
+          "Alegria contagiante e humor",
+          "Capacidade de perdoar inimigos",
+          "Calor humano e facilidade de amizade",
+          "Coragem pública diante da tirania"
+        ],
+        "padroes": [
+          "Pregava em equipe, com intérprete, nas convenções do avivamento",
+          "Contava histórias da vida africana para ilustrar a cruz",
+          "Promovia reconciliação entre grupos étnicos e igrejas em conflito"
+        ],
+        "habilidades": [
+          "Pregação internacional em inglês e línguas africanas",
+          "Liderança episcopal",
+          "Escrita devocional e testemunhal"
+        ],
+        "disciplinas": [
+          { "nome": "Comunhão e confissão", "detalhe": "Participação nas reuniões de comunhão do avivamento, com confissão mútua e reconciliação (“andar na luz”)." },
+          { "nome": "Oração", "detalhe": "Oração em equipe com Nagenda e outros antes das viagens e campanhas." },
+          { "nome": "Escritura", "detalhe": "Pregação centrada na cruz e no Calvário, tema do hino do avivamento Tukutendereza Yesu." }
+        ],
+        "sombras": "Os críticos do avivamento acusavam os balokole de separatismo, e Kivengere enfrentou tensões internas na Igreja de Uganda como bispo. Não encontrei controvérsias pessoais documentadas; boa parte da memória sobre ele vem de fontes devocionais e da biografia autorizada.",
+        "legado": "A African Enterprise na África Oriental; a diocese de Kigezi; bispos e evangelistas ugandenses formados no avivamento; seus livros sobre perdão e amor, como I Love Idi Amin e Revolutionary Love."
+      },
+      "tags": ["arrependimento", "comunidade", "pregacao-itinerante", "sofrimento", "missoes", "mentoria"],
+      "fontes": [
+        { "titulo": "Anne Coomes, Festo Kivengere: A Biography (1990)", "url": "" },
+        { "titulo": "Festo Kivengere, I Love Idi Amin (1977)", "url": "" },
+        { "titulo": "Christian History 9: New Dawn in East Africa", "url": "https://www.christianitytoday.com/history/issues/issue-9/new-dawn-in-east-africa-east-african-revival.html" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "africa-oriental-1929",
+      "nome": "Avivamento da África Oriental (Balokole)",
+      "ano_inicio": 1929,
+      "ano_fim": 1970,
+      "local": "Ruanda, Uganda, Quênia, Tanzânia e Burundi",
+      "descricao": "Nasceu do encontro de Joe Church e Simeoni Nsibambi em Kampala (1929) e irrompeu na convenção de Gahini (1933) e na de Kabale (1935), com confissão pública de pecados, reconciliações e a prática de “andar na luz” em reuniões de comunhão. Os “salvos” (balokole) permaneceram dentro das igrejas anglicanas e protestantes, renovando-as por décadas, e a liderança passou a africanos como William Nagenda e Festo Kivengere; a data final é convencional, pois o movimento continua.",
+      "pessoas": ["nsibambi", "joe-church", "kivengere"],
+      "fonte": "Christian History 9, New Dawn in East Africa: https://www.christianitytoday.com/history/issues/issue-9/new-dawn-in-east-africa-east-african-revival.html; DACB, Tukutendereza Yesu: https://dacb.org/histories/uganda-tukutendereza-yesu"
+    }
+  ],
+  "ajustes": "Parte 5, última do g8 (Nsibambi, Joe Church e Kivengere). MUDANÇAS: (1) nsibambi: pessoa ACRESCENTADA como ponte, porque é a referência principal real de Joe Church e cofundador do avivamento; principal pentecostes (provável), já que não há mestre humano identificado em sua conversão de 1922. (2) joe-church: troquei o principal de andrew-murray para nsibambi (pessoal, documentada); não achei nenhuma fonte que ligue Church a Murray. Outras: William Nagenda e Blasio Kigozi. (3) kivengere: mantido joe-church, rebaixado para provável (o parceiro mais próximo foi Nagenda, fora do roteiro); outras: Nagenda e billy-graham. Com Nsibambi, o g8 passa a ter duas pessoas acrescentadas (Hardie, na parte 1, e Nsibambi). Ficaram de fora, por falta de vaga, pontes que seriam a referência real de outras pessoas: Uldine Utley (John Sung) e D. M. Panton (Barber)."
+}

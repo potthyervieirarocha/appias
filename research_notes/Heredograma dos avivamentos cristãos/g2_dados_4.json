@@ -1,0 +1,290 @@
+{
+  "grupo": "g2",
+  "pessoas": [
+    {
+      "id": "eckhart",
+      "nome": "Mestre Eckhart",
+      "anos": "c. 1260–1328",
+      "ano_ref": 1310,
+      "local": "Turíngia (Erfurt); Paris; Estrasburgo; Colônia; Avignon",
+      "tradicao": "Dominicano (mística renana)",
+      "papel": "ponte",
+      "avivamento": "Místicos renanos e Amigos de Deus (séc. XIV)",
+      "resumo": "Teólogo e pregador dominicano que falou em alemão a monjas e leigos sobre o nascimento de Deus na alma e o desapego. Condenado postumamente, é a fonte da mística renana que passa por Tauler até Lutero.",
+      "principal": {
+        "id": "domingos",
+        "nome": "Domingos de Gusmão (Ordem dos Pregadores)",
+        "como": "Eckhart entrou jovem no convento dominicano de Erfurt e toda a sua formação, carreira e pregação se deram dentro da Ordem de Domingos, como mestre em Paris, provincial e vigário.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "B. McGinn, The Mystical Thought of Meister Eckhart (2001); Britannica, Meister Eckhart"
+      },
+      "outras": [
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona",
+          "como": "O autor que Eckhart mais cita depois da Bíblia, base da sua doutrina da imagem de Deus na alma e do retorno ao interior.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "McGinn, The Mystical Thought of Meister Eckhart"
+        },
+        {
+          "id": null,
+          "nome": "Alberto Magno (escola dominicana de Colônia)",
+          "como": "Eckhart herdou a tradição neoplatônica de Alberto e de seus discípulos; a hipótese de que tenha estudado em Colônia antes da morte de Alberto (1280) não está comprovada.",
+          "ligacao": "tradicao",
+          "confianca": "inferida",
+          "fonte": "McGinn, The Mystical Thought of Meister Eckhart"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu na Turíngia por volta de 1260 e entrou nos dominicanos em Erfurt. Prior de Erfurt e vigário da Turíngia, deu aos noviços as Instruções espirituais (c. 1294–1298). Foi mestre de teologia em Paris (1302 e 1311–1313), provincial da Saxônia (1303–1311) e, de c. 1313 a c. 1323, vigário em Estrasburgo, encarregado de dezenas de conventos de monjas e de beguinas, a quem pregou em alemão. Em Colônia, a partir de c. 1323, foi processado pelo arcebispo (1326); apelou ao papa, declarou publicamente que rejeitava qualquer erro que lhe fosse provado e morreu antes de 30 de abril de 1328, em Avignon ou a caminho. Em 1329 a bula In agro dominico condenou 28 proposições tiradas de suas obras."
+        ],
+        "encontro": "Não há relato pessoal de conversão. Seu ensino gira em torno do nascimento do Verbo no fundo da alma desapegada e do abandono (Gelassenheit) à vontade de Deus.",
+        "tracos": ["Audácia especulativa e paradoxal", "Serenidade diante do processo"],
+        "padroes": ["Pregar em vernáculo a monjas, beguinas e leigos"],
+        "habilidades": ["Pregação vernácula de alta teologia", "Ensino universitário"],
+        "disciplinas": [
+          { "nome": "Desapego", "detalhe": "Esvaziamento de apegos e da vontade própria (Abgeschiedenheit), para que Deus nasça na alma." },
+          { "nome": "Obediência e comunhão", "detalhe": "As Instruções espirituais começam pela obediência e recomendam a comunhão frequente." }
+        ],
+        "sombras": "Linguagem ousada, aberta a leituras panteístas; condenação de 1329 e uso de suas frases por grupos do Livre Espírito.",
+        "legado": "João Tauler e Henrique Suso, seus discípulos; a Theologia Germanica; por meio de Tauler, Lutero e a mística alemã posterior."
+      },
+      "tags": ["estudo", "solitude", "santidade"],
+      "fontes": [
+        { "titulo": "Bernard McGinn, The Mystical Thought of Meister Eckhart (2001)", "url": "" },
+        { "titulo": "Bula In agro dominico (27/3/1329)", "url": "" }
+      ]
+    },
+    {
+      "id": "tauler",
+      "nome": "João Tauler",
+      "anos": "c. 1300–1361",
+      "ano_ref": 1345,
+      "local": "Estrasburgo; Basileia; Colônia",
+      "tradicao": "Dominicano; Amigos de Deus (mística renana)",
+      "papel": "destaque",
+      "avivamento": "Místicos renanos e Amigos de Deus (séc. XIV)",
+      "resumo": "Pregador dominicano de Estrasburgo que traduziu a mística de Eckhart em conselhos práticos de humildade, abandono e vida interior. Centro do círculo dos Amigos de Deus, foi lido por Lutero, Arndt e pelo pietismo.",
+      "principal": {
+        "id": "eckhart",
+        "nome": "Mestre Eckhart",
+        "como": "Tauler provavelmente ouviu Eckhart pregar em Estrasburgo quando era jovem frade e talvez o tenha conhecido melhor em Colônia. Num sermão defende “um amável mestre” cujos ouvintes não o entenderam, porque ele “falava a partir da eternidade e vós entendíeis segundo o tempo”, referência comumente identificada com Eckhart. Tauler conserva temas de Eckhart (o fundo da alma, o nascimento de Deus), mas com mais cautela.",
+        "ligacao": "pessoal",
+        "confianca": "provavel",
+        "fonte": "Catholic Encyclopedia (1913), John Tauler: https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/John_Tauler; Universalis, Tauler Johann: https://www.universalis.fr/encyclopedie/johann-tauler/"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Henrique de Nördlingen e os Amigos de Deus",
+          "como": "Em Basileia (c. 1339–1347), Tauler e o padre Henrique de Nördlingen foram o centro de um círculo de clérigos, monjas e leigos chamados Amigos de Deus, ligado por cartas à monja Margarete Ebner. As cartas de Henrique mencionam Tauler.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "https://www.newadvent.org/cathen/14465c.htm; https://www.britannica.com/biography/Johann-Tauler"
+        },
+        {
+          "id": "agostinho",
+          "nome": "Agostinho de Hipona",
+          "como": "Autoridade mais citada nos sermões, ao lado de Dionísio e até de Proclo; de Agostinho vem a ideia do retorno ao interior, onde Deus habita.",
+          "ligacao": "leitura",
+          "confianca": "documentada",
+          "fonte": "Tauler, Sermões (ed. F. Vetter, 1910); Britannica, Johann Tauler"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Estrasburgo por volta de 1300, numa família de posses, e entrou nos dominicanos da cidade por volta de 1314–1315. Estudou na própria Estrasburgo e talvez em Colônia, mas não chegou ao título de mestre: foi pregador, sobretudo de monjas dominicanas e beguinas, numa cidade com vários conventos femininos.",
+          "Em 1339, durante o conflito entre o papa e o imperador Luís da Baviera, a cidade ficou sob interdito; os dominicanos que obedeceram ao papa foram para Basileia. Ali, com Henrique de Nördlingen, Tauler animou os Amigos de Deus, rede de pessoas que buscavam vida interior intensa num tempo de crise, guerra e, logo depois, da Peste Negra (1348–1349).",
+          "De volta a Estrasburgo, continuou pregando e viajou a Colônia. Restam cerca de oitenta sermões, quase todos ligados ao ano litúrgico, sobre humildade, abandono, sofrimento interior e o nascimento de Deus no fundo da alma. Morreu em 16 de junho de 1361, cuidado pela irmã, monja em Estrasburgo.",
+          "Por séculos sua imagem foi moldada pelo Livro do Mestre, que conta a conversão de um mestre pregador por um leigo, o “Amigo de Deus do Oberland”, e foi impresso com os sermões a partir de 1498. Desde Denifle (1879) a identificação com Tauler é rejeitada: o texto é uma ficção edificante do círculo de Rulman Merswin."
+        ],
+        "encontro": "Não há relato confiável de conversão: o famoso episódio do Livro do Mestre é lendário. A experiência de Tauler aparece no ensino: Deus só nasce na alma que entra no próprio “fundo”, passa pelo despojamento e pela “pressão” das provações e se abandona. Nos sermões de Pentecostes ensina que o Espírito Santo vem encher o fundo que se esvaziou de si mesmo. Lutero sublinhou exatamente essa passividade diante da obra de Deus nas notas que fez aos sermões em 1516.",
+        "tracos": [
+          "Realismo pastoral e sobriedade",
+          "Humildade e desconfiança das experiências extraordinárias",
+          "Crítica ao formalismo religioso de clérigos e monjas",
+          "Compaixão por quem atravessa provações interiores"
+        ],
+        "padroes": [
+          "Pregar em alemão, no ciclo litúrgico, a monjas e leigos",
+          "Denunciar práticas exteriores sem conversão interior",
+          "Valorizar o trabalho comum como vocação de Deus"
+        ],
+        "habilidades": [
+          "Transformar mística especulativa em conselho ético e prático",
+          "Pregação vernácula com imagens do cotidiano",
+          "Direção espiritual"
+        ],
+        "disciplinas": [
+          { "nome": "Recolhimento no fundo da alma", "detalhe": "Voltar-se para dentro, em silêncio, para deixar Deus agir, prática que ensinava a todos, não só a religiosos." },
+          { "nome": "Abandono no sofrimento", "detalhe": "Aceitar as provações e as noites interiores como obra de Deus, sem fugir para consolações." },
+          { "nome": "Humildade", "detalhe": "Reconhecer o próprio nada como condição para receber a graça; tema de quase todos os sermões." },
+          { "nome": "Trabalho como serviço", "detalhe": "Ensinava que cada um deve permanecer fielmente no trabalho a que Deus o chamou, como o camponês que ara a terra." }
+        ],
+        "sombras": "Associado a Eckhart, conviveu com a suspeita sobre a linguagem mística, embora fosse mais prudente. Obras espúrias lhe foram atribuídas por séculos (Livro do Mestre, Medulla animae), distorcendo sua imagem. A obediência ao interdito papal o envolveu nas disputas políticas da época.",
+        "legado": "Lutero, que anotou os sermões em 1516 e os recomendou como teologia sólida e próxima do Evangelho; a Theologia Germanica, saída do mesmo ambiente; Johann Arndt, Spener e o pietismo; na tradição católica, os místicos espanhóis via a tradução latina de Surius (1548)."
+      },
+      "tags": ["solitude", "santidade", "arrependimento", "sofrimento", "comunidade", "mentoria"],
+      "fontes": [
+        { "titulo": "João Tauler, Sermões (ed. F. Vetter, 1910; trad. Maria Shrady, Paulist Press, 1985)", "url": "" },
+        { "titulo": "Catholic Encyclopedia (1913), John Tauler", "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/John_Tauler" },
+        { "titulo": "Britannica, Johann Tauler", "url": "https://www.britannica.com/biography/Johann-Tauler" },
+        { "titulo": "Universalis, Tauler Johann (1300 env.–1361)", "url": "https://www.universalis.fr/encyclopedie/johann-tauler/" }
+      ]
+    },
+    {
+      "id": "ruusbroec",
+      "nome": "João de Ruusbroec",
+      "anos": "1293–1381",
+      "ano_ref": 1343,
+      "local": "Brabante (Bruxelas; Groenendaal, na floresta de Soignes)",
+      "tradicao": "Cônego regular de Santo Agostinho (mística flamenga)",
+      "papel": "ponte",
+      "avivamento": "Místicos renanos e flamengos (séc. XIV)",
+      "resumo": "Sacerdote de Bruxelas e depois prior de Groenendaal, o maior místico de língua neerlandesa. Geert Groote o visitou e traduziu, e o mosteiro dele serviu de modelo para Windesheim e a Devotio Moderna.",
+      "principal": {
+        "id": "agostinho",
+        "nome": "Agostinho de Hipona",
+        "como": "Ruusbroec fez de Groenendaal, em 1350, uma casa de cônegos regulares sob a Regra de Agostinho, e sua doutrina da imagem de Deus na alma é agostiniana.",
+        "ligacao": "tradicao",
+        "confianca": "provavel",
+        "fonte": "Henrique Pomerius, De origine monasterii Viridisvallis (c. 1420); P. Mommaers e J. van Ruusbroec, ed. de Opera omnia (CCCM)"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Jan Hinckaert, tio e cônego de Santa Gúdula",
+          "como": "Recebeu o menino de onze anos em Bruxelas, criou-o, encaminhou-o ao sacerdócio e em 1343 retirou-se com ele para Groenendaal.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Pomerius, De origine monasterii Viridisvallis"
+        },
+        {
+          "id": "bernardo",
+          "nome": "Bernardo de Claraval",
+          "como": "A mística do amor e da união nupcial de Ruusbroec (As bodas espirituais) desenvolve temas de Bernardo e de Guilherme de Saint-Thierry; a influência da beguina Hadewijch também é forte.",
+          "ligacao": "leitura",
+          "confianca": "provavel",
+          "fonte": "P. Mommaers, Jan van Ruusbroec: Mystical Union with God (2009)"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em 1293 em Ruisbroek, perto de Bruxelas; aos onze anos foi viver com o tio Jan Hinckaert, cônego de Santa Gúdula, e em 1317 foi ordenado sacerdote, servindo como capelão em Bruxelas por cerca de 25 anos. Escreveu em neerlandês, entre outras obras, As bodas espirituais (c. 1335–1340), e combateu a pregadora Bloemardinne e os grupos do Livre Espírito. Em 1343 retirou-se com Hinckaert e Frank van Coudenberg para o eremitério de Groenendaal, que em 1350 se tornou casa de cônegos regulares de Santo Agostinho, com Ruusbroec como prior. Recebeu muitos visitantes, entre eles Geert Groote, e morreu em 2 de dezembro de 1381. Jean Gerson criticou parte das Bodas como panteísta; Jan van Schoonhoven, de Groenendaal, o defendeu."
+        ],
+        "encontro": "Não há relato de conversão. Pomerius conta que ele se retirava sozinho à floresta e escrevia em tabuinhas de cera o que lhe vinha na oração.",
+        "tracos": ["Simplicidade e bondade lembradas pelos visitantes", "Firmeza doutrinal contra os falsos místicos"],
+        "padroes": ["Retirar-se à floresta para orar e escrever"],
+        "habilidades": ["Escrita mística em vernáculo", "Direção espiritual de visitantes"],
+        "disciplinas": [
+          { "nome": "Oração na floresta", "detalhe": "Contemplação solitária na mata de Soignes, anotando em tabuinhas de cera, segundo Pomerius." },
+          { "nome": "Vida canonical", "detalhe": "Ofício comum e obediência à Regra de Agostinho em Groenendaal." }
+        ],
+        "sombras": "A terceira parte das Bodas espirituais foi acusada de panteísmo por Gerson, e o próprio Groote achava algumas passagens perigosas para leitores despreparados.",
+        "legado": "Geert Groote, que traduziu As bodas espirituais para o latim; Windesheim (1387), fundado no modelo de Groenendaal; a Devotio Moderna e Hendrik Herp."
+      },
+      "tags": ["solitude", "santidade", "comunidade", "mentoria"],
+      "fontes": [
+        { "titulo": "Henrique Pomerius, De origine monasterii Viridisvallis (c. 1420)", "url": "" },
+        { "titulo": "DBNL, The Modern Devotion (traduções de Groote, incluindo Ruusbroec)", "url": "https://www.dbnl.org/tekst/post029mode01_01/post029mode01_01_0026.php" }
+      ]
+    },
+    {
+      "id": "catarina-siena",
+      "nome": "Catarina de Siena",
+      "anos": "1347–1380",
+      "ano_ref": 1375,
+      "local": "Siena; Pisa; Avignon; Florença; Roma",
+      "tradicao": "Terceira Ordem dominicana (Mantellate)",
+      "papel": "destaque",
+      "avivamento": "Círculo dos “caterinati” e reforma da Igreja (1370–1380)",
+      "resumo": "Leiga dominicana de Siena, filha de tintureiro, que da oração e do serviço aos doentes passou a escrever a papas e reis exigindo reforma e paz. Seu círculo de discípulos e o Diálogo fizeram dela uma das grandes vozes de renovação do século XIV.",
+      "principal": {
+        "id": "domingos",
+        "nome": "Domingos de Gusmão (Ordem dos Pregadores)",
+        "como": "Catarina recusou o casamento e conseguiu ser recebida entre as Mantellate, a Ordem da Penitência de São Domingos, cujo hábito vestiu até a morte. Raimundo de Cápua conta que ela via Domingos como pai e que ele lhe apareceu oferecendo o hábito, relato hagiográfico. Sua formação, seus confessores e seu círculo foram dominicanos.",
+        "ligacao": "tradicao",
+        "confianca": "documentada",
+        "fonte": "Raimundo de Cápua, Legenda maior (c. 1385–1395), I; https://britannica.com/biography/Saint-Catherine-of-Siena"
+      },
+      "outras": [
+        {
+          "id": null,
+          "nome": "Raimundo de Cápua",
+          "como": "Dominicano designado seu confessor e diretor em 1374, no capítulo de Florença. Acompanhou-a em Pisa, Avignon e Roma, foi destinatário de muitas cartas e escreveu sua biografia; depois, como mestre-geral, iniciou a reforma observante da Ordem inspirada nela.",
+          "ligacao": "pessoal",
+          "confianca": "documentada",
+          "fonte": "Raimundo de Cápua, Legenda maior; https://claret.org/?p=26950"
+        },
+        {
+          "id": null,
+          "nome": "Tommaso della Fonte",
+          "como": "Primeiro confessor, dominicano criado na casa dos Benincasa depois de órfão. Acompanhou os anos de reclusão e as primeiras experiências místicas e deixou anotações que Raimundo usou.",
+          "ligacao": "pessoal",
+          "confianca": "provavel",
+          "fonte": "Raimundo de Cápua, Legenda maior (prólogo); https://claret.org/?p=26950"
+        }
+      ],
+      "biografia": {
+        "trajetoria": [
+          "Nasceu em Siena em 25 de março de 1347, uma das últimas dos mais de vinte filhos do tintureiro Giacomo Benincasa e de Lapa. Segundo Raimundo, aos seis anos teve uma visão de Cristo sobre a igreja de São Domingos e aos sete fez voto de virgindade. Na adolescência resistiu ao casamento cortando o cabelo, até que a família cedeu, e foi admitida entre as Mantellate, a ordem terceira dominicana.",
+          "Viveu cerca de três anos reclusa no próprio quarto, saindo só para a missa. Por volta de 1368 viveu o que chamou de desposório místico com Cristo e voltou-se para o serviço: cuidava de doentes no hospital da Scala, de leprosos e de presos. Reuniu uma “família” de discípulos, frades, nobres, artistas e mulheres, que a chamavam de mãe.",
+          "A partir de 1374, com Raimundo de Cápua como confessor, ganhou papel público: cuidou de vítimas da peste, acompanhou ao cadafalso o condenado Niccolò di Toldo (1375) e ditou cerca de 380 cartas a papas, reis, condottieri e pessoas simples. Em 1376 foi a Avignon e insistiu com Gregório XI para que voltasse a Roma, o que ele fez em janeiro de 1377; o peso da influência dela é discutido. Em 1377–1378 ditou o Diálogo.",
+          "Com o Grande Cisma (1378), apoiou Urbano VI e mudou-se para Roma. Ia todos os dias orar em São Pedro e quase não se alimentava. Morreu em 29 de abril de 1380, aos 33 anos. Foi canonizada em 1461 e declarada doutora da Igreja em 1970."
+        ],
+        "encontro": "Raimundo narra uma sequência de experiências: a visão infantil de Cristo, o desposório místico no fim do Carnaval de 1368, a “troca de corações” e, em 1370, uma espécie de morte mística de algumas horas, depois da qual ela disse ter sido mandada de volta para salvar almas. Em Pisa, em 1375, recebeu os estigmas, que segundo ela ficaram invisíveis. São relatos do confessor; nas cartas e no Diálogo, ela fala sobretudo do “fogo” da caridade e do sangue de Cristo como fonte de coragem, e chama o Espírito Santo de mãe que alimenta a alma.",
+        "tracos": [
+          "Ousadia profética diante de papas e poderosos",
+          "Maternidade espiritual afetuosa com os discípulos",
+          "Intensidade ascética",
+          "Senso político e paixão pela unidade da Igreja",
+          "Alegria e humor, segundo os companheiros"
+        ],
+        "padroes": [
+          "Ditar cartas a autoridades exigindo reforma, paz e coragem",
+          "Formar discípulos em torno de si, homens e mulheres, clérigos e leigos",
+          "Cuidar pessoalmente de doentes, presos e condenados",
+          "Viajar como mediadora de paz"
+        ],
+        "habilidades": [
+          "Diplomacia e mediação entre cidades e o papado",
+          "Direção espiritual",
+          "Composição de textos místicos ditados (o Diálogo, as Orações)"
+        ],
+        "disciplinas": [
+          { "nome": "Reclusão e silêncio", "detalhe": "Cerca de três anos de silêncio e oração no próprio quarto, saindo só para a missa." },
+          { "nome": "Jejum extremo", "detalhe": "Durante anos comeu pouquíssimo, às vezes só a Eucaristia, segundo Raimundo; no fim, mal conseguia engolir." },
+          { "nome": "Vigílias", "detalhe": "Dormia muito pouco e passava a noite em oração, segundo o confessor." },
+          { "nome": "Eucaristia", "detalhe": "Comunhão tão frequente quanto lhe permitiam, centro da sua vida espiritual." },
+          { "nome": "Intercessão pela Igreja", "detalhe": "Em Roma, ia diariamente a São Pedro orar pela reforma e pela unidade da Igreja." },
+          { "nome": "Serviço aos doentes", "detalhe": "Cuidado de doentes no hospital da Scala, de leprosos e de vítimas da peste de 1374." }
+        ],
+        "frase": { "texto": "Eu, Catarina, serva e escrava dos servos de Jesus Cristo, vos escrevo no seu precioso sangue.", "fonte": "Fórmula de abertura das Cartas de Catarina de Siena (ed. Suzanne Noffke)" },
+        "sombras": "O jejum extremo provavelmente apressou sua morte; o historiador Rudolph Bell (Holy Anorexia, 1985) leu-o como anorexia religiosa, interpretação discutida. Pregou a cruzada contra os turcos e apoiou sem reservas Urbano VI, papa violento cuja eleição gerou o Cisma. Os fenômenos místicos (desposório, troca de corações, estigmas) chegam a nós pela biografia de Raimundo, que tinha interesse em sua canonização.",
+        "legado": "Raimundo de Cápua e a reforma observante dominicana, que chegou a São Marcos de Florença e a Savonarola; Stefano Maconi, prior-geral dos cartuxos; o Diálogo e as cartas, clássicos da língua italiana. Padroeira da Itália (1939) e da Europa (1999)."
+      },
+      "tags": ["intercessao", "jejum", "solitude", "servico-pobres", "mentoria", "comunidade", "santidade", "sofrimento"],
+      "fontes": [
+        { "titulo": "Raimundo de Cápua, Legenda maior (Vida de Santa Catarina de Siena, c. 1385–1395)", "url": "" },
+        { "titulo": "Catarina de Siena, O Diálogo; Cartas (trad. Suzanne Noffke)", "url": "" },
+        { "titulo": "Britannica, Saint Catherine of Siena", "url": "https://britannica.com/biography/Saint-Catherine-of-Siena" }
+      ]
+    }
+  ],
+  "avivamentos": [
+    {
+      "id": "misticos-renanos-1300",
+      "nome": "Místicos renanos e flamengos e os Amigos de Deus",
+      "ano_inicio": 1300,
+      "ano_fim": 1381,
+      "local": "Vale do Reno (Estrasburgo, Colônia, Basileia), Suábia e Brabante",
+      "descricao": "Pregação mística em vernáculo de dominicanos como Eckhart, Tauler e Suso a monjas, beguinas e leigos, e a obra de Ruusbroec em Groenendaal. Em Basileia e Estrasburgo formou-se a rede dos Amigos de Deus, que buscava vida interior intensa em meio à peste, ao interdito e à guerra. Dali saíram a Theologia Germanica e textos lidos depois por Lutero, pelos pietistas e pela Devotio Moderna.",
+      "pessoas": ["eckhart", "tauler", "ruusbroec"],
+      "fonte": "https://www.newadvent.org/cathen/14465c.htm; https://www.britannica.com/biography/Johann-Tauler; B. McGinn, The Harvest of Mysticism in Medieval Germany (2005)"
+    }
+  ],
+  "ajustes": "Parte 4 de 6 do grupo g2 (Eckhart, Tauler, Ruusbroec, Catarina de Siena). MUDANÇAS: (1) eckhart: principal domingos mantido, agora como tradição documentada (formado e atuante dentro da Ordem); outras: agostinho (documentada) e Alberto Magno (inferida: a hipótese de estudo com Alberto não está comprovada). (2) tauler: principal eckhart mantido, mas rebaixado de D para provável: o contato pessoal não é documentado; ele defende num sermão um “amável mestre”, identificado com Eckhart. Troquei bernardo por Henrique de Nördlingen e os Amigos de Deus (pessoal, documentada); agostinho mantido. O relato da conversão de Tauler por um leigo (Livro do Mestre) é lendário e foi tratado assim. (3) Acrescentei ruusbroec como ponte (segunda e última pessoa extra), porque é a referência principal provável de Geert Groote (parte 6) e figura central da mística dos Países Baixos; principal agostinho (tradição, provável). (4) catarina-siena: principal domingos mantido, como tradição documentada (Mantellate). Outras: Raimundo de Cápua (documentada) e Tommaso della Fonte, primeiro confessor (provável). As experiências místicas foram marcadas como relato do confessor."
+}

@@ -1,0 +1,1789 @@
+{
+ "nome": "Mentoria de Avivalistas",
+ "inicio": "2026-12-18",
+ "total_dias": 214,
+ "regra": "Seis aulas por semana em ordem cronológica (do Pentecostes até hoje), seguidas de um dia de amarração; no fim, doze dias sobre os padrões que atravessam os séculos. Ao terminar o dia 214, recomeça do dia 1 como \"Segunda volta\", aprofundando o que ficou de fora.",
+ "dias": [
+  {
+   "dia": 1,
+   "tipo": "tema",
+   "id": "pentecostes",
+   "titulo": "O cenáculo: o segredo dos dez dias antes do fogo",
+   "era": 1
+  },
+  {
+   "dia": 2,
+   "tipo": "pessoa",
+   "id": "pedro",
+   "titulo": "Apóstolo Pedro",
+   "era": 1
+  },
+  {
+   "dia": 3,
+   "tipo": "pessoa",
+   "id": "joao-apostolo",
+   "titulo": "Apóstolo João",
+   "era": 1
+  },
+  {
+   "dia": 4,
+   "tipo": "pessoa",
+   "id": "paulo",
+   "titulo": "Apóstolo Paulo",
+   "era": 1
+  },
+  {
+   "dia": 5,
+   "tipo": "pessoa",
+   "id": "policarpo",
+   "titulo": "Policarpo de Esmirna",
+   "era": 1
+  },
+  {
+   "dia": 6,
+   "tipo": "pessoa",
+   "id": "ireneu",
+   "titulo": "Ireneu de Lião",
+   "era": 1
+  },
+  {
+   "dia": 7,
+   "tipo": "amarracao",
+   "ids": [
+    "pentecostes",
+    "pedro",
+    "joao-apostolo",
+    "paulo",
+    "policarpo",
+    "ireneu"
+   ],
+   "titulo": "Amarração da semana: O cenáculo: o segredo dos dez dias antes do fogo, Apóstolo Pedro, Apóstolo João, Apóstolo Paulo, Policarpo de Esmirna, Ireneu de Lião",
+   "era": 1
+  },
+  {
+   "dia": 8,
+   "tipo": "pessoa",
+   "id": "antao",
+   "titulo": "Antão do Egito",
+   "era": 1
+  },
+  {
+   "dia": 9,
+   "tipo": "pessoa",
+   "id": "atanasio",
+   "titulo": "Atanásio de Alexandria",
+   "era": 1
+  },
+  {
+   "dia": 10,
+   "tipo": "pessoa",
+   "id": "basilio",
+   "titulo": "Basílio de Cesareia (Basílio Magno)",
+   "era": 1
+  },
+  {
+   "dia": 11,
+   "tipo": "pessoa",
+   "id": "martinho-tours",
+   "titulo": "Martinho de Tours",
+   "era": 1
+  },
+  {
+   "dia": 12,
+   "tipo": "pessoa",
+   "id": "ambrosio",
+   "titulo": "Ambrósio de Milão",
+   "era": 1
+  },
+  {
+   "dia": 13,
+   "tipo": "pessoa",
+   "id": "crisostomo",
+   "titulo": "João Crisóstomo",
+   "era": 1
+  },
+  {
+   "dia": 14,
+   "tipo": "amarracao",
+   "ids": [
+    "antao",
+    "atanasio",
+    "basilio",
+    "martinho-tours",
+    "ambrosio",
+    "crisostomo"
+   ],
+   "titulo": "Amarração da semana: Antão do Egito, Atanásio de Alexandria, Basílio de Cesareia (Basílio Magno), Martinho de Tours, Ambrósio de Milão, João Crisóstomo",
+   "era": 1
+  },
+  {
+   "dia": 15,
+   "tipo": "pessoa",
+   "id": "agostinho",
+   "titulo": "Agostinho de Hipona",
+   "era": 1
+  },
+  {
+   "dia": 16,
+   "tipo": "pessoa",
+   "id": "cassiano",
+   "titulo": "João Cassiano",
+   "era": 1
+  },
+  {
+   "dia": 17,
+   "tipo": "pessoa",
+   "id": "patricio",
+   "titulo": "Patrício da Irlanda",
+   "era": 1
+  },
+  {
+   "dia": 18,
+   "tipo": "pessoa",
+   "id": "bento",
+   "titulo": "Bento de Núrsia",
+   "era": 2
+  },
+  {
+   "dia": 19,
+   "tipo": "pessoa",
+   "id": "columba",
+   "titulo": "Columba de Iona (Colum Cille)",
+   "era": 2
+  },
+  {
+   "dia": 20,
+   "tipo": "pessoa",
+   "id": "columbano",
+   "titulo": "Columbano (Columbanus)",
+   "era": 2
+  },
+  {
+   "dia": 21,
+   "tipo": "amarracao",
+   "ids": [
+    "agostinho",
+    "cassiano",
+    "patricio",
+    "bento",
+    "columba",
+    "columbano"
+   ],
+   "titulo": "Amarração da semana: Agostinho de Hipona, João Cassiano, Patrício da Irlanda, Bento de Núrsia, Columba de Iona (Colum Cille), Columbano (Columbanus)",
+   "era": 2
+  },
+  {
+   "dia": 22,
+   "tipo": "pessoa",
+   "id": "gregorio-magno",
+   "titulo": "Gregório Magno",
+   "era": 2
+  },
+  {
+   "dia": 23,
+   "tipo": "pessoa",
+   "id": "simeao-nt",
+   "titulo": "Simeão, o Novo Teólogo",
+   "era": 2
+  },
+  {
+   "dia": 24,
+   "tipo": "pessoa",
+   "id": "bernardo",
+   "titulo": "Bernardo de Claraval",
+   "era": 2
+  },
+  {
+   "dia": 25,
+   "tipo": "pessoa",
+   "id": "valdo",
+   "titulo": "Pedro Valdo (Valdès)",
+   "era": 2
+  },
+  {
+   "dia": 26,
+   "tipo": "pessoa",
+   "id": "francisco",
+   "titulo": "Francisco de Assis",
+   "era": 2
+  },
+  {
+   "dia": 27,
+   "tipo": "pessoa",
+   "id": "domingos",
+   "titulo": "Domingos de Gusmão",
+   "era": 2
+  },
+  {
+   "dia": 28,
+   "tipo": "amarracao",
+   "ids": [
+    "gregorio-magno",
+    "simeao-nt",
+    "bernardo",
+    "valdo",
+    "francisco",
+    "domingos"
+   ],
+   "titulo": "Amarração da semana: Gregório Magno, Simeão, o Novo Teólogo, Bernardo de Claraval, Pedro Valdo (Valdès), Francisco de Assis, Domingos de Gusmão",
+   "era": 2
+  },
+  {
+   "dia": 29,
+   "tipo": "pessoa",
+   "id": "antonio-padua",
+   "titulo": "Antônio de Lisboa (de Pádua)",
+   "era": 2
+  },
+  {
+   "dia": 30,
+   "tipo": "pessoa",
+   "id": "tauler",
+   "titulo": "João Tauler",
+   "era": 2
+  },
+  {
+   "dia": 31,
+   "tipo": "pessoa",
+   "id": "catarina-siena",
+   "titulo": "Catarina de Siena",
+   "era": 2
+  },
+  {
+   "dia": 32,
+   "tipo": "pessoa",
+   "id": "wycliffe",
+   "titulo": "John Wycliffe",
+   "era": 2
+  },
+  {
+   "dia": 33,
+   "tipo": "pessoa",
+   "id": "groote",
+   "titulo": "Geert Groote (Gerardo Magno)",
+   "era": 2
+  },
+  {
+   "dia": 34,
+   "tipo": "pessoa",
+   "id": "vicente-ferrer",
+   "titulo": "Vicente Ferrer",
+   "era": 2
+  },
+  {
+   "dia": 35,
+   "tipo": "amarracao",
+   "ids": [
+    "antonio-padua",
+    "tauler",
+    "catarina-siena",
+    "wycliffe",
+    "groote",
+    "vicente-ferrer"
+   ],
+   "titulo": "Amarração da semana: Antônio de Lisboa (de Pádua), João Tauler, Catarina de Siena, John Wycliffe, Geert Groote (Gerardo Magno), Vicente Ferrer",
+   "era": 2
+  },
+  {
+   "dia": 36,
+   "tipo": "pessoa",
+   "id": "hus",
+   "titulo": "Jan Hus",
+   "era": 2
+  },
+  {
+   "dia": 37,
+   "tipo": "pessoa",
+   "id": "kempis",
+   "titulo": "Tomás de Kempis",
+   "era": 2
+  },
+  {
+   "dia": 38,
+   "tipo": "pessoa",
+   "id": "savonarola",
+   "titulo": "Girolamo Savonarola",
+   "era": 2
+  },
+  {
+   "dia": 39,
+   "tipo": "pessoa",
+   "id": "lutero",
+   "titulo": "Martinho Lutero",
+   "era": 3
+  },
+  {
+   "dia": 40,
+   "tipo": "pessoa",
+   "id": "menno",
+   "titulo": "Menno Simons",
+   "era": 3
+  },
+  {
+   "dia": 41,
+   "tipo": "pessoa",
+   "id": "inacio-loyola",
+   "titulo": "Inácio de Loyola",
+   "era": 3
+  },
+  {
+   "dia": 42,
+   "tipo": "amarracao",
+   "ids": [
+    "hus",
+    "kempis",
+    "savonarola",
+    "lutero",
+    "menno",
+    "inacio-loyola"
+   ],
+   "titulo": "Amarração da semana: Jan Hus, Tomás de Kempis, Girolamo Savonarola, Martinho Lutero, Menno Simons, Inácio de Loyola",
+   "era": 3
+  },
+  {
+   "dia": 43,
+   "tipo": "pessoa",
+   "id": "calvino",
+   "titulo": "João Calvino",
+   "era": 3
+  },
+  {
+   "dia": 44,
+   "tipo": "pessoa",
+   "id": "knox",
+   "titulo": "John Knox",
+   "era": 3
+  },
+  {
+   "dia": 45,
+   "tipo": "pessoa",
+   "id": "teresa-avila",
+   "titulo": "Teresa de Ávila (Teresa de Jesus)",
+   "era": 3
+  },
+  {
+   "dia": 46,
+   "tipo": "pessoa",
+   "id": "joao-cruz",
+   "titulo": "João da Cruz",
+   "era": 3
+  },
+  {
+   "dia": 47,
+   "tipo": "pessoa",
+   "id": "arndt",
+   "titulo": "Johann Arndt",
+   "era": 3
+  },
+  {
+   "dia": 48,
+   "tipo": "pessoa",
+   "id": "livingstone",
+   "titulo": "John Livingstone",
+   "era": 3
+  },
+  {
+   "dia": 49,
+   "tipo": "amarracao",
+   "ids": [
+    "calvino",
+    "knox",
+    "teresa-avila",
+    "joao-cruz",
+    "arndt",
+    "livingstone"
+   ],
+   "titulo": "Amarração da semana: João Calvino, John Knox, Teresa de Ávila (Teresa de Jesus), João da Cruz, Johann Arndt, John Livingstone",
+   "era": 3
+  },
+  {
+   "dia": 50,
+   "tipo": "pessoa",
+   "id": "baxter",
+   "titulo": "Richard Baxter",
+   "era": 3
+  },
+  {
+   "dia": 51,
+   "tipo": "pessoa",
+   "id": "fox",
+   "titulo": "George Fox",
+   "era": 3
+  },
+  {
+   "dia": 52,
+   "tipo": "pessoa",
+   "id": "bunyan",
+   "titulo": "John Bunyan",
+   "era": 3
+  },
+  {
+   "dia": 53,
+   "tipo": "pessoa",
+   "id": "lourenco",
+   "titulo": "Irmão Lourenço da Ressurreição",
+   "era": 3
+  },
+  {
+   "dia": 54,
+   "tipo": "pessoa",
+   "id": "spener",
+   "titulo": "Philipp Jakob Spener",
+   "era": 3
+  },
+  {
+   "dia": 55,
+   "tipo": "pessoa",
+   "id": "guyon",
+   "titulo": "Madame Guyon (Jeanne-Marie Bouvier de La Motte)",
+   "era": 3
+  },
+  {
+   "dia": 56,
+   "tipo": "amarracao",
+   "ids": [
+    "baxter",
+    "fox",
+    "bunyan",
+    "lourenco",
+    "spener",
+    "guyon"
+   ],
+   "titulo": "Amarração da semana: Richard Baxter, George Fox, John Bunyan, Irmão Lourenço da Ressurreição, Philipp Jakob Spener, Madame Guyon (Jeanne-Marie Bouvier de La Motte)",
+   "era": 3
+  },
+  {
+   "dia": 57,
+   "tipo": "pessoa",
+   "id": "francke",
+   "titulo": "August Hermann Francke",
+   "era": 3
+  },
+  {
+   "dia": 58,
+   "tipo": "pessoa",
+   "id": "fenelon",
+   "titulo": "François Fénelon",
+   "era": 3
+  },
+  {
+   "dia": 59,
+   "tipo": "pessoa",
+   "id": "frelinghuysen",
+   "titulo": "Theodorus Jacobus Frelinghuysen",
+   "era": 4
+  },
+  {
+   "dia": 60,
+   "tipo": "pessoa",
+   "id": "zinzendorf",
+   "titulo": "Nikolaus Ludwig von Zinzendorf",
+   "era": 4
+  },
+  {
+   "dia": 61,
+   "tipo": "pessoa",
+   "id": "griffith-jones",
+   "titulo": "Griffith Jones de Llanddowror",
+   "era": 4
+  },
+  {
+   "dia": 62,
+   "tipo": "pessoa",
+   "id": "gilbert-tennent",
+   "titulo": "Gilbert Tennent",
+   "era": 4
+  },
+  {
+   "dia": 63,
+   "tipo": "amarracao",
+   "ids": [
+    "francke",
+    "fenelon",
+    "frelinghuysen",
+    "zinzendorf",
+    "griffith-jones",
+    "gilbert-tennent"
+   ],
+   "titulo": "Amarração da semana: August Hermann Francke, François Fénelon, Theodorus Jacobus Frelinghuysen, Nikolaus Ludwig von Zinzendorf, Griffith Jones de Llanddowror, Gilbert Tennent",
+   "era": 4
+  },
+  {
+   "dia": 64,
+   "tipo": "pessoa",
+   "id": "edwards",
+   "titulo": "Jonathan Edwards",
+   "era": 4
+  },
+  {
+   "dia": 65,
+   "tipo": "pessoa",
+   "id": "daniel-rowland",
+   "titulo": "Daniel Rowland",
+   "era": 4
+  },
+  {
+   "dia": 66,
+   "tipo": "pessoa",
+   "id": "howell-harris",
+   "titulo": "Howell Harris",
+   "era": 4
+  },
+  {
+   "dia": 67,
+   "tipo": "pessoa",
+   "id": "bohler",
+   "titulo": "Peter Böhler",
+   "era": 4
+  },
+  {
+   "dia": 68,
+   "tipo": "pessoa",
+   "id": "charles-wesley",
+   "titulo": "Charles Wesley",
+   "era": 4
+  },
+  {
+   "dia": 69,
+   "tipo": "pessoa",
+   "id": "john-wesley",
+   "titulo": "John Wesley",
+   "era": 4
+  },
+  {
+   "dia": 70,
+   "tipo": "amarracao",
+   "ids": [
+    "edwards",
+    "daniel-rowland",
+    "howell-harris",
+    "bohler",
+    "charles-wesley",
+    "john-wesley"
+   ],
+   "titulo": "Amarração da semana: Jonathan Edwards, Daniel Rowland, Howell Harris, Peter Böhler, Charles Wesley, John Wesley",
+   "era": 4
+  },
+  {
+   "dia": 71,
+   "tipo": "pessoa",
+   "id": "whitefield",
+   "titulo": "George Whitefield",
+   "era": 4
+  },
+  {
+   "dia": 72,
+   "tipo": "pessoa",
+   "id": "brainerd",
+   "titulo": "David Brainerd",
+   "era": 4
+  },
+  {
+   "dia": 73,
+   "tipo": "pessoa",
+   "id": "fletcher",
+   "titulo": "John Fletcher (Jean Guillaume de la Fléchère)",
+   "era": 4
+  },
+  {
+   "dia": 74,
+   "tipo": "pessoa",
+   "id": "asbury",
+   "titulo": "Francis Asbury",
+   "era": 4
+  },
+  {
+   "dia": 75,
+   "tipo": "pessoa",
+   "id": "carey",
+   "titulo": "William Carey",
+   "era": 4
+  },
+  {
+   "dia": 76,
+   "tipo": "pessoa",
+   "id": "hauge",
+   "titulo": "Hans Nielsen Hauge",
+   "era": 4
+  },
+  {
+   "dia": 77,
+   "tipo": "amarracao",
+   "ids": [
+    "whitefield",
+    "brainerd",
+    "fletcher",
+    "asbury",
+    "carey",
+    "hauge"
+   ],
+   "titulo": "Amarração da semana: George Whitefield, David Brainerd, John Fletcher (Jean Guillaume de la Fléchère), Francis Asbury, William Carey, Hans Nielsen Hauge",
+   "era": 4
+  },
+  {
+   "dia": 78,
+   "tipo": "pessoa",
+   "id": "mcgready",
+   "titulo": "James McGready",
+   "era": 4
+  },
+  {
+   "dia": 79,
+   "tipo": "pessoa",
+   "id": "barton-stone",
+   "titulo": "Barton W. Stone",
+   "era": 5
+  },
+  {
+   "dia": 80,
+   "tipo": "pessoa",
+   "id": "dwight",
+   "titulo": "Timothy Dwight",
+   "era": 5
+  },
+  {
+   "dia": 81,
+   "tipo": "pessoa",
+   "id": "cartwright",
+   "titulo": "Peter Cartwright",
+   "era": 5
+  },
+  {
+   "dia": 82,
+   "tipo": "pessoa",
+   "id": "nettleton",
+   "titulo": "Asahel Nettleton",
+   "era": 5
+  },
+  {
+   "dia": 83,
+   "tipo": "pessoa",
+   "id": "chalmers",
+   "titulo": "Thomas Chalmers",
+   "era": 5
+  },
+  {
+   "dia": 84,
+   "tipo": "amarracao",
+   "ids": [
+    "mcgready",
+    "barton-stone",
+    "dwight",
+    "cartwright",
+    "nettleton",
+    "chalmers"
+   ],
+   "titulo": "Amarração da semana: James McGready, Barton W. Stone, Timothy Dwight, Peter Cartwright, Asahel Nettleton, Thomas Chalmers",
+   "era": 5
+  },
+  {
+   "dia": 85,
+   "tipo": "pessoa",
+   "id": "finney",
+   "titulo": "Charles G. Finney",
+   "era": 5
+  },
+  {
+   "dia": 86,
+   "tipo": "pessoa",
+   "id": "irving",
+   "titulo": "Edward Irving",
+   "era": 5
+  },
+  {
+   "dia": 87,
+   "tipo": "pessoa",
+   "id": "muller",
+   "titulo": "George Müller",
+   "era": 5
+  },
+  {
+   "dia": 88,
+   "tipo": "pessoa",
+   "id": "palmer",
+   "titulo": "Phoebe Palmer",
+   "era": 5
+  },
+  {
+   "dia": 89,
+   "tipo": "pessoa",
+   "id": "mcheyne",
+   "titulo": "Robert Murray M’Cheyne",
+   "era": 5
+  },
+  {
+   "dia": 90,
+   "tipo": "pessoa",
+   "id": "wc-burns",
+   "titulo": "William Chalmers Burns",
+   "era": 5
+  },
+  {
+   "dia": 91,
+   "tipo": "amarracao",
+   "ids": [
+    "finney",
+    "irving",
+    "muller",
+    "palmer",
+    "mcheyne",
+    "wc-burns"
+   ],
+   "titulo": "Amarração da semana: Charles G. Finney, Edward Irving, George Müller, Phoebe Palmer, Robert Murray M’Cheyne, William Chalmers Burns",
+   "era": 5
+  },
+  {
+   "dia": 92,
+   "tipo": "pessoa",
+   "id": "blumhardt",
+   "titulo": "Johann Christoph Blumhardt",
+   "era": 5
+  },
+  {
+   "dia": 93,
+   "tipo": "pessoa",
+   "id": "kalley",
+   "titulo": "Robert Reid Kalley",
+   "era": 5
+  },
+  {
+   "dia": 94,
+   "tipo": "pessoa",
+   "id": "spurgeon",
+   "titulo": "Charles Haddon Spurgeon",
+   "era": 5
+  },
+  {
+   "dia": 95,
+   "tipo": "pessoa",
+   "id": "lanphier",
+   "titulo": "Jeremiah Lanphier",
+   "era": 5
+  },
+  {
+   "dia": 96,
+   "tipo": "pessoa",
+   "id": "andrew-murray",
+   "titulo": "Andrew Murray",
+   "era": 5
+  },
+  {
+   "dia": 97,
+   "tipo": "pessoa",
+   "id": "hudson-taylor",
+   "titulo": "James Hudson Taylor",
+   "era": 5
+  },
+  {
+   "dia": 98,
+   "tipo": "amarracao",
+   "ids": [
+    "blumhardt",
+    "kalley",
+    "spurgeon",
+    "lanphier",
+    "andrew-murray",
+    "hudson-taylor"
+   ],
+   "titulo": "Amarração da semana: Johann Christoph Blumhardt, Robert Reid Kalley, Charles Haddon Spurgeon, Jeremiah Lanphier, Andrew Murray, James Hudson Taylor",
+   "era": 5
+  },
+  {
+   "dia": 99,
+   "tipo": "pessoa",
+   "id": "william-booth",
+   "titulo": "William Booth",
+   "era": 5
+  },
+  {
+   "dia": 100,
+   "tipo": "pessoa",
+   "id": "catherine-booth",
+   "titulo": "Catherine Booth",
+   "era": 5
+  },
+  {
+   "dia": 101,
+   "tipo": "pessoa",
+   "id": "amanda-smith",
+   "titulo": "Amanda Berry Smith",
+   "era": 5
+  },
+  {
+   "dia": 102,
+   "tipo": "pessoa",
+   "id": "cullis",
+   "titulo": "Charles Cullis",
+   "era": 5
+  },
+  {
+   "dia": 103,
+   "tipo": "pessoa",
+   "id": "moody",
+   "titulo": "Dwight L. Moody",
+   "era": 5
+  },
+  {
+   "dia": 104,
+   "tipo": "pessoa",
+   "id": "woodworth-etter",
+   "titulo": "Maria Woodworth-Etter",
+   "era": 5
+  },
+  {
+   "dia": 105,
+   "tipo": "amarracao",
+   "ids": [
+    "william-booth",
+    "catherine-booth",
+    "amanda-smith",
+    "cullis",
+    "moody",
+    "woodworth-etter"
+   ],
+   "titulo": "Amarração da semana: William Booth, Catherine Booth, Amanda Berry Smith, Charles Cullis, Dwight L. Moody, Maria Woodworth-Etter",
+   "era": 5
+  },
+  {
+   "dia": 106,
+   "tipo": "pessoa",
+   "id": "simpson",
+   "titulo": "A. B. Simpson",
+   "era": 5
+  },
+  {
+   "dia": 107,
+   "tipo": "pessoa",
+   "id": "bounds",
+   "titulo": "E. M. Bounds",
+   "era": 5
+  },
+  {
+   "dia": 108,
+   "tipo": "pessoa",
+   "id": "dowie",
+   "titulo": "John Alexander Dowie",
+   "era": 5
+  },
+  {
+   "dia": 109,
+   "tipo": "pessoa",
+   "id": "parham",
+   "titulo": "Charles F. Parham",
+   "era": 6
+  },
+  {
+   "dia": 110,
+   "tipo": "pessoa",
+   "id": "torrey",
+   "titulo": "R. A. Torrey",
+   "era": 6
+  },
+  {
+   "dia": 111,
+   "tipo": "pessoa",
+   "id": "hardie",
+   "titulo": "Robert A. Hardie",
+   "era": 6
+  },
+  {
+   "dia": 112,
+   "tipo": "amarracao",
+   "ids": [
+    "simpson",
+    "bounds",
+    "dowie",
+    "parham",
+    "torrey",
+    "hardie"
+   ],
+   "titulo": "Amarração da semana: A. B. Simpson, E. M. Bounds, John Alexander Dowie, Charles F. Parham, R. A. Torrey, Robert A. Hardie",
+   "era": 6
+  },
+  {
+   "dia": 113,
+   "tipo": "pessoa",
+   "id": "seth-joshua",
+   "titulo": "Seth Joshua",
+   "era": 6
+  },
+  {
+   "dia": 114,
+   "tipo": "pessoa",
+   "id": "evan-roberts",
+   "titulo": "Evan Roberts",
+   "era": 6
+  },
+  {
+   "dia": 115,
+   "tipo": "pessoa",
+   "id": "hyde",
+   "titulo": "John “Praying” Hyde (John Nelson Hyde)",
+   "era": 6
+  },
+  {
+   "dia": 116,
+   "tipo": "pessoa",
+   "id": "ramabai",
+   "titulo": "Pandita Ramabai",
+   "era": 6
+  },
+  {
+   "dia": 117,
+   "tipo": "pessoa",
+   "id": "bartleman",
+   "titulo": "Frank Bartleman",
+   "era": 6
+  },
+  {
+   "dia": 118,
+   "tipo": "pessoa",
+   "id": "seymour",
+   "titulo": "William J. Seymour",
+   "era": 6
+  },
+  {
+   "dia": 119,
+   "tipo": "amarracao",
+   "ids": [
+    "seth-joshua",
+    "evan-roberts",
+    "hyde",
+    "ramabai",
+    "bartleman",
+    "seymour"
+   ],
+   "titulo": "Amarração da semana: Seth Joshua, Evan Roberts, John “Praying” Hyde (John Nelson Hyde), Pandita Ramabai, Frank Bartleman, William J. Seymour",
+   "era": 6
+  },
+  {
+   "dia": 120,
+   "tipo": "pessoa",
+   "id": "mason",
+   "titulo": "Charles H. Mason",
+   "era": 6
+  },
+  {
+   "dia": 121,
+   "tipo": "pessoa",
+   "id": "kil-sun-ju",
+   "titulo": "Kil Sun-ju (Gil Seon-ju)",
+   "era": 6
+  },
+  {
+   "dia": 122,
+   "tipo": "pessoa",
+   "id": "barratt",
+   "titulo": "Thomas Ball Barratt",
+   "era": 6
+  },
+  {
+   "dia": 123,
+   "tipo": "pessoa",
+   "id": "boddy",
+   "titulo": "Alexander A. Boddy",
+   "era": 6
+  },
+  {
+   "dia": 124,
+   "tipo": "pessoa",
+   "id": "lake",
+   "titulo": "John G. Lake",
+   "era": 6
+  },
+  {
+   "dia": 125,
+   "tipo": "pessoa",
+   "id": "goforth",
+   "titulo": "Jonathan Goforth",
+   "era": 6
+  },
+  {
+   "dia": 126,
+   "tipo": "amarracao",
+   "ids": [
+    "mason",
+    "kil-sun-ju",
+    "barratt",
+    "boddy",
+    "lake",
+    "goforth"
+   ],
+   "titulo": "Amarração da semana: Charles H. Mason, Kil Sun-ju (Gil Seon-ju), Thomas Ball Barratt, Alexander A. Boddy, John G. Lake, Jonathan Goforth",
+   "era": 6
+  },
+  {
+   "dia": 127,
+   "tipo": "pessoa",
+   "id": "billy-sunday",
+   "titulo": "Billy Sunday",
+   "era": 6
+  },
+  {
+   "dia": 128,
+   "tipo": "pessoa",
+   "id": "francescon",
+   "titulo": "Luigi (Louis) Francescon",
+   "era": 6
+  },
+  {
+   "dia": 129,
+   "tipo": "pessoa",
+   "id": "durham",
+   "titulo": "William H. Durham",
+   "era": 6
+  },
+  {
+   "dia": 130,
+   "tipo": "pessoa",
+   "id": "berg",
+   "titulo": "Daniel Berg",
+   "era": 6
+  },
+  {
+   "dia": 131,
+   "tipo": "pessoa",
+   "id": "vingren",
+   "titulo": "Gunnar Vingren",
+   "era": 6
+  },
+  {
+   "dia": 132,
+   "tipo": "pessoa",
+   "id": "sundar-singh",
+   "titulo": "Sadhu Sundar Singh",
+   "era": 6
+  },
+  {
+   "dia": 133,
+   "tipo": "amarracao",
+   "ids": [
+    "billy-sunday",
+    "francescon",
+    "durham",
+    "berg",
+    "vingren",
+    "sundar-singh"
+   ],
+   "titulo": "Amarração da semana: Billy Sunday, Luigi (Louis) Francescon, William H. Durham, Daniel Berg, Gunnar Vingren, Sadhu Sundar Singh",
+   "era": 6
+  },
+  {
+   "dia": 134,
+   "tipo": "pessoa",
+   "id": "pethrus",
+   "titulo": "Lewi Pethrus",
+   "era": 6
+  },
+  {
+   "dia": 135,
+   "tipo": "pessoa",
+   "id": "wade-harris",
+   "titulo": "William Wadé Harris",
+   "era": 6
+  },
+  {
+   "dia": 136,
+   "tipo": "pessoa",
+   "id": "wigglesworth",
+   "titulo": "Smith Wigglesworth",
+   "era": 6
+  },
+  {
+   "dia": 137,
+   "tipo": "pessoa",
+   "id": "bosworth",
+   "titulo": "F. F. Bosworth",
+   "era": 6
+  },
+  {
+   "dia": 138,
+   "tipo": "pessoa",
+   "id": "kimbangu",
+   "titulo": "Simon Kimbangu",
+   "era": 6
+  },
+  {
+   "dia": 139,
+   "tipo": "pessoa",
+   "id": "aimee",
+   "titulo": "Aimee Semple McPherson",
+   "era": 6
+  },
+  {
+   "dia": 140,
+   "tipo": "amarracao",
+   "ids": [
+    "pethrus",
+    "wade-harris",
+    "wigglesworth",
+    "bosworth",
+    "kimbangu",
+    "aimee"
+   ],
+   "titulo": "Amarração da semana: Lewi Pethrus, William Wadé Harris, Smith Wigglesworth, F. F. Bosworth, Simon Kimbangu, Aimee Semple McPherson",
+   "era": 6
+  },
+  {
+   "dia": 141,
+   "tipo": "pessoa",
+   "id": "price",
+   "titulo": "Charles S. Price",
+   "era": 6
+  },
+  {
+   "dia": 142,
+   "tipo": "pessoa",
+   "id": "rees-howells",
+   "titulo": "Rees Howells",
+   "era": 6
+  },
+  {
+   "dia": 143,
+   "tipo": "pessoa",
+   "id": "kenyon",
+   "titulo": "E. W. Kenyon",
+   "era": 6
+  },
+  {
+   "dia": 144,
+   "tipo": "pessoa",
+   "id": "george-jeffreys",
+   "titulo": "George Jeffreys",
+   "era": 6
+  },
+  {
+   "dia": 145,
+   "tipo": "pessoa",
+   "id": "nee",
+   "titulo": "Watchman Nee (Ni Tuosheng)",
+   "era": 6
+  },
+  {
+   "dia": 146,
+   "tipo": "pessoa",
+   "id": "babalola",
+   "titulo": "Joseph Ayo Babalola",
+   "era": 6
+  },
+  {
+   "dia": 147,
+   "tipo": "amarracao",
+   "ids": [
+    "price",
+    "rees-howells",
+    "kenyon",
+    "george-jeffreys",
+    "nee",
+    "babalola"
+   ],
+   "titulo": "Amarração da semana: Charles S. Price, Rees Howells, E. W. Kenyon, George Jeffreys, Watchman Nee (Ni Tuosheng), Joseph Ayo Babalola",
+   "era": 6
+  },
+  {
+   "dia": 148,
+   "tipo": "pessoa",
+   "id": "john-sung",
+   "titulo": "John Sung (Song Shangjie)",
+   "era": 6
+  },
+  {
+   "dia": 149,
+   "tipo": "pessoa",
+   "id": "joe-church",
+   "titulo": "Joe Church (John Edward Church)",
+   "era": 6
+  },
+  {
+   "dia": 150,
+   "tipo": "pessoa",
+   "id": "kuhlman",
+   "titulo": "Kathryn Kuhlman",
+   "era": 7
+  },
+  {
+   "dia": 151,
+   "tipo": "pessoa",
+   "id": "branham",
+   "titulo": "William Branham",
+   "era": 7
+  },
+  {
+   "dia": 152,
+   "tipo": "pessoa",
+   "id": "tozer",
+   "titulo": "A. W. Tozer",
+   "era": 7
+  },
+  {
+   "dia": 153,
+   "tipo": "pessoa",
+   "id": "lindsay",
+   "titulo": "Gordon Lindsay",
+   "era": 7
+  },
+  {
+   "dia": 154,
+   "tipo": "amarracao",
+   "ids": [
+    "john-sung",
+    "joe-church",
+    "kuhlman",
+    "branham",
+    "tozer",
+    "lindsay"
+   ],
+   "titulo": "Amarração da semana: John Sung (Song Shangjie), Joe Church (John Edward Church), Kathryn Kuhlman, William Branham, A. W. Tozer, Gordon Lindsay",
+   "era": 7
+  },
+  {
+   "dia": 155,
+   "tipo": "pessoa",
+   "id": "billy-graham",
+   "titulo": "Billy Graham",
+   "era": 7
+  },
+  {
+   "dia": 156,
+   "tipo": "pessoa",
+   "id": "duncan-campbell",
+   "titulo": "Duncan Campbell",
+   "era": 7
+  },
+  {
+   "dia": 157,
+   "tipo": "pessoa",
+   "id": "oral-roberts",
+   "titulo": "Oral Roberts",
+   "era": 7
+  },
+  {
+   "dia": 158,
+   "tipo": "pessoa",
+   "id": "appleby",
+   "titulo": "Rosalee Mills Appleby",
+   "era": 7
+  },
+  {
+   "dia": 159,
+   "tipo": "pessoa",
+   "id": "osborn",
+   "titulo": "T. L. Osborn",
+   "era": 7
+  },
+  {
+   "dia": 160,
+   "tipo": "pessoa",
+   "id": "shakarian",
+   "titulo": "Demos Shakarian",
+   "era": 7
+  },
+  {
+   "dia": 161,
+   "tipo": "amarracao",
+   "ids": [
+    "billy-graham",
+    "duncan-campbell",
+    "oral-roberts",
+    "appleby",
+    "osborn",
+    "shakarian"
+   ],
+   "titulo": "Amarração da semana: Billy Graham, Duncan Campbell, Oral Roberts, Rosalee Mills Appleby, T. L. Osborn, Demos Shakarian",
+   "era": 7
+  },
+  {
+   "dia": 162,
+   "tipo": "pessoa",
+   "id": "du-plessis",
+   "titulo": "David du Plessis",
+   "era": 7
+  },
+  {
+   "dia": 163,
+   "tipo": "pessoa",
+   "id": "tommy-hicks",
+   "titulo": "Tommy Hicks",
+   "era": 7
+  },
+  {
+   "dia": 164,
+   "tipo": "pessoa",
+   "id": "manoel-mello",
+   "titulo": "Manoel de Mello",
+   "era": 7
+  },
+  {
+   "dia": 165,
+   "tipo": "pessoa",
+   "id": "sumrall",
+   "titulo": "Lester Sumrall",
+   "era": 7
+  },
+  {
+   "dia": 166,
+   "tipo": "pessoa",
+   "id": "cho",
+   "titulo": "David Yonggi Cho",
+   "era": 7
+  },
+  {
+   "dia": 167,
+   "tipo": "pessoa",
+   "id": "tognini",
+   "titulo": "Enéas Tognini",
+   "era": 7
+  },
+  {
+   "dia": 168,
+   "tipo": "amarracao",
+   "ids": [
+    "du-plessis",
+    "tommy-hicks",
+    "manoel-mello",
+    "sumrall",
+    "cho",
+    "tognini"
+   ],
+   "titulo": "Amarração da semana: David du Plessis, Tommy Hicks, Manoel de Mello, Lester Sumrall, David Yonggi Cho, Enéas Tognini",
+   "era": 7
+  },
+  {
+   "dia": 169,
+   "tipo": "pessoa",
+   "id": "rego-nascimento",
+   "titulo": "José Rego do Nascimento",
+   "era": 7
+  },
+  {
+   "dia": 170,
+   "tipo": "pessoa",
+   "id": "wilkerson",
+   "titulo": "David Wilkerson",
+   "era": 7
+  },
+  {
+   "dia": 171,
+   "tipo": "pessoa",
+   "id": "ravenhill",
+   "titulo": "Leonard Ravenhill",
+   "era": 7
+  },
+  {
+   "dia": 172,
+   "tipo": "pessoa",
+   "id": "mcalister",
+   "titulo": "Robert (Walter Robert) McAlister",
+   "era": 7
+  },
+  {
+   "dia": 173,
+   "tipo": "pessoa",
+   "id": "david-miranda",
+   "titulo": "David Martins Miranda",
+   "era": 7
+  },
+  {
+   "dia": 174,
+   "tipo": "pessoa",
+   "id": "kivengere",
+   "titulo": "Festo Kivengere",
+   "era": 7
+  },
+  {
+   "dia": 175,
+   "tipo": "amarracao",
+   "ids": [
+    "rego-nascimento",
+    "wilkerson",
+    "ravenhill",
+    "mcalister",
+    "david-miranda",
+    "kivengere"
+   ],
+   "titulo": "Amarração da semana: José Rego do Nascimento, David Wilkerson, Leonard Ravenhill, Robert (Walter Robert) McAlister, David Martins Miranda, Festo Kivengere",
+   "era": 7
+  },
+  {
+   "dia": 176,
+   "tipo": "pessoa",
+   "id": "hagin",
+   "titulo": "Kenneth E. Hagin",
+   "era": 7
+  },
+  {
+   "dia": 177,
+   "tipo": "pessoa",
+   "id": "chuck-smith",
+   "titulo": "Chuck Smith",
+   "era": 7
+  },
+  {
+   "dia": 178,
+   "tipo": "pessoa",
+   "id": "frisbee",
+   "titulo": "Lonnie Frisbee",
+   "era": 7
+  },
+  {
+   "dia": 179,
+   "tipo": "pessoa",
+   "id": "haroldo-rahm",
+   "titulo": "Pe. Haroldo (Harold Joseph) Rahm, SJ",
+   "era": 7
+  },
+  {
+   "dia": 180,
+   "tipo": "pessoa",
+   "id": "idahosa",
+   "titulo": "Benson Idahosa",
+   "era": 7
+  },
+  {
+   "dia": 181,
+   "tipo": "pessoa",
+   "id": "marcio-valadao",
+   "titulo": "Márcio Valadão",
+   "era": 7
+  },
+  {
+   "dia": 182,
+   "tipo": "amarracao",
+   "ids": [
+    "hagin",
+    "chuck-smith",
+    "frisbee",
+    "haroldo-rahm",
+    "idahosa",
+    "marcio-valadao"
+   ],
+   "titulo": "Amarração da semana: Kenneth E. Hagin, Chuck Smith, Lonnie Frisbee, Pe. Haroldo (Harold Joseph) Rahm, SJ, Benson Idahosa, Márcio Valadão",
+   "era": 7
+  },
+  {
+   "dia": 183,
+   "tipo": "pessoa",
+   "id": "bonnke",
+   "titulo": "Reinhard Bonnke",
+   "era": 7
+  },
+  {
+   "dia": 184,
+   "tipo": "pessoa",
+   "id": "jonas-abib",
+   "titulo": "Mons. Jonas Abib",
+   "era": 7
+  },
+  {
+   "dia": 185,
+   "tipo": "pessoa",
+   "id": "wimber",
+   "titulo": "John Wimber",
+   "era": 8
+  },
+  {
+   "dia": 186,
+   "tipo": "pessoa",
+   "id": "adeboye",
+   "titulo": "Enoch Adeboye",
+   "era": 8
+  },
+  {
+   "dia": 187,
+   "tipo": "pessoa",
+   "id": "annacondia",
+   "titulo": "Carlos Annacondia",
+   "era": 8
+  },
+  {
+   "dia": 188,
+   "tipo": "pessoa",
+   "id": "hinn",
+   "titulo": "Benny Hinn",
+   "era": 8
+  },
+  {
+   "dia": 189,
+   "tipo": "amarracao",
+   "ids": [
+    "bonnke",
+    "jonas-abib",
+    "wimber",
+    "adeboye",
+    "annacondia",
+    "hinn"
+   ],
+   "titulo": "Amarração da semana: Reinhard Bonnke, Mons. Jonas Abib, John Wimber, Enoch Adeboye, Carlos Annacondia, Benny Hinn",
+   "era": 8
+  },
+  {
+   "dia": 190,
+   "tipo": "pessoa",
+   "id": "freidzon",
+   "titulo": "Claudio Freidzon",
+   "era": 8
+  },
+  {
+   "dia": 191,
+   "tipo": "pessoa",
+   "id": "gumbel",
+   "titulo": "Nicky Gumbel",
+   "era": 8
+  },
+  {
+   "dia": 192,
+   "tipo": "pessoa",
+   "id": "howard-browne",
+   "titulo": "Rodney Howard-Browne",
+   "era": 8
+  },
+  {
+   "dia": 193,
+   "tipo": "pessoa",
+   "id": "arnott",
+   "titulo": "John Arnott",
+   "era": 8
+  },
+  {
+   "dia": 194,
+   "tipo": "pessoa",
+   "id": "randy-clark",
+   "titulo": "Randy Clark",
+   "era": 8
+  },
+  {
+   "dia": 195,
+   "tipo": "pessoa",
+   "id": "steve-hill",
+   "titulo": "Steve Hill",
+   "era": 8
+  },
+  {
+   "dia": 196,
+   "tipo": "amarracao",
+   "ids": [
+    "freidzon",
+    "gumbel",
+    "howard-browne",
+    "arnott",
+    "randy-clark",
+    "steve-hill"
+   ],
+   "titulo": "Amarração da semana: Claudio Freidzon, Nicky Gumbel, Rodney Howard-Browne, John Arnott, Randy Clark, Steve Hill",
+   "era": 8
+  },
+  {
+   "dia": 197,
+   "tipo": "pessoa",
+   "id": "bill-johnson",
+   "titulo": "Bill Johnson",
+   "era": 8
+  },
+  {
+   "dia": 198,
+   "tipo": "pessoa",
+   "id": "ana-valadao",
+   "titulo": "Ana Paula Valadão",
+   "era": 8
+  },
+  {
+   "dia": 199,
+   "tipo": "pessoa",
+   "id": "heidi-baker",
+   "titulo": "Heidi Baker",
+   "era": 8
+  },
+  {
+   "dia": 200,
+   "tipo": "pessoa",
+   "id": "pete-greig",
+   "titulo": "Pete Greig",
+   "era": 8
+  },
+  {
+   "dia": 201,
+   "tipo": "pessoa",
+   "id": "kolenda",
+   "titulo": "Daniel Kolenda",
+   "era": 8
+  },
+  {
+   "dia": 202,
+   "tipo": "amarracao",
+   "ids": [
+    "bill-johnson",
+    "ana-valadao",
+    "heidi-baker",
+    "pete-greig",
+    "kolenda"
+   ],
+   "titulo": "Amarração da semana: Bill Johnson, Ana Paula Valadão, Heidi Baker, Pete Greig, Daniel Kolenda",
+   "era": 8
+  },
+  {
+   "dia": 203,
+   "tipo": "padrao",
+   "indice": 1,
+   "titulo": "Uma palavra ouvida como pessoal e obedecida no mesmo dia",
+   "ids": [
+    "antao",
+    "agostinho",
+    "francisco",
+    "lutero",
+    "john-wesley",
+    "evan-roberts"
+   ]
+  },
+  {
+   "dia": 204,
+   "tipo": "padrao",
+   "indice": 2,
+   "titulo": "A segunda crise: esvaziar-se para ser cheio",
+   "ids": [
+    "simeao-nt",
+    "palmer",
+    "hudson-taylor",
+    "moody",
+    "kuhlman",
+    "randy-clark"
+   ]
+  },
+  {
+   "dia": 205,
+   "tipo": "padrao",
+   "indice": 3,
+   "titulo": "Madrugadas e vigílias como hora marcada",
+   "ids": [
+    "patricio",
+    "domingos",
+    "asbury",
+    "bounds",
+    "kil-sun-ju",
+    "wilkerson"
+   ]
+  },
+  {
+   "dia": 206,
+   "tipo": "padrao",
+   "indice": 4,
+   "titulo": "Intercessão organizada vem antes do avivamento",
+   "ids": [
+    "zinzendorf",
+    "edwards",
+    "lanphier",
+    "hyde",
+    "rees-howells",
+    "pete-greig"
+   ]
+  },
+  {
+   "dia": 207,
+   "tipo": "padrao",
+   "indice": 5,
+   "titulo": "Pequenos grupos, regra comum e confissão mútua",
+   "ids": [
+    "basilio",
+    "groote",
+    "spener",
+    "john-wesley",
+    "joe-church",
+    "cho"
+   ]
+  },
+  {
+   "dia": 208,
+   "tipo": "padrao",
+   "indice": 6,
+   "titulo": "Deserto interior: solidão, silêncio e exame de si",
+   "ids": [
+    "bento",
+    "catarina-siena",
+    "inacio-loyola",
+    "brainerd",
+    "finney",
+    "sundar-singh"
+   ]
+  },
+  {
+   "dia": 209,
+   "tipo": "padrao",
+   "indice": 7,
+   "titulo": "Escritura ruminada, memorizada e lida de joelhos",
+   "ids": [
+    "crisostomo",
+    "kempis",
+    "bunyan",
+    "whitefield",
+    "nee"
+   ]
+  },
+  {
+   "dia": 210,
+   "tipo": "padrao",
+   "indice": 8,
+   "titulo": "Livros e biografias que geram herdeiros",
+   "ids": [
+    "teresa-avila",
+    "carey",
+    "mcheyne",
+    "goforth",
+    "tozer"
+   ]
+  },
+  {
+   "dia": 211,
+   "tipo": "padrao",
+   "indice": 9,
+   "titulo": "Mentoria de perto e imposição de mãos em cadeia",
+   "ids": [
+    "policarpo",
+    "francke",
+    "bohler",
+    "seymour",
+    "bonnke",
+    "kolenda"
+   ]
+  },
+  {
+   "dia": 212,
+   "tipo": "padrao",
+   "indice": 10,
+   "titulo": "Jejum, renúncia e vida simples",
+   "ids": [
+    "ambrosio",
+    "valdo",
+    "william-booth",
+    "babalola",
+    "tognini"
+   ]
+  },
+  {
+   "dia": 213,
+   "tipo": "padrao",
+   "indice": 11,
+   "titulo": "Fé para o sustento a serviço dos pobres",
+   "ids": [
+    "basilio",
+    "francke",
+    "muller",
+    "william-booth",
+    "ramabai",
+    "heidi-baker"
+   ]
+  },
+  {
+   "dia": 214,
+   "tipo": "padrao",
+   "indice": 12,
+   "titulo": "Sofrimento e prisão como escola",
+   "ids": [
+    "paulo",
+    "hus",
+    "bunyan",
+    "kalley",
+    "kimbangu",
+    "nee"
+   ]
+  }
+ ]
+}

@@ -1,220 +1,180 @@
 # Plano da Mentoria de Avivalistas
 
-Seis aulas por semana em ordem cronológica (do Pentecostes até hoje), seguidas de um dia de amarração; no fim, doze dias sobre os padrões que atravessam os séculos. Ao terminar o dia 214, recomeça do dia 1 como "Segunda volta", aprofundando o que ficou de fora.
+Um mentor por dia. O dia 1 é a aula inaugural sobre o Pentecostes. O dia 2 é o apóstolo Pedro, como a aula inaugural anuncia. Do dia 3 ao 52 vêm os mentores de maior impacto, começando pelos que o Pr. Potthyer pediu (John Wesley, Jonathan Edwards, Billy Graham, Spurgeon, Finney, William Seymour da Rua Azusa e Mike Murdock), alternando as épocas. Depois seguem os demais nomes do heredograma em ordem cronológica. Ao terminar, recomeça como "Segunda volta", aprofundando o que ficou de fora. Nomes novos pedidos pelo Pr. Potthyer entram logo depois do dia em curso.
 
-| Dia | Tipo | Aula |
+| Dia | Mentor | Observação |
 |---|---|---|
-| 1 | Tema | O cenáculo: o segredo dos dez dias antes do fogo |
-| 2 | Avivalista | Apóstolo Pedro |
-| 3 | Avivalista | Apóstolo João |
-| 4 | Avivalista | Apóstolo Paulo |
-| 5 | Avivalista | Policarpo de Esmirna |
-| 6 | Avivalista | Ireneu de Lião |
-| 7 | Amarração | Amarração da semana: O cenáculo: o segredo dos dez dias antes do fogo, Apóstolo Pedro, Apóstolo João, Apóstolo Paulo, Policarpo de Esmirna, Ireneu de Lião |
-| 8 | Avivalista | Antão do Egito |
-| 9 | Avivalista | Atanásio de Alexandria |
-| 10 | Avivalista | Basílio de Cesareia (Basílio Magno) |
-| 11 | Avivalista | Martinho de Tours |
-| 12 | Avivalista | Ambrósio de Milão |
-| 13 | Avivalista | João Crisóstomo |
-| 14 | Amarração | Amarração da semana: Antão do Egito, Atanásio de Alexandria, Basílio de Cesareia (Basílio Magno), Martinho de Tours, Ambrósio de Milão, João Crisóstomo |
-| 15 | Avivalista | Agostinho de Hipona |
-| 16 | Avivalista | João Cassiano |
-| 17 | Avivalista | Patrício da Irlanda |
-| 18 | Avivalista | Bento de Núrsia |
-| 19 | Avivalista | Columba de Iona (Colum Cille) |
-| 20 | Avivalista | Columbano (Columbanus) |
-| 21 | Amarração | Amarração da semana: Agostinho de Hipona, João Cassiano, Patrício da Irlanda, Bento de Núrsia, Columba de Iona (Colum Cille), Columbano (Columbanus) |
-| 22 | Avivalista | Gregório Magno |
-| 23 | Avivalista | Simeão, o Novo Teólogo |
-| 24 | Avivalista | Bernardo de Claraval |
-| 25 | Avivalista | Pedro Valdo (Valdès) |
-| 26 | Avivalista | Francisco de Assis |
-| 27 | Avivalista | Domingos de Gusmão |
-| 28 | Amarração | Amarração da semana: Gregório Magno, Simeão, o Novo Teólogo, Bernardo de Claraval, Pedro Valdo (Valdès), Francisco de Assis, Domingos de Gusmão |
-| 29 | Avivalista | Antônio de Lisboa (de Pádua) |
-| 30 | Avivalista | João Tauler |
-| 31 | Avivalista | Catarina de Siena |
-| 32 | Avivalista | John Wycliffe |
-| 33 | Avivalista | Geert Groote (Gerardo Magno) |
-| 34 | Avivalista | Vicente Ferrer |
-| 35 | Amarração | Amarração da semana: Antônio de Lisboa (de Pádua), João Tauler, Catarina de Siena, John Wycliffe, Geert Groote (Gerardo Magno), Vicente Ferrer |
-| 36 | Avivalista | Jan Hus |
-| 37 | Avivalista | Tomás de Kempis |
-| 38 | Avivalista | Girolamo Savonarola |
-| 39 | Avivalista | Martinho Lutero |
-| 40 | Avivalista | Menno Simons |
-| 41 | Avivalista | Inácio de Loyola |
-| 42 | Amarração | Amarração da semana: Jan Hus, Tomás de Kempis, Girolamo Savonarola, Martinho Lutero, Menno Simons, Inácio de Loyola |
-| 43 | Avivalista | João Calvino |
-| 44 | Avivalista | John Knox |
-| 45 | Avivalista | Teresa de Ávila (Teresa de Jesus) |
-| 46 | Avivalista | João da Cruz |
-| 47 | Avivalista | Johann Arndt |
-| 48 | Avivalista | John Livingstone |
-| 49 | Amarração | Amarração da semana: João Calvino, John Knox, Teresa de Ávila (Teresa de Jesus), João da Cruz, Johann Arndt, John Livingstone |
-| 50 | Avivalista | Richard Baxter |
-| 51 | Avivalista | George Fox |
-| 52 | Avivalista | John Bunyan |
-| 53 | Avivalista | Irmão Lourenço da Ressurreição |
-| 54 | Avivalista | Philipp Jakob Spener |
-| 55 | Avivalista | Madame Guyon (Jeanne-Marie Bouvier de La Motte) |
-| 56 | Amarração | Amarração da semana: Richard Baxter, George Fox, John Bunyan, Irmão Lourenço da Ressurreição, Philipp Jakob Spener, Madame Guyon (Jeanne-Marie Bouvier de La Motte) |
-| 57 | Avivalista | August Hermann Francke |
-| 58 | Avivalista | François Fénelon |
-| 59 | Avivalista | Theodorus Jacobus Frelinghuysen |
-| 60 | Avivalista | Nikolaus Ludwig von Zinzendorf |
-| 61 | Avivalista | Griffith Jones de Llanddowror |
-| 62 | Avivalista | Gilbert Tennent |
-| 63 | Amarração | Amarração da semana: August Hermann Francke, François Fénelon, Theodorus Jacobus Frelinghuysen, Nikolaus Ludwig von Zinzendorf, Griffith Jones de Llanddowror, Gilbert Tennent |
-| 64 | Avivalista | Jonathan Edwards |
-| 65 | Avivalista | Daniel Rowland |
-| 66 | Avivalista | Howell Harris |
-| 67 | Avivalista | Peter Böhler |
-| 68 | Avivalista | Charles Wesley |
-| 69 | Avivalista | John Wesley |
-| 70 | Amarração | Amarração da semana: Jonathan Edwards, Daniel Rowland, Howell Harris, Peter Böhler, Charles Wesley, John Wesley |
-| 71 | Avivalista | George Whitefield |
-| 72 | Avivalista | David Brainerd |
-| 73 | Avivalista | John Fletcher (Jean Guillaume de la Fléchère) |
-| 74 | Avivalista | Francis Asbury |
-| 75 | Avivalista | William Carey |
-| 76 | Avivalista | Hans Nielsen Hauge |
-| 77 | Amarração | Amarração da semana: George Whitefield, David Brainerd, John Fletcher (Jean Guillaume de la Fléchère), Francis Asbury, William Carey, Hans Nielsen Hauge |
-| 78 | Avivalista | James McGready |
-| 79 | Avivalista | Barton W. Stone |
-| 80 | Avivalista | Timothy Dwight |
-| 81 | Avivalista | Peter Cartwright |
-| 82 | Avivalista | Asahel Nettleton |
-| 83 | Avivalista | Thomas Chalmers |
-| 84 | Amarração | Amarração da semana: James McGready, Barton W. Stone, Timothy Dwight, Peter Cartwright, Asahel Nettleton, Thomas Chalmers |
-| 85 | Avivalista | Charles G. Finney |
-| 86 | Avivalista | Edward Irving |
-| 87 | Avivalista | George Müller |
-| 88 | Avivalista | Phoebe Palmer |
-| 89 | Avivalista | Robert Murray M’Cheyne |
-| 90 | Avivalista | William Chalmers Burns |
-| 91 | Amarração | Amarração da semana: Charles G. Finney, Edward Irving, George Müller, Phoebe Palmer, Robert Murray M’Cheyne, William Chalmers Burns |
-| 92 | Avivalista | Johann Christoph Blumhardt |
-| 93 | Avivalista | Robert Reid Kalley |
-| 94 | Avivalista | Charles Haddon Spurgeon |
-| 95 | Avivalista | Jeremiah Lanphier |
-| 96 | Avivalista | Andrew Murray |
-| 97 | Avivalista | James Hudson Taylor |
-| 98 | Amarração | Amarração da semana: Johann Christoph Blumhardt, Robert Reid Kalley, Charles Haddon Spurgeon, Jeremiah Lanphier, Andrew Murray, James Hudson Taylor |
-| 99 | Avivalista | William Booth |
-| 100 | Avivalista | Catherine Booth |
-| 101 | Avivalista | Amanda Berry Smith |
-| 102 | Avivalista | Charles Cullis |
-| 103 | Avivalista | Dwight L. Moody |
-| 104 | Avivalista | Maria Woodworth-Etter |
-| 105 | Amarração | Amarração da semana: William Booth, Catherine Booth, Amanda Berry Smith, Charles Cullis, Dwight L. Moody, Maria Woodworth-Etter |
-| 106 | Avivalista | A. B. Simpson |
-| 107 | Avivalista | E. M. Bounds |
-| 108 | Avivalista | John Alexander Dowie |
-| 109 | Avivalista | Charles F. Parham |
-| 110 | Avivalista | R. A. Torrey |
-| 111 | Avivalista | Robert A. Hardie |
-| 112 | Amarração | Amarração da semana: A. B. Simpson, E. M. Bounds, John Alexander Dowie, Charles F. Parham, R. A. Torrey, Robert A. Hardie |
-| 113 | Avivalista | Seth Joshua |
-| 114 | Avivalista | Evan Roberts |
-| 115 | Avivalista | John “Praying” Hyde (John Nelson Hyde) |
-| 116 | Avivalista | Pandita Ramabai |
-| 117 | Avivalista | Frank Bartleman |
-| 118 | Avivalista | William J. Seymour |
-| 119 | Amarração | Amarração da semana: Seth Joshua, Evan Roberts, John “Praying” Hyde (John Nelson Hyde), Pandita Ramabai, Frank Bartleman, William J. Seymour |
-| 120 | Avivalista | Charles H. Mason |
-| 121 | Avivalista | Kil Sun-ju (Gil Seon-ju) |
-| 122 | Avivalista | Thomas Ball Barratt |
-| 123 | Avivalista | Alexander A. Boddy |
-| 124 | Avivalista | John G. Lake |
-| 125 | Avivalista | Jonathan Goforth |
-| 126 | Amarração | Amarração da semana: Charles H. Mason, Kil Sun-ju (Gil Seon-ju), Thomas Ball Barratt, Alexander A. Boddy, John G. Lake, Jonathan Goforth |
-| 127 | Avivalista | Billy Sunday |
-| 128 | Avivalista | Luigi (Louis) Francescon |
-| 129 | Avivalista | William H. Durham |
-| 130 | Avivalista | Daniel Berg |
-| 131 | Avivalista | Gunnar Vingren |
-| 132 | Avivalista | Sadhu Sundar Singh |
-| 133 | Amarração | Amarração da semana: Billy Sunday, Luigi (Louis) Francescon, William H. Durham, Daniel Berg, Gunnar Vingren, Sadhu Sundar Singh |
-| 134 | Avivalista | Lewi Pethrus |
-| 135 | Avivalista | William Wadé Harris |
-| 136 | Avivalista | Smith Wigglesworth |
-| 137 | Avivalista | F. F. Bosworth |
-| 138 | Avivalista | Simon Kimbangu |
-| 139 | Avivalista | Aimee Semple McPherson |
-| 140 | Amarração | Amarração da semana: Lewi Pethrus, William Wadé Harris, Smith Wigglesworth, F. F. Bosworth, Simon Kimbangu, Aimee Semple McPherson |
-| 141 | Avivalista | Charles S. Price |
-| 142 | Avivalista | Rees Howells |
-| 143 | Avivalista | E. W. Kenyon |
-| 144 | Avivalista | George Jeffreys |
-| 145 | Avivalista | Watchman Nee (Ni Tuosheng) |
-| 146 | Avivalista | Joseph Ayo Babalola |
-| 147 | Amarração | Amarração da semana: Charles S. Price, Rees Howells, E. W. Kenyon, George Jeffreys, Watchman Nee (Ni Tuosheng), Joseph Ayo Babalola |
-| 148 | Avivalista | John Sung (Song Shangjie) |
-| 149 | Avivalista | Joe Church (John Edward Church) |
-| 150 | Avivalista | Kathryn Kuhlman |
-| 151 | Avivalista | William Branham |
-| 152 | Avivalista | A. W. Tozer |
-| 153 | Avivalista | Gordon Lindsay |
-| 154 | Amarração | Amarração da semana: John Sung (Song Shangjie), Joe Church (John Edward Church), Kathryn Kuhlman, William Branham, A. W. Tozer, Gordon Lindsay |
-| 155 | Avivalista | Billy Graham |
-| 156 | Avivalista | Duncan Campbell |
-| 157 | Avivalista | Oral Roberts |
-| 158 | Avivalista | Rosalee Mills Appleby |
-| 159 | Avivalista | T. L. Osborn |
-| 160 | Avivalista | Demos Shakarian |
-| 161 | Amarração | Amarração da semana: Billy Graham, Duncan Campbell, Oral Roberts, Rosalee Mills Appleby, T. L. Osborn, Demos Shakarian |
-| 162 | Avivalista | David du Plessis |
-| 163 | Avivalista | Tommy Hicks |
-| 164 | Avivalista | Manoel de Mello |
-| 165 | Avivalista | Lester Sumrall |
-| 166 | Avivalista | David Yonggi Cho |
-| 167 | Avivalista | Enéas Tognini |
-| 168 | Amarração | Amarração da semana: David du Plessis, Tommy Hicks, Manoel de Mello, Lester Sumrall, David Yonggi Cho, Enéas Tognini |
-| 169 | Avivalista | José Rego do Nascimento |
-| 170 | Avivalista | David Wilkerson |
-| 171 | Avivalista | Leonard Ravenhill |
-| 172 | Avivalista | Robert (Walter Robert) McAlister |
-| 173 | Avivalista | David Martins Miranda |
-| 174 | Avivalista | Festo Kivengere |
-| 175 | Amarração | Amarração da semana: José Rego do Nascimento, David Wilkerson, Leonard Ravenhill, Robert (Walter Robert) McAlister, David Martins Miranda, Festo Kivengere |
-| 176 | Avivalista | Kenneth E. Hagin |
-| 177 | Avivalista | Chuck Smith |
-| 178 | Avivalista | Lonnie Frisbee |
-| 179 | Avivalista | Pe. Haroldo (Harold Joseph) Rahm, SJ |
-| 180 | Avivalista | Benson Idahosa |
-| 181 | Avivalista | Márcio Valadão |
-| 182 | Amarração | Amarração da semana: Kenneth E. Hagin, Chuck Smith, Lonnie Frisbee, Pe. Haroldo (Harold Joseph) Rahm, SJ, Benson Idahosa, Márcio Valadão |
-| 183 | Avivalista | Reinhard Bonnke |
-| 184 | Avivalista | Mons. Jonas Abib |
-| 185 | Avivalista | John Wimber |
-| 186 | Avivalista | Enoch Adeboye |
-| 187 | Avivalista | Carlos Annacondia |
-| 188 | Avivalista | Benny Hinn |
-| 189 | Amarração | Amarração da semana: Reinhard Bonnke, Mons. Jonas Abib, John Wimber, Enoch Adeboye, Carlos Annacondia, Benny Hinn |
-| 190 | Avivalista | Claudio Freidzon |
-| 191 | Avivalista | Nicky Gumbel |
-| 192 | Avivalista | Rodney Howard-Browne |
-| 193 | Avivalista | John Arnott |
-| 194 | Avivalista | Randy Clark |
-| 195 | Avivalista | Steve Hill |
-| 196 | Amarração | Amarração da semana: Claudio Freidzon, Nicky Gumbel, Rodney Howard-Browne, John Arnott, Randy Clark, Steve Hill |
-| 197 | Avivalista | Bill Johnson |
-| 198 | Avivalista | Ana Paula Valadão |
-| 199 | Avivalista | Heidi Baker |
-| 200 | Avivalista | Pete Greig |
-| 201 | Avivalista | Daniel Kolenda |
-| 202 | Amarração | Amarração da semana: Bill Johnson, Ana Paula Valadão, Heidi Baker, Pete Greig, Daniel Kolenda |
-| 203 | Padrão | Uma palavra ouvida como pessoal e obedecida no mesmo dia |
-| 204 | Padrão | A segunda crise: esvaziar-se para ser cheio |
-| 205 | Padrão | Madrugadas e vigílias como hora marcada |
-| 206 | Padrão | Intercessão organizada vem antes do avivamento |
-| 207 | Padrão | Pequenos grupos, regra comum e confissão mútua |
-| 208 | Padrão | Deserto interior: solidão, silêncio e exame de si |
-| 209 | Padrão | Escritura ruminada, memorizada e lida de joelhos |
-| 210 | Padrão | Livros e biografias que geram herdeiros |
-| 211 | Padrão | Mentoria de perto e imposição de mãos em cadeia |
-| 212 | Padrão | Jejum, renúncia e vida simples |
-| 213 | Padrão | Fé para o sustento a serviço dos pobres |
-| 214 | Padrão | Sofrimento e prisão como escola |
+| 1 | Aula inaugural — O cenáculo: o segredo dos dez dias antes do fogo | aula inaugural |
+| 2 | Apóstolo Pedro |  |
+| 3 | John Wesley |  |
+| 4 | Jonathan Edwards |  |
+| 5 | Billy Graham |  |
+| 6 | Charles Haddon Spurgeon |  |
+| 7 | Charles G. Finney |  |
+| 8 | William J. Seymour |  |
+| 9 | Mike Murdock | vivo · fora do heredograma |
+| 10 | George Whitefield |  |
+| 11 | Smith Wigglesworth |  |
+| 12 | Kathryn Kuhlman |  |
+| 13 | George Müller |  |
+| 14 | David Brainerd |  |
+| 15 | E. M. Bounds |  |
+| 16 | Evan Roberts |  |
+| 17 | James Hudson Taylor |  |
+| 18 | Leonard Ravenhill |  |
+| 19 | David Wilkerson |  |
+| 20 | Rees Howells |  |
+| 21 | A. W. Tozer |  |
+| 22 | Dwight L. Moody |  |
+| 23 | Martinho Lutero |  |
+| 24 | Nikolaus Ludwig von Zinzendorf |  |
+| 25 | Robert Murray M’Cheyne |  |
+| 26 | John “Praying” Hyde (John Nelson Hyde) |  |
+| 27 | Andrew Murray |  |
+| 28 | August Hermann Francke |  |
+| 29 | Agostinho de Hipona |  |
+| 30 | Bernardo de Claraval |  |
+| 31 | Francisco de Assis |  |
+| 32 | David Yonggi Cho |  |
+| 33 | Oral Roberts |  |
+| 34 | Aimee Semple McPherson |  |
+| 35 | Charles F. Parham |  |
+| 36 | John G. Lake |  |
+| 37 | Duncan Campbell |  |
+| 38 | Jonathan Goforth |  |
+| 39 | Francis Asbury |  |
+| 40 | William Booth |  |
+| 41 | Catherine Booth |  |
+| 42 | Watchman Nee (Ni Tuosheng) |  |
+| 43 | Sadhu Sundar Singh |  |
+| 44 | Reinhard Bonnke |  |
+| 45 | Benny Hinn | vivo |
+| 46 | Bill Johnson | vivo |
+| 47 | Heidi Baker | vivo |
+| 48 | Randy Clark | vivo |
+| 49 | Gunnar Vingren |  |
+| 50 | Daniel Berg |  |
+| 51 | Enéas Tognini |  |
+| 52 | Robert Reid Kalley |  |
+| 53 | Apóstolo João |  |
+| 54 | Apóstolo Paulo |  |
+| 55 | Policarpo de Esmirna |  |
+| 56 | Ireneu de Lião |  |
+| 57 | Antão do Egito |  |
+| 58 | Atanásio de Alexandria |  |
+| 59 | Basílio de Cesareia (Basílio Magno) |  |
+| 60 | Martinho de Tours |  |
+| 61 | Ambrósio de Milão |  |
+| 62 | João Crisóstomo |  |
+| 63 | João Cassiano |  |
+| 64 | Patrício da Irlanda |  |
+| 65 | Bento de Núrsia |  |
+| 66 | Columba de Iona (Colum Cille) |  |
+| 67 | Columbano (Columbanus) |  |
+| 68 | Gregório Magno |  |
+| 69 | Simeão, o Novo Teólogo |  |
+| 70 | Pedro Valdo (Valdès) |  |
+| 71 | Domingos de Gusmão |  |
+| 72 | Antônio de Lisboa (de Pádua) |  |
+| 73 | João Tauler |  |
+| 74 | Catarina de Siena |  |
+| 75 | John Wycliffe |  |
+| 76 | Geert Groote (Gerardo Magno) |  |
+| 77 | Vicente Ferrer |  |
+| 78 | Jan Hus |  |
+| 79 | Tomás de Kempis |  |
+| 80 | Girolamo Savonarola |  |
+| 81 | Menno Simons |  |
+| 82 | Inácio de Loyola |  |
+| 83 | João Calvino |  |
+| 84 | John Knox |  |
+| 85 | Teresa de Ávila (Teresa de Jesus) |  |
+| 86 | João da Cruz |  |
+| 87 | Johann Arndt |  |
+| 88 | John Livingstone |  |
+| 89 | Richard Baxter |  |
+| 90 | George Fox |  |
+| 91 | John Bunyan |  |
+| 92 | Irmão Lourenço da Ressurreição |  |
+| 93 | Philipp Jakob Spener |  |
+| 94 | Madame Guyon (Jeanne-Marie Bouvier de La Motte) |  |
+| 95 | François Fénelon |  |
+| 96 | Theodorus Jacobus Frelinghuysen |  |
+| 97 | Griffith Jones de Llanddowror |  |
+| 98 | Gilbert Tennent |  |
+| 99 | Daniel Rowland |  |
+| 100 | Howell Harris |  |
+| 101 | Peter Böhler |  |
+| 102 | Charles Wesley |  |
+| 103 | John Fletcher (Jean Guillaume de la Fléchère) |  |
+| 104 | William Carey |  |
+| 105 | Hans Nielsen Hauge |  |
+| 106 | James McGready |  |
+| 107 | Barton W. Stone |  |
+| 108 | Timothy Dwight |  |
+| 109 | Peter Cartwright |  |
+| 110 | Asahel Nettleton |  |
+| 111 | Thomas Chalmers |  |
+| 112 | Edward Irving |  |
+| 113 | Phoebe Palmer |  |
+| 114 | William Chalmers Burns |  |
+| 115 | Johann Christoph Blumhardt |  |
+| 116 | Jeremiah Lanphier |  |
+| 117 | Amanda Berry Smith |  |
+| 118 | Charles Cullis |  |
+| 119 | Maria Woodworth-Etter |  |
+| 120 | A. B. Simpson |  |
+| 121 | John Alexander Dowie |  |
+| 122 | R. A. Torrey |  |
+| 123 | Robert A. Hardie |  |
+| 124 | Seth Joshua |  |
+| 125 | Pandita Ramabai |  |
+| 126 | Frank Bartleman |  |
+| 127 | Charles H. Mason |  |
+| 128 | Kil Sun-ju (Gil Seon-ju) |  |
+| 129 | Thomas Ball Barratt |  |
+| 130 | Alexander A. Boddy |  |
+| 131 | Billy Sunday |  |
+| 132 | Luigi (Louis) Francescon |  |
+| 133 | William H. Durham |  |
+| 134 | Lewi Pethrus |  |
+| 135 | William Wadé Harris |  |
+| 136 | F. F. Bosworth |  |
+| 137 | Simon Kimbangu |  |
+| 138 | Charles S. Price |  |
+| 139 | E. W. Kenyon |  |
+| 140 | George Jeffreys |  |
+| 141 | Joseph Ayo Babalola |  |
+| 142 | John Sung (Song Shangjie) |  |
+| 143 | Joe Church (John Edward Church) |  |
+| 144 | William Branham |  |
+| 145 | Gordon Lindsay |  |
+| 146 | Rosalee Mills Appleby |  |
+| 147 | T. L. Osborn |  |
+| 148 | Demos Shakarian |  |
+| 149 | David du Plessis |  |
+| 150 | Tommy Hicks |  |
+| 151 | Manoel de Mello |  |
+| 152 | Lester Sumrall |  |
+| 153 | José Rego do Nascimento | vivo |
+| 154 | Robert (Walter Robert) McAlister |  |
+| 155 | David Martins Miranda |  |
+| 156 | Festo Kivengere |  |
+| 157 | Kenneth E. Hagin |  |
+| 158 | Chuck Smith |  |
+| 159 | Lonnie Frisbee |  |
+| 160 | Pe. Haroldo (Harold Joseph) Rahm, SJ |  |
+| 161 | Benson Idahosa |  |
+| 162 | Márcio Valadão | vivo |
+| 163 | Mons. Jonas Abib |  |
+| 164 | John Wimber |  |
+| 165 | Enoch Adeboye | vivo |
+| 166 | Carlos Annacondia | vivo |
+| 167 | Claudio Freidzon | vivo |
+| 168 | Nicky Gumbel | vivo |
+| 169 | Rodney Howard-Browne | vivo |
+| 170 | John Arnott | vivo |
+| 171 | Steve Hill |  |
+| 172 | Ana Paula Valadão | vivo |
+| 173 | Pete Greig | vivo |
+| 174 | Daniel Kolenda | vivo |

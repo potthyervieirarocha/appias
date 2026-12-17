@@ -1,67 +1,53 @@
 {
  "nome": "Mentoria de Avivalistas",
  "inicio": "2026-12-18",
- "total_dias": 174,
- "regra": "Um mentor por dia. O dia 1 é a aula inaugural sobre o Pentecostes. O dia 2 é o apóstolo Pedro, como a aula inaugural anuncia. Do dia 3 ao 52 vêm os mentores de maior impacto, começando pelos que o Pr. Potthyer pediu (John Wesley, Jonathan Edwards, Billy Graham, Spurgeon, Finney, William Seymour da Rua Azusa e Mike Murdock), alternando as épocas. Depois seguem os demais nomes do heredograma em ordem cronológica. Ao terminar, recomeça como \"Segunda volta\", aprofundando o que ficou de fora. Nomes novos pedidos pelo Pr. Potthyer entram logo depois do dia em curso.",
+ "total_dias": 173,
+ "regra": "Um mentor por dia, e cada aula é dada por ele, à mesa, como pai que ensina o filho. Do dia 1 ao 51 vêm os mentores de maior impacto, começando pelos que o Pr. Potthyer pediu (Charles Finney, John Wesley, Jonathan Edwards, Billy Graham, Spurgeon, William Seymour da Rua Azusa e Mike Murdock), alternando as épocas. Depois seguem os demais nomes do heredograma em ordem cronológica, começando pelos apóstolos. Ao terminar, recomeça como \"Segunda volta\", aprofundando o que ficou de fora. Nomes novos pedidos pelo Pr. Potthyer entram logo depois do dia em curso.",
  "dias": [
   {
    "dia": 1,
-   "tipo": "tema",
-   "id": "pentecostes",
-   "titulo": "Aula inaugural — O cenáculo: o segredo dos dez dias antes do fogo",
-   "vivo": false
-  },
-  {
-   "dia": 2,
-   "tipo": "mentor",
-   "id": "pedro",
-   "titulo": "Apóstolo Pedro",
-   "vivo": false
-  },
-  {
-   "dia": 3,
-   "tipo": "mentor",
-   "id": "john-wesley",
-   "titulo": "John Wesley",
-   "vivo": false
-  },
-  {
-   "dia": 4,
-   "tipo": "mentor",
-   "id": "edwards",
-   "titulo": "Jonathan Edwards",
-   "vivo": false
-  },
-  {
-   "dia": 5,
-   "tipo": "mentor",
-   "id": "billy-graham",
-   "titulo": "Billy Graham",
-   "vivo": false
-  },
-  {
-   "dia": 6,
-   "tipo": "mentor",
-   "id": "spurgeon",
-   "titulo": "Charles Haddon Spurgeon",
-   "vivo": false
-  },
-  {
-   "dia": 7,
    "tipo": "mentor",
    "id": "finney",
    "titulo": "Charles G. Finney",
    "vivo": false
   },
   {
-   "dia": 8,
+   "dia": 2,
+   "tipo": "mentor",
+   "id": "john-wesley",
+   "titulo": "John Wesley",
+   "vivo": false
+  },
+  {
+   "dia": 3,
+   "tipo": "mentor",
+   "id": "edwards",
+   "titulo": "Jonathan Edwards",
+   "vivo": false
+  },
+  {
+   "dia": 4,
+   "tipo": "mentor",
+   "id": "billy-graham",
+   "titulo": "Billy Graham",
+   "vivo": false
+  },
+  {
+   "dia": 5,
+   "tipo": "mentor",
+   "id": "spurgeon",
+   "titulo": "Charles Haddon Spurgeon",
+   "vivo": false
+  },
+  {
+   "dia": 6,
    "tipo": "mentor",
    "id": "seymour",
    "titulo": "William J. Seymour",
    "vivo": false
   },
   {
-   "dia": 9,
+   "dia": 7,
    "tipo": "mentor",
    "id": "mike-murdock",
    "titulo": "Mike Murdock",
@@ -70,1008 +56,1015 @@
    "nota": "Não está no heredograma: pesquisar nos livros dele (Wisdom Keys / Chaves de Sabedoria, The Assignment, The Law of Recognition e outros) e em fontes jornalísticas; incluir as críticas ao ensino da semente da fé e a investigação financeira do Senado americano (Comissão de Finanças, senador Grassley, 2007–2011)."
   },
   {
-   "dia": 10,
+   "dia": 8,
    "tipo": "mentor",
    "id": "whitefield",
    "titulo": "George Whitefield",
    "vivo": false
   },
   {
-   "dia": 11,
+   "dia": 9,
    "tipo": "mentor",
    "id": "wigglesworth",
    "titulo": "Smith Wigglesworth",
    "vivo": false
   },
   {
-   "dia": 12,
+   "dia": 10,
    "tipo": "mentor",
    "id": "kuhlman",
    "titulo": "Kathryn Kuhlman",
    "vivo": false
   },
   {
-   "dia": 13,
+   "dia": 11,
    "tipo": "mentor",
    "id": "muller",
    "titulo": "George Müller",
    "vivo": false
   },
   {
-   "dia": 14,
+   "dia": 12,
    "tipo": "mentor",
    "id": "brainerd",
    "titulo": "David Brainerd",
    "vivo": false
   },
   {
-   "dia": 15,
+   "dia": 13,
    "tipo": "mentor",
    "id": "bounds",
    "titulo": "E. M. Bounds",
    "vivo": false
   },
   {
-   "dia": 16,
+   "dia": 14,
    "tipo": "mentor",
    "id": "evan-roberts",
    "titulo": "Evan Roberts",
    "vivo": false
   },
   {
-   "dia": 17,
+   "dia": 15,
    "tipo": "mentor",
    "id": "hudson-taylor",
    "titulo": "James Hudson Taylor",
    "vivo": false
   },
   {
-   "dia": 18,
+   "dia": 16,
    "tipo": "mentor",
    "id": "ravenhill",
    "titulo": "Leonard Ravenhill",
    "vivo": false
   },
   {
-   "dia": 19,
+   "dia": 17,
    "tipo": "mentor",
    "id": "wilkerson",
    "titulo": "David Wilkerson",
    "vivo": false
   },
   {
-   "dia": 20,
+   "dia": 18,
    "tipo": "mentor",
    "id": "rees-howells",
    "titulo": "Rees Howells",
    "vivo": false
   },
   {
-   "dia": 21,
+   "dia": 19,
    "tipo": "mentor",
    "id": "tozer",
    "titulo": "A. W. Tozer",
    "vivo": false
   },
   {
-   "dia": 22,
+   "dia": 20,
    "tipo": "mentor",
    "id": "moody",
    "titulo": "Dwight L. Moody",
    "vivo": false
   },
   {
-   "dia": 23,
+   "dia": 21,
    "tipo": "mentor",
    "id": "lutero",
    "titulo": "Martinho Lutero",
    "vivo": false
   },
   {
-   "dia": 24,
+   "dia": 22,
    "tipo": "mentor",
    "id": "zinzendorf",
    "titulo": "Nikolaus Ludwig von Zinzendorf",
    "vivo": false
   },
   {
-   "dia": 25,
+   "dia": 23,
    "tipo": "mentor",
    "id": "mcheyne",
    "titulo": "Robert Murray M’Cheyne",
    "vivo": false
   },
   {
-   "dia": 26,
+   "dia": 24,
    "tipo": "mentor",
    "id": "hyde",
    "titulo": "John “Praying” Hyde (John Nelson Hyde)",
    "vivo": false
   },
   {
-   "dia": 27,
+   "dia": 25,
    "tipo": "mentor",
    "id": "andrew-murray",
    "titulo": "Andrew Murray",
    "vivo": false
   },
   {
-   "dia": 28,
+   "dia": 26,
    "tipo": "mentor",
    "id": "francke",
    "titulo": "August Hermann Francke",
    "vivo": false
   },
   {
-   "dia": 29,
+   "dia": 27,
    "tipo": "mentor",
    "id": "agostinho",
    "titulo": "Agostinho de Hipona",
    "vivo": false
   },
   {
-   "dia": 30,
+   "dia": 28,
    "tipo": "mentor",
    "id": "bernardo",
    "titulo": "Bernardo de Claraval",
    "vivo": false
   },
   {
-   "dia": 31,
+   "dia": 29,
    "tipo": "mentor",
    "id": "francisco",
    "titulo": "Francisco de Assis",
    "vivo": false
   },
   {
-   "dia": 32,
+   "dia": 30,
    "tipo": "mentor",
    "id": "cho",
    "titulo": "David Yonggi Cho",
    "vivo": false
   },
   {
-   "dia": 33,
+   "dia": 31,
    "tipo": "mentor",
    "id": "oral-roberts",
    "titulo": "Oral Roberts",
    "vivo": false
   },
   {
-   "dia": 34,
+   "dia": 32,
    "tipo": "mentor",
    "id": "aimee",
    "titulo": "Aimee Semple McPherson",
    "vivo": false
   },
   {
-   "dia": 35,
+   "dia": 33,
    "tipo": "mentor",
    "id": "parham",
    "titulo": "Charles F. Parham",
    "vivo": false
   },
   {
-   "dia": 36,
+   "dia": 34,
    "tipo": "mentor",
    "id": "lake",
    "titulo": "John G. Lake",
    "vivo": false
   },
   {
-   "dia": 37,
+   "dia": 35,
    "tipo": "mentor",
    "id": "duncan-campbell",
    "titulo": "Duncan Campbell",
    "vivo": false
   },
   {
-   "dia": 38,
+   "dia": 36,
    "tipo": "mentor",
    "id": "goforth",
    "titulo": "Jonathan Goforth",
    "vivo": false
   },
   {
-   "dia": 39,
+   "dia": 37,
    "tipo": "mentor",
    "id": "asbury",
    "titulo": "Francis Asbury",
    "vivo": false
   },
   {
-   "dia": 40,
+   "dia": 38,
    "tipo": "mentor",
    "id": "william-booth",
    "titulo": "William Booth",
    "vivo": false
   },
   {
-   "dia": 41,
+   "dia": 39,
    "tipo": "mentor",
    "id": "catherine-booth",
    "titulo": "Catherine Booth",
    "vivo": false
   },
   {
-   "dia": 42,
+   "dia": 40,
    "tipo": "mentor",
    "id": "nee",
    "titulo": "Watchman Nee (Ni Tuosheng)",
    "vivo": false
   },
   {
-   "dia": 43,
+   "dia": 41,
    "tipo": "mentor",
    "id": "sundar-singh",
    "titulo": "Sadhu Sundar Singh",
    "vivo": false
   },
   {
-   "dia": 44,
+   "dia": 42,
    "tipo": "mentor",
    "id": "bonnke",
    "titulo": "Reinhard Bonnke",
    "vivo": false
   },
   {
-   "dia": 45,
+   "dia": 43,
    "tipo": "mentor",
    "id": "hinn",
    "titulo": "Benny Hinn",
    "vivo": true
   },
   {
-   "dia": 46,
+   "dia": 44,
    "tipo": "mentor",
    "id": "bill-johnson",
    "titulo": "Bill Johnson",
    "vivo": true
   },
   {
-   "dia": 47,
+   "dia": 45,
    "tipo": "mentor",
    "id": "heidi-baker",
    "titulo": "Heidi Baker",
    "vivo": true
   },
   {
-   "dia": 48,
+   "dia": 46,
    "tipo": "mentor",
    "id": "randy-clark",
    "titulo": "Randy Clark",
    "vivo": true
   },
   {
-   "dia": 49,
+   "dia": 47,
    "tipo": "mentor",
    "id": "vingren",
    "titulo": "Gunnar Vingren",
    "vivo": false
   },
   {
-   "dia": 50,
+   "dia": 48,
    "tipo": "mentor",
    "id": "berg",
    "titulo": "Daniel Berg",
    "vivo": false
   },
   {
-   "dia": 51,
+   "dia": 49,
    "tipo": "mentor",
    "id": "tognini",
    "titulo": "Enéas Tognini",
    "vivo": false
   },
   {
-   "dia": 52,
+   "dia": 50,
    "tipo": "mentor",
    "id": "kalley",
    "titulo": "Robert Reid Kalley",
    "vivo": false
   },
   {
-   "dia": 53,
+   "dia": 51,
+   "tipo": "mentor",
+   "id": "pedro",
+   "titulo": "Apóstolo Pedro",
+   "vivo": false
+  },
+  {
+   "dia": 52,
    "tipo": "mentor",
    "id": "joao-apostolo",
    "titulo": "Apóstolo João",
    "vivo": false
   },
   {
-   "dia": 54,
+   "dia": 53,
    "tipo": "mentor",
    "id": "paulo",
    "titulo": "Apóstolo Paulo",
    "vivo": false
   },
   {
-   "dia": 55,
+   "dia": 54,
    "tipo": "mentor",
    "id": "policarpo",
    "titulo": "Policarpo de Esmirna",
    "vivo": false
   },
   {
-   "dia": 56,
+   "dia": 55,
    "tipo": "mentor",
    "id": "ireneu",
    "titulo": "Ireneu de Lião",
    "vivo": false
   },
   {
-   "dia": 57,
+   "dia": 56,
    "tipo": "mentor",
    "id": "antao",
    "titulo": "Antão do Egito",
    "vivo": false
   },
   {
-   "dia": 58,
+   "dia": 57,
    "tipo": "mentor",
    "id": "atanasio",
    "titulo": "Atanásio de Alexandria",
    "vivo": false
   },
   {
-   "dia": 59,
+   "dia": 58,
    "tipo": "mentor",
    "id": "basilio",
    "titulo": "Basílio de Cesareia (Basílio Magno)",
    "vivo": false
   },
   {
-   "dia": 60,
+   "dia": 59,
    "tipo": "mentor",
    "id": "martinho-tours",
    "titulo": "Martinho de Tours",
    "vivo": false
   },
   {
-   "dia": 61,
+   "dia": 60,
    "tipo": "mentor",
    "id": "ambrosio",
    "titulo": "Ambrósio de Milão",
    "vivo": false
   },
   {
-   "dia": 62,
+   "dia": 61,
    "tipo": "mentor",
    "id": "crisostomo",
    "titulo": "João Crisóstomo",
    "vivo": false
   },
   {
-   "dia": 63,
+   "dia": 62,
    "tipo": "mentor",
    "id": "cassiano",
    "titulo": "João Cassiano",
    "vivo": false
   },
   {
-   "dia": 64,
+   "dia": 63,
    "tipo": "mentor",
    "id": "patricio",
    "titulo": "Patrício da Irlanda",
    "vivo": false
   },
   {
-   "dia": 65,
+   "dia": 64,
    "tipo": "mentor",
    "id": "bento",
    "titulo": "Bento de Núrsia",
    "vivo": false
   },
   {
-   "dia": 66,
+   "dia": 65,
    "tipo": "mentor",
    "id": "columba",
    "titulo": "Columba de Iona (Colum Cille)",
    "vivo": false
   },
   {
-   "dia": 67,
+   "dia": 66,
    "tipo": "mentor",
    "id": "columbano",
    "titulo": "Columbano (Columbanus)",
    "vivo": false
   },
   {
-   "dia": 68,
+   "dia": 67,
    "tipo": "mentor",
    "id": "gregorio-magno",
    "titulo": "Gregório Magno",
    "vivo": false
   },
   {
-   "dia": 69,
+   "dia": 68,
    "tipo": "mentor",
    "id": "simeao-nt",
    "titulo": "Simeão, o Novo Teólogo",
    "vivo": false
   },
   {
-   "dia": 70,
+   "dia": 69,
    "tipo": "mentor",
    "id": "valdo",
    "titulo": "Pedro Valdo (Valdès)",
    "vivo": false
   },
   {
-   "dia": 71,
+   "dia": 70,
    "tipo": "mentor",
    "id": "domingos",
    "titulo": "Domingos de Gusmão",
    "vivo": false
   },
   {
-   "dia": 72,
+   "dia": 71,
    "tipo": "mentor",
    "id": "antonio-padua",
    "titulo": "Antônio de Lisboa (de Pádua)",
    "vivo": false
   },
   {
-   "dia": 73,
+   "dia": 72,
    "tipo": "mentor",
    "id": "tauler",
    "titulo": "João Tauler",
    "vivo": false
   },
   {
-   "dia": 74,
+   "dia": 73,
    "tipo": "mentor",
    "id": "catarina-siena",
    "titulo": "Catarina de Siena",
    "vivo": false
   },
   {
-   "dia": 75,
+   "dia": 74,
    "tipo": "mentor",
    "id": "wycliffe",
    "titulo": "John Wycliffe",
    "vivo": false
   },
   {
-   "dia": 76,
+   "dia": 75,
    "tipo": "mentor",
    "id": "groote",
    "titulo": "Geert Groote (Gerardo Magno)",
    "vivo": false
   },
   {
-   "dia": 77,
+   "dia": 76,
    "tipo": "mentor",
    "id": "vicente-ferrer",
    "titulo": "Vicente Ferrer",
    "vivo": false
   },
   {
-   "dia": 78,
+   "dia": 77,
    "tipo": "mentor",
    "id": "hus",
    "titulo": "Jan Hus",
    "vivo": false
   },
   {
-   "dia": 79,
+   "dia": 78,
    "tipo": "mentor",
    "id": "kempis",
    "titulo": "Tomás de Kempis",
    "vivo": false
   },
   {
-   "dia": 80,
+   "dia": 79,
    "tipo": "mentor",
    "id": "savonarola",
    "titulo": "Girolamo Savonarola",
    "vivo": false
   },
   {
-   "dia": 81,
+   "dia": 80,
    "tipo": "mentor",
    "id": "menno",
    "titulo": "Menno Simons",
    "vivo": false
   },
   {
-   "dia": 82,
+   "dia": 81,
    "tipo": "mentor",
    "id": "inacio-loyola",
    "titulo": "Inácio de Loyola",
    "vivo": false
   },
   {
-   "dia": 83,
+   "dia": 82,
    "tipo": "mentor",
    "id": "calvino",
    "titulo": "João Calvino",
    "vivo": false
   },
   {
-   "dia": 84,
+   "dia": 83,
    "tipo": "mentor",
    "id": "knox",
    "titulo": "John Knox",
    "vivo": false
   },
   {
-   "dia": 85,
+   "dia": 84,
    "tipo": "mentor",
    "id": "teresa-avila",
    "titulo": "Teresa de Ávila (Teresa de Jesus)",
    "vivo": false
   },
   {
-   "dia": 86,
+   "dia": 85,
    "tipo": "mentor",
    "id": "joao-cruz",
    "titulo": "João da Cruz",
    "vivo": false
   },
   {
-   "dia": 87,
+   "dia": 86,
    "tipo": "mentor",
    "id": "arndt",
    "titulo": "Johann Arndt",
    "vivo": false
   },
   {
-   "dia": 88,
+   "dia": 87,
    "tipo": "mentor",
    "id": "livingstone",
    "titulo": "John Livingstone",
    "vivo": false
   },
   {
-   "dia": 89,
+   "dia": 88,
    "tipo": "mentor",
    "id": "baxter",
    "titulo": "Richard Baxter",
    "vivo": false
   },
   {
-   "dia": 90,
+   "dia": 89,
    "tipo": "mentor",
    "id": "fox",
    "titulo": "George Fox",
    "vivo": false
   },
   {
-   "dia": 91,
+   "dia": 90,
    "tipo": "mentor",
    "id": "bunyan",
    "titulo": "John Bunyan",
    "vivo": false
   },
   {
-   "dia": 92,
+   "dia": 91,
    "tipo": "mentor",
    "id": "lourenco",
    "titulo": "Irmão Lourenço da Ressurreição",
    "vivo": false
   },
   {
-   "dia": 93,
+   "dia": 92,
    "tipo": "mentor",
    "id": "spener",
    "titulo": "Philipp Jakob Spener",
    "vivo": false
   },
   {
-   "dia": 94,
+   "dia": 93,
    "tipo": "mentor",
    "id": "guyon",
    "titulo": "Madame Guyon (Jeanne-Marie Bouvier de La Motte)",
    "vivo": false
   },
   {
-   "dia": 95,
+   "dia": 94,
    "tipo": "mentor",
    "id": "fenelon",
    "titulo": "François Fénelon",
    "vivo": false
   },
   {
-   "dia": 96,
+   "dia": 95,
    "tipo": "mentor",
    "id": "frelinghuysen",
    "titulo": "Theodorus Jacobus Frelinghuysen",
    "vivo": false
   },
   {
-   "dia": 97,
+   "dia": 96,
    "tipo": "mentor",
    "id": "griffith-jones",
    "titulo": "Griffith Jones de Llanddowror",
    "vivo": false
   },
   {
-   "dia": 98,
+   "dia": 97,
    "tipo": "mentor",
    "id": "gilbert-tennent",
    "titulo": "Gilbert Tennent",
    "vivo": false
   },
   {
-   "dia": 99,
+   "dia": 98,
    "tipo": "mentor",
    "id": "daniel-rowland",
    "titulo": "Daniel Rowland",
    "vivo": false
   },
   {
-   "dia": 100,
+   "dia": 99,
    "tipo": "mentor",
    "id": "howell-harris",
    "titulo": "Howell Harris",
    "vivo": false
   },
   {
-   "dia": 101,
+   "dia": 100,
    "tipo": "mentor",
    "id": "bohler",
    "titulo": "Peter Böhler",
    "vivo": false
   },
   {
-   "dia": 102,
+   "dia": 101,
    "tipo": "mentor",
    "id": "charles-wesley",
    "titulo": "Charles Wesley",
    "vivo": false
   },
   {
-   "dia": 103,
+   "dia": 102,
    "tipo": "mentor",
    "id": "fletcher",
    "titulo": "John Fletcher (Jean Guillaume de la Fléchère)",
    "vivo": false
   },
   {
-   "dia": 104,
+   "dia": 103,
    "tipo": "mentor",
    "id": "carey",
    "titulo": "William Carey",
    "vivo": false
   },
   {
-   "dia": 105,
+   "dia": 104,
    "tipo": "mentor",
    "id": "hauge",
    "titulo": "Hans Nielsen Hauge",
    "vivo": false
   },
   {
-   "dia": 106,
+   "dia": 105,
    "tipo": "mentor",
    "id": "mcgready",
    "titulo": "James McGready",
    "vivo": false
   },
   {
-   "dia": 107,
+   "dia": 106,
    "tipo": "mentor",
    "id": "barton-stone",
    "titulo": "Barton W. Stone",
    "vivo": false
   },
   {
-   "dia": 108,
+   "dia": 107,
    "tipo": "mentor",
    "id": "dwight",
    "titulo": "Timothy Dwight",
    "vivo": false
   },
   {
-   "dia": 109,
+   "dia": 108,
    "tipo": "mentor",
    "id": "cartwright",
    "titulo": "Peter Cartwright",
    "vivo": false
   },
   {
-   "dia": 110,
+   "dia": 109,
    "tipo": "mentor",
    "id": "nettleton",
    "titulo": "Asahel Nettleton",
    "vivo": false
   },
   {
-   "dia": 111,
+   "dia": 110,
    "tipo": "mentor",
    "id": "chalmers",
    "titulo": "Thomas Chalmers",
    "vivo": false
   },
   {
-   "dia": 112,
+   "dia": 111,
    "tipo": "mentor",
    "id": "irving",
    "titulo": "Edward Irving",
    "vivo": false
   },
   {
-   "dia": 113,
+   "dia": 112,
    "tipo": "mentor",
    "id": "palmer",
    "titulo": "Phoebe Palmer",
    "vivo": false
   },
   {
-   "dia": 114,
+   "dia": 113,
    "tipo": "mentor",
    "id": "wc-burns",
    "titulo": "William Chalmers Burns",
    "vivo": false
   },
   {
-   "dia": 115,
+   "dia": 114,
    "tipo": "mentor",
    "id": "blumhardt",
    "titulo": "Johann Christoph Blumhardt",
    "vivo": false
   },
   {
-   "dia": 116,
+   "dia": 115,
    "tipo": "mentor",
    "id": "lanphier",
    "titulo": "Jeremiah Lanphier",
    "vivo": false
   },
   {
-   "dia": 117,
+   "dia": 116,
    "tipo": "mentor",
    "id": "amanda-smith",
    "titulo": "Amanda Berry Smith",
    "vivo": false
   },
   {
-   "dia": 118,
+   "dia": 117,
    "tipo": "mentor",
    "id": "cullis",
    "titulo": "Charles Cullis",
    "vivo": false
   },
   {
-   "dia": 119,
+   "dia": 118,
    "tipo": "mentor",
    "id": "woodworth-etter",
    "titulo": "Maria Woodworth-Etter",
    "vivo": false
   },
   {
-   "dia": 120,
+   "dia": 119,
    "tipo": "mentor",
    "id": "simpson",
    "titulo": "A. B. Simpson",
    "vivo": false
   },
   {
-   "dia": 121,
+   "dia": 120,
    "tipo": "mentor",
    "id": "dowie",
    "titulo": "John Alexander Dowie",
    "vivo": false
   },
   {
-   "dia": 122,
+   "dia": 121,
    "tipo": "mentor",
    "id": "torrey",
    "titulo": "R. A. Torrey",
    "vivo": false
   },
   {
-   "dia": 123,
+   "dia": 122,
    "tipo": "mentor",
    "id": "hardie",
    "titulo": "Robert A. Hardie",
    "vivo": false
   },
   {
-   "dia": 124,
+   "dia": 123,
    "tipo": "mentor",
    "id": "seth-joshua",
    "titulo": "Seth Joshua",
    "vivo": false
   },
   {
-   "dia": 125,
+   "dia": 124,
    "tipo": "mentor",
    "id": "ramabai",
    "titulo": "Pandita Ramabai",
    "vivo": false
   },
   {
-   "dia": 126,
+   "dia": 125,
    "tipo": "mentor",
    "id": "bartleman",
    "titulo": "Frank Bartleman",
    "vivo": false
   },
   {
-   "dia": 127,
+   "dia": 126,
    "tipo": "mentor",
    "id": "mason",
    "titulo": "Charles H. Mason",
    "vivo": false
   },
   {
-   "dia": 128,
+   "dia": 127,
    "tipo": "mentor",
    "id": "kil-sun-ju",
    "titulo": "Kil Sun-ju (Gil Seon-ju)",
    "vivo": false
   },
   {
-   "dia": 129,
+   "dia": 128,
    "tipo": "mentor",
    "id": "barratt",
    "titulo": "Thomas Ball Barratt",
    "vivo": false
   },
   {
-   "dia": 130,
+   "dia": 129,
    "tipo": "mentor",
    "id": "boddy",
    "titulo": "Alexander A. Boddy",
    "vivo": false
   },
   {
-   "dia": 131,
+   "dia": 130,
    "tipo": "mentor",
    "id": "billy-sunday",
    "titulo": "Billy Sunday",
    "vivo": false
   },
   {
-   "dia": 132,
+   "dia": 131,
    "tipo": "mentor",
    "id": "francescon",
    "titulo": "Luigi (Louis) Francescon",
    "vivo": false
   },
   {
-   "dia": 133,
+   "dia": 132,
    "tipo": "mentor",
    "id": "durham",
    "titulo": "William H. Durham",
    "vivo": false
   },
   {
-   "dia": 134,
+   "dia": 133,
    "tipo": "mentor",
    "id": "pethrus",
    "titulo": "Lewi Pethrus",
    "vivo": false
   },
   {
-   "dia": 135,
+   "dia": 134,
    "tipo": "mentor",
    "id": "wade-harris",
    "titulo": "William Wadé Harris",
    "vivo": false
   },
   {
-   "dia": 136,
+   "dia": 135,
    "tipo": "mentor",
    "id": "bosworth",
    "titulo": "F. F. Bosworth",
    "vivo": false
   },
   {
-   "dia": 137,
+   "dia": 136,
    "tipo": "mentor",
    "id": "kimbangu",
    "titulo": "Simon Kimbangu",
    "vivo": false
   },
   {
-   "dia": 138,
+   "dia": 137,
    "tipo": "mentor",
    "id": "price",
    "titulo": "Charles S. Price",
    "vivo": false
   },
   {
-   "dia": 139,
+   "dia": 138,
    "tipo": "mentor",
    "id": "kenyon",
    "titulo": "E. W. Kenyon",
    "vivo": false
   },
   {
-   "dia": 140,
+   "dia": 139,
    "tipo": "mentor",
    "id": "george-jeffreys",
    "titulo": "George Jeffreys",
    "vivo": false
   },
   {
-   "dia": 141,
+   "dia": 140,
    "tipo": "mentor",
    "id": "babalola",
    "titulo": "Joseph Ayo Babalola",
    "vivo": false
   },
   {
-   "dia": 142,
+   "dia": 141,
    "tipo": "mentor",
    "id": "john-sung",
    "titulo": "John Sung (Song Shangjie)",
    "vivo": false
   },
   {
-   "dia": 143,
+   "dia": 142,
    "tipo": "mentor",
    "id": "joe-church",
    "titulo": "Joe Church (John Edward Church)",
    "vivo": false
   },
   {
-   "dia": 144,
+   "dia": 143,
    "tipo": "mentor",
    "id": "branham",
    "titulo": "William Branham",
    "vivo": false
   },
   {
-   "dia": 145,
+   "dia": 144,
    "tipo": "mentor",
    "id": "lindsay",
    "titulo": "Gordon Lindsay",
    "vivo": false
   },
   {
-   "dia": 146,
+   "dia": 145,
    "tipo": "mentor",
    "id": "appleby",
    "titulo": "Rosalee Mills Appleby",
    "vivo": false
   },
   {
-   "dia": 147,
+   "dia": 146,
    "tipo": "mentor",
    "id": "osborn",
    "titulo": "T. L. Osborn",
    "vivo": false
   },
   {
-   "dia": 148,
+   "dia": 147,
    "tipo": "mentor",
    "id": "shakarian",
    "titulo": "Demos Shakarian",
    "vivo": false
   },
   {
-   "dia": 149,
+   "dia": 148,
    "tipo": "mentor",
    "id": "du-plessis",
    "titulo": "David du Plessis",
    "vivo": false
   },
   {
-   "dia": 150,
+   "dia": 149,
    "tipo": "mentor",
    "id": "tommy-hicks",
    "titulo": "Tommy Hicks",
    "vivo": false
   },
   {
-   "dia": 151,
+   "dia": 150,
    "tipo": "mentor",
    "id": "manoel-mello",
    "titulo": "Manoel de Mello",
    "vivo": false
   },
   {
-   "dia": 152,
+   "dia": 151,
    "tipo": "mentor",
    "id": "sumrall",
    "titulo": "Lester Sumrall",
    "vivo": false
   },
   {
-   "dia": 153,
+   "dia": 152,
    "tipo": "mentor",
    "id": "rego-nascimento",
    "titulo": "José Rego do Nascimento",
@@ -1079,147 +1072,147 @@
    "nota": "Datas incertas na pesquisa: trate como se estivesse vivo (narração em terceira pessoa)."
   },
   {
-   "dia": 154,
+   "dia": 153,
    "tipo": "mentor",
    "id": "mcalister",
    "titulo": "Robert (Walter Robert) McAlister",
    "vivo": false
   },
   {
-   "dia": 155,
+   "dia": 154,
    "tipo": "mentor",
    "id": "david-miranda",
    "titulo": "David Martins Miranda",
    "vivo": false
   },
   {
-   "dia": 156,
+   "dia": 155,
    "tipo": "mentor",
    "id": "kivengere",
    "titulo": "Festo Kivengere",
    "vivo": false
   },
   {
-   "dia": 157,
+   "dia": 156,
    "tipo": "mentor",
    "id": "hagin",
    "titulo": "Kenneth E. Hagin",
    "vivo": false
   },
   {
-   "dia": 158,
+   "dia": 157,
    "tipo": "mentor",
    "id": "chuck-smith",
    "titulo": "Chuck Smith",
    "vivo": false
   },
   {
-   "dia": 159,
+   "dia": 158,
    "tipo": "mentor",
    "id": "frisbee",
    "titulo": "Lonnie Frisbee",
    "vivo": false
   },
   {
-   "dia": 160,
+   "dia": 159,
    "tipo": "mentor",
    "id": "haroldo-rahm",
    "titulo": "Pe. Haroldo (Harold Joseph) Rahm, SJ",
    "vivo": false
   },
   {
-   "dia": 161,
+   "dia": 160,
    "tipo": "mentor",
    "id": "idahosa",
    "titulo": "Benson Idahosa",
    "vivo": false
   },
   {
-   "dia": 162,
+   "dia": 161,
    "tipo": "mentor",
    "id": "marcio-valadao",
    "titulo": "Márcio Valadão",
    "vivo": true
   },
   {
-   "dia": 163,
+   "dia": 162,
    "tipo": "mentor",
    "id": "jonas-abib",
    "titulo": "Mons. Jonas Abib",
    "vivo": false
   },
   {
-   "dia": 164,
+   "dia": 163,
    "tipo": "mentor",
    "id": "wimber",
    "titulo": "John Wimber",
    "vivo": false
   },
   {
-   "dia": 165,
+   "dia": 164,
    "tipo": "mentor",
    "id": "adeboye",
    "titulo": "Enoch Adeboye",
    "vivo": true
   },
   {
-   "dia": 166,
+   "dia": 165,
    "tipo": "mentor",
    "id": "annacondia",
    "titulo": "Carlos Annacondia",
    "vivo": true
   },
   {
-   "dia": 167,
+   "dia": 166,
    "tipo": "mentor",
    "id": "freidzon",
    "titulo": "Claudio Freidzon",
    "vivo": true
   },
   {
-   "dia": 168,
+   "dia": 167,
    "tipo": "mentor",
    "id": "gumbel",
    "titulo": "Nicky Gumbel",
    "vivo": true
   },
   {
-   "dia": 169,
+   "dia": 168,
    "tipo": "mentor",
    "id": "howard-browne",
    "titulo": "Rodney Howard-Browne",
    "vivo": true
   },
   {
-   "dia": 170,
+   "dia": 169,
    "tipo": "mentor",
    "id": "arnott",
    "titulo": "John Arnott",
    "vivo": true
   },
   {
-   "dia": 171,
+   "dia": 170,
    "tipo": "mentor",
    "id": "steve-hill",
    "titulo": "Steve Hill",
    "vivo": false
   },
   {
-   "dia": 172,
+   "dia": 171,
    "tipo": "mentor",
    "id": "ana-valadao",
    "titulo": "Ana Paula Valadão",
    "vivo": true
   },
   {
-   "dia": 173,
+   "dia": 172,
    "tipo": "mentor",
    "id": "pete-greig",
    "titulo": "Pete Greig",
    "vivo": true
   },
   {
-   "dia": 174,
+   "dia": 173,
    "tipo": "mentor",
    "id": "kolenda",
    "titulo": "Daniel Kolenda",

@@ -19,7 +19,7 @@ Um mentor por dia, e é ele quem dá a aula. Cada aula é uma conversa de mesa e
 4. **Escreva a aula** seguindo o nível, a voz e a estrutura abaixo, entre 8.000 e 11.000 palavras, em português do Brasil. É material para 30 a 40 minutos de áudio: precisa ser extremamente profundo, com cenas da vida contadas devagar, e não um resumo biográfico. Escreva num arquivo temporário (scratchpad), fora do repositório: a sessão diária não grava, não faz commit e não envia nada ao GitHub. A aula fica guardada no Kortex.
 5. **Mande ao Kortex.**
    - `add_text_source` no caderno acima, com o título `Dia NNN · DD/MM/AAAA · Nome do mentor: subtítulo` (a data da aula, calculada no passo 1) e o texto completo.
-   - `generate_audio_overview` com `notebook_id` do caderno, `source_ids` só com a fonte de hoje, `prompt_id` `BBWJyVxIWtqu7hQIX1FO`, `language` `pt-BR`, `format` `deep_dive`, `length` `long` e `instructions` com este texto, trocando o nome: "A aula de hoje é dada por NOME, à mesa com o Pr. Potthyer, como pai que ensina o filho. Sigam a fonte na ordem: os cinco tópicos do zoom, cada pulo do gato, as amarrações e a revisão final escrita nela. Citações entre aspas são palavras dele; digam o que é reconstrução." Chame uma única vez; se voltar `{status: "running", job_id}`, acompanhe com `get_job`. Nunca chame de novo para "tentar outra vez", porque isso gera um segundo áudio e gasta a cota diária.
+   - `generate_audio_overview` com `notebook_id` do caderno, `source_ids` só com a fonte de hoje, `prompt_id` `BBWJyVxIWtqu7hQIX1FO`, `language` `pt-BR`, `format` `deep_dive`, `length` `long` e `instructions` com este texto, trocando o nome: "A aula de hoje é dada por NOME, à mesa com o Pr. Potthyer, como pai que ensina o filho. Sigam a fonte na ordem: os cinco tópicos do zoom, cada segredo que a vida ensinou, as amarrações, a revisão final escrita nela. Citações entre aspas são palavras dele; digam o que é reconstrução." Chame uma única vez; se voltar `{status: "running", job_id}`, acompanhe com `get_job`. Nunca chame de novo para "tentar outra vez", porque isso gera um segundo áudio e gasta a cota diária.
    - Renomeie o áudio com `rename_artifact`, usando exatamente o título da fonte de hoje (o id vem na resposta da geração ou em `list_artifacts`). O NotebookLM troca o título sozinho quando o áudio termina (leva uns 15 a 20 minutos): acompanhe com `list_artifacts` a cada cinco minutos, por até 25 minutos, e renomeie de novo assim que ficar `completed`. Se não terminar nesse tempo, a execução da 1h43 renomeia (passo 1).
    - Confirme com `list_artifacts` que o áudio está `in_progress` ou `completed`. Se falhar, registre o `errorReason` no fim da resposta.
    - Se o caderno estiver no limite de fontes, crie o caderno "Mentoria de Avivalistas II" e continue nele a numeração; os próximos dias passam a procurar o maior NNN nos dois cadernos.
@@ -50,11 +50,11 @@ Um mentor por dia, e é ele quem dá a aula. Cada aula é uma conversa de mesa e
 - **Simplifique o caminho, nunca o conteúdo.** Quem ouvir termina sabendo exatamente o que saberia o aluno mais brilhante do mundo; muda só o jeito de aprender.
 - **Mostre o ofício.** Uma vez por tópico, logo depois de deixar simples uma coisa difícil, o mentor diz em uma frase como simplificou ("Repara como eu deixei isso simples pra você: troquei a palavra tal por uma cena da cozinha"), para o filho aprender a simplificar também.
 
-## O pulo do gato
+## O segredo que a vida ensinou
 
-É o conhecimento tácito do mentor: os detalhes, ajustes e percepções que ele fazia sem perceber e que nunca pôs num manual, ditos como um pai entrega ao filho o segredo do ofício. É o *sôd* do ministério: o que o pai na fé só conta ao filho à mesa, aquilo que os anos ensinaram e os livros não registram.
+É o conhecimento tácito do mentor, a sabedoria vivida: o que só a experiência e a caminhada com Deus ensinam. Os detalhes, ajustes e percepções que ele fazia sem perceber e que nunca pôs num manual, ditos como um pai entrega ao filho o segredo do ofício. É o *sôd* do ministério: o que o pai na fé só conta ao filho à mesa, aquilo que os anos ensinaram e os livros não registram.
 
-- Pelo menos um por tópico; o principal fica no tópico 3. O mentor anuncia: "Agora, o pulo do gato."
+- Pelo menos um por tópico; o principal fica no tópico 3. O mentor anuncia: "Agora, o segredo que a vida me ensinou." (mentor vivo: "Agora, o segredo que a vida ensinou a ele."). Não use a expressão "pulo do gato".
 - Cada um traz: o segredo numa frase simples; a cena em que ele aparece; por que funciona; como reconhecer o momento de usar; e o erro de quem não sabe.
 - Tem de sair das fontes (diários, cartas, sermões, relatos de quem conviveu com ele). Quando for leitura nossa do que está documentado, o mentor diz isso ("eu nunca escrevi isso assim, mas quem lê os meus diários percebe que…").
 
@@ -72,11 +72,13 @@ Nos mentores vivos, adapte tudo para a terceira pessoa.
 
 1. **O todo: senta aqui à mesa, filho.** Quem ele é e onde está no mapa do avivamento: quem o inspirou (a referência principal e as outras duas, como estão no heredograma) e quem ele inspirou. A época, a família, a igreja, o vazio ou a crise que abriu a fome de Deus. A tese do dia: a peça da vida dele que esta aula vai dissecar.
 2. **Aproximando a lente: o dia em que tudo mudou e o sistema da minha vida com Deus.** O encontro decisivo, com data, lugar, texto bíblico e o que veio antes. Depois o conjunto: as disciplinas, as habilidades e o caminho das pedras (as decisões, renúncias e hábitos, na ordem e no tempo que levaram), mostrando como uma peça se liga à outra.
-3. **A menor peça: o que eu fazia em oculto.** A parte mais longa. Uma ou duas disciplinas dissecadas até a minúcia: a hora, o lugar, a posição, as palavras, o texto, a duração, o que fazia quando falhava, onde isso está registrado, o fundamento bíblico e teológico (com a língua original quando houver) e como o filho pratica amanhã às 4h. Aqui fica o pulo do gato principal.
+3. **A menor peça: o que eu fazia em oculto.** A parte mais longa. Uma ou duas disciplinas dissecadas até a minúcia: a hora, o lugar, a posição, as palavras, o texto, a duração, o que fazia quando falhava, onde isso está registrado, o fundamento bíblico e teológico (com a língua original quando houver) e como o filho pratica amanhã às 4h. Aqui fica o principal segredo que a vida ensinou.
 4. **Quando a peça quebra: o que ninguém te conta e onde eu errei.** O que acontece quando essa peça falha: os desafios escondidos (dúvidas, depressão, doença, solidão, oposição, tentações, dinheiro, conflitos de família e de igreja), os erros e as sombras documentados, contados sem defesa. Para cada um: os sinais de que a peça está falhando, como o filho reconhece isso em si, o que o mentor faria diferente e o tratamento.
 5. **De volta ao todo: o que eu vejo em você, filho.** A vida inteira de novo, agora vista pela peça. Como buscava a graça, a glória, o poder e a presença do Espírito Santo, sem prometer fórmulas. O que ele vê na vida do Pr. Potthyer descrita no perfil (a vocação, a igreja, a família, a rotina, a fome de presença, o chamado ao mundo): o que confirmar, o que cortar, o que vigiar, o que construir, cada conselho ligado a um episódio documentado da vida dele. O bastão: quem continuou, o que se perdeu, o que ele pede ao filho que continue. E a receita, "Para esta semana, filho": sete dias com duas ou três disciplinas tiradas da vida dele, com horário e duração que caibam na rotina do perfil; um versículo para memorizar; uma pergunta para o coração; uma oração curta; e o que deve estar diferente ao fim da semana.
 
-**Agora a gente monta tudo.** A revisão final, escrita no texto (é o que garante que o áudio não termine sem ela): o mapa inteiro de novo, em outras palavras, do todo à peça e de volta ao todo; uma pergunta por tópico, com a resposta; todos os "O que você leva pra casa"; todos os pulos do gato, uma frase cada; a única lição final da aula; e uma pergunta final.
+**Agora a gente monta tudo.** A revisão final, escrita no texto (é o que garante que o áudio não termine sem ela): o mapa inteiro de novo, em outras palavras, do todo à peça e de volta ao todo; uma pergunta por tópico, com a resposta; todos os "O que você leva pra casa"; todos os segredos que a vida ensinou, uma frase cada; a única lição final da aula; e uma pergunta final, depois da aplicação.
+
+**O que aplicar na sua vida.** Escrito no texto, logo depois da revisão e antes da pergunta final. O mentor pega todos os princípios da aula e leva à vida do Pr. Potthyer descrita no perfil, uma área de cada vez (por exemplo: vida com Deus, sono e rotina, Bíblia, alma, mente, ministério, família, legado; só as áreas que o perfil traz). Cada área numa fala curta, sempre no mesmo formato: "Na sua vida com Deus. Princípio: … Na prática: …". O princípio sai da própria aula; a prática é uma ação concreta, que caiba na rotina do perfil. É fala, não lista de marcadores.
 
 **Fontes.** As obras e páginas usadas, em lista simples (é a única lista permitida).
 
@@ -84,7 +86,7 @@ Nos mentores vivos, adapte tudo para a terceira pessoa.
 
 - Inventar citação, data, número, milagre ou detalhe íntimo.
 - Gastar mais de uma frase com o que um pastor experiente já sabe, ou usar palavra difícil sem explicar.
-- Deixar um tópico sem pulo do gato, ou terminar a aula sem a revisão final.
+- Deixar um tópico sem o segredo que a vida ensinou, ou terminar a aula sem a revisão final e sem o que aplicar na vida dele.
 - Falar em primeira pessoa no lugar de um mentor vivo.
 - Esconder as sombras ou transformar o mentor em modelo perfeito.
 - Gerar mais de um áudio no mesmo dia.
